@@ -72,7 +72,8 @@ jobs:
             IN_VOICE=$(jq -r '.voice_id // ""' $f)
             IN_OWNER=$(jq -r '.owner_id // ""' $f)
           fi
-          [ -z "$IN_VOICE" ] && IN_VOICE="$VAR_VOICE"
+          # Default narrator: Fahad (Saudi, warm, conversational). Override with the ELEVENLABS_VOICE_ID variable.
+          [ -z "$IN_VOICE" ] && IN_VOICE="${VAR_VOICE:-YCN2uLvOoKxKJtRmeub3}"
           {
             echo "TASK=$IN_TASK"
             echo "VIDEO=$IN_VIDEO"
