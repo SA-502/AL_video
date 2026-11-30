@@ -1,0 +1,153 @@
+// Generates the AI voiceover for a video, one mp3 + word timings per scene.
+//
+//   npm run voice -- solar-fridge            generate missing / changed scenes
+//   npm run voice -- solar-fridge --force    regenerate every scene
+//   npm run voice -- --voices                list the voices in your ElevenLabs account
+//   npm run voice -- --saudi                 list Saudi-accent voices from the Voice Library
+//
+// Reads ELEVENLABS_API_KEY, ELEVENLABS_VOICE_ID and (optional) ELEVENLABS_MODEL_ID from .env
+// Output: public/voiceover/<video>/<scene>.mp3 and <scene>.json ({ durationMs, words[] })
+
+import { createHash } from "node:crypto";
+import fs from "node:fs";
+import path from "node:path";
+
+try {
+  process.loadEnvFile(".env");
+} catch {
+  // No .env file: fall back to real environment variables.
+}
+
+const API = "https://api.elevenlabs.io/v1";
+const key = process.env.ELEVENLABS_API_KEY;
+const args = process.argv.slice(2);
+
+if (!key) {
+  console.error("Missing ELEVENLABS_API_KEY. Copy .env.example to .env and fill it in.");
+  process.exit(1);
+}
+
+if (args.includes("--voices")) {
+  const res = await fetch(`${API}/voices`, { headers: { "xi-api-key": key } });
+  if (!res.ok) {
+    console.error(`ElevenLabs ${res.status}: ${await res.text()}`);
+    process.exit(1);
+  }
+  const { voices } = await res.json();
+  for (const v of voices) {
+    const labels = Object.values(v.labels ?? {}).join(", ");
+    console.log(`${v.voice_id}  ${v.name}${labels ? `  (${labels})` : ""}`);
+  }
+  process.exit(0);
+}
+
+if (args.includes("--saudi")) {
+  // Saudi-accent Arabic voices from the public Voice Library, with preview links to listen on the phone.
+  const res = await fetch(`${API}/shared-voices?page_size=30&language=ar&accent=saudi`, {
+    headers: { "xi-api-key": key },
+  });
+  if (!res.ok) {
+    console.error(`ElevenLabs ${res.status}: ${await res.text()}`);
+    process.exit(1);
+  }
+  const { voices } = await res.json();
+  if (!voices?.length) console.log("No Saudi voices returned. Browse Voice Library → Arabic → Saudi in the app.");
+  for (const v of voices ?? []) {
+    console.log(`\n${v.name}  [${[v.gender, v.age, v.use_case].filter(Boolean).join(", ")}]`);
+    console.log(`  voice_id: ${v.voice_id}`);
+    if (v.preview_url) console.log(`  listen:   ${v.preview_url}`);
+  }
+  console.log("\nAdd the voice you like to \"My Voices\" in the ElevenLabs app, then set its voice_id.");
+  process.exit(0);
+}
+
+const videoId = args.find((a) => !a.startsWith("--"));
+if (!videoId) {
+  console.error("Usage: npm run voice -- <video-id> [--force]");
+  process.exit(1);
+}
+
+const voiceId = process.env.ELEVENLABS_VOICE_ID;
+if (!voiceId) {
+  console.error("Missing ELEVENLABS_VOICE_ID. Run `npm run voice -- --voices` to list your voices.");
+  process.exit(1);
+}
+const modelId = process.env.ELEVENLABS_MODEL_ID || "eleven_v3";
+const voiceSettings = {
+  stability: Number(process.env.ELEVENLABS_STABILITY ?? 0.5),
+  similarity_boost: 0.8,
+  style: Number(process.env.ELEVENLABS_STYLE ?? 0.35),
+  use_speaker_boost: true,
+};
+
+const scriptPath = path.join("src", "videos", videoId, "script.json");
+const script = JSON.parse(fs.readFileSync(scriptPath, "utf8"));
+const outDir = path.join("public", "voiceover", videoId);
+fs.mkdirSync(outDir, { recursive: true });
+
+// Turns ElevenLabs character timings into word timings for the captions.
+const toWords = (alignment) => {
+  const words = [];
+  let current = null;
+  alignment.characters.forEach((ch, i) => {
+    const start = alignment.character_start_times_seconds[i] * 1000;
+    const end = alignment.character_end_times_seconds[i] * 1000;
+    if (/\s/.test(ch)) {
+      if (current) words.push(current);
+      current = null;
+      return;
+    }
+    if (!current) current = { text: "", startMs: start, endMs: end };
+    current.text += ch;
+    current.endMs = end;
+  });
+  if (current) words.push(current);
+  return words.map((w) => ({ ...w, startMs: Math.round(w.startMs), endMs: Math.round(w.endMs) }));
+};
+
+for (const scene of script.scenes) {
+  const jsonPath = path.join(outDir, `${scene.id}.json`);
+  const mp3Path = path.join(outDir, `${scene.id}.mp3`);
+  const hash = createHash("sha1")
+    .update(JSON.stringify([scene.text, voiceId, modelId, voiceSettings]))
+    .digest("hex");
+
+  if (!args.includes("--force") && fs.existsSync(jsonPath) && fs.existsSync(mp3Path)) {
+    const existing = JSON.parse(fs.readFileSync(jsonPath, "utf8"));
+    if (existing.hash === hash) {
+      console.log(`✓ ${scene.id} (unchanged)`);
+      continue;
+    }
+  }
+
+  process.stdout.write(`… ${scene.id} `);
+  const res = await fetch(
+    `${API}/text-to-speech/${voiceId}/with-timestamps?output_format=mp3_44100_128`,
+    {
+      method: "POST",
+      headers: { "xi-api-key": key, "Content-Type": "application/json" },
+      body: JSON.stringify({ text: scene.text, model_id: modelId, voice_settings: voiceSettings }),
+    },
+  );
+  if (!res.ok) {
+    const body = await res.text();
+    console.error(`\nElevenLabs ${res.status}: ${body}`);
+    if (/voice_not_found|not found/i.test(body)) {
+      console.error("Tip: add this voice to \"My Voices\" in the ElevenLabs app first, then run again.");
+    }
+    if (modelId === "eleven_v3") {
+      console.error("Tip: if this model rejects timestamps, set ELEVENLABS_MODEL_ID=eleven_multilingual_v2 in .env");
+    }
+    process.exit(1);
+  }
+  const data = await res.json();
+  const alignment = data.alignment ?? data.normalized_alignment;
+  const words = toWords(alignment);
+  const durationMs = Math.round(alignment.character_end_times_seconds.at(-1) * 1000);
+
+  fs.writeFileSync(mp3Path, Buffer.from(data.audio_base64, "base64"));
+  fs.writeFileSync(jsonPath, JSON.stringify({ hash, durationMs, words }, null, 2));
+  console.log(`✓ ${(durationMs / 1000).toFixed(1)}s, ${words.length} words`);
+}
+
+console.log(`\nDone. Refresh Remotion Studio to hear the voice in sync.`);
