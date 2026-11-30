@@ -77,13 +77,16 @@ if (args.includes("--add")) {
   process.exit(res.ok ? 0 : 1);
 }
 
-const videoId = args.find((a) => !a.startsWith("--"));
+// Options with a value: --voice <voice_id> (override), --out <name> (subfolder for voice tests).
+const opt = (name) => (args.includes(name) ? args[args.indexOf(name) + 1] : undefined);
+const valueArgs = new Set(["--voice", "--out"].flatMap((n) => (opt(n) ? [opt(n)] : [])));
+const videoId = args.find((a) => !a.startsWith("--") && !valueArgs.has(a));
 if (!videoId) {
-  console.error("Usage: npm run voice -- <video-id> [--force]");
+  console.error("Usage: npm run voice -- <video-id> [--force] [--voice <id>] [--out <name>]");
   process.exit(1);
 }
 
-const voiceId = process.env.ELEVENLABS_VOICE_ID;
+const voiceId = opt("--voice") || process.env.ELEVENLABS_VOICE_ID;
 if (!voiceId) {
   console.error("Missing ELEVENLABS_VOICE_ID. Run `npm run voice -- --voices` to list your voices.");
   process.exit(1);
@@ -98,7 +101,7 @@ const voiceSettings = {
 
 const scriptPath = path.join("src", "videos", videoId, "script.json");
 const script = JSON.parse(fs.readFileSync(scriptPath, "utf8"));
-const outDir = path.join("public", "voiceover", videoId);
+const outDir = path.join("public", "voiceover", videoId, ...(opt("--out") ? [opt("--out")] : []));
 fs.mkdirSync(outDir, { recursive: true });
 
 // Turns ElevenLabs character timings into word timings for the captions.
@@ -118,7 +121,11 @@ const toWords = (alignment) => {
     current.endMs = end;
   });
   if (current) words.push(current);
-  return words.map((w) => ({ ...w, startMs: Math.round(w.startMs), endMs: Math.round(w.endMs) }));
+  // eleven_v3 audio tags like [excited] are performance hints, not captions.
+  return words
+    .map((w) => ({ ...w, text: w.text.replace(/\[[^\]]*\]/g, "") }))
+    .filter((w) => w.text.trim().length > 0)
+    .map((w) => ({ ...w, startMs: Math.round(w.startMs), endMs: Math.round(w.endMs) }));
 };
 
 for (const scene of script.scenes) {

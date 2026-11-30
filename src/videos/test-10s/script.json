@@ -1,0 +1,35 @@
+{
+  "id": "test-10s",
+  "scenes": [
+    {
+      "id": "hook",
+      "kind": "hook",
+      "title": "",
+      "text": "[excited] ركّبت لوح شمسي… ووصّلته بالثلاجة على طول؟!"
+    },
+    {
+      "id": "problem",
+      "kind": "problem",
+      "title": "",
+      "text": "[shouting] لا لا لا! كذا بتخربها!"
+    },
+    {
+      "id": "solution",
+      "kind": "solution",
+      "title": "",
+      "text": "[excited] الحل؟ إنفيرتر بالنص… [happy] وشغّالة!"
+    },
+    {
+      "id": "cta",
+      "kind": "cta",
+      "title": "",
+      "text": "[confident] طاقات بديلة… نحسبها لك صح."
+    }
+  ],
+  "cta": {
+    "brand": "طاقات بديلة",
+    "tagline": "طاقة شمسية للبيوت والمزارع والمصانع",
+    "button": "راسل مهندسنا على الواتساب",
+    "phone": "+966 57 949 9886"
+  }
+}

@@ -8,6 +8,7 @@ import {
   calculateSolarHouse3DMetadata,
   SolarHouse3D,
 } from "./videos/solar-house-3d/SolarHouse3D";
+import { calculateFastTestMetadata, FastTest } from "./videos/test-10s/FastTest";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -32,6 +33,18 @@ export const RemotionRoot: React.FC = () => {
           height={1920}
           defaultProps={{ timings: [] }}
           calculateMetadata={calculateSolarFridgeMetadata}
+        />
+      </Folder>
+      <Folder name="Tests">
+        <Composition
+          id="FastTest"
+          component={FastTest}
+          durationInFrames={300}
+          fps={30}
+          width={1080}
+          height={1920}
+          defaultProps={{ timings: [], voice: "nawaf" }}
+          calculateMetadata={calculateFastTestMetadata}
         />
       </Folder>
       <Folder name="Practice">

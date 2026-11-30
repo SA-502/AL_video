@@ -17,6 +17,7 @@ on:
           - saudi-voices
           - my-voices
           - add-voice
+          - voice-test
           - voice-and-render
           - voice-only
           - render-only
@@ -71,6 +72,10 @@ jobs:
             IN_COMPOSITION=$(jq -r '.composition // "SolarHouse3D"' $f)
             IN_VOICE=$(jq -r '.voice_id // ""' $f)
             IN_OWNER=$(jq -r '.owner_id // ""' $f)
+            # Optional voice tuning from the request (lower stability = more emotion).
+            STAB=$(jq -r '.stability // empty' $f); [ -n "$STAB" ] && echo "ELEVENLABS_STABILITY=$STAB" >> "$GITHUB_ENV"
+            STYLE=$(jq -r '.style // empty' $f); [ -n "$STYLE" ] && echo "ELEVENLABS_STYLE=$STYLE" >> "$GITHUB_ENV"
+            MODEL=$(jq -r '.model // empty' $f); [ -n "$MODEL" ] && echo "ELEVENLABS_MODEL_ID=$MODEL" >> "$GITHUB_ENV"
           fi
           # Default narrator: Fahad (Saudi, warm, conversational). Override with the ELEVENLABS_VOICE_ID variable.
           [ -z "$IN_VOICE" ] && IN_VOICE="${VAR_VOICE:-YCN2uLvOoKxKJtRmeub3}"
@@ -99,6 +104,13 @@ jobs:
             my-voices) node scripts/voiceover.mjs --voices ;;
             add-voice) node scripts/voiceover.mjs --add "$OWNER_ID" "$ELEVENLABS_VOICE_ID" ;;
             voice-and-render|voice-only) node scripts/voiceover.mjs "$VIDEO" ;;
+            voice-test)
+              # Same script, several voices: requests/run.json → "voices": [{"name": "...", "id": "..."}]
+              jq -c '.voices[]' requests/run.json | while read -r v; do
+                name=$(echo "$v" | jq -r .name); id=$(echo "$v" | jq -r .id)
+                echo "=== $name ($id)"
+                node scripts/voiceover.mjs "$VIDEO" --voice "$id" --out "$name" --force || echo "FAILED: $name"
+              done ;;
             render-only) echo "No voice step." ;;
             *) echo "Unknown task: $TASK"; exit 1 ;;
           esac 2>&1 | tee "reports/$TASK.txt"

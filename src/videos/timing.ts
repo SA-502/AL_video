@@ -22,8 +22,12 @@ const TAIL_SECONDS = 0.35;
 // Speaking rate used to estimate timing before a real voiceover exists.
 const WORDS_PER_SECOND = 2.4;
 
+// eleven_v3 audio tags such as [excited] steer the voice but are never shown or counted.
+const spokenWords = (text: string) =>
+  text.replace(/\[[^\]]*\]/g, " ").split(/\s+/).filter(Boolean);
+
 const estimateWords = (text: string, durationMs: number): Word[] => {
-  const words = text.split(/\s+/).filter(Boolean);
+  const words = spokenWords(text);
   const total = words.reduce((sum, w) => sum + w.length, 0);
   let cursor = 0;
   return words.map((w) => {
@@ -42,6 +46,7 @@ export const loadTimings = async (
   videoId: string,
   scenes: ScriptScene[],
   fps: number,
+  tailSeconds = TAIL_SECONDS,
 ): Promise<SceneTiming[]> => {
   return Promise.all(
     scenes.map(async (scene) => {
@@ -54,7 +59,7 @@ export const loadTimings = async (
           return {
             id: scene.id,
             durationInFrames: Math.ceil(
-              (data.durationMs / 1000 + TAIL_SECONDS) * fps,
+              (data.durationMs / 1000 + tailSeconds) * fps,
             ),
             words: data.words,
             audio: staticFile(`voiceover/${videoId}/${scene.id}.mp3`),
@@ -63,11 +68,11 @@ export const loadTimings = async (
       } catch {
         // No voiceover yet: use the estimate below.
       }
-      const wordCount = scene.text.split(/\s+/).filter(Boolean).length;
+      const wordCount = spokenWords(scene.text).length;
       const seconds = wordCount / WORDS_PER_SECOND + 0.4;
       return {
         id: scene.id,
-        durationInFrames: Math.ceil((seconds + TAIL_SECONDS) * fps),
+        durationInFrames: Math.ceil((seconds + tailSeconds) * fps),
         words: estimateWords(scene.text, seconds * 1000),
         audio: null,
       };
