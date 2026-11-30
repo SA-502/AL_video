@@ -1,0 +1,56 @@
+{
+  "hash": "d431be2180923bcbf5a33c654dd45b8634234928",
+  "durationMs": 4800,
+  "words": [
+    {
+      "text": "بس",
+      "startMs": 0,
+      "endMs": 240
+    },
+    {
+      "text": "أول",
+      "startMs": 300,
+      "endMs": 480
+    },
+    {
+      "text": "ما",
+      "startMs": 533,
+      "endMs": 640
+    },
+    {
+      "text": "تغيب",
+      "startMs": 693,
+      "endMs": 880
+    },
+    {
+      "text": "الشمس…",
+      "startMs": 940,
+      "endMs": 1600
+    },
+    {
+      "text": "اللوح",
+      "startMs": 1760,
+      "endMs": 2400
+    },
+    {
+      "text": "يوقف،",
+      "startMs": 2440,
+      "endMs": 3120
+    },
+    {
+      "text": "والثلاجة",
+      "startMs": 3280,
+      "endMs": 4160
+    },
+    {
+      "text": "تطفي",
+      "startMs": 4213,
+      "endMs": 4480
+    },
+    {
+      "text": "معه.",
+      "startMs": 4560,
+      "endMs": 4800
+    }
+  ]
+}

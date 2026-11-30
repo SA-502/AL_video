@@ -1,0 +1,61 @@
+{
+  "hash": "7ab99cbf54db6a6c59d3071ff816b2ba15e0c9c2",
+  "durationMs": 6320,
+  "words": [
+    {
+      "text": "تخيّل",
+      "startMs": 0,
+      "endMs": 480
+    },
+    {
+      "text": "كل",
+      "startMs": 613,
+      "endMs": 880
+    },
+    {
+      "text": "بيت",
+      "startMs": 960,
+      "endMs": 1200
+    },
+    {
+      "text": "بالحي",
+      "startMs": 1260,
+      "endMs": 1760
+    },
+    {
+      "text": "يسوي",
+      "startMs": 1867,
+      "endMs": 2400
+    },
+    {
+      "text": "كذا…",
+      "startMs": 2440,
+      "endMs": 3120
+    },
+    {
+      "text": "فاتورة",
+      "startMs": 3160,
+      "endMs": 3600
+    },
+    {
+      "text": "أخف،",
+      "startMs": 3680,
+      "endMs": 4560
+    },
+    {
+      "text": "وراحة",
+      "startMs": 4613,
+      "endMs": 5200
+    },
+    {
+      "text": "من",
+      "startMs": 5307,
+      "endMs": 5520
+    },
+    {
+      "text": "الانقطاع.",
+      "startMs": 5568,
+      "endMs": 6320
+    }
+  ]
+}

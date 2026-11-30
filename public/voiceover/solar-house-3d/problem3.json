@@ -1,0 +1,76 @@
+{
+  "hash": "adaafe1d1478f9e182fafe1df1570210faf71376",
+  "durationMs": 9760,
+  "words": [
+    {
+      "text": "طيب…",
+      "startMs": 0,
+      "endMs": 560
+    },
+    {
+      "text": "هذي",
+      "startMs": 640,
+      "endMs": 880
+    },
+    {
+      "text": "ثلاجة",
+      "startMs": 960,
+      "endMs": 1360
+    },
+    {
+      "text": "وحدة.",
+      "startMs": 1456,
+      "endMs": 2160
+    },
+    {
+      "text": "والبيت",
+      "startMs": 2240,
+      "endMs": 2640
+    },
+    {
+      "text": "كله؟",
+      "startMs": 2720,
+      "endMs": 3120
+    },
+    {
+      "text": "المكيفات،",
+      "startMs": 3344,
+      "endMs": 5040
+    },
+    {
+      "text": "والغسالة،",
+      "startMs": 5060,
+      "endMs": 5920
+    },
+    {
+      "text": "والإضاءة؟",
+      "startMs": 5984,
+      "endMs": 6880
+    },
+    {
+      "text": "لوح",
+      "startMs": 7200,
+      "endMs": 7920
+    },
+    {
+      "text": "واحد",
+      "startMs": 8016,
+      "endMs": 8400
+    },
+    {
+      "text": "ما",
+      "startMs": 8507,
+      "endMs": 8720
+    },
+    {
+      "text": "يكفي",
+      "startMs": 8827,
+      "endMs": 9200
+    },
+    {
+      "text": "أبد.",
+      "startMs": 9280,
+      "endMs": 9760
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "hash": "a0cbccfc7dae2abe1fb3f82a606e65919e2e5f9a",
+  "durationMs": 6160,
+  "words": [
+    {
+      "text": "عندك",
+      "startMs": 0,
+      "endMs": 320
+    },
+    {
+      "text": "ثلاجة…",
+      "startMs": 360,
+      "endMs": 960
+    },
+    {
+      "text": "وعندك",
+      "startMs": 1333,
+      "endMs": 2400
+    },
+    {
+      "text": "لوح",
+      "startMs": 2453,
+      "endMs": 2720
+    },
+    {
+      "text": "شمسي.",
+      "startMs": 2773,
+      "endMs": 3200
+    },
+    {
+      "text": "وش",
+      "startMs": 3653,
+      "endMs": 4560
+    },
+    {
+      "text": "رايك",
+      "startMs": 4600,
+      "endMs": 4880
+    },
+    {
+      "text": "نشغّلها",
+      "startMs": 4933,
+      "endMs": 5360
+    },
+    {
+      "text": "من",
+      "startMs": 5413,
+      "endMs": 5520
+    },
+    {
+      "text": "الشمس؟",
+      "startMs": 5580,
+      "endMs": 6160
+    }
+  ]
+}
