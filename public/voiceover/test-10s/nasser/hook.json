@@ -1,0 +1,41 @@
+{
+  "hash": "cc51bb5cc6ec79da39839430c51332cdaab9f939",
+  "durationMs": 3360,
+  "words": [
+    {
+      "text": "ركّبت",
+      "startMs": 0,
+      "endMs": 480
+    },
+    {
+      "text": "لوح",
+      "startMs": 533,
+      "endMs": 800
+    },
+    {
+      "text": "شمسي…",
+      "startMs": 853,
+      "endMs": 1520
+    },
+    {
+      "text": "ووصّلته",
+      "startMs": 1560,
+      "endMs": 2000
+    },
+    {
+      "text": "بالثلاجة",
+      "startMs": 2060,
+      "endMs": 2640
+    },
+    {
+      "text": "على",
+      "startMs": 2700,
+      "endMs": 2880
+    },
+    {
+      "text": "طول؟",
+      "startMs": 2960,
+      "endMs": 3360
+    }
+  ]
+}

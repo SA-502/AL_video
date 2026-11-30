@@ -1,0 +1,41 @@
+{
+  "hash": "1d3fbbe3d3a4f6e4db03d27e39d3cfff51b0ea3b",
+  "durationMs": 5600,
+  "words": [
+    {
+      "text": "والحل",
+      "startMs": 0,
+      "endMs": 480
+    },
+    {
+      "text": "بسيط:",
+      "startMs": 560,
+      "endMs": 1400
+    },
+    {
+      "text": "إنفيرتر",
+      "startMs": 1520,
+      "endMs": 2160
+    },
+    {
+      "text": "بالنص",
+      "startMs": 2240,
+      "endMs": 2800
+    },
+    {
+      "text": "يحوّل",
+      "startMs": 2987,
+      "endMs": 3600
+    },
+    {
+      "text": "التيار…",
+      "startMs": 3680,
+      "endMs": 4800
+    },
+    {
+      "text": "وتشتغل.",
+      "startMs": 4907,
+      "endMs": 5600
+    }
+  ]
+}

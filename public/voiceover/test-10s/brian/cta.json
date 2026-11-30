@@ -1,0 +1,31 @@
+{
+  "hash": "ba6a9b2c0fb70c782e7cc86fcb05b27ee043a6e2",
+  "durationMs": 2480,
+  "words": [
+    {
+      "text": "طاقات",
+      "startMs": 0,
+      "endMs": 480
+    },
+    {
+      "text": "بديلة…",
+      "startMs": 520,
+      "endMs": 1040
+    },
+    {
+      "text": "نحسبها",
+      "startMs": 1200,
+      "endMs": 1840
+    },
+    {
+      "text": "لك",
+      "startMs": 1893,
+      "endMs": 2000
+    },
+    {
+      "text": "صح.",
+      "startMs": 2133,
+      "endMs": 2480
+    }
+  ]
+}

@@ -1,42 +1,42 @@
-=== nawaf (yEYsYg0uw4fWwUeTSSyC)
-… hook ✓ 3.8s, 7 words
-… problem ✓ 1.8s, 5 words
-… solution ✓ 4.0s, 4 words
+=== jeddawi (yXEnnEln9armDCyhkXcA)
+… hook ✓ 3.9s, 7 words
+… problem ✓ 6.3s, 10 words
+… solution ✓ 5.1s, 7 words
+… cta ✓ 2.7s, 5 words
+
+Done. Refresh Remotion Studio to hear the voice in sync.
+=== nasser (cFUFIbKkO2iZFwS8cRnY)
+… hook ✓ 3.4s, 7 words
+… problem ✓ 5.4s, 10 words
+… solution ✓ 4.1s, 7 words
 … cta ✓ 2.8s, 5 words
 
 Done. Refresh Remotion Studio to hear the voice in sync.
-=== anas (HEZ0bAXRVkfF27mtNQmG)
-… hook ✓ 3.9s, 7 words
-… problem ✓ 2.2s, 5 words
-… solution ✓ 3.5s, 4 words
-… cta ✓ 3.0s, 5 words
+=== mazen (rPNcQ53R703tTmtue1AT)
+… hook ✓ 4.5s, 7 words
+… problem ✓ 7.8s, 10 words
+… solution ✓ 6.6s, 7 words
+… cta ✓ 3.2s, 5 words
 
 Done. Refresh Remotion Studio to hear the voice in sync.
-=== bader (M7K7PORtDHQ4jggWnT0E)
+=== abdullah (pCKbQ4EPGE06zpEPGNvS)
+… hook ✓ 3.6s, 7 words
+… problem ✓ 5.8s, 10 words
+… solution ✓ 4.6s, 7 words
+… cta ✓ 2.7s, 5 words
+
+Done. Refresh Remotion Studio to hear the voice in sync.
+=== charlie (IKne3meq5aSn9XLyUdCD)
 … hook ✓ 3.5s, 7 words
-… problem ✓ 2.1s, 5 words
-… solution ✓ 3.7s, 4 words
-… cta ✓ 2.2s, 5 words
-
-Done. Refresh Remotion Studio to hear the voice in sync.
-=== raed (lBgZD85rJJVmqahd7yzK)
-… hook ✓ 4.0s, 7 words
-… problem ✓ 2.3s, 5 words
-… solution ✓ 3.5s, 4 words
-… cta ✓ 2.4s, 5 words
-
-Done. Refresh Remotion Studio to hear the voice in sync.
-=== yousef (nhJWWCFdNdusuVUT3x19)
-… hook ✓ 3.4s, 7 words
-… problem ✓ 2.0s, 5 words
-… solution ✓ 4.0s, 4 words
-… cta ✓ 2.2s, 5 words
-
-Done. Refresh Remotion Studio to hear the voice in sync.
-=== fahad (YCN2uLvOoKxKJtRmeub3)
-… hook ✓ 3.8s, 7 words
-… problem ✓ 1.8s, 5 words
-… solution ✓ 3.6s, 4 words
+… problem ✓ 6.6s, 10 words
+… solution ✓ 5.4s, 7 words
 … cta ✓ 2.6s, 5 words
+
+Done. Refresh Remotion Studio to hear the voice in sync.
+=== brian (nPczCjzI2devNBz1zQrb)
+… hook ✓ 3.8s, 7 words
+… problem ✓ 5.9s, 10 words
+… solution ✓ 5.6s, 7 words
+… cta ✓ 2.5s, 5 words
 
 Done. Refresh Remotion Studio to hear the voice in sync.

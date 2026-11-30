@@ -1,0 +1,56 @@
+{
+  "hash": "127f11e1a16c6eb3ab93f6fa067072a7538412a4",
+  "durationMs": 5760,
+  "words": [
+    {
+      "text": "هنا",
+      "startMs": 0,
+      "endMs": 240
+    },
+    {
+      "text": "المشكلة:",
+      "startMs": 304,
+      "endMs": 880
+    },
+    {
+      "text": "اللوح",
+      "startMs": 980,
+      "endMs": 1440
+    },
+    {
+      "text": "يطلّع",
+      "startMs": 1520,
+      "endMs": 1920
+    },
+    {
+      "text": "تيار",
+      "startMs": 2040,
+      "endMs": 2400
+    },
+    {
+      "text": "مستمر،",
+      "startMs": 2500,
+      "endMs": 3120
+    },
+    {
+      "text": "والثلاجة",
+      "startMs": 3180,
+      "endMs": 3840
+    },
+    {
+      "text": "تبي",
+      "startMs": 3920,
+      "endMs": 4160
+    },
+    {
+      "text": "متردد…",
+      "startMs": 4240,
+      "endMs": 4960
+    },
+    {
+      "text": "فتخرب.",
+      "startMs": 5067,
+      "endMs": 5760
+    }
+  ]
+}
