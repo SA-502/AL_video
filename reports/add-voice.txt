@@ -1,0 +1,1 @@
+ElevenLabs 401: {"detail":{"type":"authentication_error","code":"unauthorized","message":"The API key you used is missing the permission voices_write to execute this operation.","status":"missing_permissions","request_id":"92176753da4f3519a1d6c2175287979e"}}
