@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, spring, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Img, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { C, fontFamily } from "../brand";
 import type { ScriptScene, Word } from "../videos/timing";
 
@@ -241,20 +241,16 @@ export const CtaCard: React.FC<{ brand: string; tagline: string; button: string;
         color: "white",
       }}
     >
-      <div style={{ marginTop: 260, scale: String(p(0)) }}>
-        {/* Placeholder mark until the official logo is added to public/brand/ */}
-        <svg width={300} height={300} viewBox="0 0 300 300">
-          <circle cx={150} cy={150} r={146} fill="white" />
-          <circle cx={150} cy={110} r={44} fill={C.sun} />
-          <polygon points="70,250 230,250 210,170 90,170" fill={C.sky} stroke={C.navy} strokeWidth={8} strokeLinejoin="round" />
-          <line x1={150} y1={170} x2={150} y2={250} stroke={C.navy} strokeWidth={6} />
-          <line x1={80} y1={210} x2={220} y2={210} stroke={C.navy} strokeWidth={6} />
-        </svg>
+      <div style={{ marginTop: 170, scale: String(p(0)) }}>
+        {/* Official logo (public/brand/logo.png, transparent PNG 601×739). It already contains the
+            name in white ("TAQAT BADEELA / طاقات بديلة"), so the brand name is not repeated as text. */}
+        <Img
+          src={staticFile("brand/logo.png")}
+          alt={brand}
+          style={{ width: 470, filter: "drop-shadow(0 14px 34px rgba(0,0,0,0.4))" }}
+        />
       </div>
-      <div dir="rtl" style={{ marginTop: 40, fontSize: 120, fontWeight: 900, opacity: p(6), translate: `0px ${(1 - p(6)) * 40}px` }}>
-        {brand}
-      </div>
-      <div dir="rtl" style={{ marginTop: 6, fontSize: 50, fontWeight: 700, color: "#BAE6FD", opacity: p(10) }}>
+      <div dir="rtl" style={{ marginTop: 26, fontSize: 52, fontWeight: 700, color: "#BAE6FD", opacity: p(10) }}>
         {tagline}
       </div>
       <div
