@@ -1,0 +1,31 @@
+{
+  "hash": "cbe233d4e4748aff41a51f2fd2d1627da6ad8719",
+  "durationMs": 1760,
+  "words": [
+    {
+      "text": "لا",
+      "startMs": 280,
+      "endMs": 320
+    },
+    {
+      "text": "لا",
+      "startMs": 400,
+      "endMs": 560
+    },
+    {
+      "text": "لا!",
+      "startMs": 640,
+      "endMs": 880
+    },
+    {
+      "text": "كذا",
+      "startMs": 920,
+      "endMs": 1040
+    },
+    {
+      "text": "بتخربها!",
+      "startMs": 1093,
+      "endMs": 1760
+    }
+  ]
+}

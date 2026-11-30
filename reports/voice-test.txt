@@ -1,0 +1,42 @@
+=== nawaf (yEYsYg0uw4fWwUeTSSyC)
+… hook ✓ 3.8s, 7 words
+… problem ✓ 1.8s, 5 words
+… solution ✓ 4.0s, 4 words
+… cta ✓ 2.8s, 5 words
+
+Done. Refresh Remotion Studio to hear the voice in sync.
+=== anas (HEZ0bAXRVkfF27mtNQmG)
+… hook ✓ 3.9s, 7 words
+… problem ✓ 2.2s, 5 words
+… solution ✓ 3.5s, 4 words
+… cta ✓ 3.0s, 5 words
+
+Done. Refresh Remotion Studio to hear the voice in sync.
+=== bader (M7K7PORtDHQ4jggWnT0E)
+… hook ✓ 3.5s, 7 words
+… problem ✓ 2.1s, 5 words
+… solution ✓ 3.7s, 4 words
+… cta ✓ 2.2s, 5 words
+
+Done. Refresh Remotion Studio to hear the voice in sync.
+=== raed (lBgZD85rJJVmqahd7yzK)
+… hook ✓ 4.0s, 7 words
+… problem ✓ 2.3s, 5 words
+… solution ✓ 3.5s, 4 words
+… cta ✓ 2.4s, 5 words
+
+Done. Refresh Remotion Studio to hear the voice in sync.
+=== yousef (nhJWWCFdNdusuVUT3x19)
+… hook ✓ 3.4s, 7 words
+… problem ✓ 2.0s, 5 words
+… solution ✓ 4.0s, 4 words
+… cta ✓ 2.2s, 5 words
+
+Done. Refresh Remotion Studio to hear the voice in sync.
+=== fahad (YCN2uLvOoKxKJtRmeub3)
+… hook ✓ 3.8s, 7 words
+… problem ✓ 1.8s, 5 words
+… solution ✓ 3.6s, 4 words
+… cta ✓ 2.6s, 5 words
+
+Done. Refresh Remotion Studio to hear the voice in sync.
