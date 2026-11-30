@@ -1,0 +1,212 @@
+
+Yara - Soft & Calm  [female, young, saudi, social_media, professional]
+  about:    Yara is a warm, soft, and expressive Khaleeji female voice with an authentic Saudi Gulf accent. Her voice is gentle, feminine, and soothing, with a natural East
+  voice_id: JpgAFkHByDkdB64SHJSU
+  owner_id: 17078c7424c10d99d507993178287534a27715dae90a1c8cba2f7107effe41d3
+  used by:  153
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/f98fa506d417485ba26cf0081d1eff75/voices/JpgAFkHByDkdB64SHJSU/VWGUAxSn1rgWy8tkNtkP.mp3
+
+Tahir - Deep, Warm, Calm & Husky  [male, middle_aged, saudi, narrative_story, professional]
+  about:    A mature, warm male voice with a natural Saudi accent. Medium-to-deep pitch, calm, soothing, seductive, and captivating. A relaxed speaking pace with an intimat
+  voice_id: J2Z3tuMqE0CqqJrwY2RV
+  owner_id: aaf1facdd013e93d613331659acab419f12ec04eff60c858887aee774d97681e
+  used by:  35
+  listen:   https://api.us.elevenlabs.io/v1/voices/J2Z3tuMqE0CqqJrwY2RV/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiIwOWI5MjdmZDZhNjA0NzYxYTcwZTFhYTYyOTc0ODkzZCIsImZpbGVuYW1lIjoiZ1VZTzlVcE5IS3dRaGx6TGQxYXIubXAzIiwidGltZXN0YW1wIjoxNzk2MDcyNDAwMDAwMDAwfQ%3D%3D
+
+Lama - Youthful  [female, young, saudi, social_media, professional]
+  about:    An authentic Saudi female voice—using a neutral, widely understood dialect—that sounds youthful and energetic. 
+  voice_id: 2RafFuS0Cw1Tg2XUL2au
+  owner_id: fd51bafba0cd09b86aa6c85e5722f21b78e77b27ff1f3473868dbe8c6459d5d1
+  used by:  1500
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/efca1b8e7a3c48fc954c49b4c66d76a0/voices/2RafFuS0Cw1Tg2XUL2au/1db5af74-62de-42df-aa47-d93b6e8e699b.mp3
+
+Sameer Oraif - Mature  [male, middle_aged, saudi, narrative_story, professional]
+  about:    A mature Saudi Arabic male voice with a warm, confident, and professional tone. Natural and engaging delivery with clear pronunciation, expressive storytelling,
+  voice_id: Yad7eWkAE2KoX5wfNuFJ
+  owner_id: 00890a2be27c2a0c7aa030ec719bbe6716910f334deed119d44d406b6dc9e655
+  used by:  92
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/68d1d3d0fb8340f3af5e7bb890b140e4/voices/Yad7eWkAE2KoX5wfNuFJ/17737af3-ea77-4b3e-887d-644ee5201ddd.mp3
+
+Bader AlEnezy - Calm & Confident  [male, young, saudi, social_media, professional]
+  about:    My voice is versatile, whatever your goal may be.
+  voice_id: M7K7PORtDHQ4jggWnT0E
+  owner_id: e91eef18363a22f6fa06fc0fa920a6ad22ceee06551a5798c5f22c1a3ed4b635
+  used by:  1604
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/9b0b82fb09cd4009ab0950ef20d72c1d/voices/M7K7PORtDHQ4jggWnT0E/5R0DE7YSCzgpqrv1OCeT.mp3
+
+Noura - Saudi Commercial & Lifestyle  [female, middle_aged, saudi, advertisement, professional]
+  about:    Warm, elegant female voice with an authentic Saudi White Arabic accent. Natural, expressive, and engaging. Ideal for commercial ads, luxury brands, beauty, skin
+  voice_id: rW7uwwRaxyvZHzBOTZYF
+  owner_id: f0ef0884d2834120595b9e2dac5ed5a4abb353b323f0f4aaebbf67502eed71c1
+  used by:  564
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/0f1b4a1e186347739f509c3adc3be57d/voices/rW7uwwRaxyvZHzBOTZYF/6tlTQDIo6Bhwe1VAg0X4.mp3
+
+Saleh – Saudi Commercial & Narration  [male, middle_aged, saudi, social_media, professional]
+  about:    A Saudi male voice for commercials, brand films, and corporate narration. A good fit for campaigns aimed at Saudi audiences, from short social ads to product ex
+  voice_id: 8dadiOWxYbhUVxmTLdJX
+  owner_id: 865e766a7a994b77afd12718279d128da9d70987d9c2b3e5933c2da3f4957bf3
+  used by:  961
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/a4861403b0894280b95cf16d5d3b6c6a/voices/8dadiOWxYbhUVxmTLdJX/e283cdee-fe35-4948-b339-65c3fb1e34f0.mp3
+
+Salam - Warm & Natural  [female, middle_aged, saudi, narrative_story, professional]
+  about:    Warm, natural Saudi Arabic female voice with a clear, engaging, and conversational delivery. Featuring a natural Saudi accent, ideal for storytelling, podcasts,
+  voice_id: j2SmAsUegz7ncz4AXe6D
+  owner_id: d36fca357a49476c1f9ebaf78ee7f788c46a35ab717851f0ca0fc5b13392710f
+  used by:  583
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/7caf43623cf9452097a49a19e7846c74/voices/j2SmAsUegz7ncz4AXe6D/6355720a-99a0-46af-ab04-36c8b8866619.mp3
+
+Mohammed Almobarak - Deep  [male, middle_aged, saudi, social_media, professional]
+  about:    An authentic Hasawi voice from Al-Omran. 
+  voice_id: PcTDDvqm6Y0Glb9QkQGb
+  owner_id: 2c328ad2f25d9002c66a0fabe1a5d25712aed81a4be034ec21f194fb5dd53597
+  used by:  20
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/19f6f4a7a3bf44168871340f7920ec3e/voices/PcTDDvqm6Y0Glb9QkQGb/14001794-08e2-4aa9-a390-3532b79274af.mp3
+
+Dawood - Saudi natural  [male, middle_aged, saudi, advertisement, professional]
+  about:    A Saudi male voice with youthful energy and a mature presence. A natural fit for commercials, brand films, and storytelling, from punchy social ads to character
+  voice_id: 1JBaQCsLgMvVBlPQZx4M
+  owner_id: 8421328946d564658c8158a6bd82223a3a33cbdea05bc4ef7679c93abbdda611
+  used by:  695
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/cea263bdd0a842a9b7c58a9a00d89538/voices/1JBaQCsLgMvVBlPQZx4M/a1ba0504-d012-4f2f-8bc9-2b2d9de59c13.mp3
+
+Bassam - Saudi natural  [male, middle_aged, saudi, social_media, professional]
+  about:    A Saudi male voice with youthful energy and a mature presence. A natural fit for commercials, brand films, and storytelling, from punchy social ads to character
+  voice_id: Nalrct5FLAzvLbMfypL0
+  owner_id: f48c3a52586d54e7eb31b4710d56958e0826fe2d43de978d1fd2713b3eb8111f
+  used by:  316
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/6ea5d382bbb14750816cd4607b127b32/voices/Nalrct5FLAzvLbMfypL0/8392f5f9-b7d6-488e-ba40-a8a9bcb6e555.mp3
+
+Safaa - Warm Saudi Narrator  [female, middle-aged, saudi, narrative_story, professional]
+  about:    A warm, natural, and expressive Saudi female voice . Fluent in Modern Standard Arabic and conversational Saudi Arabic, with smooth emotional transitions. Ideal 
+  voice_id: 4vnBc21AifKbktKYIRdd
+  owner_id: 75ef5be65be35b02d519e864163fe5d59a3c343b10ce58ab3bd6adb3a60e99af
+  used by:  344
+  listen:   https://api.us.elevenlabs.io/v1/voices/4vnBc21AifKbktKYIRdd/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1ODM5OWMxZTdiZDQ0NGJkYTUyZTY3Y2QwMmJmYWE0OCIsImZpbGVuYW1lIjoiQm1qdklIZ0FZSGhERW93S3JrSVYubXAzIiwidGltZXN0YW1wIjoxNzk2MDcyNDAwMDAwMDAwfQ%3D%3D
+
+Afnan - Natural & Expressive  [female, middle_aged, saudi, advertisement, high_quality]
+  about:    A warm, clear Arabic female voice with a conversational delivery. Suited to commercials, brand campaigns, product demos, and explainer videos that need a confid
+  voice_id: DOgkJZvyheHnj1tX3CoK
+  owner_id: ba560ed7b6556b0a6accf29eb57a56caa4dc819b935d918a00be30dd5553101e
+  used by:  3880
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/b61b70f6d8344123a39ed7fab94812f9/voices/DOgkJZvyheHnj1tX3CoK/pZMuFP3JxhDAHqK6NDRR.mp3
+
+Rashed - Saudi Arabic Narrator  [male, middle_aged, saudi, informative_educational, professional]
+  about:    A natural Saudi Arabic voice for educational content, storytelling, and campaigns that make a difference. Rashed makes complex ideas easy to follow and tells st
+  voice_id: 32VOws2aqnoZSe3MV44q
+  owner_id: d6ca8ee45c86994de7f38db724dda26bd395c2c6123b012363b8fdf586817cb9
+  used by:  3107
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/812933dbe6004b0d96f1a7b00cb1e60f/voices/32VOws2aqnoZSe3MV44q/kckknCZJSmgY1bTgoVPh.mp3
+
+Abdulaziz Alzahrani - Narrator  [male, middle_aged, saudi, social_media, professional]
+  about:    A Saudi voice with a neutral dialect, well-suited for presentations, storytelling, and advertisements. 
+  voice_id: gsVllkACctYUXripwcx4
+  owner_id: c8a5f5727b4b37aa4eeb7599d09e7c4fd664f1d226c593653a272501654097be
+  used by:  1897
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/cac77e3f4db1441ab5111e40f2ceeda1/voices/gsVllkACctYUXripwcx4/nwag9NOqvy4ruskrHH3p.mp3
+
+Sultan - Casual  [male, middle_aged, saudi, narrative_story, professional]
+  about:    Local Najdi Saudi Arabic middle-aged male.
+  voice_id: 1hZPzTNSNScNgOb7t8UD
+  owner_id: 6c658352ff0c57abdf4eb7b776340f9f59b029ba7d56bc8c284849e49ac1d3a6
+  used by:  458
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/e59e8ed9b6514a1b83ec896e177316fb/voices/1hZPzTNSNScNgOb7t8UD/d68edbf8-f335-45a6-b37d-aed71f8e2684.mp3
+
+Moteb - Desert Narrator  [male, middle_aged, saudi, narrative_story, professional]
+  about:    A resonant voice.
+  voice_id: s8AtpE08HrPmTUNmxgfQ
+  owner_id: 1708a3e2425caf482bf1a4579abb969229cdd00214c86d6f94a0d3a0bdafe606
+  used by:  1559
+  listen:   https://api.us.elevenlabs.io/v1/voices/s8AtpE08HrPmTUNmxgfQ/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJiZWZhMDgyMWU3YjQ0MDk1OTBiYjFlNjdiMWUxMzE2OCIsImZpbGVuYW1lIjoiV0I3ZU5wNjJ5a20zZWZITnJYa1gubXAzIiwidGltZXN0YW1wIjoxNzk2MDcyNDAwMDAwMDAwfQ%3D%3D
+
+Fahad - Saudi Professional & Warm  [male, young, saudi, conversational, professional]
+  about:    A warm, natural Saudi male voice in clear White Saudi dialect. Conversational, confident, and easy to understand. Great for ads, social media content, voiceover
+  voice_id: YCN2uLvOoKxKJtRmeub3
+  owner_id: 4e83318bf06876275dfcf1809db683423e8fd6d2ab9dbab10a9825b34c44f96b
+  used by:  4093
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/0efae9640e814c0086aab022f78a3b7a/voices/YCN2uLvOoKxKJtRmeub3/r64KwK1dZCRKjZdD4tac.mp3
+
+Muafaq - Calm Saudi Teacher  [male, middle_aged, saudi, informative_educational, professional]
+  about:    A warm, clear Saudi male voice of an experienced teacher. Calm, confident and easy to follow. Great for educational content, lectures, explainers, narration, e-
+  voice_id: jf2onDfbTNQCBhHG81Ks
+  owner_id: 203674cb4ecbc1eb29b5e6bb3bd0e5eebf02657465075bcedb70502606eadff9
+  used by:  1659
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/aa12db23661f43019e58237124c3a86a/voices/jf2onDfbTNQCBhHG81Ks/L3cjTy1lHGMGaH5GOuxd.mp3
+
+Yasser - Calm & Friendly  [male, middle_aged, saudi, informative_educational, professional]
+  about:    Good for a video project.
+  voice_id: zVcSpg1j2s3dWbybE40V
+  owner_id: 08fcea816cba3280e98ed09100c296be1c75cd056d098ffb3910499b7cb6dcaa
+  used by:  190
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/1a69358755404b938f238e4986e79e90/voices/zVcSpg1j2s3dWbybE40V/884f94c4-4c40-42a1-aa7f-7cc45cacdcea.mp3
+
+Khalit - Saudi Jeddah  [male, young, saudi, narrative_story, professional]
+  about:    Natural, expressive Saudi male voice with an authentic urban Hijazi accent (Jeddah/Makkah/Madinah). Warm mid-baritone timbre, smooth melodic cadence, and relaxe
+  voice_id: VbHJnsmsBSngu7xMpFQp
+  owner_id: d2c274da9f45fbda70c56600b92d92ad6abd70855e8ef58a1e97960b56eb8fe5
+  used by:  441
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/b4a354765e164463afe95ecb80580dd4/voices/VbHJnsmsBSngu7xMpFQp/7cbb665e-ee02-4cdb-867a-87abd5330b15.mp3
+
+Hijazi - Gen Z  [male, middle_aged, saudi, social_media, professional]
+  about:    A friendly Hijazi voice from Jeddah, a natural storyteller who brings warmth and authenticity to your content.
+  voice_id: LBh6itRocjUZamUSgest
+  owner_id: 51f0571dd1da447a49577e5db8191d796220df0634fc132d85132ab3cd070080
+  used by:  1087
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/bda442eb38e949dbb44f216f06fe4b7b/voices/LBh6itRocjUZamUSgest/b9zqL43wUbgT1g5Xk5be.mp3
+
+Mohammed Alasmari - Calm  [male, middle_aged, saudi, social_media, professional]
+  about:    An Arabic voice with a Saudi accent, suitable for voice-overs, conversational content, narration, and social media clips. 
+  voice_id: SCZYfbwGvfVM6hvmhCiZ
+  owner_id: 0900bf6b632ededaf1a45b93c249ae28e9f4850735b3dad502dacf9b8bffb99a
+  used by:  1049
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/fc1c24c8f4aa4d76b91629b13be76d81/voices/SCZYfbwGvfVM6hvmhCiZ/Awy7gJNmA8jCatlsr9Dp.mp3
+
+Lina - Saudi  [female, middle_aged, saudi, social_media, professional]
+  about:    A soft, elegant Saudi female voice. Naturally warm, feminine, and sophisticated, with a smooth, expressive tone and effortless delivery.
+  voice_id: XgwA88S7GusfDYlhZ3jt
+  owner_id: 3e5a5d2412d5231a6141012d4ce4c5bc94d47f57a928115dc7a6b73c119d1e36
+  used by:  3762
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/f52fbb89017d4bfc8b537fe74d6dadcf/voices/XgwA88S7GusfDYlhZ3jt/HkXS1V5NALLCU8HIbHmP.mp3
+
+Hala - Adult female, native Arabic  [female, young, saudi, informative_educational, professional]
+  about:    A young adult female native Gulf Arabic speaker in her late 20s. Her voice is clear, warm, smooth, and friendly with a polished, neutral Khaleeji accent. She sp
+  voice_id: 2aVe3IK7dgUBaUTdfarw
+  owner_id: d39b96487f64de4970309fe23d6338fc246a7f34c207caca78ff8e0a92a7b357
+  used by:  4983
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/4282e78d129b48aa86c8a01d91d994e0/voices/2aVe3IK7dgUBaUTdfarw/e36b827c-d746-4157-9fdb-6897a56d94c8.mp3
+
+Everyday Saudi - Golden Charm  [male, middle_aged, saudi, social_media, professional]
+  about:    Professionally recorded voice with studio-grade microphone/audio interface, delivering crisp, clear, and consistent sound quality that meets professional and en
+  voice_id: s6lf2994CzNSogrDAiuE
+  owner_id: e4bb6d92e8ae4f674ed1afd01b3ecdc8da4f3dcd2a78a137bd1d232ece6abe61
+  used by:  1859
+  listen:   https://api.us.elevenlabs.io/v1/voices/s6lf2994CzNSogrDAiuE/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI0MTJkMTRmY2U3NjU0YmY0ODQ3YjFkYTdlMWQ4ZDJkMiIsImZpbGVuYW1lIjoib0k3bnUzSHV3VlJTRUpLWTE1NzYubXAzIiwidGltZXN0YW1wIjoxNzk2MDcyNDAwMDAwMDAwfQ%3D%3D
+
+Nawaf Al-Enezi - Upbeat  [male, middle_aged, saudi, social_media, professional]
+  about:    A Saudi voice with a neutral dialect that conveys all your ideas. 
+  voice_id: yEYsYg0uw4fWwUeTSSyC
+  owner_id: a8e34523eb1ac1a5583face4392fcee562c288c46ced3437d720476bdaac59c7
+  used by:  514
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/d4e846c6993b4330b27c8de5a685665c/voices/yEYsYg0uw4fWwUeTSSyC/0WNVcGeSrFCrxedi7QMb.mp3
+
+Yousef - Warm & Trustworthy  [male, middle_aged, saudi, advertisement, professional]
+  about:    A Saudi male voice speaking in the natural Saudi Arabic dialect. Warm, friendly, and energetic with a casual conversational tone, like talking to a close friend
+  voice_id: nhJWWCFdNdusuVUT3x19
+  owner_id: 6709b0d605b7db462bc00234ca85f6e1df4802213a0aedd01aa0aee89038ec44
+  used by:  665
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/e1e0024872b045f0a2f5d281796278bc/voices/nhJWWCFdNdusuVUT3x19/Qr7gcXW2sZWxvmzgHFTv.mp3
+
+Raed Alotaibi  - Saudi Arabic White Dialect  [male, middle_aged, saudi, narrative_story, professional]
+  about:    Authentic Saudi Arabian male voice with a natural Najdi accent from Riyadh. Clear, warm, confident, and conversational delivery with expressive intonation and n
+  voice_id: lBgZD85rJJVmqahd7yzK
+  owner_id: b154faa88069b25f148c808f7417e7d17ac39e828727e66429d1fb964e27a2ac
+  used by:  1384
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/24301e6c91734e478a7acb56711529e7/voices/lBgZD85rJJVmqahd7yzK/0usXlyHyFPbIL91d2XDX.mp3
+
+Anas - Lively  [male, middle_aged, saudi, advertisement, professional]
+  about:    A male Arabic voice with a Saudi accent features a natural and lively delivery, making it well-suited for advertisements and voice-over work. 
+  voice_id: HEZ0bAXRVkfF27mtNQmG
+  owner_id: 96df7b7cdaf25b1885e77bada004b9f2957d34d7bd3445f1556b52f186d237ab
+  used by:  232
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/37e4e68fa9d64750aecb18155a9f398c/voices/HEZ0bAXRVkfF27mtNQmG/33e290ca-3386-4d1a-9a61-92070a755af6.mp3
+
+Add the voice you like to "My Voices" (app, or --add <owner_id> <voice_id>), then set its voice_id.
