@@ -53,12 +53,28 @@ if (args.includes("--saudi")) {
   const { voices } = await res.json();
   if (!voices?.length) console.log("No Saudi voices returned. Browse Voice Library → Arabic → Saudi in the app.");
   for (const v of voices ?? []) {
-    console.log(`\n${v.name}  [${[v.gender, v.age, v.use_case].filter(Boolean).join(", ")}]`);
+    console.log(`\n${v.name}  [${[v.gender, v.age, v.accent, v.use_case, v.category].filter(Boolean).join(", ")}]`);
+    if (v.description) console.log(`  about:    ${v.description.replace(/\s+/g, " ").slice(0, 160)}`);
     console.log(`  voice_id: ${v.voice_id}`);
+    console.log(`  owner_id: ${v.public_owner_id}`);
+    if (v.cloned_by_count != null) console.log(`  used by:  ${v.cloned_by_count}`);
     if (v.preview_url) console.log(`  listen:   ${v.preview_url}`);
   }
-  console.log("\nAdd the voice you like to \"My Voices\" in the ElevenLabs app, then set its voice_id.");
+  console.log("\nAdd the voice you like to \"My Voices\" (app, or --add <owner_id> <voice_id>), then set its voice_id.");
   process.exit(0);
+}
+
+if (args.includes("--add")) {
+  // Adds a Voice Library voice to "My Voices" so the API can use it.
+  const [ownerId, voiceId, name = "Taqat narrator"] = args.slice(args.indexOf("--add") + 1);
+  const res = await fetch(`${API}/voices/add/${ownerId}/${voiceId}`, {
+    method: "POST",
+    headers: { "xi-api-key": key, "Content-Type": "application/json" },
+    body: JSON.stringify({ new_name: name }),
+  });
+  const body = await res.text();
+  console.log(`ElevenLabs ${res.status}: ${body}`);
+  process.exit(res.ok ? 0 : 1);
 }
 
 const videoId = args.find((a) => !a.startsWith("--"));

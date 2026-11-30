@@ -1,6 +1,9 @@
-# Run from GitHub (phone or browser): Actions → "Make video" → Run workflow.
+# Two ways to run:
+#  1. GitHub (phone or browser): Actions → "Make video" → Run workflow.
+#  2. Push a change to requests/run.json, e.g. {"task": "voice-only", "video": "solar-house-3d"}.
 # Needs the repository secret ELEVENLABS_API_KEY, and either the repository
-# variable ELEVENLABS_VOICE_ID or a voice ID typed into the form.
+# variable ELEVENLABS_VOICE_ID or a voice ID in the form / request file.
+# Every run writes its log to reports/<task>.txt and commits it back.
 name: Make video
 
 on:
@@ -13,6 +16,7 @@ on:
         options:
           - saudi-voices
           - my-voices
+          - add-voice
           - voice-and-render
           - voice-only
           - render-only
@@ -26,6 +30,13 @@ on:
         description: "ElevenLabs voice ID (empty = use the ELEVENLABS_VOICE_ID variable)"
         required: false
         default: ""
+      owner_id:
+        description: "Only for add-voice: the voice's owner_id from saudi-voices"
+        required: false
+        default: ""
+  push:
+    branches: [main]
+    paths: ["requests/**"]
 
 permissions:
   contents: write
@@ -40,13 +51,36 @@ jobs:
     timeout-minutes: 120
     env:
       ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
-      ELEVENLABS_VOICE_ID: ${{ inputs.voice_id || vars.ELEVENLABS_VOICE_ID }}
       ELEVENLABS_MODEL_ID: ${{ vars.ELEVENLABS_MODEL_ID || 'eleven_v3' }}
-      TASK: ${{ inputs.task }}
-      VIDEO: ${{ inputs.video }}
-      COMPOSITION: ${{ inputs.composition }}
     steps:
       - uses: actions/checkout@v4
+
+      - name: Read the request
+        env:
+          IN_TASK: ${{ inputs.task }}
+          IN_VIDEO: ${{ inputs.video }}
+          IN_COMPOSITION: ${{ inputs.composition }}
+          IN_VOICE: ${{ inputs.voice_id }}
+          IN_OWNER: ${{ inputs.owner_id }}
+          VAR_VOICE: ${{ vars.ELEVENLABS_VOICE_ID }}
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then
+            f=requests/run.json
+            IN_TASK=$(jq -r '.task // "voice-only"' $f)
+            IN_VIDEO=$(jq -r '.video // "solar-house-3d"' $f)
+            IN_COMPOSITION=$(jq -r '.composition // "SolarHouse3D"' $f)
+            IN_VOICE=$(jq -r '.voice_id // ""' $f)
+            IN_OWNER=$(jq -r '.owner_id // ""' $f)
+          fi
+          [ -z "$IN_VOICE" ] && IN_VOICE="$VAR_VOICE"
+          {
+            echo "TASK=$IN_TASK"
+            echo "VIDEO=$IN_VIDEO"
+            echo "COMPOSITION=$IN_COMPOSITION"
+            echo "ELEVENLABS_VOICE_ID=$IN_VOICE"
+            echo "OWNER_ID=$IN_OWNER"
+          } >> "$GITHUB_ENV"
+          echo "task=$IN_TASK video=$IN_VIDEO composition=$IN_COMPOSITION voice=${IN_VOICE:-<none>}"
 
       - uses: actions/setup-node@v4
         with:
@@ -56,46 +90,49 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: List Saudi voices (open the "listen" links to hear them)
-        if: inputs.task == 'saudi-voices'
-        run: node scripts/voiceover.mjs --saudi
+      - name: Run ElevenLabs task
+        run: |
+          mkdir -p reports
+          case "$TASK" in
+            saudi-voices) node scripts/voiceover.mjs --saudi ;;
+            my-voices) node scripts/voiceover.mjs --voices ;;
+            add-voice) node scripts/voiceover.mjs --add "$OWNER_ID" "$ELEVENLABS_VOICE_ID" ;;
+            voice-and-render|voice-only) node scripts/voiceover.mjs "$VIDEO" ;;
+            render-only) echo "No voice step." ;;
+            *) echo "Unknown task: $TASK"; exit 1 ;;
+          esac 2>&1 | tee "reports/$TASK.txt"
+          exit "${PIPESTATUS[0]}"
 
-      - name: List the voices in my account
-        if: inputs.task == 'my-voices'
-        run: node scripts/voiceover.mjs --voices
-
-      - name: Generate voiceover
-        if: inputs.task == 'voice-and-render' || inputs.task == 'voice-only'
-        run: node scripts/voiceover.mjs "$VIDEO"
-
-      - name: Save voiceover to the repository
-        if: inputs.task == 'voice-and-render' || inputs.task == 'voice-only'
+      - name: Save results to the repository
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/voiceover
+          git add reports || true
+          [ -d public/voiceover ] && git add public/voiceover || true
           if git diff --cached --quiet; then
-            echo "Voiceover unchanged."
+            echo "Nothing new to save."
           else
-            git commit -m "Voiceover for $VIDEO"
-            git push
+            git commit -m "Make video: $TASK ($VIDEO)"
+            git pull --rebase origin main
+            git push origin HEAD:main
           fi
 
       - name: Install browser libraries for rendering
-        if: inputs.task == 'voice-and-render' || inputs.task == 'render-only'
+        if: env.TASK == 'voice-and-render' || env.TASK == 'render-only'
         run: |
           sudo apt-get update
           sudo apt-get install -y libnss3 libgbm1 libxkbcommon0 libxcomposite1 libxdamage1 \
             libxrandr2 libatk-bridge2.0-0 libpango-1.0-0 libcairo2 libasound2t64 libcups2t64 || true
 
       - name: Render video (software WebGL, slower than the laptop GPU)
-        if: inputs.task == 'voice-and-render' || inputs.task == 'render-only'
+        if: env.TASK == 'voice-and-render' || env.TASK == 'render-only'
         run: npx remotion render "$COMPOSITION" "out/$VIDEO.mp4" --gl=swangle
 
       - name: Upload the video
-        if: inputs.task == 'voice-and-render' || inputs.task == 'render-only'
+        if: env.TASK == 'voice-and-render' || env.TASK == 'render-only'
         uses: actions/upload-artifact@v4
         with:
-          name: ${{ inputs.video }}-video
+          name: video
           path: out/*.mp4
           retention-days: 14
