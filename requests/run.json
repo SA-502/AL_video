@@ -1,14 +1,3 @@
 {
-  "task": "voice-test",
-  "video": "test-10s",
-  "stability": 0.0,
-  "style": 0.6,
-  "voices": [
-    { "name": "nawaf", "id": "yEYsYg0uw4fWwUeTSSyC" },
-    { "name": "anas", "id": "HEZ0bAXRVkfF27mtNQmG" },
-    { "name": "bader", "id": "M7K7PORtDHQ4jggWnT0E" },
-    { "name": "raed", "id": "lBgZD85rJJVmqahd7yzK" },
-    { "name": "yousef", "id": "nhJWWCFdNdusuVUT3x19" },
-    { "name": "fahad", "id": "YCN2uLvOoKxKJtRmeub3" }
-  ]
+  "task": "arabic-voices"
 }

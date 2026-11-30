@@ -16,6 +16,7 @@ on:
         options:
           - saudi-voices
           - my-voices
+          - arabic-voices
           - add-voice
           - voice-test
           - voice-and-render
@@ -102,6 +103,7 @@ jobs:
           case "$TASK" in
             saudi-voices) node scripts/voiceover.mjs --saudi ;;
             my-voices) node scripts/voiceover.mjs --voices ;;
+            arabic-voices) node scripts/voiceover.mjs --arabic ;;
             add-voice) node scripts/voiceover.mjs --add "$OWNER_ID" "$ELEVENLABS_VOICE_ID" ;;
             voice-and-render|voice-only) node scripts/voiceover.mjs "$VIDEO" ;;
             voice-test)

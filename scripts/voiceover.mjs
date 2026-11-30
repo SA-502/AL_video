@@ -64,6 +64,33 @@ if (args.includes("--saudi")) {
   process.exit(0);
 }
 
+if (args.includes("--arabic")) {
+  // Most-used Arabic voices of ANY accent (international / Gulf / MSA …), plus the account's own voices.
+  const base = `${API}/shared-voices?page_size=40&language=ar`;
+  let res = await fetch(`${base}&sort=usage_character_count_1y`, { headers: { "xi-api-key": key } });
+  if (!res.ok) res = await fetch(base, { headers: { "xi-api-key": key } });
+  if (!res.ok) {
+    console.error(`ElevenLabs ${res.status}: ${await res.text()}`);
+    process.exit(1);
+  }
+  const { voices } = await res.json();
+  console.log("### Voice Library: Arabic, all accents");
+  for (const v of voices ?? []) {
+    console.log(`\n${v.name}  [${[v.gender, v.age, v.accent, v.use_case].filter(Boolean).join(", ")}]  used by ${v.cloned_by_count ?? "?"}`);
+    if (v.description) console.log(`  about:    ${v.description.replace(/\s+/g, " ").slice(0, 160)}`);
+    console.log(`  voice_id: ${v.voice_id}`);
+    if (v.preview_url) console.log(`  listen:   ${v.preview_url}`);
+  }
+  const mine = await fetch(`${API}/voices`, { headers: { "xi-api-key": key } });
+  if (mine.ok) {
+    console.log("\n### Account voices (multilingual premade voices can speak Arabic)");
+    for (const v of (await mine.json()).voices) {
+      console.log(`${v.voice_id}  ${v.name}  (${Object.values(v.labels ?? {}).join(", ")})`);
+    }
+  }
+  process.exit(0);
+}
+
 if (args.includes("--add")) {
   // Adds a Voice Library voice to "My Voices" so the API can use it.
   const [ownerId, voiceId, name = "Taqat narrator"] = args.slice(args.indexOf("--add") + 1);
