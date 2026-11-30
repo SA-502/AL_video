@@ -81,6 +81,7 @@ npx remotion render SolarHouse3D out/check --frames=100,400,900 --image-format=j
 |---|---|
 | `saudi-voices` | يجيب 30 صوت سعودي من Voice Library ← `reports/saudi-voices.txt` (فيه روابط استماع) |
 | `my-voices` | أصوات الحساب ← `reports/my-voices.txt` |
+| `arabic-voices` | أكثر 40 صوت عربي استخداماً بكل اللهجات + أصوات الحساب ← `reports/arabic-voices.txt` |
 | `voice-test` | نفس النص بعدة أصوات ← `public/voiceover/<video>/<name>/` (قائمة `voices` في الطلب، مع `stability`/`style` اختياري) |
 | `add-voice` | يضيف صوت من المكتبة لحساب المالك. **ما يشتغل**: المفتاح ما عنده صلاحية `voices_write` |
 | `voice-only` | يولّد صوت كل مشهد وتوقيت كل كلمة ← `public/voiceover/<video>/` |
@@ -166,6 +167,25 @@ scripts/voiceover.mjs      ElevenLabs: --saudi | --voices | --add | <video> [--f
      الخيار الجاي: صوت بشري (صوت المالك نفسه، أو مع Voice Changer)، أو أصوات عالمية متعددة اللغات (§10).
 - **التصدير:** `npx remotion render FastTest out/x.mp4 --props='{"voice":"bader"}'`
 - **التوليد:** `requests/run.json` بمهمة `voice-test` وقائمة `voices` و`stability`/`style` (انظر §6).
+
+### تجربة 3 (2026-12-01): أصوات عالمية + الأكثر استخداماً بكل اللهجات
+- **طلب المالك:** «International voices».
+- **النص:** أعدت كتابته بشكل طبيعي، بدون صراخ ولا وسوم ولا «لا لا لا». مثال: «هنا المشكلة: اللوح يطلّع تيار مستمر، والثلاجة تبي متردد… فتخرب.»
+- **الإعدادات:** `eleven_v3`، `stability 0.5` (طبيعي)، `style 0.3`.
+- **مهمة جديدة:** `arabic-voices` تجيب أكثر 40 صوت عربي استخداماً بكل اللهجات، مع أصوات الحساب ← `reports/arabic-voices.txt`.
+- **الأصوات:**
+
+  | الاسم | المعرّف | الوصف |
+  |---|---|---|
+  | jeddawi | `yXEnnEln9armDCyhkXcA` | أكثر صوت سعودي استخداماً (55k)، عميق وواثق |
+  | nasser | `cFUFIbKkO2iZFwS8cRnY` | Nasser AlJubaily، لهجة بيضاء، «high-energy hooks for social media ads» |
+  | mazen | `rPNcQ53R703tTmtue1AT` | Mazen Lawand، فصحى، عميق واحترافي (183k) |
+  | abdullah | `pCKbQ4EPGE06zpEPGNvS` | فصحى، حيوي (122k) |
+  | charlie | `IKne3meq5aSn9XLyUdCD` | صوت عالمي (إنجليزي أسترالي) يتكلم عربي |
+  | brian | `nPczCjzI2devNBz1zQrb` | صوت عالمي (أمريكي) يتكلم عربي |
+
+- **الملفات:** `renders/voice-test-3/<name>.mp4`. طولها من 16 إلى 23 ثانية، لأن النص صار أطول والأصوات أهدأ.
+- **النتيجة:** ⏳ بانتظار رأي المالك.
 
 ## 10. المراجع
 
