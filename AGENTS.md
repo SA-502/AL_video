@@ -81,6 +81,7 @@ npx remotion render SolarHouse3D out/check --frames=100,400,900 --image-format=j
 |---|---|
 | `saudi-voices` | يجيب 30 صوت سعودي من Voice Library ← `reports/saudi-voices.txt` (فيه روابط استماع) |
 | `my-voices` | أصوات الحساب ← `reports/my-voices.txt` |
+| `voice-test` | نفس النص بعدة أصوات ← `public/voiceover/<video>/<name>/` (قائمة `voices` في الطلب، مع `stability`/`style` اختياري) |
 | `add-voice` | يضيف صوت من المكتبة لحساب المالك. **ما يشتغل**: المفتاح ما عنده صلاحية `voices_write` |
 | `voice-only` | يولّد صوت كل مشهد وتوقيت كل كلمة ← `public/voiceover/<video>/` |
 | `voice-and-render` | نفس `voice-only` + تصدير على GitHub (بطيء، `--gl=swangle` على المعالج) ← Artifact |
@@ -135,7 +136,30 @@ scripts/voiceover.mjs      ElevenLabs: --saudi | --voices | --add | <video> [--f
    - سوِّ مقارنة A/B على مشهدين (hook + problem1) بعدة أصوات قبل ما تعتمد صوت.
 9. **الإيقاع:** المشاهد الحين تمشي على طول الكلام. لتسريعها: كلام أقصر وأحمس، وقطعات كاميرا أسرع، ومؤثرات صوتية أكثر، وموسيقى خلفية.
 
-## 9. المراجع
+## 9. سجل التجارب (كل تجربة تبني على اللي قبلها)
+
+### تجربة 1 (2026-12-01): الحلقة الأولى، صوت فهد، إيقاع بطيء
+- الإعدادات: `eleven_v3`، `stability 0.5`، `style 0.35`، ونص طويل بدون وسوم.
+- **النتيجة:** المالك ما أعجبه. الصوت «نايم» وبدون مشاعر وأقرب للشامي، والإيقاع بطيء.
+
+### تجربة 2 (2026-12-01): فيديو سريع 10 ثواني × 6 أصوات (`FastTest`)
+- **الفكرة:** نعالج «النوم» من 4 جهات مع بعض:
+  1. `stability 0.0` (أقصى تعبير) و`style 0.6`.
+  2. وسوم نبرة داخل النص: `[excited]` و`[shouting]` و`[happy]` و`[confident]`.
+  3. جمل قصيرة وحماسية.
+  4. مونتاج سريع.
+- **المونتاج:** قطع حاد في كل مشهد (`SHOTS` في `src/videos/test-10s/FastTest.tsx`)، واندفاع كاميرا خلال 0.45 إلى 0.7 ثانية،
+  واهتزاز كاميرا في مشهد المشكلة، وفلاش أحمر وقت الضربة وأبيض لما يشتغل الجهاز، وصوت مؤثر على كل ضربة،
+  والفاصل بين الجمل 0.12 ثانية بس (بدل 0.35).
+- **الأصوات:** nawaf (`yEYsYg0uw4fWwUeTSSyC`)، anas (`HEZ0bAXRVkfF27mtNQmG`)، bader (`M7K7PORtDHQ4jggWnT0E`)،
+  raed (`lBgZD85rJJVmqahd7yzK`)، yousef (`nhJWWCFdNdusuVUT3x19`)، fahad (`YCN2uLvOoKxKJtRmeub3`) للمقارنة.
+- **الملفات:** `renders/voice-test/<name>.mp4` (12 إلى 13 ثانية لكل صوت). ملفات الصوت في `public/voiceover/test-10s/<name>/`.
+- **تأكدنا:** الوسوم ما تنقرأ بصوت عالي (أول كلمة تبدأ قبل 0.5 ثانية)، والسكربت يشيلها من الكابشن.
+- **النتيجة:** ⏳ بانتظار اختيار المالك. سجّل هنا: أي صوت فاز، وهل الإيقاع السريع حل المشكلة.
+- **التصدير:** `npx remotion render FastTest out/x.mp4 --props='{"voice":"bader"}'`
+- **التوليد:** `requests/run.json` بمهمة `voice-test` وقائمة `voices` و`stability`/`style` (انظر §6).
+
+## 10. المراجع
 
 - خطة السلسلة وبنك الأفكار: [SERIES-PLAN.md](SERIES-PLAN.md)
 - سكلز Remotion الرسمية: `.agents/skills/` (و`.claude/skills/`). اقرأ `remotion-markup/3d.md` و`arabic-text.md` و`remotion-render`.
