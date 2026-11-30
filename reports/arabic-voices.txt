@@ -1,0 +1,233 @@
+### Voice Library: Arabic, all accents
+
+Jeddawi - Calm, Confident, and Deep  [male, young, saudi, narrative_story]  used by 55486
+  about:    A deep, confident Saudi male voice from Jeddah, perfect for narration, commercials, podcasts, and storytelling. Warm, charismatic, and effortlessly professional
+  voice_id: yXEnnEln9armDCyhkXcA
+  listen:   https://api.us.elevenlabs.io/v1/voices/yXEnnEln9armDCyhkXcA/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJmYzZkZGFmMDZlZDM0NDUzOWEyZTg2MDBkY2VhNmQ2ZiIsImZpbGVuYW1lIjoiV1NiQ2JqY3U0ZHoyTThuTGFKQ2cubXAzIiwidGltZXN0YW1wIjoxNzk2MDc2MDAwMDAwMDAwfQ%3D%3D
+
+Hamid - Friendly, Natural and Positive  [male, young, moroccan, entertainment_tv]  used by 227830
+  about:    Young voice male with a pleasant tone. Perfect for news.
+  voice_id: A9ATTqUUQ6GHu0coCz8t
+  listen:   https://storage.googleapis.com/eleven-public-prod/custom/voices/A9ATTqUUQ6GHu0coCz8t/52WpzlQwppmSVSQXa65L.mp3
+
+Mazen Lawand - Deep & Professional  [male, middle_aged, modern standard, advertisement]  used by 183110
+  about:    Warm, Dynamic, and Confident | Arabic-English Bilingual Voice A versatile male voice with a warm tone, natural clarity, and subtle authority. Perfect for narrat
+  voice_id: rPNcQ53R703tTmtue1AT
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/4acdacdfb7724a85a991004c4b2907e3/voices/rPNcQ53R703tTmtue1AT/mcHBML9LE3BlDH6Bc51u.mp3
+
+Hamida - Professional and Positive  [male, middle_aged, modern standard, entertainment_tv]  used by 135358
+  about:    Middle aged male voice suitable for radio. When listening to the broadcaster's voice without watching it, his voice may raise a degree of emotions and mental im
+  voice_id: JjTirzdD7T3GMLkwdd3a
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/22564c1c97134a0a988f0a94bd49234f/voices/JjTirzdD7T3GMLkwdd3a/hc6YcErP6oKlxrAgUvpK.mp3
+
+Sara - Soft, Expressive, and Warm  [female, young, modern standard, narrative_story]  used by 88417
+  about:    EchoAura is a warm, expressive female voice designed to bring stories and scripts to life. Its tone balances natural clarity with emotional depth, making it per
+  voice_id: XTa3iQyMA6f1qrI4F6kZ
+  listen:   https://api.us.elevenlabs.io/v1/voices/XTa3iQyMA6f1qrI4F6kZ/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJmYjEzYjVlZmU0Y2I0MGQzOWRhMjAxYjQ2ZmFjMjJlYiIsImZpbGVuYW1lIjoiSXgzc3NNNXhZeEtnUk5lVjVURW0ubXAzIiwidGltZXN0YW1wIjoxNzk2MDc2MDAwMDAwMDAwfQ%3D%3D
+
+Haytham - Energetic, Warm and Cheerful  [male, middle_aged, egyptian, narrative_story]  used by 341865
+  about:    Middle aged Arab male voice, warm, energetic, suitable for casual conversations, voice acting and story telling
+  voice_id: IES4nrmZdUBHByLBde0P
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/a2bfb04e0f004a808d30b9b123c4092f/voices/IES4nrmZdUBHByLBde0P/Y8RuRq66G8IOa64qczlV.mp3
+
+Abdullah - Professional, and Energetic  [male, middle_aged, modern standard, entertainment_tv]  used by 122492
+  about:    Melodious dynamic Bariton 
+  voice_id: pCKbQ4EPGE06zpEPGNvS
+  listen:   https://api.us.elevenlabs.io/v1/voices/pCKbQ4EPGE06zpEPGNvS/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJkMmI0ODM4NmJhNGE0YzhmYmNlMDhhNjdjZjc3Zjc5OCIsImZpbGVuYW1lIjoiV2xrOVFueGQwNWRXbUxXZnA2RUMubXAzIiwidGltZXN0YW1wIjoxNzk2MDc2MDAwMDAwMDAwfQ%3D%3D
+
+Chaouki - Deep, Clear and Engaging  [male, middle_aged, modern standard, informative_educational]  used by 73102
+  about:    A deep, clear male voice with a neutral Arabic accent, ideal for documentaries, events, and commercials. I offer a smooth, engaging delivery that brings authori
+  voice_id: G1HOkzin3NMwRHSq60UI
+  listen:   https://api.us.elevenlabs.io/v1/voices/G1HOkzin3NMwRHSq60UI/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJkZDUxYzYyYzNkNDc0MDdmOGU3YjhkZjQxNTVlNWI3NyIsImZpbGVuYW1lIjoiRkNwTE9LWEt6ZFY5eFpqcUxvYVcubXAzIiwidGltZXN0YW1wIjoxNzk2MDc2MDAwMDAwMDAwfQ%3D%3D
+
+Anas - Calm, Attractive and Clear  [male, middle_aged, modern standard, narrative_story]  used by 90924
+  about:    Middle-aged Arabic male with a gentle conversational tone. Ideal for engaging listeners. 
+  voice_id: R6nda3uM038xEEKi7GFl
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/4dd89dc295f141cd873347db66bae892/voices/R6nda3uM038xEEKi7GFl/hyjPYHgaCHfuSSap6ALl.mp3
+
+Sara - Soft, Calm and Gentle  [female, young, jordanian, social_media]  used by 132590
+  about:    This voice clone is based on a natural female voice with a calm, expressive, and intelligent tone. It reflects a neutral Middle Eastern accent with clear articu
+  voice_id: jAAHNNqlbAX9iWjJPEtE
+  listen:   https://api.us.elevenlabs.io/v1/voices/jAAHNNqlbAX9iWjJPEtE/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI0YTkzYzU2ODllZTM0MDk5ODA5NTNjZDM2NDU1NTZiZiIsImZpbGVuYW1lIjoidVFZcXVaVmZacVdzZHZ6OVNLeHMubXAzIiwidGltZXN0YW1wIjoxNzk2MDc2MDAwMDAwMDAwfQ%3D%3D
+
+Abdullah - Dramatic Bass  [male, middle_aged, modern standard, narrative_story]  used by 93933
+  about:    Deep Arabic Male Voice.
+  voice_id: XdoLPWNt7ytn6BtU4FBf
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/d2b48386ba4a4c8fbce08a67cf77f798/voices/XdoLPWNt7ytn6BtU4FBf/0daf5416-89e7-4e96-b742-526d9429bd1a.mp3
+
+Ghizlane - Smooth, Distinctive and Calm  [female, middle_aged, modern standard, narrative_story]  used by 121244
+  about:    A smooth, balanced, and tranquil female voice, perfectly suited for podcasts, YouTube content, and news broadcasts. Its clear and pristine quality is paired wit
+  voice_id: u0TsaWvt0v8migutHM3M
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/user/FLoNmOwfdyVstAmMeF1WDQhJF6k2/voices/u0TsaWvt0v8migutHM3M/oxi7BOeX3pB7YElCrYvu.mp3
+
+Hijazi - Professional, and Expressive  [male, middle_aged, modern standard, narrative_story]  used by 84580
+  about:    Hijazi Voice – Fus-ha – Multilang is a professionally cloned voice built on high-quality recordings in Modern Standard Arabic (Fus-ha), designed to deliver clea
+  voice_id: fkqevZRU7Xj52dY1CTkq
+  listen:   https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiNVBzdlRZOGFrdFBTdDl0aXJKUlNNM25WTDNKMyIsImZpbGVuYW1lIjoiUWpmQ2VnVkpJa0kyeG1TZm1mQzgubXAzIiwidGltZXN0YW1wIjoxNzk2MDc2MDAwMDAwMDAwfQ%3D%3D
+
+Mo Wiseman - Neutral and Professional  [male, middle_aged, modern standard, narrative_story]  used by 19570
+  about:    I'm a narrator for YouTube, social media, audiobooks, and podcasts, whatever you want my voice can adapt. My tone has a thing for storytelling and wisdom.
+  voice_id: DPd861uv5p6zeVV94qOT
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/user/8W9HxcokZbVoZO4XXJyA30mMmtt1/voices/DPd861uv5p6zeVV94qOT/8DG5EUzEUvVlMQtQqcZ9.mp3
+
+Ghizlane - Warm, Natural and Encouraging  [female, middle_aged, moroccan, advertisement]  used by 84757
+  about:    A natural, dynamic, and expressive voice in Darija (Moroccan Arabic), optimized for commercial use. Ideal for advertising, brand promotions, and professional na
+  voice_id: OfGMGmhShO8iL9jCkXy8
+  listen:   https://api.us.elevenlabs.io/v1/voices/OfGMGmhShO8iL9jCkXy8/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiRkxvTm1Pd2ZkeVZzdEFtTWVGMVdEUWhKRjZrMiIsImZpbGVuYW1lIjoiOHJtaU9vZnRINkFiS3Y1eVRoVWQubXAzIiwidGltZXN0YW1wIjoxNzk2MDc2MDAwMDAwMDAwfQ%3D%3D
+
+Farah - Smooth, Calm and Warm  [female, young, jordanian, advertisement]  used by 117414
+  about:    A premium Arabic female voice with a warm, clear, and expressive tone, ideal for ads, narration, storytelling, audiobooks, YouTube content, podcasts, educationa
+  voice_id: 4wf10lgibMnboGJGCLrP
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/fb13b5efe4cb40d39da201b46fac22eb/voices/4wf10lgibMnboGJGCLrP/10Ff0P9ozKLVa4QSSIvC.mp3
+
+Khaled Alnajjar - Strong and Expressive  [male, middle_aged, palestinian, social_media]  used by 85448
+  about:    A heavy, melodious Arabic voice that symbolizes strength and chivalry. It is eloquent and expresses feelings and emotions, making you feel as if you are seeing 
+  voice_id: drMurExmkWVIH5nW8snR
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/user/fTWO37tZNnd4ihmohrzHTeGcGxg1/voices/drMurExmkWVIH5nW8snR/fEYj55DSMODMgTJY46dG.mp3
+
+Salma - Positive, Professional and Warm  [female, young, levantine, conversational]  used by 77270
+  about:    Salma is a young and talented artist from Dubai. Her extensive experience is not just in voice but also in the Arabic language. You will hear all that experienc
+  voice_id: a1KZUXKFVFDOb33I1uqr
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/ed9b05e6324c457685490352e9a1ec90/voices/a1KZUXKFVFDOb33I1uqr/UiaMs7jj02K2CGN2TPAU.mp3
+
+Adam - Deep, Rich and Expressive  [male, middle_aged, egyptian, narrative_story]  used by 199427
+  about:    Experience a rich, expressive Arabic voice that blends clarity with warmth — perfect for narrations, audiobooks, documentaries, and emotional storytelling. This
+  voice_id: OFHP1Qg30FPoNfkUFFlA
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/user/6xGk10tnFoYNQEesvyt5wAixRrc2/voices/OFHP1Qg30FPoNfkUFFlA/d0EAPFshqfoHzLkWUsKz.mp3
+
+Masry - Narrative, Clear and Strong  [male, middle_aged, egyptian, conversational]  used by 56081
+  about:    Middle age Egyptian dialect arabic voice, perfect for social media reels, dialogues , storytelling and advertisements. 
+  voice_id: LXrTqFIgiubkrMkwvOUr
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/user/COWGBw0EVLcZa92K5IDgvpaUttd2/voices/LXrTqFIgiubkrMkwvOUr/J85EPZ8jOuD46EGNgsfT.mp3
+
+Abrar Sabbah - Attractive and Smooth  [female, middle_aged, modern standard, narrative_story]  used by 54396
+  about:    A young Arabic female voice perfect for podcasts, advertisements, documentaries, news, stories.
+  voice_id: VwC51uc4PUblWEJSPzeo
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/user/DbfkQZv5ZVMdj86CaPWYiB0CRk82/voices/VwC51uc4PUblWEJSPzeo/081ff9df-1d74-47c0-9d69-5a1f488046bc.mp3
+
+Haytham - Dramatic, Warm and Friendly  [male, middle_aged, egyptian, narrative_story]  used by 154976
+  about:    Middle aged warm male voice good for narration, podcast, voice overs, voice acting.
+  voice_id: UR972wNGq3zluze0LoIp
+  listen:   https://api.us.elevenlabs.io/v1/voices/UR972wNGq3zluze0LoIp/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiOVFVNk1xWk5BMmdRYTN4Sm9mRUFrVmV0SnRtMSIsImZpbGVuYW1lIjoiNU1FMUppc2ZtdFdpSXB6RER5SVkubXAzIiwidGltZXN0YW1wIjoxNzk2MDc2MDAwMDAwMDAwfQ%3D%3D
+
+Fares - Comforting, Balanced and Clear  [male, middle_aged, gulf, advertisement]  used by 6850
+  about:    My voice is Gulf Arabic, clear and balanced, characterized by warmth and professionalism. It is perfectly suited for advertisements and automated response syste
+  voice_id: 5Spsi3mCH9e7futpnGE5
+  listen:   https://api.us.elevenlabs.io/v1/voices/5Spsi3mCH9e7futpnGE5/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiR1dHc04yanBYeVRrMm1HNFdqSGRzY2xhTEx4MSIsImZpbGVuYW1lIjoiMDZkYzI0YWQtZTZjZS00YWU4LWExYTUtN2M0ODlhYWE0NGQyLm1wMyIsInRpbWVzdGFtcCI6MTc5NjA3NjAwMDAwMDAwMH0%3D
+
+Sana - Calm, Soft and Honest  [female, middle_aged, modern standard, narrative_story]  used by 98283
+  about:    A middle-aged woman with an Arabic accent and a slightly soft quality to her voice. The tone is upbeat, a little bouncy and direct. Great for news, media texts,
+  voice_id: mRdG9GYEjJmIzqbYTidv
+  listen:   https://storage.googleapis.com/eleven-public-prod/custom/voices/mRdG9GYEjJmIzqbYTidv/QDWxPOKqyxeNJEgcmVIY.mp3
+
+Haytham - Dramatic and Narrative  [male, middle_aged, egyptian, narrative_story]  used by 109590
+  about:    A middle-aged Egyptian podcaster with a warm, expressive voice specialized in telling Arabic horror stories. My tone is calm yet subtly intense, drawing listene
+  voice_id: wxweiHvoC2r2jFM7mS8b
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/a2bfb04e0f004a808d30b9b123c4092f/voices/wxweiHvoC2r2jFM7mS8b/O7pxAWCA5s0elHREWewv.mp3
+
+Omar – Premium Arabic Voice  [male, middle_aged, modern standard, narrative_story]  used by 44588
+  about:    Warm and clear Arabic male voice, refined Modern Standard Arabic with subtle Saudi warmth. Ideal for cinematic narration, documentaries, audiobooks, corporate e
+  voice_id: xvhpbk8otnNHtT3fjCpr
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/2880368290f44bf499dfa706d753d4a2/voices/xvhpbk8otnNHtT3fjCpr/Ea3zQqqWvM74xwoqZUYm.mp3
+
+Adeeb - Neutral and Natural  [male, young, saudi, narrative_story]  used by 21745
+  about:    A well-modulated Arabic voice with rich tonal control and expressive delivery. Adeeb speaks with emotional depth, making him ideal for storytelling, voiceovers,
+  voice_id: s83SAGdFTflAwJcAV81K
+  listen:   https://api.us.elevenlabs.io/v1/voices/s83SAGdFTflAwJcAV81K/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoibnk2WUpiZ3hxSWVxY1V6YWJySWMubXAzIiwidGltZXN0YW1wIjoxNzk2MDc2MDAwMDAwMDAwfQ%3D%3D
+
+Yahya - Deep, Warm and Expressive  [male, middle_aged, modern standard, narrative_story]  used by 97490
+  about:    An Arabic mid-range male voice with a deep and warm, expressive Egyptian - Moroccan - Gulf - Middle East Arabic accent. This voice is perfect for horror narrati
+  voice_id: QRq5hPRAKf5ZhSlTBH6r
+  listen:   https://api.us.elevenlabs.io/v1/voices/QRq5hPRAKf5ZhSlTBH6r/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJkOGVhNTg3OWJiOTk0NGNjYjM0ODkxNWM3MDhkZjk4NiIsImZpbGVuYW1lIjoid2I1WjR0SXlBNHNlWERQdlpHRHQubXAzIiwidGltZXN0YW1wIjoxNzk2MDc2MDAwMDAwMDAwfQ%3D%3D
+
+Asmaa - Calm, Encouraging and Clear  [female, middle_aged, modern standard, informative_educational]  used by 40690
+  about:    Young Female with Arabic Modern Standard accent with a gentle conversational tone. Suitable for Narrations and Audiobooks.
+  voice_id: qi4PkV9c01kb869Vh7Su
+  listen:   https://api.us.elevenlabs.io/v1/voices/qi4PkV9c01kb869Vh7Su/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiMzhSNkR1UGdDWGcxS2lOWUxibjVCSE81WFhOMiIsImZpbGVuYW1lIjoicHRFckdqWU85S3ZmUURqV0JkMEUubXAzIiwidGltZXN0YW1wIjoxNzk2MDc2MDAwMDAwMDAwfQ%3D%3D
+
+Raed - Distinguished and Confident  [male, old, saudi, narrative_story]  used by 41672
+  about:    An Old Saudi Male with a slight hoarseness in Sound, Khaliji and Saudi Accent, specials on voice assistance gap fill within stories or narration . 
+  voice_id: IK7YYZcSpmlkjKrQxbSn
+  listen:   https://storage.googleapis.com/eleven-public-prod/2IWzWT3G3sgilYJywwA1YhbUxU73/voices/IK7YYZcSpmlkjKrQxbSn/23430e54-d41e-4b40-b321-9e5a9f3018b4.mp3
+
+Nasser AlJubaily - Authentic Saudi Pro  [male, middle_aged, saudi, narrative_story]  used by 28067
+  about:    Premium Saudi (Khaleeji) voice with a "White Dialect". Perfectly balanced between warm, trustworthy narration and high-energy hooks for social media ads. Ideal 
+  voice_id: cFUFIbKkO2iZFwS8cRnY
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/763dfb027d0443b38b9506ae34f03f1f/voices/cFUFIbKkO2iZFwS8cRnY/Z0Zqvkcf6nQrZM6HyT4C.mp3
+
+Mona - Attractive and Expressive  [female, middle_aged, modern standard, narrative_story]  used by 20627
+  about:    Middle-aged Female with Arabic Modern Standard accent .
+  voice_id: tavIIPLplRB883FzWU0V
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/50c28e827ef8401ca07667f8b25f9ae7/voices/tavIIPLplRB883FzWU0V/DWgPLUhwxtXvzQXVDAyk.mp3
+
+Ghawi - Professional and Dynamic  [male, middle_aged, gulf, narrative_story]  used by 40788
+  about:    Narrative, present & close. Reading your stories for YouTube, audiobooks, reports, and presentations, I would love for you to use my voice.
+  voice_id: DANw8bnAVbjDEHwZIoYa
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/user/8W9HxcokZbVoZO4XXJyA30mMmtt1/voices/DANw8bnAVbjDEHwZIoYa/sMNVoCnatMOT9oxL4xiH.mp3
+
+Ali - calm & Deep Arabic Saudi Narrator  [male, middle_aged, saudi, narrative_story]  used by 38505
+  about:    A professional male Arabic voice characterized by a calm, resonant, and steady tone. It features clear articulation and a balanced delivery, making it ideal for
+  voice_id: MI88rOZjXbH22N8KHXUo
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/434d9ad92d01425ebc6be92db4f77acf/voices/MI88rOZjXbH22N8KHXUo/tEDpNK5XPRbg9GycYuhT.mp3
+
+Mamdoh - Deep Egyptian Arabic Male voice  [male, middle_aged, egyptian, narrative_story]  used by 50970
+  about:    A professional, deep, and clear Egyptian male voice. Perfect for storytelling, financial news, and documentaries. Natural tone with high clarity and engaging en
+  voice_id: 68MRVrnQAt8vLbu0FCzw
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/eaf20cb2f5044663afbe44e73033ee63/voices/68MRVrnQAt8vLbu0FCzw/tj39YC3P7bNtDKiKArkY.mp3
+
+Abdullah - Professional and Distinctive  [male, middle_aged, egyptian, narrative_story]  used by 83138
+  about:    Professional Arabic voice with warm, natural intonation and clear articulation. Perfect for audiobooks, podcasts, documentaries, commercials, and corporate trai
+  voice_id: ocqVw6LVSdCxCra4XhMH
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/workspace/d2b48386ba4a4c8fbce08a67cf77f798/voices/ocqVw6LVSdCxCra4XhMH/E8ae6PFkpu8XcVZP2Cf6.mp3
+
+Abdullah Saadoun  [male, middle_aged, saudi, social_media]  used by 39194
+  about:    This is a sample of Saudi audio that you can use for your videos and projects.
+  voice_id: t9akNmCDhz230CEXOYmn
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/user/user_3101kgfv72xbev4ad47p3m9zbt8h/voices/t9akNmCDhz230CEXOYmn/MZh3PWjp6tlQNHNcjPK4.mp3
+
+Habibah - Expressive, Clear and Warm  [female, young, modern standard, informative_educational]  used by 37976
+  about:    A warm, clear, and versatile young female voice ideal for children’s storytelling, news narration, and professional reports. Combines engaging charm with articu
+  voice_id: w4LX7bK479eHGM1k15Em
+  listen:   https://storage.googleapis.com/eleven-public-prod/database/user/Dqoa2SoZpOTUWoK7AblCYIdRUcg2/voices/w4LX7bK479eHGM1k15Em/ClNn11Ln46PIdg7JV0La.mp3
+
+Salim - Warm, Expressive and Distinctive  [male, middle_aged, tunisian, narrative_story]  used by 22553
+  about:    A warm and expressive Arabic voice with a natural Tunisian accent, blending clarity and authenticity. Perfect for storytelling, podcasts and audio projects that
+  voice_id: nH7M8bGCLQbKoS0wBZj7
+  listen:   https://api.us.elevenlabs.io/v1/voices/nH7M8bGCLQbKoS0wBZj7/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiaHdkZThyWE1XOWNPSTJWZ2R6YnViS0pTSlRyMiIsImZpbGVuYW1lIjoiaGh3N21BMUs2TjRxUHROcHN5aG4ubXAzIiwidGltZXN0YW1wIjoxNzk2MDc2MDAwMDAwMDAwfQ%3D%3D
+
+Sara - Friendly, Professional and Clear  [female, middle_aged, modern standard, informative_educational]  used by 51565
+  about:    Friendly and professional female voice.
+  voice_id: gMB389pj77Qe5nErWNjd
+  listen:   https://api.us.elevenlabs.io/v1/voices/gMB389pj77Qe5nErWNjd/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiY3RzaWE4b0FQaVpLM2tKSDk5YlhlZ2VQbGRpMiIsImZpbGVuYW1lIjoiZ2dMcDBRZ3NucU13MTdna1FKMWsubXAzIiwidGltZXN0YW1wIjoxNzk2MDc2MDAwMDAwMDAwfQ%3D%3D
+
+### Account voices (multilingual premade voices can speak Arabic)
+CwhRBWXzGAHq8TQ4Fs17  Roger - Laid-Back, Casual, Resonant  (conversational, en, male, middle_aged, american, classy)
+EXAVITQu4vr4xnSDxMaL  Sarah - Mature, Reassuring, Confident  (entertainment_tv, en, female, young, american, professional)
+FGY2WhTYpPnrIDTdsKH5  Laura - Enthusiast, Quirky Attitude  (social_media, en, female, young, american, sassy)
+IKne3meq5aSn9XLyUdCD  Charlie - Deep, Confident, Energetic  (conversational, en, male, young, australian, hyped)
+JBFqnCBsd6RMkjVDRZzb  George - Warm, Captivating Storyteller  (narrative_story, en, male, middle_aged, british, mature)
+N2lVS1w4EtoT3dr4eOWO  Callum - Husky Trickster  (characters_animation, en, male, middle_aged, american)
+SAz9YHcvj6GT2YYXdXww  River - Relaxed, Neutral, Informative  (conversational, en, neutral, middle_aged, american, calm)
+SOYHLrjzK2X1ezoPC6cr  Harry - Fierce Warrior  (characters_animation, en, male, young, american, rough)
+TX3LPaxmHKxFdv7VOQHJ  Liam - Energetic, Social Media Creator  (social_media, en, male, young, american, confident)
+Xb7hH8MSUJpSbSDYk0k2  Alice - Clear, Engaging Educator  (informative_educational, en, female, middle_aged, british, professional)
+XrExE9yKIg1WjnnlVkGX  Matilda - Knowledgable, Professional  (informative_educational, en, female, middle_aged, american, upbeat)
+bIHbv24MWmeRgasZH58o  Will - Relaxed Optimist  (conversational, en, male, young, american, chill)
+cgSgspJ2msm6clMCkdW9  Jessica - Playful, Bright, Warm  (conversational, en, female, young, american, cute)
+cjVigY5qzO86Huf0OWal  Eric - Smooth, Trustworthy  (conversational, en, male, middle_aged, american, classy)
+hpp4J3VqNfWAUOO0d1Us  Bella - Professional, Bright, Warm  (informative_educational, en, female, middle_aged, american, professional)
+iP95p4xoKVk53GoZ742B  Chris - Charming, Down-to-Earth  (conversational, en, male, middle_aged, american, casual)
+nPczCjzI2devNBz1zQrb  Brian - Deep, Resonant and Comforting  (social_media, en, male, middle_aged, american, classy)
+onwK4e9ZLuTAKqWW03F9  Daniel - Steady Broadcaster  (informative_educational, en, male, middle_aged, british, formal)
+pFZP5JQG7iQjIQuC4Bku  Lily - Velvety Actress  (informative_educational, en, female, middle_aged, british, confident)
+pNInz6obpgDQGcFmaJgB  Adam - Dominant, Firm  (social_media, en, male, middle_aged, american)
+pqHfZKP75CvOlQylNhV4  Bill - Wise, Mature, Balanced  (advertisement, en, male, old, american, crisp)
+r1KmysJdVYZjJCm4mL3b  Jessica | Playful, Bright, Warm  (en, young, conversational, female, upbeat, american, en-US)
+c6SfcYrb2t09NHXiT80T  Jarnathan - Confident and Versatile  (male, american, conversational, middle_aged, confident, en)
+DODLEQrClDo8wCz460ld  Lauren - Friendly, Comforting and Soft  (female, american, conversational, middle_aged, pleasant, en)
+YCN2uLvOoKxKJtRmeub3  Fahad - Saudi Professional & Warm  (conversational, male, ar, saudi, professional, young, ar-SA)
+yEYsYg0uw4fWwUeTSSyC  نواف العنزي  (middle_aged, ar, social_media, confident, saudi, male, ar-SA)
+HEZ0bAXRVkfF27mtNQmG  ANAS  (saudi, male, advertisement, middle_aged, confident, ar, ar-SA)
+M7K7PORtDHQ4jggWnT0E  Bader Al Enezy - Deep, warm and confident  (confident, male, ar, saudi, young, social_media, ar-SA)
+lBgZD85rJJVmqahd7yzK  RAED ALOTAIBI - Saudi Arabic White Dialect Voice  (middle_aged, male, cute, narrative_story, saudi, ar, ar-SA)
+nhJWWCFdNdusuVUT3x19  Yousef - Warm & Trustworthy  (male, confident, ar, saudi, middle_aged, advertisement, ar-SA)
