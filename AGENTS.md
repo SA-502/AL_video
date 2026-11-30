@@ -1,0 +1,138 @@
+# AGENTS.md: اقرأ هذا الملف أولاً
+
+هذا الملف موجّه لأي وكيل ذكاء اصطناعي (Claude، Gemini، ChatGPT، Cursor…) يشتغل على المشروع.
+فيه كل ما توصلنا له: الهدف، والقرارات، وطريقة التشغيل، والأخطاء وحلولها، وملاحظات صاحب المشروع.
+**حدّث هذا الملف في نهاية كل جلسة عمل** (الحالة، والدروس، وملاحظات المالك)، عشان اللي يجي بعدك يكمل بدون شرح.
+
+صاحب المشروع يتكلم عربي (لهجة سعودية). كلّمه بالعربي.
+
+---
+
+## 1. الهدف
+
+- **الشركة:** «طاقات بديلة» (Taqat Badila)، شركة طاقة شمسية سعودية تخدم البيوت والمزارع والمصانع.
+- **المطلوب:** سلسلة فيديوهات قصيرة عمودية (Reels / TikTok / Shorts / Snapchat) بأسلوب
+  **«مشكلة ← حل ← مشكلة ← حل … ← الحل النهائي»**. تستخدم كإعلان مباشر أو غير مباشر، أو كمحتوى مفيد يوصل المتابع لطاقات بديلة،
+  وتنتهي بدعوة لمراسلة «مهندس طاقات بديلة» (وكيل ذكاء اصطناعي) على الواتساب.
+- **الأسلوب المرجعي:** مقطع توربين رياح من قناة «ابنيها بنفسك». مواصفاته:
+  عالم **3D كرتوني** (ألوان مسطحة بحدود سوداء، toon shading)، كاميرا تتحرك طول الوقت، الشي ينبني قطعة قطعة قدامك،
+  كلمة كابشن وحدة كبيرة في نص الشاشة، خطوط هوا للسرعة، وتعليق صوتي حيوي فيه قصة.
+- **مرفوض صراحة:** الأسلوب المسطّح 2D اللي يشبه البوربوينت (`SolarFridge`). بقي في المشروع كنسخة أولية فقط.
+
+## 2. ملاحظات صاحب المشروع (الأهم: لا تكرر الأخطاء)
+
+| التاريخ | الملاحظة |
+|---|---|
+| 2026-11-30 | يبي عالم 3D كرتوني بنفس مستوى المقطع المرجعي، مو رسم مسطح. ويبي مقطع كامل، مو تجربة قصيرة. |
+| 2026-11-30 | يبي يستغل كرت الشاشة (RTX 4070 Laptop)، والتصدير بالـ GPU. |
+| 2026-12-01 | **الصوت «فهد» (`YCN2uLvOoKxKJtRmeub3`) ما عجبه:** بدون مشاعر، هادي و«نايم»، ما يدخل المتابع في الجو، و**لهجته أقرب للشامي**. يبي صوت متحمس فيه حياة. وما عنده مانع من أصوات عالمية تتكلم عربي. |
+| 2026-12-01 | يحس **إيقاع الحلقة الأولى بطيء**، وممكن هذا ظلم الصوت. يعتبرها «تجربة جيدة» مو نسخة نهائية. |
+| 2026-12-01 | يبي **كل شي في GitHub** (الشغل، والقرارات، والأخطاء)، عشان أي وكيل يكمل من الريبو بدون شرح. |
+
+## 3. الحالة الحالية (2026-12-01)
+
+- ✅ **الحلقة 1** `SolarHouse3D`: من ثلاجة ولوح لين حي كامل بالطاقة الشمسية. 67 ثانية، بصوت فهد.
+  الملف: [`renders/ep01-solar-house-3d.mp4`](renders/ep01-solar-house-3d.mp4).
+- ⏳ **ناقص:**
+  1. صوت أكثر حماس بلهجة سعودية واضحة (انظر §8).
+  2. إيقاع أسرع.
+  3. الشعار الرسمي (الموجود الحين مؤقت، في `CtaCard`).
+  4. مراجعة مهندس الشركة للمعلومة التقنية.
+  5. التحقق من رقم الواتساب `+966 57 949 9886` ومن أرقام المشاريع اللي ذكرها Gemini.
+  6. ترخيص Remotion: الشركات اللي فيها أكثر من 3 موظفين تحتاج رخصة شركة.
+
+## 4. البيئة والقيود
+
+- Windows 11، Node 24، npm 11، Git 2.52، وكرت NVIDIA RTX 4070 Laptop.
+  مسار المشروع فيه حروف عربية وOneDrive، فاستخدم مسارات بين علامات تنصيص.
+- **إنترنت المالك هوتسبوت جوال، وهذا الهوتسبوت يحجب ElevenLabs** (الاتصال ينقطع، وGoogle يفتح عادي).
+  لذلك **كل استدعاءات ElevenLabs تمر عبر GitHub Actions** (§6).
+- ما فيه `gh` CLI. الـ push يشتغل عن طريق Git Credential Manager.
+- **إيميل الـ commit لازم يكون `207413237+SA-502@users.noreply.github.com`**، وإلا يرفض GitHub الـ push برسالة GH007 (خصوصية الإيميل).
+- لا تقرأ توكنات git المحفوظة لتستدعي GitHub API (نظام الصلاحيات يرفض هذا). استخدم ملف الطلب (§6).
+- الريبو: <https://github.com/SA-502/AL_video> (عام).
+
+## 5. التشغيل
+
+```bash
+npm install
+npm run dev                                              # Remotion Studio على localhost:3000
+npx remotion render SolarHouse3D out/x.mp4               # تصدير بالـ GPU (~50 ثانية لفيديو 67 ثانية)
+npx remotion render SolarHouse3D out/check --frames=100,400,900 --image-format=jpeg --scale=0.5 --muted   # لقطات للفحص
+```
+
+- `remotion.config.ts` يحدد `setChromiumOpenGlRenderer("angle")` عشان يستخدم الـ GPU.
+- **لقطات الفحص لازم تكون مع `--muted`**. بدونه يطلع خطأ `EINVAL ... inline-audio-mixing` على ويندوز. تصدير MP4 الكامل ما فيه هالمشكلة.
+
+## 6. الصوت (ElevenLabs) عن طريق GitHub Actions
+
+الـ workflow في `.github/workflows/make-video.yml` اسمه **Make video**. يشتغل بطريقتين:
+1. **ملف طلب**: عدّل `requests/run.json` وسوِّ commit وpush، والـ workflow يشتغل لحاله.
+2. يدوياً من تبويب Actions (جوال أو متصفح): Make video ← Run workflow.
+
+```json
+{ "task": "voice-only", "video": "solar-house-3d", "voice_id": "<اختياري>", "owner_id": "<لـ add-voice فقط>" }
+```
+
+| task | وش يسوي |
+|---|---|
+| `saudi-voices` | يجيب 30 صوت سعودي من Voice Library ← `reports/saudi-voices.txt` (فيه روابط استماع) |
+| `my-voices` | أصوات الحساب ← `reports/my-voices.txt` |
+| `add-voice` | يضيف صوت من المكتبة لحساب المالك. **ما يشتغل**: المفتاح ما عنده صلاحية `voices_write` |
+| `voice-only` | يولّد صوت كل مشهد وتوقيت كل كلمة ← `public/voiceover/<video>/` |
+| `voice-and-render` | نفس `voice-only` + تصدير على GitHub (بطيء، `--gl=swangle` على المعالج) ← Artifact |
+| `render-only` | تصدير فقط |
+
+- الـ workflow يرجع يسوي commit للنتائج (`reports/` و`public/voiceover/`) في الريبو. بعدها اسحبها بـ `git pull` وصدّر محلياً بالـ GPU.
+- تتابع حالة التشغيل بدون توكن (الريبو عام): `https://api.github.com/repos/SA-502/AL_video/actions/runs?per_page=1`
+- **السر:** `ELEVENLABS_API_KEY` في Secrets (أضافه المالك). **المتغيرات (اختيارية):** `ELEVENLABS_VOICE_ID` و`ELEVENLABS_MODEL_ID`.
+  إذا ما انحدد صوت، يستخدم فهد افتراضياً (عدّل هذا الافتراضي إذا تغيّر الصوت المعتمد).
+- الموديل الافتراضي `eleven_v3`، والإعدادات `stability 0.5` و`style 0.35`.
+- **TTS يشتغل مباشرة بـ voice_id من Voice Library بدون ما تضيفه لحسابك** (جربناه وشغال).
+- الصوت يتخزّن حسب hash (النص + الصوت + الموديل + الإعدادات). تعديل نص مشهد واحد يعيد توليد هذا المشهد بس، و`--force` يعيد توليد الكل.
+- الاختصارات اللاتينية تنكتب بالنطق في النص المقروء (مثل «دي سي» و«إيه سي»)، والعناوين على الشاشة تبقى بـ DC/AC.
+- محلياً (لو الشبكة تفتح ElevenLabs): `.env` (موجود في gitignore) ثم `npm run voice -- <video>`.
+
+## 7. هيكل الكود
+
+```
+src/
+  brand.ts                 ألوان الهوية + خط Cairo
+  Root.tsx                 تسجيل التراكيب: Taqat-Badila/SolarHouse3D و SolarFridge، و Practice/TitleCard
+  three/toon.tsx           Part (مادة toon بـ 3 درجات + حد أسود بطريقة inverted hull بـ normals ملحومة)، Cable (سلك يتمدد)، Flow (نقاط تيار)
+  three/objects.tsx        المجسمات: SolarPanel, Fridge, Inverter, Battery, House (فيلا سعودية), Pylon, PalmTree, Cloud, Dune, Ground, NeighborHouse
+  components/BigCaption.tsx  كابشن كلمة وحدة كبيرة + SpeedLines
+  components/Overlays.tsx    ChainProgress (شريط ✕/✓)، CtaCard (بطاقة الواتساب)، وعناصر الـ 2D القديمة
+  videos/timing.ts         loadTimings: يقرأ ملفات الصوت JSON، ولو ما وجدها يقدّر التوقيت بمعدل 2.4 كلمة/ثانية
+  videos/solar-house-3d/
+    script.json            نص المشاهد (kind: hook/problem/solution/payoff/cta) + بيانات بطاقة الختام
+    story.ts               worldAt(frame): حالة العالم كدالة في رقم الإطار + POSES (وضع الكاميرا في نهاية كل مشهد)
+    World.tsx              المشهد الثلاثي الأبعاد (الإضاءة، السما، الشمس والقمر، المجسمات)
+    SolarHouse3D.tsx       التركيب: السما، ThreeCanvas، الكابشن، المؤثرات الصوتية، calculateMetadata
+scripts/voiceover.mjs      ElevenLabs: --saudi | --voices | --add | <video> [--force]
+```
+
+**حلقة جديدة:** انسخ `src/videos/solar-house-3d`، وعدّل `script.json`، وأعد كتابة `story.ts` (الأحداث والكاميرا)، وسجّلها في `Root.tsx`.
+
+## 8. دروس وأخطاء (لا تعيدها)
+
+1. **الإطار العمودي 9:16 ضيّق.** خل العناصر ضمن ±2 متر تقريباً والكاميرا على بعد 8 إلى 9 أمتار، بزاوية رؤية `fov 50`. في المحاولة الأولى انقصّت الثلاجة واللوح من الأطراف.
+2. داخل Remotion + R3F: **ممنوع `useFrame`**. كل حركة لازم تكون مبنية على `useCurrentFrame`، والكاميرا تنضبط في `useLayoutEffect` (`CameraRig`).
+3. Three r187 يعطي تحذير «PCFSoftShadowMap has been removed»، وهو غير مؤثر.
+4. نسخة ffmpeg اللي مع Remotion ناقصها فلاتر (`fps` و`hstack` و`volumedetect`). استخدم `-r` و`-s` بدالها.
+5. أمر `npx remotion gpu` يفشل (لأن headless shell يمنع chrome://gpu). جرّب الـ GPU بتصدير فعلي.
+6. **العربي:** حط `dir="rtl"` وحرّك كلمة كلمة، مو حرف حرف. والخط Cairo من `@remotion/google-fonts`.
+7. تصدير الـ 3D على GitHub Actions بطيء لأنه بدون GPU. الأفضل `voice-only` ثم تصدير محلي.
+8. **الصوت:** فهد بإعدادات `stability 0.5` طلع هادي وبدون حماس (§2). أفكار للتجربة الجاية:
+   - أصوات سعودية أكثر حيوية من القائمة: Bader AlEnezy (`M7K7PORtDHQ4jggWnT0E`)، Nawaf Al-Enezi – Upbeat (`yEYsYg0uw4fWwUeTSSyC`)،
+     Anas – Lively (`HEZ0bAXRVkfF27mtNQmG`)، Yousef – Warm & Trustworthy (`nhJWWCFdNdusuVUT3x19`)، Raed Alotaibi – نجدي من الرياض (`lBgZD85rJJVmqahd7yzK`)،
+     Rashed – Narrator (`32VOws2aqnoZSe3MV44q`)، أو أصوات عالمية متعددة اللغات.
+   - `eleven_v3` مع `stability` أقل (0.0 = Creative) ووسوم صوتية داخل النص مثل `[excited]` و`[whispers]`.
+     لازم تشيلها من الكابشن، و**هذا غير مطبّق حالياً**.
+   - سوِّ مقارنة A/B على مشهدين (hook + problem1) بعدة أصوات قبل ما تعتمد صوت.
+9. **الإيقاع:** المشاهد الحين تمشي على طول الكلام. لتسريعها: كلام أقصر وأحمس، وقطعات كاميرا أسرع، ومؤثرات صوتية أكثر، وموسيقى خلفية.
+
+## 9. المراجع
+
+- خطة السلسلة وبنك الأفكار: [SERIES-PLAN.md](SERIES-PLAN.md)
+- سكلز Remotion الرسمية: `.agents/skills/` (و`.claude/skills/`). اقرأ `remotion-markup/3d.md` و`arabic-text.md` و`remotion-render`.
