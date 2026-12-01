@@ -1,0 +1,115 @@
+{
+  "hash": "6321327dfef9f7a5caa7174b12c3e3d62d2f941a",
+  "mode": "single",
+  "model": "eleven_v3",
+  "seed": 20261201,
+  "spoken": "أرسل المقطع لصاحبك اللي كلّ سنة يقول: بركّب طاقة شمسيّة. وإذا تبي نحسب لك نظامك، راسل مهندس طاقات بديلة على الواتساب.",
+  "durationMs": 9730,
+  "words": [
+    {
+      "text": "أرسل",
+      "startMs": 70,
+      "endMs": 590
+    },
+    {
+      "text": "المقطع",
+      "startMs": 620,
+      "endMs": 950
+    },
+    {
+      "text": "لصاحبك",
+      "startMs": 1030,
+      "endMs": 1590
+    },
+    {
+      "text": "اللي",
+      "startMs": 1643,
+      "endMs": 1830
+    },
+    {
+      "text": "كل",
+      "startMs": 1910,
+      "endMs": 2070
+    },
+    {
+      "text": "سنة",
+      "startMs": 2270,
+      "endMs": 2390
+    },
+    {
+      "text": "يقول:",
+      "startMs": 2443,
+      "endMs": 2790
+    },
+    {
+      "text": "بركّب",
+      "startMs": 3030,
+      "endMs": 3670
+    },
+    {
+      "text": "طاقة",
+      "startMs": 3710,
+      "endMs": 3990
+    },
+    {
+      "text": "شمسية.",
+      "startMs": 4070,
+      "endMs": 4470
+    },
+    {
+      "text": "وإذا",
+      "startMs": 4843,
+      "endMs": 5430
+    },
+    {
+      "text": "تبي",
+      "startMs": 5510,
+      "endMs": 5670
+    },
+    {
+      "text": "نحسب",
+      "startMs": 5723,
+      "endMs": 6070
+    },
+    {
+      "text": "لك",
+      "startMs": 6123,
+      "endMs": 6230
+    },
+    {
+      "text": "نظامك،",
+      "startMs": 6310,
+      "endMs": 6710
+    },
+    {
+      "text": "راسل",
+      "startMs": 7190,
+      "endMs": 7590
+    },
+    {
+      "text": "مهندس",
+      "startMs": 7670,
+      "endMs": 8070
+    },
+    {
+      "text": "طاقات",
+      "startMs": 8150,
+      "endMs": 8550
+    },
+    {
+      "text": "بديلة",
+      "startMs": 8630,
+      "endMs": 8950
+    },
+    {
+      "text": "على",
+      "startMs": 9010,
+      "endMs": 9190
+    },
+    {
+      "text": "الواتساب.",
+      "startMs": 9217,
+      "endMs": 9670
+    }
+  ]
+}

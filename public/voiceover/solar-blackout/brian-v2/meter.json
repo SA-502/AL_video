@@ -1,0 +1,115 @@
+{
+  "hash": "2b981273d1a2b2c23330fed0c002a852102e285d",
+  "mode": "single",
+  "model": "eleven_multilingual_v2",
+  "seed": 20261201,
+  "spoken": "فتركّب لك شركة الكهرباء عداد ثنائي الاتجاه: يحسب اللي تسحبه بالليل، واللي تصدّره بالنهار… والفايض ينحسب لك في الفاتورة. وتنزل فاتورتك.",
+  "durationMs": 10138,
+  "words": [
+    {
+      "text": "فتركّب",
+      "startMs": 70,
+      "endMs": 534
+    },
+    {
+      "text": "لك",
+      "startMs": 581,
+      "endMs": 662
+    },
+    {
+      "text": "شركة",
+      "startMs": 720,
+      "endMs": 1057
+    },
+    {
+      "text": "الكهرباء",
+      "startMs": 1091,
+      "endMs": 1637
+    },
+    {
+      "text": "عداد",
+      "startMs": 1660,
+      "endMs": 1997
+    },
+    {
+      "text": "ثنائي",
+      "startMs": 2055,
+      "endMs": 2368
+    },
+    {
+      "text": "الاتجاه:",
+      "startMs": 2380,
+      "endMs": 2972
+    },
+    {
+      "text": "يحسب",
+      "startMs": 3413,
+      "endMs": 3843
+    },
+    {
+      "text": "اللي",
+      "startMs": 3889,
+      "endMs": 4029
+    },
+    {
+      "text": "تسحبه",
+      "startMs": 4064,
+      "endMs": 4423
+    },
+    {
+      "text": "بالليل،",
+      "startMs": 4458,
+      "endMs": 4923
+    },
+    {
+      "text": "واللي",
+      "startMs": 5248,
+      "endMs": 5480
+    },
+    {
+      "text": "تصدّره",
+      "startMs": 5503,
+      "endMs": 5921
+    },
+    {
+      "text": "بالنهار…",
+      "startMs": 5956,
+      "endMs": 6444
+    },
+    {
+      "text": "والفايض",
+      "startMs": 6896,
+      "endMs": 7419
+    },
+    {
+      "text": "ينحسب",
+      "startMs": 7477,
+      "endMs": 7872
+    },
+    {
+      "text": "لك",
+      "startMs": 7918,
+      "endMs": 8011
+    },
+    {
+      "text": "في",
+      "startMs": 8046,
+      "endMs": 8092
+    },
+    {
+      "text": "الفاتورة.",
+      "startMs": 8115,
+      "endMs": 8638
+    },
+    {
+      "text": "وتنزل",
+      "startMs": 9021,
+      "endMs": 9520
+    },
+    {
+      "text": "فاتورتك.",
+      "startMs": 9578,
+      "endMs": 10078
+    }
+  ]
+}

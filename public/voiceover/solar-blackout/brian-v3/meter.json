@@ -1,0 +1,115 @@
+{
+  "hash": "6321327dfef9f7a5caa7174b12c3e3d62d2f941a",
+  "mode": "single",
+  "model": "eleven_v3",
+  "seed": 20261201,
+  "spoken": "فتركّب لك شركة الكهرباء عداد ثنائي الاتجاه: يحسب اللي تسحبه بالليل، واللي تصدّره بالنهار… والفايض ينحسب لك في الفاتورة. وتنزل فاتورتك.",
+  "durationMs": 12210,
+  "words": [
+    {
+      "text": "فتركّب",
+      "startMs": 70,
+      "endMs": 630
+    },
+    {
+      "text": "لك",
+      "startMs": 683,
+      "endMs": 790
+    },
+    {
+      "text": "شركة",
+      "startMs": 870,
+      "endMs": 1190
+    },
+    {
+      "text": "الكهرباء",
+      "startMs": 1254,
+      "endMs": 1830
+    },
+    {
+      "text": "عداد",
+      "startMs": 2110,
+      "endMs": 2790
+    },
+    {
+      "text": "ثنائي",
+      "startMs": 2830,
+      "endMs": 3110
+    },
+    {
+      "text": "الاتجاه:",
+      "startMs": 3174,
+      "endMs": 3670
+    },
+    {
+      "text": "يحسب",
+      "startMs": 4230,
+      "endMs": 4630
+    },
+    {
+      "text": "اللي",
+      "startMs": 4657,
+      "endMs": 4790
+    },
+    {
+      "text": "تسحبه",
+      "startMs": 4843,
+      "endMs": 5190
+    },
+    {
+      "text": "بالليل،",
+      "startMs": 5250,
+      "endMs": 5590
+    },
+    {
+      "text": "واللي",
+      "startMs": 6110,
+      "endMs": 6390
+    },
+    {
+      "text": "تصدّره",
+      "startMs": 6443,
+      "endMs": 6870
+    },
+    {
+      "text": "بالنهار…",
+      "startMs": 6910,
+      "endMs": 7430
+    },
+    {
+      "text": "والفايض",
+      "startMs": 8050,
+      "endMs": 8630
+    },
+    {
+      "text": "ينحسب",
+      "startMs": 8790,
+      "endMs": 9510
+    },
+    {
+      "text": "لك",
+      "startMs": 9563,
+      "endMs": 9670
+    },
+    {
+      "text": "في",
+      "startMs": 9697,
+      "endMs": 9750
+    },
+    {
+      "text": "الفاتورة.",
+      "startMs": 9810,
+      "endMs": 10310
+    },
+    {
+      "text": "وتنزل",
+      "startMs": 10950,
+      "endMs": 11430
+    },
+    {
+      "text": "فاتورتك.",
+      "startMs": 11470,
+      "endMs": 12150
+    }
+  ]
+}

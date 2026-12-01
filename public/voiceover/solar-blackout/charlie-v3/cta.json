@@ -1,0 +1,115 @@
+{
+  "hash": "a4c662cb0f6b2fcadc4837a7730620538bb50cf0",
+  "mode": "single",
+  "model": "eleven_v3",
+  "seed": 20261201,
+  "spoken": "أرسل المقطع لصاحبك اللي كلّ سنة يقول: بركّب طاقة شمسيّة. وإذا تبي نحسب لك نظامك، راسل مهندس طاقات بديلة على الواتساب.",
+  "durationMs": 10490,
+  "words": [
+    {
+      "text": "أرسل",
+      "startMs": 70,
+      "endMs": 950
+    },
+    {
+      "text": "المقطع",
+      "startMs": 980,
+      "endMs": 1310
+    },
+    {
+      "text": "لصاحبك",
+      "startMs": 1390,
+      "endMs": 1870
+    },
+    {
+      "text": "اللي",
+      "startMs": 1977,
+      "endMs": 2270
+    },
+    {
+      "text": "كل",
+      "startMs": 2350,
+      "endMs": 2510
+    },
+    {
+      "text": "سنة",
+      "startMs": 2710,
+      "endMs": 2830
+    },
+    {
+      "text": "يقول:",
+      "startMs": 2883,
+      "endMs": 3150
+    },
+    {
+      "text": "بركّب",
+      "startMs": 3417,
+      "endMs": 4110
+    },
+    {
+      "text": "طاقة",
+      "startMs": 4150,
+      "endMs": 4350
+    },
+    {
+      "text": "شمسية.",
+      "startMs": 4430,
+      "endMs": 4990
+    },
+    {
+      "text": "وإذا",
+      "startMs": 5363,
+      "endMs": 6030
+    },
+    {
+      "text": "تبي",
+      "startMs": 6110,
+      "endMs": 6270
+    },
+    {
+      "text": "نحسب",
+      "startMs": 6323,
+      "endMs": 6590
+    },
+    {
+      "text": "لك",
+      "startMs": 6643,
+      "endMs": 6750
+    },
+    {
+      "text": "نظامك،",
+      "startMs": 6830,
+      "endMs": 7230
+    },
+    {
+      "text": "راسل",
+      "startMs": 7550,
+      "endMs": 7950
+    },
+    {
+      "text": "مهندس",
+      "startMs": 8030,
+      "endMs": 8430
+    },
+    {
+      "text": "طاقات",
+      "startMs": 8510,
+      "endMs": 8910
+    },
+    {
+      "text": "بديلة",
+      "startMs": 8990,
+      "endMs": 9310
+    },
+    {
+      "text": "على",
+      "startMs": 9450,
+      "endMs": 9870
+    },
+    {
+      "text": "الواتساب.",
+      "startMs": 9923,
+      "endMs": 10430
+    }
+  ]
+}

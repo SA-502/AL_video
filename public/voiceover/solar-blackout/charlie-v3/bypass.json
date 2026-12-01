@@ -1,0 +1,130 @@
+{
+  "hash": "a4c662cb0f6b2fcadc4837a7730620538bb50cf0",
+  "mode": "single",
+  "model": "eleven_v3",
+  "seed": 20261201,
+  "spoken": "والحل في الصندوق الأسود ورا كلّ لوح: فيه دايودات، تفتح للتيار طريق جانبي يتجاوز الخلايا المظلّلة. فالظلّ على لوح واحد… ما يوقّف الصفّ كلّه.",
+  "durationMs": 13890,
+  "words": [
+    {
+      "text": "والحل",
+      "startMs": 70,
+      "endMs": 710
+    },
+    {
+      "text": "في",
+      "startMs": 843,
+      "endMs": 1110
+    },
+    {
+      "text": "الصندوق",
+      "startMs": 1170,
+      "endMs": 1670
+    },
+    {
+      "text": "الأسود",
+      "startMs": 1750,
+      "endMs": 2230
+    },
+    {
+      "text": "ورا",
+      "startMs": 2417,
+      "endMs": 2870
+    },
+    {
+      "text": "كل",
+      "startMs": 3003,
+      "endMs": 3270
+    },
+    {
+      "text": "لوح:",
+      "startMs": 3483,
+      "endMs": 3750
+    },
+    {
+      "text": "فيه",
+      "startMs": 4070,
+      "endMs": 4790
+    },
+    {
+      "text": "دايودات،",
+      "startMs": 4870,
+      "endMs": 5430
+    },
+    {
+      "text": "تفتح",
+      "startMs": 5670,
+      "endMs": 6190
+    },
+    {
+      "text": "للتيار",
+      "startMs": 6230,
+      "endMs": 6710
+    },
+    {
+      "text": "طريق",
+      "startMs": 6774,
+      "endMs": 7030
+    },
+    {
+      "text": "جانبي",
+      "startMs": 7130,
+      "endMs": 7670
+    },
+    {
+      "text": "يتجاوز",
+      "startMs": 7883,
+      "endMs": 8710
+    },
+    {
+      "text": "الخلايا",
+      "startMs": 8790,
+      "endMs": 9270
+    },
+    {
+      "text": "المظللة.",
+      "startMs": 9310,
+      "endMs": 9830
+    },
+    {
+      "text": "فالظل",
+      "startMs": 10150,
+      "endMs": 11110
+    },
+    {
+      "text": "على",
+      "startMs": 11260,
+      "endMs": 11350
+    },
+    {
+      "text": "لوح",
+      "startMs": 11403,
+      "endMs": 11590
+    },
+    {
+      "text": "واحد…",
+      "startMs": 11670,
+      "endMs": 11990
+    },
+    {
+      "text": "ما",
+      "startMs": 12523,
+      "endMs": 12630
+    },
+    {
+      "text": "يوقف",
+      "startMs": 12710,
+      "endMs": 13110
+    },
+    {
+      "text": "الصف",
+      "startMs": 13174,
+      "endMs": 13430
+    },
+    {
+      "text": "كله.",
+      "startMs": 13590,
+      "endMs": 13830
+    }
+  ]
+}

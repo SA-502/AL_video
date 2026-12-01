@@ -1,0 +1,45 @@
+{
+  "hash": "2b981273d1a2b2c23330fed0c002a852102e285d",
+  "mode": "single",
+  "model": "eleven_multilingual_v2",
+  "seed": 20261201,
+  "spoken": "بس في الليل… الألواح ما تطلّع شي.",
+  "durationMs": 2568,
+  "words": [
+    {
+      "text": "بس",
+      "startMs": 70,
+      "endMs": 244
+    },
+    {
+      "text": "في",
+      "startMs": 291,
+      "endMs": 349
+    },
+    {
+      "text": "الليل…",
+      "startMs": 395,
+      "endMs": 837
+    },
+    {
+      "text": "الألواح",
+      "startMs": 1301,
+      "endMs": 1754
+    },
+    {
+      "text": "ما",
+      "startMs": 1812,
+      "endMs": 1858
+    },
+    {
+      "text": "تطلّع",
+      "startMs": 1893,
+      "endMs": 2206
+    },
+    {
+      "text": "شي.",
+      "startMs": 2265,
+      "endMs": 2508
+    }
+  ]
+}

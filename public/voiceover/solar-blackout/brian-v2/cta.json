@@ -1,0 +1,115 @@
+{
+  "hash": "2b981273d1a2b2c23330fed0c002a852102e285d",
+  "mode": "single",
+  "model": "eleven_multilingual_v2",
+  "seed": 20261201,
+  "spoken": "أرسل المقطع لصاحبك اللي كلّ سنة يقول: بركّب طاقة شمسيّة. وإذا تبي نحسب لك نظامك، راسل مهندس طاقات بديلة على الواتساب.",
+  "durationMs": 9093,
+  "words": [
+    {
+      "text": "أرسل",
+      "startMs": 70,
+      "endMs": 488
+    },
+    {
+      "text": "المقطع",
+      "startMs": 535,
+      "endMs": 953
+    },
+    {
+      "text": "لصاحبك",
+      "startMs": 1011,
+      "endMs": 1545
+    },
+    {
+      "text": "اللي",
+      "startMs": 1614,
+      "endMs": 1730
+    },
+    {
+      "text": "كل",
+      "startMs": 1777,
+      "endMs": 1951
+    },
+    {
+      "text": "سنة",
+      "startMs": 2056,
+      "endMs": 2264
+    },
+    {
+      "text": "يقول:",
+      "startMs": 2311,
+      "endMs": 2682
+    },
+    {
+      "text": "بركّب",
+      "startMs": 3008,
+      "endMs": 3449
+    },
+    {
+      "text": "طاقة",
+      "startMs": 3518,
+      "endMs": 3774
+    },
+    {
+      "text": "شمسية.",
+      "startMs": 3820,
+      "endMs": 4436
+    },
+    {
+      "text": "وإذا",
+      "startMs": 4912,
+      "endMs": 5144
+    },
+    {
+      "text": "تبي",
+      "startMs": 5202,
+      "endMs": 5411
+    },
+    {
+      "text": "نحسب",
+      "startMs": 5457,
+      "endMs": 5806
+    },
+    {
+      "text": "لك",
+      "startMs": 5852,
+      "endMs": 5968
+    },
+    {
+      "text": "نظامك،",
+      "startMs": 6038,
+      "endMs": 6525
+    },
+    {
+      "text": "راسل",
+      "startMs": 6792,
+      "endMs": 7106
+    },
+    {
+      "text": "مهندس",
+      "startMs": 7152,
+      "endMs": 7535
+    },
+    {
+      "text": "طاقات",
+      "startMs": 7593,
+      "endMs": 7907
+    },
+    {
+      "text": "بديلة",
+      "startMs": 7965,
+      "endMs": 8267
+    },
+    {
+      "text": "على",
+      "startMs": 8290,
+      "endMs": 8418
+    },
+    {
+      "text": "الواتساب.",
+      "startMs": 8453,
+      "endMs": 9033
+    }
+  ]
+}
