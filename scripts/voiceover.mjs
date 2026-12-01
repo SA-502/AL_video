@@ -172,14 +172,18 @@ const lexicon = (() => {
   }
 })();
 const PUNCT = /^([«"(]*)(.*?)([.,،؛:؟?!…»")]*)$/u;
+// A shadda on the LAST letter makes the voice add a vowel ("الكلّ" → "al-kulla", Whisper hears "الكله").
+// Arabic drops it in pausal form anyway, so strip it.
+const dropFinalShadda = (w) => w.replace(/\u0651(?=[\u064B-\u0652]*$)/u, "");
 const toSpoken = (scene) =>
   scene.speak ??
   scene.text
     .split(/(\s+)/)
     .map((tok) => {
       const m = tok.match(PUNCT);
-      if (!m || !lexicon[m[2]]) return tok;
-      return m[1] + lexicon[m[2]] + m[3];
+      if (!m) return tok;
+      const word = dropFinalShadda(lexicon[m[2]] ?? m[2]);
+      return m[1] + word + m[3];
     })
     .join("");
 
@@ -208,7 +212,7 @@ if (!args.includes("--per-scene")) {
   const spoken = script.scenes.map(toSpoken);
   // A blank line between scenes gives a natural breath; we trim it when cutting.
   const full = spoken.join("\n\n");
-  const hash = createHash("sha1").update(JSON.stringify([full, voiceId, modelId, voiceSettings, SEED, "single-v1"])).digest("hex");
+  const hash = createHash("sha1").update(JSON.stringify([full, voiceId, modelId, voiceSettings, SEED, "single-v2"])).digest("hex");
   const allSame =
     !args.includes("--force") &&
     script.scenes.every((s) => {

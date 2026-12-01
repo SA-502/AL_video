@@ -1,5 +1,10 @@
 {
-  "task": "asr-check",
+  "task": "voice-test",
   "video": "solar-blackout",
-  "takes": ["brian-v2", "charlie-v3", "brian", "charlie"]
+  "stability": 0.6,
+  "style": 0.15,
+  "voices": [
+    { "name": "brian-v2", "id": "nPczCjzI2devNBz1zQrb", "model": "eleven_multilingual_v2" },
+    { "name": "charlie-v3", "id": "IKne3meq5aSn9XLyUdCD", "model": "eleven_v3" }
+  ]
 }
