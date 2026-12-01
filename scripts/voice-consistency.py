@@ -41,7 +41,14 @@ def measure(mp3: pathlib.Path, meta: dict):
     }
 
 
+def timbre(mp3: pathlib.Path):
+    y, sr = librosa.load(mp3, sr=16000, mono=True)
+    y, _ = librosa.effects.trim(y, top_db=35)
+    return librosa.feature.mfcc(y=y, sr=sr, n_mfcc=20)[1:].mean(1)
+
+
 rows = []
+timbres = {}
 for take in sorted(p for p in root.iterdir() if p.is_dir()):
     per = {}
     mode = "?"
@@ -52,6 +59,7 @@ for take in sorted(p for p in root.iterdir() if p.is_dir()):
         meta = json.loads(js.read_text())
         mode = meta.get("mode", "per-scene")
         per[sid] = measure(mp3, meta)
+        timbres.setdefault(take.name, []).append(timbre(mp3))
     if not per:
         continue
     keys = ["pitch", "range", "bright", "loud", "rate"]
@@ -59,7 +67,24 @@ for take in sorted(p for p in root.iterdir() if p.is_dir()):
     jumps = np.abs(np.diff([v["pitch"] for v in per.values()]))
     rows.append((take.name, mode, per, spread, float(jumps.max()) if jumps.size else 0.0))
 
+# Timbre drift: distance of each scene's MFCC average from the take's own average,
+# in units of the spread over ALL takes. This is the "does it still sound like the same
+# person / same accent" number. Lower = one person.
+allv = np.concatenate([np.array(v) for v in timbres.values()])
+unit = allv.std(0) + 1e-6
+drift = {}
+for name, v in timbres.items():
+    z = np.array(v) / unit
+    d = np.linalg.norm(z - z.mean(0), axis=1)
+    drift[name] = (float(d.mean()), float(d.max()))
+
 print(f"# Voice consistency: {root.name}\n")
+print("**Timbre drift** (does every scene sound like the same person and accent?). Lower = steadier.\n")
+print("| take | mode | mean drift | worst scene |")
+print("|---|---|---|---|")
+for name, mode, *_ in sorted(rows, key=lambda r: drift[r[0]][0]):
+    print(f"| {name} | {mode} | {drift[name][0]:.2f} | {drift[name][1]:.2f} |")
+print()
 print("Spread between scenes (standard deviation). **Lower = steadier, sounds like one person in one mood.**\n")
 print("| take | mode | pitch (st) | biggest pitch jump (st) | brightness (Hz) | loudness (dB) | rate (letters/s) |")
 print("|---|---|---|---|---|---|---|")

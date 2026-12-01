@@ -1,6 +1,8 @@
 import React, { useMemo } from "react";
 import { Audio } from "@remotion/media";
 import { ThreeCanvas } from "@remotion/three";
+import * as THREE from "three";
+import { LookContext } from "../../three/toon";
 import {
   AbsoluteFill,
   type CalculateMetadataFunction,
@@ -102,12 +104,13 @@ export const SolarBlackout: React.FC<SolarBlackoutProps> = ({ timings, speed = 1
       <ThreeCanvas
         width={width}
         height={height}
-        shadows
-        flat
+        shadows={{ type: THREE.PCFShadowMap }}
         camera={{ fov: 50, near: 0.1, far: 700, position: [22, 19, 32] }}
-        gl={{ antialias: true, alpha: true }}
+        gl={{ antialias: true, alpha: true, toneMapping: THREE.NeutralToneMapping, toneMappingExposure: 1.0 }}
       >
-        <World w={w} />
+        <LookContext.Provider value="studio">
+          <World w={w} />
+        </LookContext.Provider>
       </ThreeCanvas>
       {w.haze > 0.01 ? <AbsoluteFill style={{ backgroundColor: "#C9A56E", opacity: w.haze * 0.28 }} /> : null}
       <SpeedLines intensity={streaks * 0.8} />

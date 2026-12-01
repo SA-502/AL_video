@@ -1,5 +1,16 @@
 # Voice consistency: solar-blackout
 
+**Timbre drift** (does every scene sound like the same person and accent?). Lower = steadier.
+
+| take | mode | mean drift | worst scene |
+|---|---|---|---|
+| brian-v2 | single | 1.75 | 3.04 |
+| charlie-v3 | single | 2.11 | 3.23 |
+| charlie-v2 | single | 2.23 | 3.71 |
+| brian-v3 | single | 2.48 | 4.28 |
+| charlie | per-scene | 3.04 | 4.16 |
+| brian | per-scene | 3.24 | 5.27 |
+
 Spread between scenes (standard deviation). **Lower = steadier, sounds like one person in one mood.**
 
 | take | mode | pitch (st) | biggest pitch jump (st) | brightness (Hz) | loudness (dB) | rate (letters/s) |
