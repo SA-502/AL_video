@@ -288,13 +288,71 @@ const AngleMark: React.FC<{ k: number; tilt: number }> = ({ k, tilt }) => {
 };
 
 /** Backdrop for the close-up "lab" shots (DC/AC wires, motor). */
+/**
+ * A real cable, cut open in the middle: coloured jacket on both ends, twisted copper strands
+ * in the window, current flowing inside the copper.
+ */
+const CutCable: React.FC<{ y: number; draw: number; jacket: string; flow: string; mode: "dc" | "ac"; on: boolean }> = ({ y, draw, jacket, flow, mode, on }) => {
+  const x0 = WIRES[0];
+  const L = 2.6;
+  const win = 1.45; // half width of the stripped window
+  const core: V3[] = [[x0 + L, y, 0], [x0 - L, y, 0]];
+  const strands = useMemo(
+    () =>
+      new Array(7).fill(0).map((_, k) => {
+        const pts: V3[] = [];
+        for (let i = 0; i <= 60; i++) {
+          const t = i / 60;
+          const x = x0 + win - t * win * 2;
+          const a = (k / 7) * Math.PI * 2 + t * Math.PI * 6;
+          pts.push([x, y + Math.cos(a) * 0.075, Math.sin(a) * 0.075]);
+        }
+        return pts;
+      }),
+    [x0, y],
+  );
+  if (draw <= 0.01) return null;
+  const grow = Math.min(1, draw * 1.2);
+  return (
+    <group>
+      {/* inner insulation + copper core (grows in) */}
+      <Cable points={core} draw={grow} radius={0.06} color="#C8783E" rough={0.28} metal={0.9} />
+      {draw > 0.5
+        ? strands.map((pts, k) => <Cable key={k} points={pts} draw={Math.min(1, (draw - 0.5) * 2)} radius={0.034} color="#D98B4B" rough={0.25} metal={0.95} />)
+        : null}
+      {/* jacket on both ends, with a lighter cut face */}
+      {[
+        [x0 + L, x0 + win],
+        [x0 - win, x0 - L],
+      ].map(([a, b], i) =>
+        draw > (i === 0 ? 0.05 : 0.85) ? (
+          <group key={i}>
+            <Cable points={[[a, y, 0], [b, y, 0]]} radius={0.16} color={jacket} rough={0.5} />
+            <Part shape="cylinder" args={[0.163, 0.163, 0.02, 48]} color="#E9E4D8" rough={0.7} position={[i === 0 ? b : a, y, 0]} rotation={[0, 0, Math.PI / 2]} />
+          </group>
+        ) : null,
+      )}
+      {/* current: glowing charges on the copper face (towards the camera) */}
+      <Flow points={core.map((p) => [p[0], p[1], 0.12] as V3)} amount={on ? 1 : 0} color={flow} count={11} speed={0.4} mode={mode} size={0.075} />
+    </group>
+  );
+};
+
+/** Backdrop for the close-up "lab" shots (DC/AC wires, motor): soft studio sweep, no hard box. */
 const Lab: React.FC<{ w: WorldState }> = ({ w }) => (
   <group>
-    <Part shape="box" args={[80, 50, 1]} color="#20304F" position={[1015, 0, -6]} outline={0} shadow={false} />
-    <Cable points={PATHS.wireDC} draw={w.wireDC} radius={0.09} color="#2B3242" />
-    <Flow points={PATHS.wireDC} amount={w.wireDC > 0.9 ? 1 : 0} color={DC} count={9} speed={0.4} size={0.16} />
-    <Cable points={PATHS.wireAC} draw={w.wireAC} radius={0.09} color="#2B3242" />
-    <Flow points={PATHS.wireAC} amount={w.wireAC > 0.9 ? 1 : 0} color={AC} count={9} mode="ac" size={0.16} />
+    <mesh position={[1015, 0, -7]}>
+      <planeGeometry args={[90, 60]} />
+      <meshBasicMaterial color="#1B2A47" toneMapped={false} />
+    </mesh>
+    <sprite position={[1004, 0.5, -6.5]} scale={[22, 22, 1]}>
+      <spriteMaterial map={softBlob()} color="#3B5C99" transparent opacity={0.75} depthWrite={false} toneMapped={false} />
+    </sprite>
+    <sprite position={[1030, 0.5, -6.5]} scale={[16, 16, 1]}>
+      <spriteMaterial map={softBlob()} color="#3B5C99" transparent opacity={0.6} depthWrite={false} toneMapped={false} />
+    </sprite>
+    <CutCable y={WIRES[1] + 0.6} draw={w.wireDC} jacket="#B3262A" flow={DC} mode="dc" on={w.wireDC > 0.9} />
+    <CutCable y={WIRES[1] - 1.4} draw={w.wireAC} jacket="#2D3540" flow={AC} mode="ac" on={w.wireAC > 0.9} />
     <MotorCutaway position={MOTOR} spin={w.motorSpin} coils={w.motorCoils} jitter={w.motorJitter} />
   </group>
 );

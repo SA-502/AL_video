@@ -23,6 +23,7 @@ on:
           - voice-and-render
           - voice-only
           - render-only
+          - asr-check
       video:
         description: "Video folder in src/videos"
         default: solar-house-3d
@@ -122,6 +123,11 @@ jobs:
                 ELEVENLABS_MODEL_ID="$model" node scripts/voiceover.mjs "$VIDEO" --voice "$id" --out "$name" --force $extra || echo "FAILED: $name"
               done ;;
             render-only) echo "No voice step." ;;
+            asr-check)
+              # Pronunciation check: Whisper transcribes each take; requests/run.json → "takes": ["brian-v2", ...]
+              pip install --quiet faster-whisper
+              python3 scripts/asr-check.py "$VIDEO" $(jq -r '.takes[]' requests/run.json) > reports/asr-check.md
+              cat reports/asr-check.md ;;
             *) echo "Unknown task: $TASK"; exit 1 ;;
           esac 2>&1 | tee "reports/$TASK.txt"
           exit "${PIPESTATUS[0]}"

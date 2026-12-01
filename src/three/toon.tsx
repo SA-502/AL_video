@@ -237,12 +237,13 @@ const toCurve = (points: V3[]) =>
   new THREE.CatmullRomCurve3(points.map((p) => new THREE.Vector3(p[0], p[1], p[2])));
 
 /** A cable that can "grow" along its path (draw 0 → 1). */
-export const Cable: React.FC<{ points: V3[]; draw?: number; radius?: number; color?: string; rough?: number }> = ({
+export const Cable: React.FC<{ points: V3[]; draw?: number; radius?: number; color?: string; rough?: number; metal?: number }> = ({
   points,
   draw = 1,
   radius = 0.045,
   color = "#1f2633",
   rough = 0.45,
+  metal = 0,
 }) => {
   const look = useLook();
   const key = JSON.stringify(points);
@@ -257,7 +258,7 @@ export const Cable: React.FC<{ points: V3[]; draw?: number; radius?: number; col
   if (!geo) return null;
   return (
     <mesh geometry={geo} castShadow receiveShadow={look === "studio"}>
-      {look === "studio" ? <meshStandardMaterial color={color} roughness={rough} metalness={0} /> : <meshToonMaterial color={color} gradientMap={getGradient()} />}
+      {look === "studio" ? <meshStandardMaterial color={color} roughness={rough} metalness={metal} /> : <meshToonMaterial color={color} gradientMap={getGradient()} />}
     </mesh>
   );
 };
