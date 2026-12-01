@@ -143,7 +143,7 @@ jobs:
             from=$(( j * TOTAL / K )); to=$(( (j + 1) * TOTAL / K - 1 ))
             t0=$(date +%s)
             npx remotion render build "$COMP" "out/part-$(printf %03d $j).mp4" --frames=$from-$to \
-              --muted --gl=swangle --concurrency=100% --log=error
+              --muted --gl=swangle --concurrency=100% --timeout=240000 --log=error
             echo "piece $j frames $from-$to: $(( $(date +%s) - t0 ))s"
           done
       - uses: actions/upload-artifact@v4
@@ -170,7 +170,7 @@ jobs:
       - name: Browser libraries
         run: sudo apt-get update && sudo apt-get install -y libnss3 libgbm1 libxkbcommon0 libxcomposite1 libxdamage1 libxrandr2 libatk-bridge2.0-0 libpango-1.0-0 libcairo2 libasound2t64 libcups2t64 || true
       - name: Render the soundtrack only
-        run: npx remotion render "$COMP" out/audio.aac --codec=aac --gl=swangle --log=error
+        run: npx remotion render "$COMP" out/audio.aac --codec=aac --gl=swangle --timeout=240000 --log=error
       - uses: actions/upload-artifact@v4
         with:
           name: audio
