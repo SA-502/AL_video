@@ -13,7 +13,10 @@ import difflib
 import json
 import pathlib
 import re
+import subprocess
 import sys
+
+import numpy as np
 
 from faster_whisper import WhisperModel
 
@@ -45,7 +48,10 @@ for take in takes:
     if not audio.exists():
         print(f"## {take}\n\n(no _full.mp3)\n")
         continue
-    segments, _ = model.transcribe(str(audio), language="ar", beam_size=5, word_timestamps=True, vad_filter=False, condition_on_previous_text=False)
+    # decode with ffmpeg (avoids PyAV version issues)
+    pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", str(audio), "-f", "f32le", "-ac", "1", "-ar", "16000", "-"], capture_output=True, check=True).stdout
+    samples = np.frombuffer(pcm, dtype=np.float32)
+    segments, _ = model.transcribe(samples, language="ar", beam_size=5, word_timestamps=True, vad_filter=False, condition_on_previous_text=False)
     hyp = []
     for seg in segments:
         for w in seg.words or []:
