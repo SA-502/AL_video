@@ -1,44 +1,20 @@
-=== charlie (IKne3meq5aSn9XLyUdCD)
-… hook ✓ 9.8s, 19 words
-… one-panel ✓ 6.4s, 12 words
-… more-power ✓ 5.4s, 11 words
-… series ✓ 11.9s, 20 words
-… flat ✓ 9.4s, 17 words
-… tilt ✓ 16.9s, 25 words
-… dc-ac ✓ 14.9s, 27 words
-… inverter ✓ 8.7s, 11 words
-… night ✓ 3.0s, 7 words
-… grid ✓ 15.4s, 25 words
-… surplus ✓ 8.2s, 17 words
-… meter ✓ 13.1s, 21 words
-… shade ✓ 15.7s, 29 words
-… bypass ✓ 12.5s, 24 words
-… lineworker ✓ 11.8s, 22 words
-… anti-islanding ✓ 18.7s, 31 words
-… batteries ✓ 6.6s, 14 words
-… hybrid ✓ 17.2s, 27 words
-… cta ✓ 10.3s, 21 words
+=== charlie-v3 (IKne3meq5aSn9XLyUdCD, eleven_v3)
+… one request: 2256 chars, 19 scenes, model eleven_v3, seed 20261201
 
-Done. Refresh Remotion Studio to hear the voice in sync.
-=== brian (nPczCjzI2devNBz1zQrb)
-… hook ✓ 9.4s, 19 words
-… one-panel ✓ 6.6s, 12 words
-… more-power ✓ 5.8s, 11 words
-… series ✓ 10.6s, 20 words
-… flat ✓ 9.2s, 17 words
-… tilt ✓ 12.4s, 25 words
-… dc-ac ✓ 15.0s, 27 words
-… inverter ✓ 5.9s, 11 words
-… night ✓ 2.9s, 7 words
-… grid ✓ 15.1s, 25 words
-… surplus ✓ 7.8s, 17 words
-… meter ✓ 11.4s, 21 words
-… shade ✓ 14.3s, 29 words
-… bypass ✓ 12.0s, 24 words
-… lineworker ✓ 11.6s, 22 words
-… anti-islanding ✓ 16.5s, 31 words
-… batteries ✓ 6.2s, 14 words
-… hybrid ✓ 15.8s, 27 words
-… cta ✓ 10.1s, 21 words
+ElevenLabs 403: {"detail":{"type":"authorization_error","code":"subscription_required","message":"Output format 'mp3_44100_192' is only available on the Creator tier and above.","status":"output_format_not_allowed","request_id":"e7f4f3e266723e22ea2e9165488bb182"}}
+FAILED: charlie-v3
+=== charlie-v2 (IKne3meq5aSn9XLyUdCD, eleven_multilingual_v2)
+… one request: 2256 chars, 19 scenes, model eleven_multilingual_v2, seed 20261201
 
-Done. Refresh Remotion Studio to hear the voice in sync.
+ElevenLabs 403: {"detail":{"type":"authorization_error","code":"subscription_required","message":"Output format 'mp3_44100_192' is only available on the Creator tier and above.","status":"output_format_not_allowed","request_id":"2d4d52b5e80112507d449e636d063f2b"}}
+FAILED: charlie-v2
+=== brian-v3 (nPczCjzI2devNBz1zQrb, eleven_v3)
+… one request: 2256 chars, 19 scenes, model eleven_v3, seed 20261201
+
+ElevenLabs 403: {"detail":{"type":"authorization_error","code":"subscription_required","message":"Output format 'mp3_44100_192' is only available on the Creator tier and above.","status":"output_format_not_allowed","request_id":"98cbd32349f6db19d040f7493657aed2"}}
+FAILED: brian-v3
+=== brian-v2 (nPczCjzI2devNBz1zQrb, eleven_multilingual_v2)
+… one request: 2256 chars, 19 scenes, model eleven_multilingual_v2, seed 20261201
+
+ElevenLabs 403: {"detail":{"type":"authorization_error","code":"subscription_required","message":"Output format 'mp3_44100_192' is only available on the Creator tier and above.","status":"output_format_not_allowed","request_id":"386f9c06b3a4c7545ddfe31e235e15cf"}}
+FAILED: brian-v2
