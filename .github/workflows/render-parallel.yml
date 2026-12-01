@@ -29,8 +29,13 @@ on:
       pieces:
         description: "Pieces per machine (more = better balance, ~5s extra per piece)"
         default: "4"
+      save:
+        description: "Commit the video to renders/ (no = artifact only, for speed tests)"
+        type: choice
+        default: "yes"
+        options: ["yes", "no"]
   # Any branch: push a change to requests/render.json, e.g.
-  # {"composition": "SolarBlackout", "output": "ep02-solar-blackout-charlie", "chunks": 19, "pieces": 4}
+  # {"composition": "SolarBlackout", "output": "ep02-solar-blackout-charlie", "chunks": 19, "pieces": 4, "save": "yes"}
   push:
     paths: ["requests/render.json"]
 
@@ -51,6 +56,7 @@ jobs:
       total: ${{ steps.split.outputs.total }}
       comp: ${{ steps.req.outputs.comp }}
       output: ${{ steps.req.outputs.output }}
+      save: ${{ steps.req.outputs.save }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -67,6 +73,7 @@ jobs:
           IN_OUT: ${{ inputs.output }}
           IN_CHUNKS: ${{ inputs.chunks }}
           IN_PIECES: ${{ inputs.pieces }}
+          IN_SAVE: ${{ inputs.save }}
         run: |
           if [ "${{ github.event_name }}" = "push" ]; then
             f=requests/render.json
@@ -74,11 +81,13 @@ jobs:
             IN_OUT=$(jq -r '.output // "render"' $f)
             IN_CHUNKS=$(jq -r '.chunks // 19' $f)
             IN_PIECES=$(jq -r '.pieces // 4' $f)
+            IN_SAVE=$(jq -r '.save // "yes"' $f)
           fi
           echo "comp=$IN_COMP" >> "$GITHUB_OUTPUT"
           echo "output=$IN_OUT" >> "$GITHUB_OUTPUT"
           echo "chunks=${IN_CHUNKS:-19}" >> "$GITHUB_OUTPUT"
           echo "pieces=${IN_PIECES:-4}" >> "$GITHUB_OUTPUT"
+          echo "save=${IN_SAVE:-yes}" >> "$GITHUB_OUTPUT"
           echo "comp=$IN_COMP output=$IN_OUT machines=$IN_CHUNKS pieces/machine=$IN_PIECES"
       - run: npm ci
       - name: Browser libraries
@@ -196,6 +205,7 @@ jobs:
           path: renders/${{ needs.plan.outputs.output }}.mp4
           retention-days: 14
       - name: Save to the repository (same branch)
+        if: needs.plan.outputs.save != 'no'
         run: |
           size=$(stat -c %s "renders/$OUTPUT.mp4")
           if [ "$size" -gt 95000000 ]; then echo "Too big for git ($size bytes): download the artifact."; exit 0; fi
