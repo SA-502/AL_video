@@ -4,6 +4,7 @@
 #     -f ref=<branch> -f 'inputs[run_id]=<run id>' -f 'inputs[output]=<name without .mp4>'
 name: Compress render
 
+# From any branch: push a change to requests/compress.json: {"run_id": "123", "output": "ep02-v2-brian"}
 on:
   workflow_dispatch:
     inputs:
@@ -13,6 +14,8 @@ on:
       output:
         description: "File name in renders/ (without .mp4)"
         required: true
+  push:
+    paths: ["requests/compress.json"]
 
 permissions:
   contents: write
@@ -23,6 +26,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Read the request
+        id: req
+        env:
+          IN_RUN: ${{ inputs.run_id }}
+          IN_OUT: ${{ inputs.output }}
+        run: |
+          if [ -z "$IN_RUN" ]; then IN_RUN=$(jq -r .run_id requests/compress.json); IN_OUT=$(jq -r .output requests/compress.json); fi
+          echo "run=$IN_RUN" >> "$GITHUB_OUTPUT"
+          echo "out=$IN_OUT" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-node@v4
         with: { node-version: 24, cache: npm }
       - run: npm ci
@@ -30,11 +42,11 @@ jobs:
         with:
           name: video
           path: in
-          run-id: ${{ inputs.run_id }}
+          run-id: ${{ steps.req.outputs.run }}
           github-token: ${{ github.token }}
       - name: Re-encode until it fits git
         env:
-          OUTPUT: ${{ inputs.output }}
+          OUTPUT: ${{ steps.req.outputs.out }}
         run: |
           mkdir -p renders
           src=$(ls in/*.mp4 | head -1)
@@ -47,6 +59,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add "renders/$OUTPUT.mp4"
-          git commit -m "Render: $OUTPUT (compressed, run ${{ inputs.run_id }})"
+          git commit -m "Render: $OUTPUT (compressed, run ${{ steps.req.outputs.run }})"
           git pull --rebase origin "$GITHUB_REF_NAME"
           git push origin "HEAD:$GITHUB_REF_NAME"
