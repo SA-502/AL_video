@@ -9,11 +9,25 @@ import {
   SolarHouse3D,
 } from "./videos/solar-house-3d/SolarHouse3D";
 import { calculateFastTestMetadata, FastTest } from "./videos/test-10s/FastTest";
+import {
+  calculateSolarBlackoutMetadata,
+  SolarBlackout,
+} from "./videos/solar-blackout/SolarBlackout";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
       <Folder name="Taqat-Badila">
+        <Composition
+          id="SolarBlackout"
+          component={SolarBlackout}
+          durationInFrames={4500}
+          fps={30}
+          width={1080}
+          height={1920}
+          defaultProps={{ timings: [], voice: "charlie", speed: 1.12 }}
+          calculateMetadata={calculateSolarBlackoutMetadata}
+        />
         <Composition
           id="SolarHouse3D"
           component={SolarHouse3D}
