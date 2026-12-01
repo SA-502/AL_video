@@ -1,0 +1,217 @@
+# Full-quality render on GitHub, split across machines that render at the same time
+# (no GPU there, so one machine is slow; 19 machines in parallel are not).
+#
+# Load balancing: the video is cut into many small pieces (machines x pieces_per_machine)
+# and the pieces are dealt out like cards (machine m gets pieces m, m+N, m+2N...).
+# So a heavy scene is shared by several machines instead of stalling one of them.
+# Each machine bundles once, then renders its pieces one after another.
+# Default 19 machines: with the soundtrack job that is 20, the free plan's concurrent limit.
+# Measurements and lessons: docs/github-parallel-render.md
+#
+# Run: Actions → "Render (parallel)" → Run workflow, pick the branch and composition.
+# Or:  gh api -X POST repos/SA-502/AL_video/actions/workflows/render-parallel.yml/dispatches \
+#        -f ref=<branch> -f 'inputs[composition]=SolarBlackout'
+# Result: the "video" artifact on the run page, and renders/<output>.mp4 committed to the same branch.
+name: Render (parallel)
+
+on:
+  workflow_dispatch:
+    inputs:
+      composition:
+        description: "Composition ID"
+        default: SolarBlackout
+      output:
+        description: "File name in renders/ (without .mp4)"
+        default: ep02-solar-blackout-charlie
+      chunks:
+        description: "How many machines (1-19 on Free, 1-39 on Pro; one more runs the soundtrack)"
+        default: "19"
+      pieces:
+        description: "Pieces per machine (more = better balance, ~5s extra per piece)"
+        default: "4"
+      save:
+        description: "Commit the video to renders/ (no = artifact only, for speed tests)"
+        type: choice
+        default: "yes"
+        options: ["yes", "no"]
+  # Any branch: push a change to requests/render.json, e.g.
+  # {"composition": "SolarBlackout", "output": "ep02-solar-blackout-charlie", "chunks": 19, "pieces": 4, "save": "yes"}
+  push:
+    paths: ["requests/render.json"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-${{ github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      machines: ${{ steps.split.outputs.machines }}
+      n: ${{ steps.split.outputs.n }}
+      k: ${{ steps.split.outputs.k }}
+      total: ${{ steps.split.outputs.total }}
+      comp: ${{ steps.req.outputs.comp }}
+      output: ${{ steps.req.outputs.output }}
+      save: ${{ steps.req.outputs.save }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            src
+            public
+            scripts
+            requests
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - id: req
+        env:
+          IN_COMP: ${{ inputs.composition }}
+          IN_OUT: ${{ inputs.output }}
+          IN_CHUNKS: ${{ inputs.chunks }}
+          IN_PIECES: ${{ inputs.pieces }}
+          IN_SAVE: ${{ inputs.save }}
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then
+            f=requests/render.json
+            IN_COMP=$(jq -r '.composition // "SolarBlackout"' $f)
+            IN_OUT=$(jq -r '.output // "render"' $f)
+            IN_CHUNKS=$(jq -r '.chunks // 19' $f)
+            IN_PIECES=$(jq -r '.pieces // 4' $f)
+            IN_SAVE=$(jq -r '.save // "yes"' $f)
+          fi
+          echo "comp=$IN_COMP" >> "$GITHUB_OUTPUT"
+          echo "output=$IN_OUT" >> "$GITHUB_OUTPUT"
+          echo "chunks=${IN_CHUNKS:-19}" >> "$GITHUB_OUTPUT"
+          echo "pieces=${IN_PIECES:-4}" >> "$GITHUB_OUTPUT"
+          echo "save=${IN_SAVE:-yes}" >> "$GITHUB_OUTPUT"
+          echo "comp=$IN_COMP output=$IN_OUT machines=$IN_CHUNKS pieces/machine=$IN_PIECES"
+      - run: npm ci
+      - name: Browser libraries
+        run: sudo apt-get update && sudo apt-get install -y libnss3 libgbm1 libxkbcommon0 libxcomposite1 libxdamage1 libxrandr2 libatk-bridge2.0-0 libpango-1.0-0 libcairo2 libasound2t64 libcups2t64 || true
+      - id: split
+        env:
+          CHUNKS: ${{ steps.req.outputs.chunks }}
+          PIECES: ${{ steps.req.outputs.pieces }}
+          COMP: ${{ steps.req.outputs.comp }}
+        run: |
+          total=$(node scripts/frame-count.mjs "$COMP" | tail -1)
+          n=$(( CHUNKS < 1 ? 1 : (CHUNKS > 39 ? 39 : CHUNKS) ))
+          p=$(( PIECES < 1 ? 1 : (PIECES > 10 ? 10 : PIECES) ))
+          k=$(( n * p ))
+          (( k > total )) && k=$total
+          machines=$(node -e 'console.log(JSON.stringify([...Array(Number(process.argv[1])).keys()]))' "$n")
+          echo "Composition $COMP: $total frames -> $n machines, $k pieces"
+          { echo "total=$total"; echo "n=$n"; echo "k=$k"; echo "machines=$machines"; } >> "$GITHUB_OUTPUT"
+
+  chunk:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      COMP: ${{ needs.plan.outputs.comp }}
+      N: ${{ needs.plan.outputs.n }}
+      K: ${{ needs.plan.outputs.k }}
+      TOTAL: ${{ needs.plan.outputs.total }}
+    strategy:
+      fail-fast: false
+      matrix:
+        m: ${{ fromJson(needs.plan.outputs.machines) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # renders/ holds hundreds of MB of finished videos; the render does not need them.
+          sparse-checkout: |
+            src
+            public
+            scripts
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - run: npm ci
+      - name: Browser libraries
+        run: sudo apt-get update && sudo apt-get install -y libnss3 libgbm1 libxkbcommon0 libxcomposite1 libxdamage1 libxrandr2 libatk-bridge2.0-0 libpango-1.0-0 libcairo2 libasound2t64 libcups2t64 || true
+      - name: Bundle once
+        run: npx remotion bundle --log=error
+      - name: Render pieces of machine ${{ matrix.m }}
+        run: |
+          mkdir -p out
+          # Pieces are dealt like cards: this machine gets m, m+N, m+2N, ...
+          for (( j=${{ matrix.m }}; j<K; j+=N )); do
+            from=$(( j * TOTAL / K )); to=$(( (j + 1) * TOTAL / K - 1 ))
+            t0=$(date +%s)
+            npx remotion render build "$COMP" "out/part-$(printf %03d $j).mp4" --frames=$from-$to \
+              --muted --gl=swangle --concurrency=100% --log=error
+            echo "piece $j frames $from-$to: $(( $(date +%s) - t0 ))s"
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: part-${{ matrix.m }}
+          path: out/part-*.mp4
+          retention-days: 2
+
+  audio:
+    needs: plan
+    runs-on: ubuntu-latest
+    env:
+      COMP: ${{ needs.plan.outputs.comp }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            src
+            public
+            scripts
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - run: npm ci
+      - name: Browser libraries
+        run: sudo apt-get update && sudo apt-get install -y libnss3 libgbm1 libxkbcommon0 libxcomposite1 libxdamage1 libxrandr2 libatk-bridge2.0-0 libpango-1.0-0 libcairo2 libasound2t64 libcups2t64 || true
+      - name: Render the soundtrack only
+        run: npx remotion render "$COMP" out/audio.aac --codec=aac --gl=swangle --log=error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: audio
+          path: out/audio.aac
+          retention-days: 2
+
+  merge:
+    needs: [plan, chunk, audio]
+    runs-on: ubuntu-latest
+    env:
+      OUTPUT: ${{ needs.plan.outputs.output }}
+      COMP: ${{ needs.plan.outputs.comp }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - run: npm ci
+      - uses: actions/download-artifact@v4
+        with: { path: parts, merge-multiple: true }
+      - name: Join the chunks and add the soundtrack
+        run: |
+          mkdir -p renders
+          ls parts
+          # part-000, part-001... sort in time order
+          for f in $(ls parts/part-*.mp4 | sort); do echo "file '$PWD/$f'" >> list.txt; done
+          npx remotion ffmpeg -y -f concat -safe 0 -i list.txt -c copy video.mp4
+          npx remotion ffmpeg -y -i video.mp4 -i parts/audio.aac -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart "renders/$OUTPUT.mp4"
+          ls -la renders/"$OUTPUT.mp4"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video
+          path: renders/${{ needs.plan.outputs.output }}.mp4
+          retention-days: 14
+      - name: Save to the repository (same branch)
+        if: needs.plan.outputs.save != 'no'
+        run: |
+          size=$(stat -c %s "renders/$OUTPUT.mp4")
+          if [ "$size" -gt 95000000 ]; then echo "Too big for git ($size bytes): download the artifact."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "renders/$OUTPUT.mp4"
+          git commit -m "Render: $OUTPUT ($COMP)"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
