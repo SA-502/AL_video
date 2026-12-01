@@ -105,6 +105,8 @@ export type PartProps = {
   /** Unlit flat colour (lamps, screens, sparks). */
   basic?: boolean;
   fog?: boolean;
+  /** Optional texture (screens, panel cells). */
+  map?: THREE.Texture;
 };
 
 /** One toon-shaded primitive with an ink outline. */
@@ -122,6 +124,7 @@ export const Part: React.FC<PartProps> = ({
   shadow = true,
   basic = false,
   fog = true,
+  map,
 }) => {
   const { geo, hull } = getGeometry(shape, args);
   const transparent = opacity < 1;
@@ -129,10 +132,11 @@ export const Part: React.FC<PartProps> = ({
     <group position={position} rotation={rotation} scale={scale}>
       <mesh geometry={geo} castShadow={shadow && !transparent} receiveShadow={shadow}>
         {basic ? (
-          <meshBasicMaterial color={color} transparent={transparent} opacity={opacity} toneMapped={false} fog={fog} />
+          <meshBasicMaterial color={color} map={map ?? null} transparent={transparent} opacity={opacity} toneMapped={false} fog={fog} />
         ) : (
           <meshToonMaterial
             color={color}
+            map={map ?? null}
             gradientMap={getGradient()}
             emissive={emissive ?? "#000000"}
             emissiveIntensity={emissiveIntensity}
@@ -183,7 +187,9 @@ export const Flow: React.FC<{
   speed?: number;
   reverse?: boolean;
   size?: number;
-}> = ({ points, amount, color, count = 7, speed = 0.45, reverse = false, size = 0.075 }) => {
+  /** "ac": dots rock back and forth instead of travelling one way. */
+  mode?: "dc" | "ac";
+}> = ({ points, amount, color, count = 7, speed = 0.45, reverse = false, size = 0.075, mode = "dc" }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const key = JSON.stringify(points);
@@ -192,7 +198,10 @@ export const Flow: React.FC<{
   return (
     <group>
       {new Array(count).fill(0).map((_, i) => {
-        const t = (i / count + (frame / fps) * speed) % 1;
+        const t =
+          mode === "ac"
+            ? Math.min(0.999, Math.max(0.001, (i + 0.5) / count + Math.sin((frame / fps) * Math.PI * 2 * 1.5) * (0.45 / count)))
+            : (i / count + (frame / fps) * speed) % 1;
         const p = curve.getPointAt(reverse ? 1 - t : t);
         return (
           <Part

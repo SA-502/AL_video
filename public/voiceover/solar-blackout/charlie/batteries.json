@@ -1,0 +1,76 @@
+{
+  "hash": "d64ff0d4f27c696f40620c009d42d9ec04c1f908",
+  "durationMs": 6080,
+  "words": [
+    {
+      "text": "وإذا",
+      "startMs": 0,
+      "endMs": 240
+    },
+    {
+      "text": "تبي",
+      "startMs": 360,
+      "endMs": 560
+    },
+    {
+      "text": "الكهرباء",
+      "startMs": 624,
+      "endMs": 1120
+    },
+    {
+      "text": "ما",
+      "startMs": 1173,
+      "endMs": 1280
+    },
+    {
+      "text": "تنقطع",
+      "startMs": 1360,
+      "endMs": 1760
+    },
+    {
+      "text": "عنك،",
+      "startMs": 1840,
+      "endMs": 2480
+    },
+    {
+      "text": "حتى",
+      "startMs": 2560,
+      "endMs": 2800
+    },
+    {
+      "text": "لو",
+      "startMs": 2853,
+      "endMs": 2960
+    },
+    {
+      "text": "طفى",
+      "startMs": 3000,
+      "endMs": 3200
+    },
+    {
+      "text": "الحي",
+      "startMs": 3248,
+      "endMs": 3440
+    },
+    {
+      "text": "كله؟",
+      "startMs": 3520,
+      "endMs": 3920
+    },
+    {
+      "text": "نظامك",
+      "startMs": 4112,
+      "endMs": 4960
+    },
+    {
+      "text": "ناقصه",
+      "startMs": 5040,
+      "endMs": 5360
+    },
+    {
+      "text": "بطاريات.",
+      "startMs": 5440,
+      "endMs": 6080
+    }
+  ]
+}
