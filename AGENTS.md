@@ -95,7 +95,7 @@ workflow **Render (parallel)** (`.github/workflows/render-parallel.yml`) يوز�
 - **السكل:** `.claude/skills/github-parallel-render/SKILL.md` (خطوات التشغيل والقواعد).
 - **الدليل والأرقام المقاسة والدروس:** [`docs/github-parallel-render.md`](docs/github-parallel-render.md). سجّل فيه كل تجربة رندر جديدة.
 - التشغيل من أي فرع: عدّل `requests/render.json` وسوِّ push: `{"composition": "SolarBlackout", "output": "ep02-...", "chunks": 19, "pieces": 4, "save": "yes"}`.
-- أو من تبويب Actions: Render (parallel) ← Run workflow (الـ workflow موجود حالياً في فرع `claude/gracious-feynman-dkc0ht` بس، مو في main).
+- أو من تبويب Actions: Render (parallel) ← Run workflow (موجود في main من 2026-12-02، PR #2).
 - **لازم `--gl=swangle` حتى لمهمة الصوت**، لأن التركيبة تفتح WebGL (وإلا: «Error creating WebGL context»).
 
 ## 6. الصوت (ElevenLabs) عن طريق GitHub Actions
