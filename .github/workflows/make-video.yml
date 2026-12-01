@@ -99,6 +99,9 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Make sure ffmpeg is there (cuts the single take into scenes)
+        run: command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+
       - name: Run ElevenLabs task
         run: |
           mkdir -p reports
@@ -110,15 +113,25 @@ jobs:
             voice-and-render|voice-only) node scripts/voiceover.mjs "$VIDEO" ;;
             voice-test)
               # Same script, several voices: requests/run.json → "voices": [{"name": "...", "id": "..."}]
+              # Optional per voice: "model" (eleven_v3 / eleven_multilingual_v2), "mode": "per-scene" (old way).
               jq -c '.voices[]' requests/run.json | while read -r v; do
                 name=$(echo "$v" | jq -r .name); id=$(echo "$v" | jq -r .id)
-                echo "=== $name ($id)"
-                node scripts/voiceover.mjs "$VIDEO" --voice "$id" --out "$name" --force || echo "FAILED: $name"
+                model=$(echo "$v" | jq -r ".model // \"$ELEVENLABS_MODEL_ID\"")
+                extra=""; [ "$(echo "$v" | jq -r '.mode // ""')" = "per-scene" ] && extra="--per-scene"
+                echo "=== $name ($id, $model)"
+                ELEVENLABS_MODEL_ID="$model" node scripts/voiceover.mjs "$VIDEO" --voice "$id" --out "$name" --force $extra || echo "FAILED: $name"
               done ;;
             render-only) echo "No voice step." ;;
             *) echo "Unknown task: $TASK"; exit 1 ;;
           esac 2>&1 | tee "reports/$TASK.txt"
           exit "${PIPESTATUS[0]}"
+
+      - name: Measure voice consistency (scene to scene)
+        if: env.TASK == 'voice-test' || env.TASK == 'voice-only' || env.TASK == 'voice-and-render'
+        continue-on-error: true
+        run: |
+          pip install --quiet librosa
+          python3 scripts/voice-consistency.py "public/voiceover/$VIDEO" | tee reports/voice-consistency.md
 
       - name: Save results to the repository
         if: always()

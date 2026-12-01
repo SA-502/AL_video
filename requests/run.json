@@ -1,10 +1,12 @@
 {
   "task": "voice-test",
   "video": "solar-blackout",
-  "stability": 0.5,
-  "style": 0.3,
+  "stability": 0.6,
+  "style": 0.15,
   "voices": [
-    { "name": "charlie", "id": "IKne3meq5aSn9XLyUdCD" },
-    { "name": "brian", "id": "nPczCjzI2devNBz1zQrb" }
+    { "name": "charlie-v3", "id": "IKne3meq5aSn9XLyUdCD", "model": "eleven_v3" },
+    { "name": "charlie-v2", "id": "IKne3meq5aSn9XLyUdCD", "model": "eleven_multilingual_v2" },
+    { "name": "brian-v3", "id": "nPczCjzI2devNBz1zQrb", "model": "eleven_v3" },
+    { "name": "brian-v2", "id": "nPczCjzI2devNBz1zQrb", "model": "eleven_multilingual_v2" }
   ]
 }
