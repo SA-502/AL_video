@@ -77,9 +77,9 @@ npx remotion render SolarHouse3D out/check --frames=100,400,900 --image-format=j
 ```
 
 ```bash
-# الحلقة 2: اختر الصوت (charlie أو brian) والسرعة (1.12 افتراضياً)
-npx remotion render SolarBlackout out/ep02-charlie.mp4 --props='{"voice":"charlie"}'
-npx remotion render SolarBlackout out/ep02-brian.mp4 --props='{"voice":"brian"}'
+# الحلقة 2: تركيبة لكل صوت (السرعة 1.12 افتراضياً، تتغير من Studio أو --props)
+npx remotion render SolarBlackout out/ep02-charlie.mp4
+npx remotion render SolarBlackout-Brian out/ep02-brian.mp4
 ```
 
 - `remotion.config.ts` يحدد `setChromiumOpenGlRenderer("angle")` عشان يستخدم الـ GPU.

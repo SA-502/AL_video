@@ -18,7 +18,7 @@ import { CtaCard } from "../../components/Overlays";
 import { PhraseCaption } from "../../components/PhraseCaption";
 import { loadTimings, type SceneTiming, type ScriptScene } from "../timing";
 import { makeClock } from "./cues";
-import { BillCard, Callout, NoGo, OutageBadge, PowerBars, TermSticker, TrafficCard, WhatIf, WireLabels } from "./Overlays2D";
+import { AngleCard, BillCard, Callout, NoGo, OutageBadge, PowerBars, TermSticker, TrafficCard, WhatIf, WireLabels } from "./Overlays2D";
 import script from "./script.json";
 import { eventsOf, PANEL_COUNT, worldAt } from "./story";
 import { SKY_HORIZON, SKY_TOP, World } from "./World";
@@ -118,7 +118,7 @@ export const SolarBlackout: React.FC<SolarBlackoutProps> = ({ timings, speed = 1
       <PowerBars at={E.ac} until={E.x10 + s(1.6)} supply={frame < E.x10 ? 0.12 : 1} need={0.95} label={frame < E.x10 ? "لوح" : "١٠ ألواح"} />
       <TermSticker at={E.term1} until={end("series")} text="التوصيل على التوالي" sub="SERIES" />
       <Callout at={E.sunArc + s(0.6)} until={E.tilt} text="جهة الجنوب" top={1240} color={C.danger} />
-      <Callout at={E.angle} until={E.clean} text="٢٥°" top={980} color={C.danger} size={84} />
+      <AngleCard at={E.side + 10} until={E.clean} />
       <TermSticker at={E.clean + s(0.2)} until={end("tilt")} text="هيكل مائل للجنوب" sub="RACKING" />
       <WireLabels dcAt={E.dc + s(0.3)} acAt={E.ac2} hzAt={E.ac2 + s(1.3)} until={E.motor} />
       <NoGo at={E.noSpin} until={S("inverter")} top={1180} label="ما يدور" />

@@ -251,3 +251,58 @@ export const Callout: React.FC<{ at: number; until: number; text: string; top: n
     </div>
   );
 };
+
+/** Side-profile diagram: panel tilted 25° towards the south, sun rays hitting it head-on. */
+export const AngleCard: React.FC<{ at: number; until: number }> = ({ at, until }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const p = usePop(at, 12);
+  if (frame < at || frame > until) return null;
+  const k = interpolate(frame, [at + 4, at + fps * 0.8], [0, 1], clamp);
+  const deg = 25 * k;
+  const rad = (deg * Math.PI) / 180;
+  // pivot at the low (south) edge, on the left of the card: south is drawn on the left
+  const px = 170;
+  const py = 300;
+  const L = 300;
+  const ex = px + L * Math.cos(rad);
+  const ey = py - L * Math.sin(rad);
+  const mx = (px + ex) / 2;
+  const my = (py + ey) / 2;
+  const nx = -Math.sin(rad);
+  const ny = -Math.cos(rad);
+  const dash = ((frame / fps) * 120) % 40;
+  return (
+    <div style={{ position: "absolute", top: 1060, left: 0, right: 0, display: "flex", justifyContent: "center", fontFamily }}>
+      <div style={{ backgroundColor: "#FFFDF7", border: `7px solid ${ink}`, borderRadius: 30, boxShadow: `0 12px 0 ${ink}`, scale: String(p), padding: 6 }}>
+        <svg width={600} height={370} viewBox="0 0 600 370">
+          <rect x={0} y={300} width={600} height={70} fill="#D5D3CE" />
+          <line x1={0} y1={300} x2={600} y2={300} stroke={ink} strokeWidth={6} />
+          {/* sun up-left (south) and rays perpendicular to the panel */}
+          <circle cx={mx + nx * 175} cy={my + ny * 175} r={36} fill="#FFD447" stroke={ink} strokeWidth={6} />
+          {[-70, 0, 70].map((o) => {
+            const sx = mx + nx * 130 + Math.cos(rad) * o;
+            const sy = my + ny * 130 - Math.sin(rad) * o;
+            const tx = mx + nx * 18 + Math.cos(rad) * o;
+            const ty = my + ny * 18 - Math.sin(rad) * o;
+            return <line key={o} x1={sx} y1={sy} x2={tx} y2={ty} stroke="#F5A623" strokeWidth={8} strokeDasharray="22 18" strokeDashoffset={-dash} strokeLinecap="round" />;
+          })}
+          {/* rack + panel */}
+          <line x1={ex} y1={ey} x2={ex} y2={py} stroke="#8A93A3" strokeWidth={8} />
+          <line x1={px} y1={py} x2={ex} y2={ey} stroke={ink} strokeWidth={22} strokeLinecap="round" />
+          <line x1={px} y1={py} x2={ex} y2={ey} stroke="#1E63C9" strokeWidth={12} strokeLinecap="round" />
+          {/* angle arc */}
+          <path d={`M ${px + 110} ${py} A 110 110 0 0 0 ${px + 110 * Math.cos(rad)} ${py - 110 * Math.sin(rad)}`} fill="none" stroke={C.danger} strokeWidth={6} />
+          <text x={px + 128} y={py - 18} fontSize={46} fontWeight={900} fill={C.danger} fontFamily={fontFamily}>
+            {`${Math.round(deg)}°`}
+          </text>
+          <path d="M 24 345 L 60 328 L 60 362 Z" fill={C.danger} />
+          <line x1={58} y1={345} x2={110} y2={345} stroke={C.danger} strokeWidth={10} />
+          <text x={122} y={358} fontSize={36} fontWeight={900} fill={ink} fontFamily={fontFamily}>
+            الجنوب
+          </text>
+        </svg>
+      </div>
+    </div>
+  );
+};
