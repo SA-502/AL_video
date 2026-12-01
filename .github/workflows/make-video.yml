@@ -12,8 +12,9 @@ on:
       task:
         description: "What to do"
         type: choice
-        default: voice-and-render
+        default: request
         options:
+          - request
           - saudi-voices
           - my-voices
           - arabic-voices
@@ -66,7 +67,8 @@ jobs:
           IN_OWNER: ${{ inputs.owner_id }}
           VAR_VOICE: ${{ vars.ELEVENLABS_VOICE_ID }}
         run: |
-          if [ "${{ github.event_name }}" = "push" ]; then
+          # "request" (or a push) reads everything from requests/run.json on the chosen branch.
+          if [ "${{ github.event_name }}" = "push" ] || [ "$IN_TASK" = "request" ]; then
             f=requests/run.json
             IN_TASK=$(jq -r '.task // "voice-only"' $f)
             IN_VIDEO=$(jq -r '.video // "solar-house-3d"' $f)
@@ -129,8 +131,9 @@ jobs:
             echo "Nothing new to save."
           else
             git commit -m "Make video: $TASK ($VIDEO)"
-            git pull --rebase origin main
-            git push origin HEAD:main
+            # Results go back to the branch the run started from (main for pushes).
+            git pull --rebase origin "$GITHUB_REF_NAME"
+            git push origin "HEAD:$GITHUB_REF_NAME"
           fi
 
       - name: Install browser libraries for rendering

@@ -1,13 +1,9 @@
 {
   "task": "voice-test",
-  "video": "test-10s",
+  "video": "solar-blackout",
   "stability": 0.5,
   "style": 0.3,
   "voices": [
-    { "name": "jeddawi", "id": "yXEnnEln9armDCyhkXcA" },
-    { "name": "nasser", "id": "cFUFIbKkO2iZFwS8cRnY" },
-    { "name": "mazen", "id": "rPNcQ53R703tTmtue1AT" },
-    { "name": "abdullah", "id": "pCKbQ4EPGE06zpEPGNvS" },
     { "name": "charlie", "id": "IKne3meq5aSn9XLyUdCD" },
     { "name": "brian", "id": "nPczCjzI2devNBz1zQrb" }
   ]
