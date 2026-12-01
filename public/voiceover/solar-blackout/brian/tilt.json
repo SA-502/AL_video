@@ -1,65 +1,65 @@
 {
   "hash": "a1c4fc31bf96b9cdb562ec9f4b1622e4a398ddeb",
-  "durationMs": 14080,
+  "durationMs": 13440,
   "words": [
     {
       "text": "فتركّبها",
       "startMs": 0,
-      "endMs": 800
+      "endMs": 720
     },
     {
       "text": "على",
-      "startMs": 860,
-      "endMs": 1040
+      "startMs": 780,
+      "endMs": 960
     },
     {
       "text": "هياكل",
-      "startMs": 1120,
-      "endMs": 1600
+      "startMs": 1040,
+      "endMs": 1440
     },
     {
       "text": "مايلة",
-      "startMs": 1653,
-      "endMs": 1920
+      "startMs": 1520,
+      "endMs": 1840
     },
     {
       "text": "باتجاه",
-      "startMs": 2000,
-      "endMs": 2480
+      "startMs": 1920,
+      "endMs": 2400
     },
     {
       "text": "الجنوب،",
-      "startMs": 2528,
-      "endMs": 3440
+      "startMs": 2448,
+      "endMs": 3360
     },
     {
       "text": "بزاوية",
-      "startMs": 3520,
+      "startMs": 3440,
       "endMs": 4080
     },
     {
       "text": "قريبة",
-      "startMs": 4240,
-      "endMs": 4800
+      "startMs": 4160,
+      "endMs": 4720
     },
     {
       "text": "من",
-      "startMs": 4853,
-      "endMs": 4960
+      "startMs": 4773,
+      "endMs": 4880
     },
     {
       "text": "خط",
-      "startMs": 5067,
-      "endMs": 5280
+      "startMs": 4987,
+      "endMs": 5200
     },
     {
       "text": "العرض.",
-      "startMs": 5340,
-      "endMs": 5760
+      "startMs": 5240,
+      "endMs": 6080
     },
     {
       "text": "في",
-      "startMs": 5893,
+      "startMs": 6107,
       "endMs": 6160
     },
     {
@@ -69,63 +69,63 @@
     },
     {
       "text": "حوالي",
-      "startMs": 6880,
-      "endMs": 7440
+      "startMs": 6853,
+      "endMs": 7360
     },
     {
       "text": "خمس",
-      "startMs": 7560,
-      "endMs": 7760
+      "startMs": 7440,
+      "endMs": 7680
     },
     {
       "text": "وعشرين",
-      "startMs": 7867,
-      "endMs": 8240
+      "startMs": 7760,
+      "endMs": 8160
     },
     {
       "text": "درجة.",
-      "startMs": 8320,
-      "endMs": 9360
+      "startMs": 8240,
+      "endMs": 8720
     },
     {
       "text": "الشمس",
-      "startMs": 9440,
-      "endMs": 9840
+      "startMs": 8880,
+      "endMs": 9520
     },
     {
       "text": "تضربها",
-      "startMs": 9947,
-      "endMs": 10560
+      "startMs": 9600,
+      "endMs": 10080
     },
     {
       "text": "مباشرة،",
-      "startMs": 10640,
-      "endMs": 11840
+      "startMs": 10160,
+      "endMs": 11280
     },
     {
       "text": "والغبار",
-      "startMs": 11880,
-      "endMs": 12400
+      "startMs": 11340,
+      "endMs": 11840
     },
     {
       "text": "ما",
-      "startMs": 12453,
-      "endMs": 12560
+      "startMs": 11893,
+      "endMs": 12000
     },
     {
       "text": "يثبت",
-      "startMs": 12640,
-      "endMs": 13040
+      "startMs": 12080,
+      "endMs": 12400
     },
     {
       "text": "عليها",
-      "startMs": 13093,
-      "endMs": 13360
+      "startMs": 12453,
+      "endMs": 12720
     },
     {
       "text": "بسهولة.",
-      "startMs": 13440,
-      "endMs": 14080
+      "startMs": 12800,
+      "endMs": 13440
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "hash": "0b59e1f52fdd05bed4db9418a0ace67518f8a3ee",
-  "durationMs": 7280,
+  "durationMs": 6800,
   "words": [
     {
       "text": "فتحط",
@@ -14,48 +14,48 @@
     },
     {
       "text": "يقلب",
-      "startMs": 1080,
-      "endMs": 1600
+      "startMs": 1040,
+      "endMs": 1520
     },
     {
       "text": "التيار",
-      "startMs": 1664,
-      "endMs": 2160
+      "startMs": 1584,
+      "endMs": 2080
     },
     {
       "text": "رايح",
-      "startMs": 2320,
-      "endMs": 2720
+      "startMs": 2240,
+      "endMs": 2640
     },
     {
       "text": "جاي،",
-      "startMs": 2760,
-      "endMs": 3520
+      "startMs": 2680,
+      "endMs": 3440
     },
     {
       "text": "بنفس",
-      "startMs": 3600,
+      "startMs": 3520,
       "endMs": 3840
     },
     {
       "text": "السرعة…",
       "startMs": 3900,
-      "endMs": 5120
+      "endMs": 5040
     },
     {
       "text": "وهذا",
-      "startMs": 5227,
-      "endMs": 5600
+      "startMs": 5120,
+      "endMs": 5440
     },
     {
       "text": "هو",
-      "startMs": 5733,
-      "endMs": 6000
+      "startMs": 5520,
+      "endMs": 5680
     },
     {
       "text": "الإنفيرتر.",
-      "startMs": 6112,
-      "endMs": 7280
+      "startMs": 5776,
+      "endMs": 6800
     }
   ]
 }

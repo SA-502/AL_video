@@ -1,6 +1,6 @@
 {
   "hash": "2d8372321b5aa6af605472646fb48c9b916f789b",
-  "durationMs": 14480,
+  "durationMs": 14320,
   "words": [
     {
       "text": "فتخليك",
@@ -9,12 +9,12 @@
     },
     {
       "text": "موصول",
-      "startMs": 640,
+      "startMs": 667,
       "endMs": 1120
     },
     {
       "text": "بكهرباء",
-      "startMs": 1200,
+      "startMs": 1227,
       "endMs": 1760
     },
     {
@@ -24,108 +24,108 @@
     },
     {
       "text": "الإنفيرتر",
-      "startMs": 2464,
-      "endMs": 3360
+      "startMs": 2480,
+      "endMs": 3440
     },
     {
       "text": "يدخل",
-      "startMs": 3440,
-      "endMs": 3760
+      "startMs": 3520,
+      "endMs": 3840
     },
     {
       "text": "على",
-      "startMs": 3800,
-      "endMs": 3920
+      "startMs": 3900,
+      "endMs": 4080
     },
     {
       "text": "لوحة",
-      "startMs": 4000,
-      "endMs": 4320
+      "startMs": 4133,
+      "endMs": 4400
     },
     {
       "text": "الكهرباء،",
-      "startMs": 4368,
-      "endMs": 5360
+      "startMs": 4464,
+      "endMs": 5440
     },
     {
       "text": "جنب",
-      "startMs": 5440,
-      "endMs": 5680
+      "startMs": 5520,
+      "endMs": 5760
     },
     {
       "text": "خط",
-      "startMs": 5760,
-      "endMs": 5920
+      "startMs": 5840,
+      "endMs": 6000
     },
     {
       "text": "الشركة.",
-      "startMs": 5989,
-      "endMs": 6560
+      "startMs": 6080,
+      "endMs": 6720
     },
     {
       "text": "بالنهار،",
-      "startMs": 6700,
-      "endMs": 7840
+      "startMs": 6880,
+      "endMs": 7760
     },
     {
       "text": "بيتك",
-      "startMs": 7920,
-      "endMs": 8240
+      "startMs": 7840,
+      "endMs": 8160
     },
     {
       "text": "ياخذ",
-      "startMs": 8280,
+      "startMs": 8200,
+      "endMs": 8480
+    },
+    {
+      "text": "من",
+      "startMs": 8507,
       "endMs": 8560
     },
     {
-      "text": "من",
-      "startMs": 8587,
-      "endMs": 8640
-    },
-    {
       "text": "الشمس،",
-      "startMs": 8700,
-      "endMs": 9520
+      "startMs": 8620,
+      "endMs": 9120
     },
     {
       "text": "وبالليل",
-      "startMs": 9600,
-      "endMs": 10080
+      "startMs": 9360,
+      "endMs": 9920
     },
     {
       "text": "من",
-      "startMs": 10213,
-      "endMs": 10480
+      "startMs": 9973,
+      "endMs": 10080
     },
     {
       "text": "الشبكة.",
-      "startMs": 10540,
-      "endMs": 11120
+      "startMs": 10140,
+      "endMs": 10720
     },
     {
       "text": "وهذا",
-      "startMs": 11307,
-      "endMs": 11840
+      "startMs": 10960,
+      "endMs": 11520
     },
     {
       "text": "اسمه:",
-      "startMs": 11920,
-      "endMs": 12320
+      "startMs": 11600,
+      "endMs": 12440
     },
     {
       "text": "النظام",
-      "startMs": 12446,
-      "endMs": 13200
+      "startMs": 12514,
+      "endMs": 12960
     },
     {
       "text": "المتصل",
-      "startMs": 13280,
-      "endMs": 13760
+      "startMs": 13056,
+      "endMs": 13680
     },
     {
       "text": "بالشبكة.",
-      "startMs": 13800,
-      "endMs": 14480
+      "startMs": 13720,
+      "endMs": 14320
     }
   ]
 }

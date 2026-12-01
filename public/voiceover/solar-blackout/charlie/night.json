@@ -1,6 +1,6 @@
 {
   "hash": "96059716195d4edf4da4d7f252954035656114a7",
-  "durationMs": 3040,
+  "durationMs": 3120,
   "words": [
     {
       "text": "بس",
@@ -15,11 +15,11 @@
     {
       "text": "الليل…",
       "startMs": 380,
-      "endMs": 1200
+      "endMs": 880
     },
     {
       "text": "الألواح",
-      "startMs": 1300,
+      "startMs": 1040,
       "endMs": 2000
     },
     {
@@ -35,7 +35,7 @@
     {
       "text": "شي.",
       "startMs": 2827,
-      "endMs": 3040
+      "endMs": 3120
     }
   ]
 }

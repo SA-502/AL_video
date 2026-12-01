@@ -1,6 +1,6 @@
 {
   "hash": "19aa822721b658b0886ba71c531ecc97f0d99bef",
-  "durationMs": 9680,
+  "durationMs": 9920,
   "words": [
     {
       "text": "أرسل",
@@ -10,26 +10,26 @@
     {
       "text": "المقطع",
       "startMs": 360,
-      "endMs": 840
+      "endMs": 800
     },
     {
       "text": "لصاحبك",
-      "startMs": 900,
-      "endMs": 1360
+      "startMs": 840,
+      "endMs": 1280
     },
     {
       "text": "اللي",
-      "startMs": 1387,
-      "endMs": 1520
+      "startMs": 1307,
+      "endMs": 1440
     },
     {
       "text": "كل",
-      "startMs": 1600,
-      "endMs": 1760
+      "startMs": 1520,
+      "endMs": 1680
     },
     {
       "text": "سنة",
-      "startMs": 1820,
+      "startMs": 1760,
       "endMs": 2000
     },
     {
@@ -39,73 +39,73 @@
     },
     {
       "text": "بركّب",
-      "startMs": 2667,
+      "startMs": 2693,
       "endMs": 3360
     },
     {
       "text": "طاقة",
-      "startMs": 3440,
-      "endMs": 3760
+      "startMs": 3400,
+      "endMs": 3600
     },
     {
       "text": "شمسية.",
-      "startMs": 3840,
-      "endMs": 4400
+      "startMs": 3680,
+      "endMs": 4720
     },
     {
       "text": "وإذا",
-      "startMs": 4640,
-      "endMs": 5200
+      "startMs": 4907,
+      "endMs": 5360
     },
     {
       "text": "تبي",
-      "startMs": 5280,
-      "endMs": 5440
+      "startMs": 5440,
+      "endMs": 5600
     },
     {
       "text": "نحسب",
-      "startMs": 5493,
-      "endMs": 5840
-    },
-    {
-      "text": "لك",
-      "startMs": 5867,
+      "startMs": 5653,
       "endMs": 5920
     },
     {
+      "text": "لك",
+      "startMs": 5973,
+      "endMs": 6080
+    },
+    {
       "text": "نظامك،",
-      "startMs": 6000,
-      "endMs": 6800
+      "startMs": 6176,
+      "endMs": 6960
     },
     {
       "text": "راسل",
-      "startMs": 6840,
-      "endMs": 7200
+      "startMs": 7040,
+      "endMs": 7360
     },
     {
       "text": "مهندس",
-      "startMs": 7264,
-      "endMs": 7600
+      "startMs": 7440,
+      "endMs": 7840
     },
     {
       "text": "طاقات",
-      "startMs": 7680,
-      "endMs": 8080
+      "startMs": 7880,
+      "endMs": 8240
     },
     {
       "text": "بديلة",
-      "startMs": 8160,
-      "endMs": 8560
+      "startMs": 8320,
+      "endMs": 8720
     },
     {
       "text": "على",
-      "startMs": 8680,
-      "endMs": 9040
+      "startMs": 8860,
+      "endMs": 9280
     },
     {
       "text": "الواتساب.",
-      "startMs": 9093,
-      "endMs": 9680
+      "startMs": 9333,
+      "endMs": 9920
     }
   ]
 }

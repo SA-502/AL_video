@@ -1,106 +1,106 @@
 {
   "hash": "0a0134bd9f434c90f1a36a70e64c788448c8e1d7",
-  "durationMs": 11120,
+  "durationMs": 10800,
   "words": [
     {
       "text": "فتصفّ",
       "startMs": 0,
-      "endMs": 680
+      "endMs": 560
     },
     {
       "text": "عشرة",
-      "startMs": 747,
+      "startMs": 640,
       "endMs": 1040
     },
     {
       "text": "ألواح،",
-      "startMs": 1120,
-      "endMs": 1760
+      "startMs": 1080,
+      "endMs": 1600
     },
     {
       "text": "وتشبك",
-      "startMs": 1947,
-      "endMs": 2640
+      "startMs": 1787,
+      "endMs": 2560
     },
     {
       "text": "كل",
-      "startMs": 2747,
-      "endMs": 2960
+      "startMs": 2613,
+      "endMs": 2720
     },
     {
       "text": "لوح",
-      "startMs": 3040,
-      "endMs": 3360
+      "startMs": 2827,
+      "endMs": 3200
     },
     {
       "text": "في",
-      "startMs": 3413,
-      "endMs": 3520
+      "startMs": 3253,
+      "endMs": 3360
     },
     {
       "text": "اللي",
-      "startMs": 3547,
-      "endMs": 3680
+      "startMs": 3387,
+      "endMs": 3520
     },
     {
       "text": "بعده.",
-      "startMs": 3733,
-      "endMs": 4440
+      "startMs": 3600,
+      "endMs": 4000
     },
     {
       "text": "عشرة",
-      "startMs": 4560,
-      "endMs": 5040
+      "startMs": 4240,
+      "endMs": 4960
     },
     {
       "text": "ألواح،",
-      "startMs": 5080,
-      "endMs": 5600
+      "startMs": 5000,
+      "endMs": 5520
     },
     {
       "text": "تعطيك",
-      "startMs": 5787,
-      "endMs": 6480
+      "startMs": 5680,
+      "endMs": 6320
     },
     {
       "text": "عشرة",
-      "startMs": 6587,
-      "endMs": 7040
+      "startMs": 6427,
+      "endMs": 6800
     },
     {
       "text": "أضعاف",
-      "startMs": 7080,
-      "endMs": 7440
+      "startMs": 6840,
+      "endMs": 7200
     },
     {
       "text": "الطاقة.",
-      "startMs": 7500,
-      "endMs": 8080
+      "startMs": 7260,
+      "endMs": 7840
     },
     {
       "text": "وهذا",
-      "startMs": 8267,
-      "endMs": 8800
+      "startMs": 8027,
+      "endMs": 8560
     },
     {
       "text": "اسمه:",
-      "startMs": 8880,
-      "endMs": 9560
+      "startMs": 8640,
+      "endMs": 8960
     },
     {
       "text": "التوصيل",
-      "startMs": 9650,
-      "endMs": 10320
+      "startMs": 9120,
+      "endMs": 10000
     },
     {
       "text": "على",
-      "startMs": 10360,
-      "endMs": 10480
+      "startMs": 10060,
+      "endMs": 10240
     },
     {
       "text": "التوالي.",
-      "startMs": 10528,
-      "endMs": 11120
+      "startMs": 10288,
+      "endMs": 10800
     }
   ]
 }

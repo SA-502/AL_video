@@ -1,161 +1,161 @@
 {
   "hash": "674db70031400882a1eccf0c6a5a0709f0ff8ffb",
-  "durationMs": 17440,
+  "durationMs": 16880,
   "words": [
     {
       "text": "عشان",
       "startMs": 0,
-      "endMs": 400
+      "endMs": 320
     },
     {
       "text": "كذا،",
-      "startMs": 480,
-      "endMs": 800
+      "startMs": 440,
+      "endMs": 1080
     },
     {
       "text": "الإنفيرتر",
-      "startMs": 928,
-      "endMs": 1920
+      "startMs": 1152,
+      "endMs": 1840
     },
     {
       "text": "يراقب",
-      "startMs": 2000,
-      "endMs": 2480
+      "startMs": 1920,
+      "endMs": 2320
     },
     {
       "text": "كهرباء",
-      "startMs": 2533,
-      "endMs": 2960
+      "startMs": 2400,
+      "endMs": 2800
     },
     {
       "text": "الشارع",
-      "startMs": 3020,
-      "endMs": 3440
+      "startMs": 2860,
+      "endMs": 3280
     },
     {
       "text": "طول",
-      "startMs": 3520,
-      "endMs": 3760
+      "startMs": 3360,
+      "endMs": 3600
     },
     {
       "text": "الوقت.",
-      "startMs": 3840,
-      "endMs": 4320
+      "startMs": 3680,
+      "endMs": 4160
     },
     {
       "text": "إذا",
-      "startMs": 4500,
-      "endMs": 5040
+      "startMs": 4360,
+      "endMs": 4960
     },
     {
       "text": "انقطعت،",
-      "startMs": 5067,
-      "endMs": 6000
+      "startMs": 4987,
+      "endMs": 5600
     },
     {
       "text": "يفصل",
-      "startMs": 6080,
-      "endMs": 6400
+      "startMs": 5800,
+      "endMs": 6240
     },
     {
       "text": "نفسه",
-      "startMs": 6464,
-      "endMs": 6720
+      "startMs": 6320,
+      "endMs": 6640
     },
     {
       "text": "فوراً،",
-      "startMs": 6800,
-      "endMs": 7280
+      "startMs": 6720,
+      "endMs": 7600
     },
     {
       "text": "عشان",
-      "startMs": 7480,
-      "endMs": 7840
+      "startMs": 7680,
+      "endMs": 7920
     },
     {
       "text": "يكون",
-      "startMs": 7904,
-      "endMs": 8160
+      "startMs": 8000,
+      "endMs": 8320
     },
     {
       "text": "الخط",
-      "startMs": 8240,
-      "endMs": 8560
+      "startMs": 8400,
+      "endMs": 8720
     },
     {
       "text": "مفصول",
-      "startMs": 8667,
-      "endMs": 9040
+      "startMs": 8827,
+      "endMs": 9200
     },
     {
       "text": "فعلاً.",
-      "startMs": 9147,
-      "endMs": 9600
+      "startMs": 9280,
+      "endMs": 9760
     },
     {
       "text": "يعني",
-      "startMs": 9920,
-      "endMs": 10720
+      "startMs": 10000,
+      "endMs": 10640
     },
     {
       "text": "إذا",
-      "startMs": 10920,
-      "endMs": 11520
+      "startMs": 10740,
+      "endMs": 11040
     },
     {
       "text": "طفى",
-      "startMs": 11600,
-      "endMs": 11840
+      "startMs": 11160,
+      "endMs": 11440
     },
     {
       "text": "بيتك",
-      "startMs": 11920,
-      "endMs": 12240
+      "startMs": 11520,
+      "endMs": 11840
     },
     {
       "text": "وقت",
-      "startMs": 12280,
-      "endMs": 12400
+      "startMs": 11900,
+      "endMs": 12080
     },
     {
       "text": "الانقطاع…",
-      "startMs": 12448,
-      "endMs": 13600
+      "startMs": 12128,
+      "endMs": 13200
     },
     {
       "text": "ألواحك",
-      "startMs": 13640,
-      "endMs": 14240
+      "startMs": 13240,
+      "endMs": 13760
     },
     {
       "text": "ما",
-      "startMs": 14293,
-      "endMs": 14400
+      "startMs": 13813,
+      "endMs": 13920
     },
     {
       "text": "خربت.",
-      "startMs": 14440,
-      "endMs": 14960
+      "startMs": 14000,
+      "endMs": 14560
     },
     {
       "text": "الإنفيرتر",
-      "startMs": 15120,
-      "endMs": 16160
+      "startMs": 14704,
+      "endMs": 15600
     },
     {
       "text": "قاعد",
-      "startMs": 16280,
-      "endMs": 16560
+      "startMs": 15720,
+      "endMs": 16000
     },
     {
       "text": "يحمي",
-      "startMs": 16640,
-      "endMs": 16880
+      "startMs": 16080,
+      "endMs": 16320
     },
     {
       "text": "الفني.",
-      "startMs": 16940,
-      "endMs": 17440
+      "startMs": 16380,
+      "endMs": 16880
     }
   ]
 }

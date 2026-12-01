@@ -1,101 +1,101 @@
 {
   "hash": "500cbd3d0b9b20032fa31f2958e7cd7ea175c13b",
-  "durationMs": 9680,
+  "durationMs": 9920,
   "words": [
     {
       "text": "ليش",
       "startMs": 0,
-      "endMs": 280
+      "endMs": 240
     },
     {
       "text": "الألواح",
-      "startMs": 310,
-      "endMs": 640
+      "startMs": 280,
+      "endMs": 720
     },
     {
       "text": "الشمسية",
-      "startMs": 700,
+      "startMs": 780,
       "endMs": 1280
     },
     {
       "text": "تطفي،",
-      "startMs": 1360,
-      "endMs": 2160
+      "startMs": 1387,
+      "endMs": 1840
     },
     {
       "text": "أول",
-      "startMs": 2280,
-      "endMs": 2640
-    },
-    {
-      "text": "ما",
-      "startMs": 2667,
+      "startMs": 2060,
       "endMs": 2720
     },
     {
+      "text": "ما",
+      "startMs": 2773,
+      "endMs": 2880
+    },
+    {
       "text": "تنقطع",
-      "startMs": 2827,
-      "endMs": 3280
+      "startMs": 2933,
+      "endMs": 3281
     },
     {
       "text": "الكهرباء…",
       "startMs": 3344,
-      "endMs": 4400
+      "endMs": 4560
     },
     {
       "text": "والشمس",
-      "startMs": 4460,
-      "endMs": 4960
+      "startMs": 4620,
+      "endMs": 5120
     },
     {
       "text": "في",
-      "startMs": 5040,
-      "endMs": 5200
+      "startMs": 5200,
+      "endMs": 5360
     },
     {
       "text": "عز",
-      "startMs": 5307,
+      "startMs": 5413,
       "endMs": 5520
     },
     {
       "text": "قوتها؟",
-      "startMs": 5600,
-      "endMs": 6160
+      "startMs": 5640,
+      "endMs": 6240
     },
     {
       "text": "خلنا",
-      "startMs": 6453,
-      "endMs": 7120
+      "startMs": 6533,
+      "endMs": 7240
     },
     {
       "text": "نبني",
-      "startMs": 7173,
-      "endMs": 7360
+      "startMs": 7280,
+      "endMs": 7440
     },
     {
       "text": "النظام",
-      "startMs": 7417,
-      "endMs": 7760
-    },
-    {
-      "text": "من",
-      "startMs": 7787,
+      "startMs": 7497,
       "endMs": 7840
     },
     {
+      "text": "من",
+      "startMs": 7893,
+      "endMs": 8000
+    },
+    {
       "text": "الصفر،",
-      "startMs": 7920,
-      "endMs": 8720
+      "startMs": 8060,
+      "endMs": 8800
     },
     {
       "text": "ونعرف",
-      "startMs": 8800,
-      "endMs": 9120
+      "startMs": 8907,
+      "endMs": 9280
     },
     {
       "text": "السبب.",
-      "startMs": 9180,
-      "endMs": 9680
+      "startMs": 9360,
+      "endMs": 9920
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "hash": "50f3fadcdbc198a5bf2800804c7075441b72c031",
-  "durationMs": 7520,
+  "durationMs": 7600,
   "words": [
     {
       "text": "بس",
@@ -15,77 +15,77 @@
     {
       "text": "الظهر،",
       "startMs": 460,
-      "endMs": 1200
+      "endMs": 960
     },
     {
       "text": "الألواح",
-      "startMs": 1260,
-      "endMs": 1760
+      "startMs": 1020,
+      "endMs": 1520
     },
     {
       "text": "تنتج",
-      "startMs": 1840,
-      "endMs": 2240
+      "startMs": 1600,
+      "endMs": 2000
     },
     {
       "text": "أكثر",
-      "startMs": 2304,
-      "endMs": 2560
+      "startMs": 2080,
+      "endMs": 2400
     },
     {
       "text": "من",
-      "startMs": 2613,
-      "endMs": 2720
+      "startMs": 2453,
+      "endMs": 2560
     },
     {
       "text": "حاجة",
-      "startMs": 2780,
-      "endMs": 3040
+      "startMs": 2640,
+      "endMs": 2960
     },
     {
       "text": "بيتك…",
-      "startMs": 3140,
-      "endMs": 3920
+      "startMs": 3020,
+      "endMs": 3840
     },
     {
       "text": "والزايد",
-      "startMs": 3980,
-      "endMs": 4560
+      "startMs": 3880,
+      "endMs": 4400
     },
     {
       "text": "يطلع",
-      "startMs": 4760,
-      "endMs": 5200
+      "startMs": 4480,
+      "endMs": 4800
     },
     {
       "text": "للشارع،",
-      "startMs": 5253,
-      "endMs": 6000
+      "startMs": 4853,
+      "endMs": 5440
     },
     {
       "text": "بدون",
-      "startMs": 6064,
-      "endMs": 6320
+      "startMs": 5584,
+      "endMs": 6160
     },
     {
       "text": "ما",
-      "startMs": 6373,
-      "endMs": 6480
+      "startMs": 6213,
+      "endMs": 6320
     },
     {
       "text": "أحد",
-      "startMs": 6540,
-      "endMs": 6720
+      "startMs": 6400,
+      "endMs": 6640
     },
     {
       "text": "يحسبه",
-      "startMs": 6800,
-      "endMs": 7120
+      "startMs": 6720,
+      "endMs": 7200
     },
     {
       "text": "لك.",
-      "startMs": 7200,
-      "endMs": 7520
+      "startMs": 7280,
+      "endMs": 7600
     }
   ]
 }

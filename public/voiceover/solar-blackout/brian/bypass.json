@@ -1,126 +1,126 @@
 {
   "hash": "068d9cc639094fce264135a727d15d618a36e3c8",
-  "durationMs": 12160,
+  "durationMs": 12720,
   "words": [
     {
       "text": "والحل",
       "startMs": 0,
-      "endMs": 480
+      "endMs": 560
     },
     {
       "text": "في",
-      "startMs": 533,
-      "endMs": 640
+      "startMs": 613,
+      "endMs": 720
     },
     {
       "text": "الصندوق",
-      "startMs": 680,
-      "endMs": 1040
+      "startMs": 780,
+      "endMs": 1200
     },
     {
       "text": "الأسود",
-      "startMs": 1120,
-      "endMs": 1600
+      "startMs": 1264,
+      "endMs": 1760
     },
     {
       "text": "ورا",
-      "startMs": 1653,
-      "endMs": 1840
+      "startMs": 1893,
+      "endMs": 2280
     },
     {
       "text": "كل",
-      "startMs": 1920,
-      "endMs": 2080
+      "startMs": 2320,
+      "endMs": 2400
     },
     {
       "text": "لوح:",
-      "startMs": 2160,
-      "endMs": 2880
+      "startMs": 2480,
+      "endMs": 3280
     },
     {
       "text": "فيه",
-      "startMs": 2940,
-      "endMs": 3120
+      "startMs": 3360,
+      "endMs": 3600
     },
     {
       "text": "دايودات،",
-      "startMs": 3160,
-      "endMs": 4160
+      "startMs": 3640,
+      "endMs": 4640
     },
     {
       "text": "تفتح",
-      "startMs": 4200,
-      "endMs": 4600
+      "startMs": 4720,
+      "endMs": 5160
     },
     {
       "text": "للتيار",
-      "startMs": 4640,
-      "endMs": 5040
+      "startMs": 5200,
+      "endMs": 5600
     },
     {
       "text": "طريق",
-      "startMs": 5120,
-      "endMs": 5440
-    },
-    {
-      "text": "جانبي",
-      "startMs": 5520,
+      "startMs": 5680,
       "endMs": 6000
     },
     {
+      "text": "جانبي",
+      "startMs": 6100,
+      "endMs": 6640
+    },
+    {
       "text": "يتجاوز",
-      "startMs": 6213,
-      "endMs": 7040
+      "startMs": 6827,
+      "endMs": 7680
     },
     {
       "text": "الخلايا",
-      "startMs": 7100,
-      "endMs": 7520
-    },
-    {
-      "text": "المظللة.",
-      "startMs": 7560,
+      "startMs": 7740,
       "endMs": 8160
     },
     {
+      "text": "المظللة.",
+      "startMs": 8200,
+      "endMs": 8880
+    },
+    {
       "text": "فالظل",
-      "startMs": 8340,
-      "endMs": 9120
+      "startMs": 9020,
+      "endMs": 9760
     },
     {
       "text": "على",
-      "startMs": 9180,
-      "endMs": 9360
+      "startMs": 9860,
+      "endMs": 10160
     },
     {
       "text": "لوح",
-      "startMs": 9413,
-      "endMs": 9600
+      "startMs": 10213,
+      "endMs": 10400
     },
     {
       "text": "واحد…",
-      "startMs": 9728,
-      "endMs": 10800
+      "startMs": 10512,
+      "endMs": 11440
     },
     {
       "text": "ما",
-      "startMs": 10853,
-      "endMs": 10960
+      "startMs": 11493,
+      "endMs": 11600
     },
     {
       "text": "يوقف",
-      "startMs": 11000,
-      "endMs": 11360
+      "startMs": 11640,
+      "endMs": 12000
     },
     {
       "text": "الصف",
-      "startMs": 11424,
-      "endMs": 11680
+      "startMs": 12064,
+      "endMs": 12320
     },
     {
       "text": "كله.",
-      "startMs": 11760,
-      "endMs": 12160
+      "startMs": 12400,
+      "endMs": 12720
     }
   ]
 }

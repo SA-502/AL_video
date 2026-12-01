@@ -1,6 +1,6 @@
 {
   "hash": "8a3c148e6953e222631f59f92781f19d1f0d9a1f",
-  "durationMs": 15840,
+  "durationMs": 16320,
   "words": [
     {
       "text": "فتركّبها",
@@ -14,7 +14,7 @@
     },
     {
       "text": "هياكل",
-      "startMs": 1120,
+      "startMs": 1093,
       "endMs": 1600
     },
     {
@@ -24,108 +24,108 @@
     },
     {
       "text": "باتجاه",
-      "startMs": 2420,
-      "endMs": 2960
+      "startMs": 2460,
+      "endMs": 3200
     },
     {
       "text": "الجنوب،",
-      "startMs": 3008,
-      "endMs": 3920
+      "startMs": 3248,
+      "endMs": 4160
     },
     {
       "text": "بزاوية",
-      "startMs": 4000,
-      "endMs": 4720
+      "startMs": 4240,
+      "endMs": 4960
     },
     {
       "text": "قريبة",
-      "startMs": 4840,
-      "endMs": 5360
-    },
-    {
-      "text": "من",
-      "startMs": 5440,
+      "startMs": 5040,
       "endMs": 5600
     },
     {
+      "text": "من",
+      "startMs": 5653,
+      "endMs": 5760
+    },
+    {
       "text": "خط",
-      "startMs": 5680,
-      "endMs": 5840
+      "startMs": 5867,
+      "endMs": 6080
     },
     {
       "text": "العرض.",
-      "startMs": 5900,
-      "endMs": 6520
+      "startMs": 6120,
+      "endMs": 7200
     },
     {
       "text": "في",
-      "startMs": 6587,
-      "endMs": 6720
+      "startMs": 7253,
+      "endMs": 7360
     },
     {
       "text": "الرياض،",
-      "startMs": 6789,
-      "endMs": 7280
+      "startMs": 7429,
+      "endMs": 8080
     },
     {
       "text": "حوالي",
-      "startMs": 7467,
-      "endMs": 8160
-    },
-    {
-      "text": "خمس",
-      "startMs": 8280,
+      "startMs": 8160,
       "endMs": 8560
     },
     {
+      "text": "خمس",
+      "startMs": 8680,
+      "endMs": 9040
+    },
+    {
       "text": "وعشرين",
-      "startMs": 8720,
-      "endMs": 9280
+      "startMs": 9147,
+      "endMs": 9680
     },
     {
       "text": "درجة.",
-      "startMs": 9376,
-      "endMs": 9840
+      "startMs": 9760,
+      "endMs": 10160
     },
     {
       "text": "الشمس",
-      "startMs": 10120,
-      "endMs": 11200
+      "startMs": 10440,
+      "endMs": 11520
     },
     {
       "text": "تضربها",
-      "startMs": 11280,
-      "endMs": 11840
+      "startMs": 11600,
+      "endMs": 12160
     },
     {
       "text": "مباشرة،",
-      "startMs": 11936,
-      "endMs": 13280
+      "startMs": 12240,
+      "endMs": 13600
     },
     {
       "text": "والغبار",
-      "startMs": 13340,
-      "endMs": 13920
-    },
-    {
-      "text": "ما",
-      "startMs": 14027,
+      "startMs": 13640,
       "endMs": 14240
     },
     {
+      "text": "ما",
+      "startMs": 14373,
+      "endMs": 14640
+    },
+    {
       "text": "يثبت",
-      "startMs": 14320,
-      "endMs": 14720
+      "startMs": 14760,
+      "endMs": 15200
     },
     {
       "text": "عليها",
-      "startMs": 14787,
-      "endMs": 15120
+      "startMs": 15267,
+      "endMs": 15600
     },
     {
       "text": "بسهولة.",
-      "startMs": 15200,
-      "endMs": 15840
+      "startMs": 15680,
+      "endMs": 16320
     }
   ]
 }

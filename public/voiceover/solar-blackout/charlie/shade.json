@@ -1,151 +1,151 @@
 {
   "hash": "2360c0bc4713b49414932f0d493fc61cef29ea2f",
-  "durationMs": 14480,
+  "durationMs": 16160,
   "words": [
     {
       "text": "لين",
       "startMs": 0,
-      "endMs": 240
+      "endMs": 160
     },
     {
       "text": "جا",
-      "startMs": 320,
-      "endMs": 480
+      "startMs": 240,
+      "endMs": 400
     },
     {
       "text": "يوم،",
-      "startMs": 580,
-      "endMs": 1360
+      "startMs": 480,
+      "endMs": 800
     },
     {
       "text": "وظل",
-      "startMs": 1440,
-      "endMs": 1680
+      "startMs": 1013,
+      "endMs": 1520
     },
     {
       "text": "خزان",
-      "startMs": 1760,
-      "endMs": 2160
+      "startMs": 1600,
+      "endMs": 2000
     },
     {
       "text": "الماء",
-      "startMs": 2220,
-      "endMs": 2560
+      "startMs": 2060,
+      "endMs": 2480
     },
     {
       "text": "غطى",
-      "startMs": 2640,
-      "endMs": 2960
+      "startMs": 2600,
+      "endMs": 3040
     },
     {
       "text": "لوح",
-      "startMs": 3040,
-      "endMs": 3280
+      "startMs": 3147,
+      "endMs": 3520
     },
     {
       "text": "واحد",
-      "startMs": 3360,
-      "endMs": 3680
+      "startMs": 3616,
+      "endMs": 4000
     },
     {
       "text": "بس.",
-      "startMs": 3813,
-      "endMs": 4160
+      "startMs": 4160,
+      "endMs": 4560
     },
     {
       "text": "ولأن",
-      "startMs": 4427,
-      "endMs": 5200
+      "startMs": 4933,
+      "endMs": 5920
     },
     {
       "text": "الألواح",
-      "startMs": 5240,
-      "endMs": 5680
-    },
-    {
-      "text": "كلها",
-      "startMs": 5787,
-      "endMs": 6160
-    },
-    {
-      "text": "على",
-      "startMs": 6220,
+      "startMs": 5960,
       "endMs": 6400
     },
     {
-      "text": "خط",
+      "text": "كلها",
       "startMs": 6507,
-      "endMs": 6720
+      "endMs": 6880
+    },
+    {
+      "text": "على",
+      "startMs": 6940,
+      "endMs": 7120
+    },
+    {
+      "text": "خط",
+      "startMs": 7227,
+      "endMs": 7440
     },
     {
       "text": "واحد،",
-      "startMs": 6816,
-      "endMs": 7600
+      "startMs": 7536,
+      "endMs": 8000
     },
     {
       "text": "هاللوح",
-      "startMs": 7640,
-      "endMs": 8080
+      "startMs": 8200,
+      "endMs": 8800
     },
     {
       "text": "يبطّئ",
-      "startMs": 8120,
-      "endMs": 8560
-    },
-    {
-      "text": "التيار",
-      "startMs": 8624,
-      "endMs": 9120
-    },
-    {
-      "text": "عن",
-      "startMs": 9173,
+      "startMs": 8880,
       "endMs": 9280
     },
     {
+      "text": "التيار",
+      "startMs": 9360,
+      "endMs": 9920
+    },
+    {
+      "text": "عن",
+      "startMs": 9973,
+      "endMs": 10080
+    },
+    {
       "text": "الكل…",
-      "startMs": 9340,
-      "endMs": 10320
+      "startMs": 10140,
+      "endMs": 11280
     },
     {
       "text": "مثل",
-      "startMs": 10400,
-      "endMs": 10640
+      "startMs": 11380,
+      "endMs": 11680
     },
     {
       "text": "سيارة",
-      "startMs": 10720,
-      "endMs": 11200
+      "startMs": 11760,
+      "endMs": 12160
     },
     {
       "text": "واقفة",
-      "startMs": 11240,
-      "endMs": 11520
+      "startMs": 12240,
+      "endMs": 12640
     },
     {
       "text": "بنص",
-      "startMs": 11600,
-      "endMs": 11920
+      "startMs": 12827,
+      "endMs": 13360
     },
     {
       "text": "المسار،",
-      "startMs": 11968,
-      "endMs": 12960
+      "startMs": 13424,
+      "endMs": 13920
     },
     {
       "text": "توقف",
-      "startMs": 13080,
-      "endMs": 13520
+      "startMs": 14160,
+      "endMs": 14960
     },
     {
       "text": "الطريق",
-      "startMs": 13580,
-      "endMs": 14000
+      "startMs": 15040,
+      "endMs": 15600
     },
     {
       "text": "كله.",
-      "startMs": 14080,
-      "endMs": 14480
+      "startMs": 15680,
+      "endMs": 16160
     }
   ]
 }

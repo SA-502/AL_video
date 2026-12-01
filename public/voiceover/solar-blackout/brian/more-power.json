@@ -1,6 +1,6 @@
 {
   "hash": "1bdb17c960c3aa9c4ca4c3badd5ce3a86f545d1a",
-  "durationMs": 5840,
+  "durationMs": 5120,
   "words": [
     {
       "text": "بس",
@@ -15,47 +15,47 @@
     {
       "text": "الواحد",
       "startMs": 620,
-      "endMs": 1120
+      "endMs": 1040
     },
     {
       "text": "يشغّل",
-      "startMs": 1307,
-      "endMs": 2000
+      "startMs": 1120,
+      "endMs": 1600
     },
     {
       "text": "كم",
-      "startMs": 2107,
-      "endMs": 2320
+      "startMs": 1680,
+      "endMs": 1840
     },
     {
       "text": "لمبة",
-      "startMs": 2400,
-      "endMs": 2720
+      "startMs": 1893,
+      "endMs": 2160
     },
     {
       "text": "بس…",
-      "startMs": 2827,
-      "endMs": 3440
+      "startMs": 2267,
+      "endMs": 2880
     },
     {
       "text": "والمكيف",
-      "startMs": 3504,
-      "endMs": 4240
+      "startMs": 2928,
+      "endMs": 3600
     },
     {
       "text": "يبي",
-      "startMs": 4440,
-      "endMs": 4800
+      "startMs": 3640,
+      "endMs": 3840
     },
     {
       "text": "أضعاف",
-      "startMs": 4840,
-      "endMs": 5200
+      "startMs": 3920,
+      "endMs": 4400
     },
     {
       "text": "هالطاقة.",
-      "startMs": 5240,
-      "endMs": 5840
+      "startMs": 4440,
+      "endMs": 5120
     }
   ]
 }
