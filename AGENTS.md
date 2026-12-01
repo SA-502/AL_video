@@ -38,11 +38,11 @@
   الملف: [`renders/ep01-solar-house-3d.mp4`](renders/ep01-solar-house-3d.mp4). تعتبر تجربة (الصوت والإيقاع ما عجبوا المالك).
 - 🆕 **الحلقة 2** `SolarBlackout`: «ليش الألواح الشمسية تطفي وقت انقطاع الكهرباء؟» (انظر §9 تجربة 4).
   الكود جاهز، والصوت مولّد بصوتين عالميين (`charlie` و`brian`). مدتها حوالي 3:15 بسرعة 1.12.
-  معاينة بنصف الدقة (رندر سحابي على المعالج): `renders/ep02-preview-charlie.mp4`.
-  **الرندر النهائي على لابتوب المالك** (§5).
+  **الرندر الكامل 1080×1920:** [`renders/ep02-solar-blackout-charlie.mp4`](renders/ep02-solar-blackout-charlie.mp4) و`renders/ep02-solar-blackout-brian.mp4`
+  (رندرها workflow «Render (parallel)» على GitHub في 9 دقائق).
 - ⏳ **ناقص:**
   1. المالك يختار بين `charlie` و`brian` ويعلّق على المعاينة.
-  2. رندر نهائي 1080×1920 على اللابتوب.
+  2. ~~رندر نهائي 1080×1920~~ ✅ على GitHub (§5.1).
   3. ~~الشعار الرسمي~~ ✅ أُضيف 2026-12-01 في `public/brand/logo.png` (PNG بخلفية شفافة 601×739).
      **الشعار فيه الاسم بالأبيض** («TAQAT BADEELA / طاقات بديلة»)، فما يظهر إلا على خلفية غامقة، ولا تكرر الاسم كنص جنبه.
      ألوان الشعار: أزرق سماوي `#5BC8F5` متدرج إلى أزرق ملكي `#2244B8`، وبرتقالي `#E8A040` متدرج إلى أصفر `#F5C518`.
@@ -85,6 +85,15 @@ npx remotion render SolarBlackout-Brian out/ep02-brian.mp4
 - `remotion.config.ts` يحدد `setChromiumOpenGlRenderer("angle")` عشان يستخدم الـ GPU.
 - **الخط والمؤثرات محلية الحين:** خط Cairo في `public/fonts/` (من حزمة `@fontsource/cairo`، رخصة OFL)، والمؤثرات في `public/sfx/` نولّدها بـ `python3 scripts/make-sfx.py` (صناعية، بدون حقوق). يعني الرندر ما يعتمد على Google Fonts.
 - **لقطات الفحص لازم تكون مع `--muted`**. بدونه يطلع خطأ `EINVAL ... inline-audio-mixing` على ويندوز. تصدير MP4 الكامل ما فيه هالمشكلة.
+
+## 5.1 الرندر الكامل على GitHub (الأسرع، بدون اللابتوب)
+
+workflow **Render (parallel)** (`.github/workflows/render-parallel.yml`) يقسم الفيديو على 12 إلى 14 جهاز يرندرون بنفس الوقت (بدون GPU، بـ swangle)،
+ويرندر الصوت لحاله، ثم يدمجهم ويحفظ `renders/<output>.mp4` في نفس الفرع (إذا أقل من 95MB) وكـ Artifact.
+الحلقة 2 كاملة (5837 إطار) خلصت في **9 دقائق**. الريبو عام، فدقائق Actions مجانية.
+- التشغيل من أي فرع: عدّل `requests/render.json` وسوِّ push: `{"composition": "SolarBlackout", "output": "ep02-...", "chunks": 14}`.
+- أو من تبويب Actions (للـ main): Render (parallel) ← Run workflow.
+- **لازم `--gl=swangle` حتى لمهمة الصوت**، لأن التركيبة تفتح WebGL (وإلا: «Error creating WebGL context»).
 
 ## 6. الصوت (ElevenLabs) عن طريق GitHub Actions
 
