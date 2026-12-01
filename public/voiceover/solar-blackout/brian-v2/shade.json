@@ -1,155 +1,155 @@
 {
-  "hash": "2b981273d1a2b2c23330fed0c002a852102e285d",
+  "hash": "56c15c06ea4f5852b3b6f26fcc361ffd8a438ba0",
   "mode": "single",
   "model": "eleven_multilingual_v2",
   "seed": 20261201,
-  "spoken": "لين جا يوم، وظلّ خزان الماء غطّى لوح واحد بس. ولأن الألواح كلها على خطّ واحد، هاللوح يبطّئ التيار عن الكلّ… مثل سيّارة واقفة بنص المسار، توقّف الطريق كلّه.",
-  "durationMs": 12436,
+  "spoken": "لين جا يوم، وظل خزان الماء غطّى لوح واحد بس. ولأن الألواح كلها على خط واحد، هاللوح يبطّئ التيار عن الكل… مثل سيّارة واقفة بنص المسار، توقّف الطريق كلّه.",
+  "durationMs": 12274,
   "words": [
     {
       "text": "لين",
       "startMs": 70,
-      "endMs": 232
+      "endMs": 267
     },
     {
       "text": "جا",
-      "startMs": 302,
-      "endMs": 395
+      "startMs": 337,
+      "endMs": 430
     },
     {
       "text": "يوم،",
-      "startMs": 441,
-      "endMs": 743
+      "startMs": 476,
+      "endMs": 778
     },
     {
       "text": "وظل",
-      "startMs": 859,
-      "endMs": 1242
+      "startMs": 836,
+      "endMs": 1161
     },
     {
       "text": "خزان",
-      "startMs": 1347,
-      "endMs": 1695
+      "startMs": 1219,
+      "endMs": 1579
     },
     {
       "text": "الماء",
-      "startMs": 1742,
-      "endMs": 2113
+      "startMs": 1614,
+      "endMs": 1939
     },
     {
       "text": "غطى",
-      "startMs": 2287,
-      "endMs": 2577
+      "startMs": 1997,
+      "endMs": 2322
     },
     {
       "text": "لوح",
-      "startMs": 2601,
-      "endMs": 2821
+      "startMs": 2369,
+      "endMs": 2624
     },
     {
       "text": "واحد",
-      "startMs": 2903,
-      "endMs": 3204
+      "startMs": 2717,
+      "endMs": 2961
     },
     {
       "text": "بس.",
-      "startMs": 3228,
-      "endMs": 3460
+      "startMs": 3007,
+      "endMs": 3251
     },
     {
       "text": "ولأن",
-      "startMs": 3913,
-      "endMs": 4307
+      "startMs": 3669,
+      "endMs": 4029
     },
     {
       "text": "الألواح",
-      "startMs": 4365,
-      "endMs": 4783
+      "startMs": 4099,
+      "endMs": 4493
     },
     {
       "text": "كلها",
-      "startMs": 4853,
-      "endMs": 5213
+      "startMs": 4551,
+      "endMs": 4935
     },
     {
       "text": "على",
-      "startMs": 5259,
-      "endMs": 5399
+      "startMs": 4969,
+      "endMs": 5097
     },
     {
       "text": "خط",
-      "startMs": 5468,
-      "endMs": 5666
+      "startMs": 5167,
+      "endMs": 5329
     },
     {
       "text": "واحد،",
-      "startMs": 5759,
-      "endMs": 6130
+      "startMs": 5411,
+      "endMs": 5782
     },
     {
       "text": "هاللوح",
-      "startMs": 6455,
-      "endMs": 6873
+      "startMs": 6084,
+      "endMs": 6641
     },
     {
       "text": "يبطّئ",
-      "startMs": 6943,
-      "endMs": 7326
+      "startMs": 6723,
+      "endMs": 7152
     },
     {
       "text": "التيار",
-      "startMs": 7361,
-      "endMs": 7767
+      "startMs": 7198,
+      "endMs": 7605
     },
     {
       "text": "عن",
-      "startMs": 7825,
-      "endMs": 7941
+      "startMs": 7651,
+      "endMs": 7767
     },
     {
       "text": "الكل…",
-      "startMs": 7988,
-      "endMs": 8324
+      "startMs": 7802,
+      "endMs": 8150
     },
     {
       "text": "مثل",
-      "startMs": 8916,
-      "endMs": 9183
+      "startMs": 8650,
+      "endMs": 8928
     },
     {
       "text": "سيارة",
-      "startMs": 9241,
-      "endMs": 9636
+      "startMs": 8998,
+      "endMs": 9416
     },
     {
       "text": "واقفة",
-      "startMs": 9671,
-      "endMs": 9938
+      "startMs": 9451,
+      "endMs": 9741
     },
     {
       "text": "بنص",
-      "startMs": 9985,
-      "endMs": 10286
+      "startMs": 9787,
+      "endMs": 10078
     },
     {
       "text": "المسار،",
-      "startMs": 10344,
-      "endMs": 10832
+      "startMs": 10147,
+      "endMs": 10646
     },
     {
       "text": "توقف",
-      "startMs": 11169,
-      "endMs": 11575
+      "startMs": 10995,
+      "endMs": 11401
     },
     {
       "text": "الطريق",
-      "startMs": 11622,
-      "endMs": 11981
+      "startMs": 11448,
+      "endMs": 11796
     },
     {
       "text": "كله.",
-      "startMs": 12016,
-      "endMs": 12376
+      "startMs": 11831,
+      "endMs": 12214
     }
   ]
 }

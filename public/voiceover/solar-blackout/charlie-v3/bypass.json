@@ -1,130 +1,130 @@
 {
-  "hash": "a4c662cb0f6b2fcadc4837a7730620538bb50cf0",
+  "hash": "59be5b9b6c28ea571b0772e74bf5a8f86e0a07bc",
   "mode": "single",
   "model": "eleven_v3",
   "seed": 20261201,
-  "spoken": "والحل في الصندوق الأسود ورا كلّ لوح: فيه دايودات، تفتح للتيار طريق جانبي يتجاوز الخلايا المظلّلة. فالظلّ على لوح واحد… ما يوقّف الصفّ كلّه.",
-  "durationMs": 13890,
+  "spoken": "والحل في الصندوق الأسود ورا كل لوح: فيه دايودات، تفتح للتّيار طريق جانبي يتجاوز الخلايا المظلّلة. فالظل على لوح واحد… ما يوقّف الصف كلّه.",
+  "durationMs": 13058,
   "words": [
     {
       "text": "والحل",
       "startMs": 70,
-      "endMs": 710
+      "endMs": 678
     },
     {
       "text": "في",
-      "startMs": 843,
-      "endMs": 1110
+      "startMs": 811,
+      "endMs": 1078
     },
     {
       "text": "الصندوق",
-      "startMs": 1170,
-      "endMs": 1670
+      "startMs": 1138,
+      "endMs": 1558
     },
     {
       "text": "الأسود",
-      "startMs": 1750,
-      "endMs": 2230
+      "startMs": 1638,
+      "endMs": 2118
     },
     {
       "text": "ورا",
-      "startMs": 2417,
-      "endMs": 2870
+      "startMs": 2278,
+      "endMs": 2758
     },
     {
       "text": "كل",
-      "startMs": 3003,
-      "endMs": 3270
+      "startMs": 2811,
+      "endMs": 2918
     },
     {
       "text": "لوح:",
-      "startMs": 3483,
-      "endMs": 3750
+      "startMs": 2971,
+      "endMs": 3238
     },
     {
       "text": "فيه",
-      "startMs": 4070,
-      "endMs": 4790
+      "startMs": 3578,
+      "endMs": 4358
     },
     {
       "text": "دايودات،",
-      "startMs": 4870,
-      "endMs": 5430
+      "startMs": 4398,
+      "endMs": 4998
     },
     {
       "text": "تفتح",
-      "startMs": 5670,
-      "endMs": 6190
+      "startMs": 5238,
+      "endMs": 5638
     },
     {
       "text": "للتيار",
-      "startMs": 6230,
-      "endMs": 6710
+      "startMs": 5698,
+      "endMs": 6198
     },
     {
       "text": "طريق",
-      "startMs": 6774,
-      "endMs": 7030
+      "startMs": 6278,
+      "endMs": 6598
     },
     {
       "text": "جانبي",
-      "startMs": 7130,
-      "endMs": 7670
+      "startMs": 6678,
+      "endMs": 7078
     },
     {
       "text": "يتجاوز",
-      "startMs": 7883,
-      "endMs": 8710
+      "startMs": 7265,
+      "endMs": 8038
     },
     {
       "text": "الخلايا",
-      "startMs": 8790,
-      "endMs": 9270
+      "startMs": 8098,
+      "endMs": 8518
     },
     {
       "text": "المظللة.",
-      "startMs": 9310,
-      "endMs": 9830
+      "startMs": 8558,
+      "endMs": 9078
     },
     {
       "text": "فالظل",
-      "startMs": 10150,
-      "endMs": 11110
+      "startMs": 9418,
+      "endMs": 10438
     },
     {
       "text": "على",
-      "startMs": 11260,
-      "endMs": 11350
+      "startMs": 10498,
+      "endMs": 10678
     },
     {
       "text": "لوح",
-      "startMs": 11403,
-      "endMs": 11590
+      "startMs": 10731,
+      "endMs": 10918
     },
     {
       "text": "واحد…",
-      "startMs": 11670,
-      "endMs": 11990
+      "startMs": 10998,
+      "endMs": 11318
     },
     {
       "text": "ما",
-      "startMs": 12523,
-      "endMs": 12630
+      "startMs": 11771,
+      "endMs": 11878
     },
     {
       "text": "يوقف",
-      "startMs": 12710,
-      "endMs": 13110
+      "startMs": 11918,
+      "endMs": 12358
     },
     {
       "text": "الصف",
-      "startMs": 13174,
-      "endMs": 13430
+      "startMs": 12422,
+      "endMs": 12678
     },
     {
       "text": "كله.",
-      "startMs": 13590,
-      "endMs": 13830
+      "startMs": 12731,
+      "endMs": 12998
     }
   ]
 }

@@ -1,115 +1,115 @@
 {
-  "hash": "2b981273d1a2b2c23330fed0c002a852102e285d",
+  "hash": "56c15c06ea4f5852b3b6f26fcc361ffd8a438ba0",
   "mode": "single",
   "model": "eleven_multilingual_v2",
   "seed": 20261201,
-  "spoken": "أرسل المقطع لصاحبك اللي كلّ سنة يقول: بركّب طاقة شمسيّة. وإذا تبي نحسب لك نظامك، راسل مهندس طاقات بديلة على الواتساب.",
-  "durationMs": 9093,
+  "spoken": "أرسل المقطع لصاحبك اللي كل سنة يقول: بركّب طاقة شمسيّة. وإذا تبي نحسب لك نظامك، راسل مهندس طاقات بديلة على الواتساب.",
+  "durationMs": 8396,
   "words": [
     {
       "text": "أرسل",
       "startMs": 70,
-      "endMs": 488
+      "endMs": 465
     },
     {
       "text": "المقطع",
-      "startMs": 535,
-      "endMs": 953
+      "startMs": 511,
+      "endMs": 929
     },
     {
       "text": "لصاحبك",
-      "startMs": 1011,
-      "endMs": 1545
+      "startMs": 999,
+      "endMs": 1451
     },
     {
       "text": "اللي",
-      "startMs": 1614,
-      "endMs": 1730
+      "startMs": 1509,
+      "endMs": 1602
     },
     {
       "text": "كل",
-      "startMs": 1777,
-      "endMs": 1951
+      "startMs": 1649,
+      "endMs": 1811
     },
     {
       "text": "سنة",
-      "startMs": 2056,
-      "endMs": 2264
+      "startMs": 1904,
+      "endMs": 2102
     },
     {
       "text": "يقول:",
-      "startMs": 2311,
-      "endMs": 2682
+      "startMs": 2160,
+      "endMs": 2508
     },
     {
       "text": "بركّب",
-      "startMs": 3008,
-      "endMs": 3449
+      "startMs": 2833,
+      "endMs": 3239
     },
     {
       "text": "طاقة",
-      "startMs": 3518,
-      "endMs": 3774
+      "startMs": 3297,
+      "endMs": 3506
     },
     {
       "text": "شمسية.",
-      "startMs": 3820,
-      "endMs": 4436
+      "startMs": 3564,
+      "endMs": 4157
     },
     {
       "text": "وإذا",
-      "startMs": 4912,
-      "endMs": 5144
+      "startMs": 4516,
+      "endMs": 4795
     },
     {
       "text": "تبي",
-      "startMs": 5202,
-      "endMs": 5411
+      "startMs": 4853,
+      "endMs": 5062
     },
     {
       "text": "نحسب",
-      "startMs": 5457,
-      "endMs": 5806
+      "startMs": 5097,
+      "endMs": 5410
     },
     {
       "text": "لك",
-      "startMs": 5852,
-      "endMs": 5968
+      "startMs": 5457,
+      "endMs": 5561
     },
     {
       "text": "نظامك،",
-      "startMs": 6038,
-      "endMs": 6525
+      "startMs": 5631,
+      "endMs": 6061
     },
     {
       "text": "راسل",
-      "startMs": 6792,
-      "endMs": 7106
+      "startMs": 6304,
+      "endMs": 6583
     },
     {
       "text": "مهندس",
-      "startMs": 7152,
-      "endMs": 7535
+      "startMs": 6629,
+      "endMs": 7013
     },
     {
       "text": "طاقات",
-      "startMs": 7593,
-      "endMs": 7907
+      "startMs": 7059,
+      "endMs": 7338
     },
     {
       "text": "بديلة",
-      "startMs": 7965,
-      "endMs": 8267
+      "startMs": 7396,
+      "endMs": 7686
     },
     {
       "text": "على",
-      "startMs": 8290,
-      "endMs": 8418
+      "startMs": 7709,
+      "endMs": 7837
     },
     {
       "text": "الواتساب.",
-      "startMs": 8453,
-      "endMs": 9033
+      "startMs": 7860,
+      "endMs": 8336
     }
   ]
 }

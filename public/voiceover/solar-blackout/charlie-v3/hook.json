@@ -1,10 +1,10 @@
 {
-  "hash": "a4c662cb0f6b2fcadc4837a7730620538bb50cf0",
+  "hash": "59be5b9b6c28ea571b0772e74bf5a8f86e0a07bc",
   "mode": "single",
   "model": "eleven_v3",
   "seed": 20261201,
   "spoken": "ليش الألواح الشمسيّة تطفي، أول ما تنقطع الكهرباء… والشمس في عز قوّتها؟ خلّنا نبني النظام من الصفر، ونعرف السبب.",
-  "durationMs": 9820,
+  "durationMs": 10060,
   "words": [
     {
       "text": "ليش",
@@ -28,7 +28,7 @@
     },
     {
       "text": "أول",
-      "startMs": 2060,
+      "startMs": 2120,
       "endMs": 2480
     },
     {
@@ -38,42 +38,42 @@
     },
     {
       "text": "تنقطع",
-      "startMs": 2693,
-      "endMs": 3040
+      "startMs": 2720,
+      "endMs": 3120
     },
     {
       "text": "الكهرباء…",
-      "startMs": 3088,
-      "endMs": 3600
+      "startMs": 3168,
+      "endMs": 3680
     },
     {
       "text": "والشمس",
-      "startMs": 4220,
-      "endMs": 4720
+      "startMs": 4380,
+      "endMs": 4800
     },
     {
       "text": "في",
-      "startMs": 4827,
-      "endMs": 5040
+      "startMs": 4853,
+      "endMs": 4960
     },
     {
       "text": "عز",
-      "startMs": 5147,
-      "endMs": 5360
+      "startMs": 5040,
+      "endMs": 5200
     },
     {
       "text": "قوتها؟",
-      "startMs": 5440,
-      "endMs": 5840
+      "startMs": 5280,
+      "endMs": 5760
     },
     {
       "text": "خلنا",
-      "startMs": 6373,
-      "endMs": 7360
+      "startMs": 6320,
+      "endMs": 7280
     },
     {
       "text": "نبني",
-      "startMs": 7413,
+      "startMs": 7360,
       "endMs": 7600
     },
     {
@@ -83,23 +83,23 @@
     },
     {
       "text": "من",
-      "startMs": 8027,
-      "endMs": 8080
+      "startMs": 8053,
+      "endMs": 8160
     },
     {
       "text": "الصفر،",
-      "startMs": 8140,
+      "startMs": 8220,
       "endMs": 8560
     },
     {
       "text": "ونعرف",
-      "startMs": 8880,
-      "endMs": 9280
+      "startMs": 9067,
+      "endMs": 9520
     },
     {
       "text": "السبب.",
-      "startMs": 9340,
-      "endMs": 9760
+      "startMs": 9580,
+      "endMs": 10000
     }
   ]
 }
