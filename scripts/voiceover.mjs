@@ -185,7 +185,7 @@ const toSpoken = (scene) =>
 
 const SEED = Number(process.env.ELEVENLABS_SEED ?? 20261201);
 const tts = async (text, extra = {}) => {
-  const res = await fetch(`${API}/text-to-speech/${voiceId}/with-timestamps?output_format=mp3_44100_192`, {
+  const res = await fetch(`${API}/text-to-speech/${voiceId}/with-timestamps?output_format=mp3_44100_128`, {
     method: "POST",
     headers: { "xi-api-key": key, "Content-Type": "application/json" },
     body: JSON.stringify({ text, model_id: modelId, voice_settings: voiceSettings, seed: SEED, ...extra }),
