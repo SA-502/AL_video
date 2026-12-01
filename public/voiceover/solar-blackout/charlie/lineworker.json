@@ -1,116 +1,116 @@
 {
   "hash": "5c83654f6575220f083168a6334448bad10f6448",
-  "durationMs": 12000,
+  "durationMs": 11840,
   "words": [
     {
       "text": "طيب،",
       "startMs": 0,
-      "endMs": 400
+      "endMs": 560
     },
     {
       "text": "ليش",
-      "startMs": 440,
-      "endMs": 640
+      "startMs": 600,
+      "endMs": 880
     },
     {
       "text": "ألواحك",
-      "startMs": 680,
-      "endMs": 1200
+      "startMs": 920,
+      "endMs": 1360
     },
     {
       "text": "تطفي",
-      "startMs": 1253,
-      "endMs": 1600
+      "startMs": 1440,
+      "endMs": 1840
     },
     {
       "text": "يوم",
-      "startMs": 1700,
-      "endMs": 2000
+      "startMs": 1940,
+      "endMs": 2240
     },
     {
       "text": "تنقطع",
-      "startMs": 2080,
-      "endMs": 2480
+      "startMs": 2320,
+      "endMs": 2720
     },
     {
       "text": "الكهرباء",
-      "startMs": 2544,
-      "endMs": 3040
-    },
-    {
-      "text": "عن",
-      "startMs": 3093,
+      "startMs": 2768,
       "endMs": 3200
     },
     {
+      "text": "عن",
+      "startMs": 3253,
+      "endMs": 3360
+    },
+    {
       "text": "الحي؟",
-      "startMs": 3280,
-      "endMs": 3680
+      "startMs": 3440,
+      "endMs": 4640
     },
     {
       "text": "لو",
-      "startMs": 4053,
-      "endMs": 4800
+      "startMs": 4720,
+      "endMs": 4880
     },
     {
       "text": "كمّلت",
-      "startMs": 4880,
-      "endMs": 5360
+      "startMs": 4960,
+      "endMs": 5440
     },
     {
       "text": "ترسل",
-      "startMs": 5467,
-      "endMs": 5840
+      "startMs": 5547,
+      "endMs": 6000
     },
     {
       "text": "كهرباء",
-      "startMs": 5920,
-      "endMs": 6240
+      "startMs": 6053,
+      "endMs": 6400
     },
     {
       "text": "للشارع،",
-      "startMs": 6320,
-      "endMs": 7280
+      "startMs": 6453,
+      "endMs": 7440
     },
     {
       "text": "فني",
-      "startMs": 7360,
-      "endMs": 7600
+      "startMs": 7520,
+      "endMs": 7760
     },
     {
       "text": "الكهرباء",
-      "startMs": 7664,
-      "endMs": 8240
+      "startMs": 7824,
+      "endMs": 8320
     },
     {
       "text": "اللي",
-      "startMs": 8267,
+      "startMs": 8333,
       "endMs": 8400
     },
     {
       "text": "يصلّح",
       "startMs": 8440,
-      "endMs": 8880
+      "endMs": 9000
     },
     {
       "text": "الخط",
-      "startMs": 8976,
-      "endMs": 9360
+      "startMs": 9040,
+      "endMs": 9200
     },
     {
       "text": "بيحسبه",
-      "startMs": 9520,
-      "endMs": 10280
+      "startMs": 9333,
+      "endMs": 10040
     },
     {
       "text": "مفصول…",
-      "startMs": 10320,
-      "endMs": 11120
+      "startMs": 10080,
+      "endMs": 10960
     },
     {
       "text": "ويتكهرب.",
-      "startMs": 11200,
-      "endMs": 12000
+      "startMs": 11000,
+      "endMs": 11840
     }
   ]
 }

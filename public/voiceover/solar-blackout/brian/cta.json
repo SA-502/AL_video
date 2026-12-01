@@ -1,111 +1,111 @@
 {
   "hash": "e74ac28d139eb0cbfbf934b32fd28afec013abdf",
-  "durationMs": 8880,
+  "durationMs": 10080,
   "words": [
     {
       "text": "أرسل",
       "startMs": 0,
-      "endMs": 440
+      "endMs": 400
     },
     {
       "text": "المقطع",
-      "startMs": 470,
-      "endMs": 800
+      "startMs": 440,
+      "endMs": 920
     },
     {
       "text": "لصاحبك",
-      "startMs": 880,
-      "endMs": 1440
+      "startMs": 980,
+      "endMs": 1520
     },
     {
       "text": "اللي",
-      "startMs": 1467,
-      "endMs": 1600
+      "startMs": 1653,
+      "endMs": 2000
     },
     {
       "text": "كل",
-      "startMs": 1680,
-      "endMs": 1840
+      "startMs": 2080,
+      "endMs": 2240
     },
     {
       "text": "سنة",
-      "startMs": 1900,
-      "endMs": 2080
+      "startMs": 2320,
+      "endMs": 2560
     },
     {
       "text": "يقول:",
-      "startMs": 2133,
-      "endMs": 2880
+      "startMs": 2613,
+      "endMs": 3360
     },
     {
       "text": "بركّب",
-      "startMs": 2987,
-      "endMs": 3520
+      "startMs": 3440,
+      "endMs": 3920
     },
     {
       "text": "طاقة",
-      "startMs": 3560,
-      "endMs": 3760
+      "startMs": 4000,
+      "endMs": 4240
     },
     {
       "text": "شمسية.",
-      "startMs": 3840,
-      "endMs": 4400
+      "startMs": 4347,
+      "endMs": 4960
     },
     {
       "text": "وإذا",
-      "startMs": 4533,
-      "endMs": 4880
-    },
-    {
-      "text": "تبي",
-      "startMs": 4920,
-      "endMs": 5120
-    },
-    {
-      "text": "نحسب",
-      "startMs": 5173,
+      "startMs": 5067,
       "endMs": 5440
     },
     {
+      "text": "تبي",
+      "startMs": 5480,
+      "endMs": 5680
+    },
+    {
+      "text": "نحسب",
+      "startMs": 5733,
+      "endMs": 6080
+    },
+    {
       "text": "لك",
-      "startMs": 5493,
-      "endMs": 5600
+      "startMs": 6133,
+      "endMs": 6240
     },
     {
       "text": "نظامك،",
-      "startMs": 5680,
-      "endMs": 6480
+      "startMs": 6320,
+      "endMs": 7120
     },
     {
       "text": "راسل",
-      "startMs": 6560,
-      "endMs": 6960
+      "startMs": 7200,
+      "endMs": 7520
     },
     {
       "text": "مهندس",
-      "startMs": 7040,
-      "endMs": 7440
+      "startMs": 7600,
+      "endMs": 8000
     },
     {
       "text": "طاقات",
-      "startMs": 7480,
-      "endMs": 7760
+      "startMs": 8040,
+      "endMs": 8400
     },
     {
       "text": "بديلة",
-      "startMs": 7840,
-      "endMs": 8160
+      "startMs": 8480,
+      "endMs": 8880
     },
     {
       "text": "على",
-      "startMs": 8200,
-      "endMs": 8320
+      "startMs": 9000,
+      "endMs": 9360
     },
     {
       "text": "الواتساب.",
-      "startMs": 8347,
-      "endMs": 8880
+      "startMs": 9413,
+      "endMs": 10080
     }
   ]
 }

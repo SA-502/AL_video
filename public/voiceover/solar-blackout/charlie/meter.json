@@ -1,6 +1,6 @@
 {
   "hash": "4241130b69c80742ab47f9cb64b21e652e0a71f9",
-  "durationMs": 13280,
+  "durationMs": 13120,
   "words": [
     {
       "text": "فتركّب",
@@ -9,37 +9,37 @@
     },
     {
       "text": "لك",
-      "startMs": 667,
-      "endMs": 720
+      "startMs": 693,
+      "endMs": 800
     },
     {
       "text": "شركة",
-      "startMs": 816,
+      "startMs": 880,
       "endMs": 1200
     },
     {
       "text": "الكهرباء",
       "startMs": 1264,
-      "endMs": 1920
+      "endMs": 1840
     },
     {
       "text": "عداد",
-      "startMs": 2120,
-      "endMs": 2720
+      "startMs": 2040,
+      "endMs": 2640
     },
     {
       "text": "ثنائي",
-      "startMs": 2840,
-      "endMs": 3200
+      "startMs": 2720,
+      "endMs": 3120
     },
     {
       "text": "الاتجاه:",
-      "startMs": 3264,
-      "endMs": 4560
+      "startMs": 3200,
+      "endMs": 4480
     },
     {
       "text": "يحسب",
-      "startMs": 4640,
+      "startMs": 4587,
       "endMs": 5040
     },
     {
@@ -55,57 +55,57 @@
     {
       "text": "بالليل،",
       "startMs": 5740,
-      "endMs": 6240
+      "endMs": 6640
     },
     {
       "text": "واللي",
-      "startMs": 6400,
+      "startMs": 6700,
       "endMs": 6960
     },
     {
       "text": "تصدّره",
       "startMs": 7040,
-      "endMs": 7520
+      "endMs": 7440
     },
     {
       "text": "بالنهار…",
-      "startMs": 7560,
-      "endMs": 8800
+      "startMs": 7500,
+      "endMs": 8720
     },
     {
       "text": "والفايض",
-      "startMs": 8860,
+      "startMs": 8780,
       "endMs": 9440
     },
     {
       "text": "ينحسب",
-      "startMs": 9627,
-      "endMs": 10320
+      "startMs": 9547,
+      "endMs": 10160
     },
     {
       "text": "لك",
-      "startMs": 10373,
-      "endMs": 10480
+      "startMs": 10187,
+      "endMs": 10240
     },
     {
       "text": "في",
-      "startMs": 10507,
-      "endMs": 10560
+      "startMs": 10293,
+      "endMs": 10400
     },
     {
       "text": "الفاتورة.",
-      "startMs": 10600,
-      "endMs": 11200
+      "startMs": 10440,
+      "endMs": 11040
     },
     {
       "text": "وتنزل",
-      "startMs": 11600,
-      "endMs": 12400
+      "startMs": 11400,
+      "endMs": 12160
     },
     {
       "text": "فاتورتك.",
-      "startMs": 12440,
-      "endMs": 13280
+      "startMs": 12200,
+      "endMs": 13120
     }
   ]
 }

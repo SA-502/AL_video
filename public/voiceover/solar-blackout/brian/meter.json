@@ -1,30 +1,30 @@
 {
   "hash": "b62b481a7cd93da71d5a72309ca284be623606d0",
-  "durationMs": 11520,
+  "durationMs": 11440,
   "words": [
     {
       "text": "فتركّب",
       "startMs": 0,
-      "endMs": 480
+      "endMs": 560
     },
     {
       "text": "لك",
-      "startMs": 533,
-      "endMs": 640
+      "startMs": 613,
+      "endMs": 720
     },
     {
       "text": "شركة",
-      "startMs": 720,
-      "endMs": 1040
+      "startMs": 800,
+      "endMs": 1120
     },
     {
       "text": "الكهرباء",
-      "startMs": 1104,
+      "startMs": 1168,
       "endMs": 1680
     },
     {
       "text": "عداد",
-      "startMs": 1760,
+      "startMs": 1800,
       "endMs": 2240
     },
     {
@@ -35,77 +35,77 @@
     {
       "text": "الاتجاه:",
       "startMs": 2704,
-      "endMs": 3840
+      "endMs": 3760
     },
     {
       "text": "يحسب",
-      "startMs": 3947,
-      "endMs": 4320
+      "startMs": 3840,
+      "endMs": 4160
     },
     {
       "text": "اللي",
-      "startMs": 4347,
-      "endMs": 4480
+      "startMs": 4187,
+      "endMs": 4400
     },
     {
       "text": "تسحبه",
-      "startMs": 4533,
-      "endMs": 4880
+      "startMs": 4453,
+      "endMs": 4800
     },
     {
       "text": "بالليل،",
-      "startMs": 4920,
-      "endMs": 5360
+      "startMs": 4860,
+      "endMs": 5600
     },
     {
       "text": "واللي",
-      "startMs": 5500,
-      "endMs": 6000
+      "startMs": 5640,
+      "endMs": 5840
     },
     {
       "text": "تصدّره",
-      "startMs": 6080,
-      "endMs": 6480
+      "startMs": 5920,
+      "endMs": 6320
     },
     {
       "text": "بالنهار…",
-      "startMs": 6520,
-      "endMs": 7600
+      "startMs": 6360,
+      "endMs": 7360
     },
     {
       "text": "والفايض",
-      "startMs": 7660,
-      "endMs": 8240
+      "startMs": 7420,
+      "endMs": 8000
     },
     {
       "text": "ينحسب",
-      "startMs": 8320,
-      "endMs": 8800
+      "startMs": 8133,
+      "endMs": 8720
     },
     {
       "text": "لك",
-      "startMs": 8853,
-      "endMs": 8960
+      "startMs": 8773,
+      "endMs": 8880
     },
     {
       "text": "في",
-      "startMs": 8987,
-      "endMs": 9040
+      "startMs": 8907,
+      "endMs": 8960
     },
     {
       "text": "الفاتورة.",
-      "startMs": 9080,
-      "endMs": 9760
+      "startMs": 9000,
+      "endMs": 9600
     },
     {
       "text": "وتنزل",
-      "startMs": 10040,
-      "endMs": 10720
+      "startMs": 9920,
+      "endMs": 10640
     },
     {
       "text": "فاتورتك.",
-      "startMs": 10760,
-      "endMs": 11520
+      "startMs": 10680,
+      "endMs": 11440
     }
   ]
 }

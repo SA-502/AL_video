@@ -1,6 +1,6 @@
 {
   "hash": "50f3fadcdbc198a5bf2800804c7075441b72c031",
-  "durationMs": 7600,
+  "durationMs": 7760,
   "words": [
     {
       "text": "بس",
@@ -14,78 +14,78 @@
     },
     {
       "text": "الظهر،",
-      "startMs": 460,
+      "startMs": 480,
       "endMs": 960
     },
     {
       "text": "الألواح",
-      "startMs": 1020,
-      "endMs": 1520
+      "startMs": 1040,
+      "endMs": 1600
     },
     {
       "text": "تنتج",
-      "startMs": 1600,
-      "endMs": 2000
+      "startMs": 1680,
+      "endMs": 2080
     },
     {
       "text": "أكثر",
-      "startMs": 2080,
-      "endMs": 2400
+      "startMs": 2160,
+      "endMs": 2480
     },
     {
       "text": "من",
-      "startMs": 2453,
-      "endMs": 2560
+      "startMs": 2533,
+      "endMs": 2640
     },
     {
       "text": "حاجة",
-      "startMs": 2640,
-      "endMs": 2960
+      "startMs": 2700,
+      "endMs": 3040
     },
     {
       "text": "بيتك…",
-      "startMs": 3020,
-      "endMs": 3840
+      "startMs": 3100,
+      "endMs": 3520
     },
     {
       "text": "والزايد",
-      "startMs": 3880,
-      "endMs": 4400
+      "startMs": 3700,
+      "endMs": 4640
     },
     {
       "text": "يطلع",
-      "startMs": 4480,
-      "endMs": 4800
+      "startMs": 4800,
+      "endMs": 5200
     },
     {
       "text": "للشارع،",
-      "startMs": 4853,
-      "endMs": 5440
+      "startMs": 5253,
+      "endMs": 5840
     },
     {
       "text": "بدون",
-      "startMs": 5584,
-      "endMs": 6160
+      "startMs": 5984,
+      "endMs": 6560
     },
     {
       "text": "ما",
-      "startMs": 6213,
-      "endMs": 6320
+      "startMs": 6613,
+      "endMs": 6720
     },
     {
       "text": "أحد",
-      "startMs": 6400,
-      "endMs": 6640
+      "startMs": 6780,
+      "endMs": 6960
     },
     {
       "text": "يحسبه",
-      "startMs": 6720,
-      "endMs": 7200
+      "startMs": 7040,
+      "endMs": 7520
     },
     {
       "text": "لك.",
-      "startMs": 7280,
-      "endMs": 7600
+      "startMs": 7573,
+      "endMs": 7760
     }
   ]
 }

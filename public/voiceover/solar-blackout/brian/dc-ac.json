@@ -1,6 +1,6 @@
 {
   "hash": "d77538a6ed76d8318724a3ddd4b309580752b031",
-  "durationMs": 14320,
+  "durationMs": 15040,
   "words": [
     {
       "text": "بس",
@@ -9,133 +9,133 @@
     },
     {
       "text": "الألواح",
-      "startMs": 280,
-      "endMs": 880
+      "startMs": 300,
+      "endMs": 960
     },
     {
       "text": "تطلّع",
       "startMs": 1040,
-      "endMs": 1520
+      "endMs": 1440
     },
     {
       "text": "تيار",
-      "startMs": 1600,
-      "endMs": 2000
+      "startMs": 1560,
+      "endMs": 2080
     },
     {
       "text": "مستمر،",
-      "startMs": 2100,
-      "endMs": 2640
+      "startMs": 2180,
+      "endMs": 3120
     },
     {
       "text": "يمشي",
-      "startMs": 2800,
-      "endMs": 3280
+      "startMs": 3200,
+      "endMs": 3440
     },
     {
       "text": "باتجاه",
-      "startMs": 3360,
-      "endMs": 3840
+      "startMs": 3540,
+      "endMs": 4000
     },
     {
       "text": "واحد.",
-      "startMs": 3952,
-      "endMs": 4480
+      "startMs": 4112,
+      "endMs": 4640
     },
     {
       "text": "وبيتك",
-      "startMs": 4680,
-      "endMs": 5280
+      "startMs": 4880,
+      "endMs": 5520
     },
     {
       "text": "يشتغل",
-      "startMs": 5360,
-      "endMs": 5760
-    },
-    {
-      "text": "على",
-      "startMs": 5820,
+      "startMs": 5600,
       "endMs": 6000
     },
     {
+      "text": "على",
+      "startMs": 6040,
+      "endMs": 6160
+    },
+    {
       "text": "تيار",
-      "startMs": 6080,
-      "endMs": 6400
+      "startMs": 6280,
+      "endMs": 6720
     },
     {
       "text": "متردد،",
-      "startMs": 6507,
-      "endMs": 7360
+      "startMs": 6800,
+      "endMs": 7760
     },
     {
       "text": "يروح",
-      "startMs": 7440,
-      "endMs": 7840
+      "startMs": 7800,
+      "endMs": 8160
     },
     {
       "text": "ويرجع",
-      "startMs": 7880,
-      "endMs": 8320
-    },
-    {
-      "text": "ستين",
-      "startMs": 8427,
+      "startMs": 8200,
       "endMs": 8720
     },
     {
+      "text": "ستين",
+      "startMs": 8880,
+      "endMs": 9440
+    },
+    {
       "text": "مرة",
-      "startMs": 8820,
-      "endMs": 9120
+      "startMs": 9500,
+      "endMs": 9680
     },
     {
       "text": "في",
-      "startMs": 9147,
-      "endMs": 9200
+      "startMs": 9733,
+      "endMs": 9840
     },
     {
       "text": "الثانية.",
-      "startMs": 9260,
-      "endMs": 9760
+      "startMs": 9900,
+      "endMs": 10400
     },
     {
       "text": "وعلى",
-      "startMs": 9973,
-      "endMs": 10480
+      "startMs": 10667,
+      "endMs": 11280
     },
     {
       "text": "التيار",
-      "startMs": 10528,
-      "endMs": 10880
+      "startMs": 11328,
+      "endMs": 11680
     },
     {
       "text": "المستمر،",
-      "startMs": 10947,
-      "endMs": 11920
+      "startMs": 11747,
+      "endMs": 12800
     },
     {
       "text": "ضاغط",
-      "startMs": 12000,
-      "endMs": 12320
+      "startMs": 12880,
+      "endMs": 13200
     },
     {
       "text": "المكيف",
-      "startMs": 12384,
-      "endMs": 13040
+      "startMs": 13280,
+      "endMs": 13920
     },
     {
       "text": "ما",
-      "startMs": 13200,
-      "endMs": 13520
+      "startMs": 14027,
+      "endMs": 14240
     },
     {
       "text": "يدور",
-      "startMs": 13573,
-      "endMs": 13840
+      "startMs": 14293,
+      "endMs": 14560
     },
     {
       "text": "أصلاً.",
-      "startMs": 13893,
-      "endMs": 14320
+      "startMs": 14613,
+      "endMs": 15040
     }
   ]
 }

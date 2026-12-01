@@ -1,41 +1,41 @@
 {
   "hash": "10ac989d24c9d4894ee00634d2e3e139443ce710",
-  "durationMs": 2800,
+  "durationMs": 2880,
   "words": [
     {
       "text": "بس",
       "startMs": 0,
-      "endMs": 240
+      "endMs": 160
     },
     {
       "text": "في",
-      "startMs": 267,
-      "endMs": 320
+      "startMs": 187,
+      "endMs": 240
     },
     {
       "text": "الليل…",
-      "startMs": 380,
-      "endMs": 800
+      "startMs": 300,
+      "endMs": 1080
     },
     {
       "text": "الألواح",
-      "startMs": 940,
+      "startMs": 1170,
       "endMs": 1760
     },
     {
       "text": "ما",
-      "startMs": 1813,
-      "endMs": 1920
+      "startMs": 1867,
+      "endMs": 2080
     },
     {
       "text": "تطلّع",
-      "startMs": 2000,
-      "endMs": 2400
+      "startMs": 2160,
+      "endMs": 2480
     },
     {
       "text": "شي.",
-      "startMs": 2507,
-      "endMs": 2800
+      "startMs": 2613,
+      "endMs": 2880
     }
   ]
 }

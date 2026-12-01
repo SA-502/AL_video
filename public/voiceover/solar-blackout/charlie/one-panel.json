@@ -1,66 +1,66 @@
 {
   "hash": "de0e9f71bddf6199f159349655f43f6875736efe",
-  "durationMs": 6640,
+  "durationMs": 6400,
   "words": [
     {
       "text": "تبدأ",
       "startMs": 0,
-      "endMs": 400
+      "endMs": 360
     },
     {
       "text": "بلوح",
-      "startMs": 480,
-      "endMs": 800
+      "startMs": 400,
+      "endMs": 640
     },
     {
       "text": "واحد",
-      "startMs": 880,
-      "endMs": 1200
+      "startMs": 720,
+      "endMs": 1040
     },
     {
       "text": "على",
-      "startMs": 1240,
-      "endMs": 1360
+      "startMs": 1080,
+      "endMs": 1200
     },
     {
       "text": "السطح،",
-      "startMs": 1420,
-      "endMs": 2240
+      "startMs": 1240,
+      "endMs": 1680
     },
     {
       "text": "وتوصله",
-      "startMs": 2320,
-      "endMs": 2880
+      "startMs": 1840,
+      "endMs": 2480
     },
     {
       "text": "بلمبة…",
-      "startMs": 2920,
-      "endMs": 3920
+      "startMs": 2560,
+      "endMs": 3360
     },
     {
       "text": "ومبروك،",
-      "startMs": 4000,
-      "endMs": 4640
+      "startMs": 3467,
+      "endMs": 4160
     },
     {
       "text": "صار",
-      "startMs": 4840,
-      "endMs": 5200
+      "startMs": 4320,
+      "endMs": 4640
     },
     {
       "text": "عندك",
-      "startMs": 5280,
-      "endMs": 5600
+      "startMs": 4720,
+      "endMs": 5040
     },
     {
       "text": "طاقة",
-      "startMs": 5680,
-      "endMs": 6000
+      "startMs": 5120,
+      "endMs": 5440
     },
     {
       "text": "شمسية.",
-      "startMs": 6080,
-      "endMs": 6640
+      "startMs": 5520,
+      "endMs": 6400
     }
   ]
 }

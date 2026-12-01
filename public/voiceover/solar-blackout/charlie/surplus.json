@@ -1,91 +1,91 @@
 {
   "hash": "392382cb0777127038ee48d67c4be311b08572df",
-  "durationMs": 8320,
+  "durationMs": 8240,
   "words": [
     {
       "text": "بس",
       "startMs": 0,
-      "endMs": 160
+      "endMs": 240
     },
     {
       "text": "وقت",
-      "startMs": 240,
-      "endMs": 480
+      "startMs": 320,
+      "endMs": 560
     },
     {
       "text": "الظهر،",
-      "startMs": 540,
+      "startMs": 620,
       "endMs": 1280
     },
     {
       "text": "الألواح",
-      "startMs": 1320,
-      "endMs": 1760
+      "startMs": 1340,
+      "endMs": 1840
     },
     {
       "text": "تنتج",
-      "startMs": 1840,
+      "startMs": 1920,
       "endMs": 2400
     },
     {
       "text": "أكثر",
-      "startMs": 2448,
-      "endMs": 2640
-    },
-    {
-      "text": "من",
-      "startMs": 2693,
+      "startMs": 2480,
       "endMs": 2800
     },
     {
+      "text": "من",
+      "startMs": 2853,
+      "endMs": 2960
+    },
+    {
       "text": "حاجة",
-      "startMs": 2860,
-      "endMs": 3120
+      "startMs": 3020,
+      "endMs": 3360
     },
     {
       "text": "بيتك…",
-      "startMs": 3200,
-      "endMs": 4240
+      "startMs": 3440,
+      "endMs": 4400
     },
     {
       "text": "والزايد",
-      "startMs": 4300,
-      "endMs": 4800
+      "startMs": 4460,
+      "endMs": 5120
     },
     {
       "text": "يطلع",
-      "startMs": 5040,
-      "endMs": 5520
+      "startMs": 5280,
+      "endMs": 5680
     },
     {
       "text": "للشارع،",
-      "startMs": 5573,
-      "endMs": 6080
+      "startMs": 5733,
+      "endMs": 6560
     },
     {
       "text": "بدون",
-      "startMs": 6256,
-      "endMs": 6960
+      "startMs": 6624,
+      "endMs": 6880
     },
     {
       "text": "ما",
-      "startMs": 7040,
-      "endMs": 7200
+      "startMs": 6960,
+      "endMs": 7120
     },
     {
       "text": "أحد",
-      "startMs": 7280,
-      "endMs": 7520
+      "startMs": 7200,
+      "endMs": 7440
     },
     {
       "text": "يحسبه",
-      "startMs": 7573,
-      "endMs": 7920
+      "startMs": 7493,
+      "endMs": 7840
     },
     {
       "text": "لك.",
-      "startMs": 8027,
-      "endMs": 8320
+      "startMs": 7947,
+      "endMs": 8240
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "hash": "f5e9017624814ac0bd5761ef5640ffd30cb6f267",
-  "durationMs": 11200,
+  "durationMs": 11600,
   "words": [
     {
       "text": "طيب،",
@@ -24,18 +24,18 @@
     },
     {
       "text": "يوم",
-      "startMs": 2200,
-      "endMs": 2560
+      "startMs": 2180,
+      "endMs": 2480
     },
     {
       "text": "تنقطع",
-      "startMs": 2640,
-      "endMs": 3040
+      "startMs": 2560,
+      "endMs": 2960
     },
     {
       "text": "الكهرباء",
-      "startMs": 3088,
-      "endMs": 3441
+      "startMs": 3024,
+      "endMs": 3440
     },
     {
       "text": "عن",
@@ -44,73 +44,73 @@
     },
     {
       "text": "الحي؟",
-      "startMs": 3680,
-      "endMs": 4080
+      "startMs": 3664,
+      "endMs": 4000
     },
     {
       "text": "لو",
-      "startMs": 4347,
-      "endMs": 4880
+      "startMs": 4267,
+      "endMs": 4800
     },
     {
       "text": "كمّلت",
-      "startMs": 4960,
-      "endMs": 5360
+      "startMs": 4880,
+      "endMs": 5440
     },
     {
       "text": "ترسل",
-      "startMs": 5440,
-      "endMs": 5760
+      "startMs": 5547,
+      "endMs": 5840
     },
     {
       "text": "كهرباء",
-      "startMs": 5813,
-      "endMs": 6160
+      "startMs": 5920,
+      "endMs": 6320
     },
     {
       "text": "للشارع،",
-      "startMs": 6213,
-      "endMs": 7120
+      "startMs": 6373,
+      "endMs": 7200
     },
     {
       "text": "فني",
-      "startMs": 7200,
-      "endMs": 7360
+      "startMs": 7280,
+      "endMs": 7520
     },
     {
       "text": "الكهرباء",
-      "startMs": 7424,
-      "endMs": 7880
+      "startMs": 7568,
+      "endMs": 8080
     },
     {
       "text": "اللي",
-      "startMs": 7893,
-      "endMs": 8000
+      "startMs": 8107,
+      "endMs": 8240
     },
     {
       "text": "يصلّح",
-      "startMs": 8040,
-      "endMs": 8520
+      "startMs": 8280,
+      "endMs": 8760
     },
     {
       "text": "الخط",
-      "startMs": 8560,
-      "endMs": 8720
+      "startMs": 8800,
+      "endMs": 8960
     },
     {
       "text": "بيحسبه",
-      "startMs": 8853,
-      "endMs": 9480
+      "startMs": 9120,
+      "endMs": 9760
     },
     {
       "text": "مفصول…",
-      "startMs": 9520,
-      "endMs": 10400
+      "startMs": 9840,
+      "endMs": 10800
     },
     {
       "text": "ويتكهرب.",
-      "startMs": 10480,
-      "endMs": 11200
+      "startMs": 10840,
+      "endMs": 11600
     }
   ]
 }
