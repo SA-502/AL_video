@@ -1,0 +1,7 @@
+✓ el-raw: 1041 KB
+✓ el-light: 1169 KB
+✓ el-full: 1109 KB
+– el-auto: skipped (no ANTHROPIC_API_KEY secret)
+– Azure engines (az-raw, az-full, az-sts): skipped (no AZURE_SPEECH_KEY / AZURE_SPEECH_REGION secrets)
+– owner-sts: skipped (no recording at requests/recordings/voice-bench.m4a)
+– oa-raw: skipped (no OPENAI_API_KEY secret)
