@@ -1,6 +1,6 @@
 {
   "task": "voice-test",
-  "video": "solar-blackout",
+  "video": "energy-cost",
   "stability": 0.5,
   "style": 0.3,
   "voices": [

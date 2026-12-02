@@ -14,10 +14,32 @@ import {
   SolarBlackout,
 } from "./videos/solar-blackout/SolarBlackout";
 
+import { calculateEnergyCostMetadata, EnergyCost } from "./videos/energy-cost/EnergyCost";
+
 export const RemotionRoot: React.FC = () => {
   return (
     <>
       <Folder name="Taqat-Badila">
+        <Composition
+          id="EnergyCost"
+          component={EnergyCost}
+          durationInFrames={5400}
+          fps={30}
+          width={1080}
+          height={1920}
+          defaultProps={{ timings: [], voice: "charlie", speed: 1.12 }}
+          calculateMetadata={calculateEnergyCostMetadata}
+        />
+        <Composition
+          id="EnergyCost-Brian"
+          component={EnergyCost}
+          durationInFrames={5400}
+          fps={30}
+          width={1080}
+          height={1920}
+          defaultProps={{ timings: [], voice: "brian", speed: 1.12 }}
+          calculateMetadata={calculateEnergyCostMetadata}
+        />
         <Composition
           id="SolarBlackout"
           component={SolarBlackout}
