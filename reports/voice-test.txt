@@ -1,23 +1,23 @@
 === nasser-v3 (cFUFIbKkO2iZFwS8cRnY, eleven_v3)
-… one request: 2246 chars, 19 scenes, model eleven_v3, seed 20261201
-✓ hook 8.1s, 19 words
-✓ one-panel 5.4s, 12 words
-✓ more-power 4.5s, 11 words
-✓ series 8.8s, 20 words
-✓ flat 7.1s, 17 words
-✓ tilt 11.2s, 25 words
-✓ dc-ac 12.3s, 27 words
-✓ inverter 5.4s, 11 words
-✓ night 2.2s, 7 words
-✓ grid 12.0s, 25 words
-✓ surplus 6.6s, 17 words
-✓ meter 9.8s, 21 words
-✓ shade 12.3s, 29 words
-✓ bypass 10.6s, 24 words
-✓ lineworker 9.2s, 22 words
-✓ anti-islanding 14.2s, 31 words
-✓ batteries 5.5s, 14 words
-✓ hybrid 13.9s, 27 words
-✓ cta 8.8s, 21 words
+… one request: 2255 chars, 19 scenes, model eleven_v3, seed 20261201
+✓ hook 9.3s, 19 words
+✓ one-panel 6.1s, 12 words
+✓ more-power 5.4s, 11 words
+✓ series 10.7s, 22 words
+✓ flat 7.8s, 17 words
+✓ tilt 13.2s, 25 words
+✓ dc-ac 14.8s, 27 words
+✓ inverter 6.1s, 11 words
+✓ night 2.6s, 7 words
+✓ grid 15.1s, 25 words
+✓ surplus 8.1s, 17 words
+✓ meter 11.2s, 21 words
+✓ shade 14.8s, 29 words
+✓ bypass 13.1s, 24 words
+✓ lineworker 11.8s, 22 words
+✓ anti-islanding 16.5s, 31 words
+✓ batteries 6.4s, 14 words
+✓ hybrid 15.7s, 27 words
+✓ cta 10.3s, 21 words
 
 Done (single request). Full take kept in public/voiceover/solar-blackout/nasser-v3/_full.mp3

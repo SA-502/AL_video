@@ -1,115 +1,115 @@
 {
-  "hash": "b13541f3f02f3b7e72bd9541b44760a5b7b0126b",
+  "hash": "191593c234d4ff147a80ad13d7338ba774b675ba",
   "mode": "single",
   "model": "eleven_v3",
   "seed": 20261201,
   "spoken": "فتركّب لك شركة الكهرباء عداد ثنائي الاتجاه: يحسب اللي تسحبه بالليل، واللي تصدّره بالنهار… والفايض ينحسب لك في الفاتورة. وتنزل فاتورتك.",
-  "durationMs": 9850,
+  "durationMs": 11249,
   "words": [
     {
       "text": "فتركّب",
       "startMs": 70,
-      "endMs": 670
+      "endMs": 630
     },
     {
       "text": "لك",
-      "startMs": 697,
-      "endMs": 750
+      "startMs": 683,
+      "endMs": 790
     },
     {
       "text": "شركة",
-      "startMs": 830,
-      "endMs": 1150
+      "startMs": 870,
+      "endMs": 1190
     },
     {
       "text": "الكهرباء",
-      "startMs": 1214,
-      "endMs": 1790
+      "startMs": 1238,
+      "endMs": 1750
     },
     {
       "text": "عداد",
-      "startMs": 1910,
-      "endMs": 2430
+      "startMs": 1830,
+      "endMs": 2230
     },
     {
       "text": "ثنائي",
-      "startMs": 2510,
-      "endMs": 2830
+      "startMs": 2310,
+      "endMs": 2630
     },
     {
       "text": "الاتجاه:",
-      "startMs": 2894,
-      "endMs": 3310
+      "startMs": 2694,
+      "endMs": 3110
     },
     {
       "text": "يحسب",
-      "startMs": 3630,
-      "endMs": 3950
+      "startMs": 3830,
+      "endMs": 4150
     },
     {
       "text": "اللي",
-      "startMs": 3977,
-      "endMs": 4110
+      "startMs": 4177,
+      "endMs": 4310
     },
     {
       "text": "تسحبه",
-      "startMs": 4163,
-      "endMs": 4510
+      "startMs": 4363,
+      "endMs": 4710
     },
     {
       "text": "بالليل،",
-      "startMs": 4570,
-      "endMs": 4990
+      "startMs": 4770,
+      "endMs": 5190
     },
     {
       "text": "واللي",
-      "startMs": 5190,
-      "endMs": 5390
+      "startMs": 5570,
+      "endMs": 5870
     },
     {
       "text": "تصدّره",
-      "startMs": 5443,
-      "endMs": 5790
+      "startMs": 5910,
+      "endMs": 6310
     },
     {
       "text": "بالنهار…",
-      "startMs": 5830,
-      "endMs": 6190
+      "startMs": 6350,
+      "endMs": 6790
     },
     {
       "text": "والفايض",
-      "startMs": 6470,
-      "endMs": 7070
+      "startMs": 7270,
+      "endMs": 7990
     },
     {
       "text": "ينحسب",
-      "startMs": 7150,
-      "endMs": 7630
+      "startMs": 8150,
+      "endMs": 8790
     },
     {
       "text": "لك",
-      "startMs": 7683,
-      "endMs": 7790
+      "startMs": 8843,
+      "endMs": 8950
     },
     {
       "text": "في",
-      "startMs": 7817,
-      "endMs": 7870
+      "startMs": 8977,
+      "endMs": 9030
     },
     {
       "text": "الفاتورة.",
-      "startMs": 7910,
-      "endMs": 8350
+      "startMs": 9070,
+      "endMs": 9510
     },
     {
       "text": "وتنزل",
-      "startMs": 8590,
-      "endMs": 9150
+      "startMs": 9870,
+      "endMs": 10550
     },
     {
       "text": "فاتورتك.",
-      "startMs": 9230,
-      "endMs": 9790
+      "startMs": 10590,
+      "endMs": 11189
     }
   ]
 }

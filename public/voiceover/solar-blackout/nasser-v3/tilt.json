@@ -1,135 +1,135 @@
 {
-  "hash": "b13541f3f02f3b7e72bd9541b44760a5b7b0126b",
+  "hash": "191593c234d4ff147a80ad13d7338ba774b675ba",
   "mode": "single",
   "model": "eleven_v3",
   "seed": 20261201,
   "spoken": "فتركّبها على هياكل مايلة باتجاه الجنوب، بزاوية قريبة من خط العرض. في الرياض، حوالي خمس وعشرين درجة. الشمس تضربها مباشرة، والغبار ما يثبت عليها بسهولة.",
-  "durationMs": 11190,
+  "durationMs": 13170,
   "words": [
     {
       "text": "فتركّبها",
       "startMs": 70,
-      "endMs": 730
+      "endMs": 870
     },
     {
       "text": "على",
-      "startMs": 790,
-      "endMs": 970
+      "startMs": 910,
+      "endMs": 1030
     },
     {
       "text": "هياكل",
-      "startMs": 1050,
-      "endMs": 1530
+      "startMs": 1110,
+      "endMs": 1590
     },
     {
       "text": "مايلة",
-      "startMs": 1610,
-      "endMs": 1930
+      "startMs": 1643,
+      "endMs": 1990
     },
     {
       "text": "باتجاه",
-      "startMs": 2030,
-      "endMs": 2570
+      "startMs": 2070,
+      "endMs": 2470
     },
     {
       "text": "الجنوب،",
-      "startMs": 2618,
-      "endMs": 2970
+      "startMs": 2534,
+      "endMs": 2950
     },
     {
       "text": "بزاوية",
-      "startMs": 3370,
-      "endMs": 3850
+      "startMs": 3430,
+      "endMs": 3990
     },
     {
       "text": "قريبة",
-      "startMs": 3930,
-      "endMs": 4330
+      "startMs": 4190,
+      "endMs": 4710
     },
     {
       "text": "من",
-      "startMs": 4383,
-      "endMs": 4490
+      "startMs": 4763,
+      "endMs": 4870
     },
     {
       "text": "خط",
-      "startMs": 4570,
-      "endMs": 4730
+      "startMs": 4950,
+      "endMs": 5110
     },
     {
       "text": "العرض.",
-      "startMs": 4770,
-      "endMs": 5050
+      "startMs": 5150,
+      "endMs": 5510
     },
     {
       "text": "في",
-      "startMs": 5210,
-      "endMs": 5370
+      "startMs": 5697,
+      "endMs": 5910
     },
     {
       "text": "الرياض،",
-      "startMs": 5439,
-      "endMs": 5850
+      "startMs": 5979,
+      "endMs": 6390
     },
     {
       "text": "حوالي",
-      "startMs": 6010,
-      "endMs": 6330
+      "startMs": 6603,
+      "endMs": 7110
     },
     {
       "text": "خمس",
-      "startMs": 6410,
-      "endMs": 6650
+      "startMs": 7190,
+      "endMs": 7350
     },
     {
       "text": "وعشرين",
-      "startMs": 6703,
-      "endMs": 6970
+      "startMs": 7403,
+      "endMs": 7750
     },
     {
       "text": "درجة.",
-      "startMs": 7050,
-      "endMs": 7370
+      "startMs": 7830,
+      "endMs": 8150
     },
     {
       "text": "الشمس",
-      "startMs": 7570,
-      "endMs": 8090
+      "startMs": 8450,
+      "endMs": 9270
     },
     {
       "text": "تضربها",
-      "startMs": 8170,
-      "endMs": 8570
+      "startMs": 9323,
+      "endMs": 9870
     },
     {
       "text": "مباشرة،",
-      "startMs": 8650,
-      "endMs": 9130
+      "startMs": 9910,
+      "endMs": 10310
     },
     {
       "text": "والغبار",
-      "startMs": 9330,
-      "endMs": 9770
+      "startMs": 10830,
+      "endMs": 11350
     },
     {
       "text": "ما",
-      "startMs": 9823,
-      "endMs": 9930
+      "startMs": 11537,
+      "endMs": 11910
     },
     {
       "text": "يثبت",
-      "startMs": 10010,
-      "endMs": 10330
+      "startMs": 11950,
+      "endMs": 12310
     },
     {
       "text": "عليها",
-      "startMs": 10383,
-      "endMs": 10650
+      "startMs": 12363,
+      "endMs": 12630
     },
     {
       "text": "بسهولة.",
-      "startMs": 10690,
-      "endMs": 11130
+      "startMs": 12670,
+      "endMs": 13110
     }
   ]
 }

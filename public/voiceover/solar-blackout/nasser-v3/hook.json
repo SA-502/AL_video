@@ -1,10 +1,10 @@
 {
-  "hash": "b13541f3f02f3b7e72bd9541b44760a5b7b0126b",
+  "hash": "191593c234d4ff147a80ad13d7338ba774b675ba",
   "mode": "single",
   "model": "eleven_v3",
   "seed": 20261201,
   "spoken": "ليش الألواح الشمسيّة تطفى، أول ما تنقطع الكهرباء… والشمس في عز قوّتها؟ خلّنا نبني النظام من الصفر، ونعرف السبب.",
-  "durationMs": 8100,
+  "durationMs": 9260,
   "words": [
     {
       "text": "ليش",
@@ -14,92 +14,92 @@
     {
       "text": "الألواح",
       "startMs": 280,
-      "endMs": 720
+      "endMs": 640
     },
     {
       "text": "الشمسية",
-      "startMs": 768,
+      "startMs": 720,
       "endMs": 1360
     },
     {
       "text": "تطفى،",
-      "startMs": 1420,
-      "endMs": 1800
+      "startMs": 1400,
+      "endMs": 1760
     },
     {
       "text": "أول",
-      "startMs": 2100,
-      "endMs": 2400
-    },
-    {
-      "text": "ما",
-      "startMs": 2453,
+      "startMs": 2260,
       "endMs": 2560
     },
     {
+      "text": "ما",
+      "startMs": 2613,
+      "endMs": 2720
+    },
+    {
       "text": "تنقطع",
-      "startMs": 2640,
-      "endMs": 3040
+      "startMs": 2800,
+      "endMs": 3200
     },
     {
       "text": "الكهرباء…",
-      "startMs": 3104,
-      "endMs": 3600
+      "startMs": 3264,
+      "endMs": 3840
     },
     {
       "text": "والشمس",
-      "startMs": 3880,
-      "endMs": 4400
+      "startMs": 4300,
+      "endMs": 4800
     },
     {
       "text": "في",
-      "startMs": 4480,
-      "endMs": 4640
+      "startMs": 4880,
+      "endMs": 5040
     },
     {
       "text": "عز",
-      "startMs": 4720,
-      "endMs": 4880
+      "startMs": 5120,
+      "endMs": 5280
     },
     {
       "text": "قوتها؟",
-      "startMs": 4920,
-      "endMs": 5360
-    },
-    {
-      "text": "خلنا",
-      "startMs": 5653,
+      "startMs": 5400,
       "endMs": 5840
     },
     {
+      "text": "خلنا",
+      "startMs": 6187,
+      "endMs": 6800
+    },
+    {
       "text": "نبني",
-      "startMs": 5920,
-      "endMs": 6160
-    },
-    {
-      "text": "النظام",
-      "startMs": 6206,
-      "endMs": 6480
-    },
-    {
-      "text": "من",
-      "startMs": 6533,
-      "endMs": 6640
-    },
-    {
-      "text": "الصفر،",
-      "startMs": 6700,
+      "startMs": 6853,
       "endMs": 7040
     },
     {
-      "text": "ونعرف",
-      "startMs": 7253,
+      "text": "النظام",
+      "startMs": 7097,
+      "endMs": 7440
+    },
+    {
+      "text": "من",
+      "startMs": 7493,
       "endMs": 7600
     },
     {
-      "text": "السبب.",
+      "text": "الصفر،",
       "startMs": 7660,
-      "endMs": 8040
+      "endMs": 8080
+    },
+    {
+      "text": "ونعرف",
+      "startMs": 8480,
+      "endMs": 8800
+    },
+    {
+      "text": "السبب.",
+      "startMs": 8860,
+      "endMs": 9200
     }
   ]
 }

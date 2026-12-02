@@ -1,155 +1,155 @@
 {
-  "hash": "b13541f3f02f3b7e72bd9541b44760a5b7b0126b",
+  "hash": "191593c234d4ff147a80ad13d7338ba774b675ba",
   "mode": "single",
   "model": "eleven_v3",
   "seed": 20261201,
   "spoken": "لين جا يوم، وظل خزان الماء غطّى لوح واحد بس. ولأن الألواح كلها على خط واحد، هاللوح يبطّئ التيار عن الكل… مثل سيّارة واقفة بنص المسار، توقّف الطريق كلّه.",
-  "durationMs": 12250,
+  "durationMs": 14850,
   "words": [
     {
       "text": "لين",
       "startMs": 70,
-      "endMs": 430
+      "endMs": 550
     },
     {
       "text": "جا",
-      "startMs": 483,
-      "endMs": 590
+      "startMs": 630,
+      "endMs": 790
     },
     {
       "text": "يوم،",
-      "startMs": 670,
-      "endMs": 910
+      "startMs": 890,
+      "endMs": 1190
     },
     {
       "text": "وظل",
-      "startMs": 1150,
-      "endMs": 1390
+      "startMs": 1430,
+      "endMs": 1830
     },
     {
       "text": "خزان",
-      "startMs": 1470,
-      "endMs": 1870
+      "startMs": 1950,
+      "endMs": 2310
     },
     {
       "text": "الماء",
-      "startMs": 1910,
-      "endMs": 2270
+      "startMs": 2390,
+      "endMs": 2950
     },
     {
       "text": "غطى",
-      "startMs": 2390,
-      "endMs": 2830
+      "startMs": 3150,
+      "endMs": 3670
     },
     {
       "text": "لوح",
-      "startMs": 2937,
-      "endMs": 3230
+      "startMs": 3750,
+      "endMs": 3990
     },
     {
       "text": "واحد",
-      "startMs": 3294,
-      "endMs": 3550
+      "startMs": 4070,
+      "endMs": 4390
     },
     {
       "text": "بس.",
-      "startMs": 3657,
-      "endMs": 3870
+      "startMs": 4523,
+      "endMs": 4790
     },
     {
       "text": "ولأن",
-      "startMs": 4057,
-      "endMs": 4510
+      "startMs": 5110,
+      "endMs": 5830
     },
     {
       "text": "الألواح",
-      "startMs": 4550,
-      "endMs": 4910
+      "startMs": 5870,
+      "endMs": 6310
     },
     {
       "text": "كلها",
-      "startMs": 5017,
-      "endMs": 5310
+      "startMs": 6443,
+      "endMs": 6790
     },
     {
       "text": "على",
-      "startMs": 5370,
-      "endMs": 5550
+      "startMs": 6850,
+      "endMs": 7030
     },
     {
       "text": "خط",
-      "startMs": 5657,
-      "endMs": 5870
+      "startMs": 7137,
+      "endMs": 7350
     },
     {
       "text": "واحد،",
-      "startMs": 5934,
-      "endMs": 6190
+      "startMs": 7430,
+      "endMs": 7750
     },
     {
       "text": "هاللوح",
-      "startMs": 6470,
-      "endMs": 6990
+      "startMs": 8070,
+      "endMs": 8790
     },
     {
       "text": "يبطّئ",
-      "startMs": 7030,
-      "endMs": 7470
+      "startMs": 8990,
+      "endMs": 9590
     },
     {
       "text": "التيار",
-      "startMs": 7550,
-      "endMs": 8030
+      "startMs": 9654,
+      "endMs": 10070
     },
     {
       "text": "عن",
-      "startMs": 8083,
-      "endMs": 8190
+      "startMs": 10123,
+      "endMs": 10230
     },
     {
       "text": "الكل…",
-      "startMs": 8250,
-      "endMs": 8510
+      "startMs": 10290,
+      "endMs": 10630
     },
     {
       "text": "مثل",
-      "startMs": 8810,
-      "endMs": 8990
+      "startMs": 11190,
+      "endMs": 11430
     },
     {
       "text": "سيارة",
-      "startMs": 9070,
-      "endMs": 9470
+      "startMs": 11510,
+      "endMs": 11910
     },
     {
       "text": "واقفة",
-      "startMs": 9550,
-      "endMs": 9870
+      "startMs": 11990,
+      "endMs": 12310
     },
     {
       "text": "بنص",
-      "startMs": 9923,
-      "endMs": 10190
+      "startMs": 12390,
+      "endMs": 12630
     },
     {
       "text": "المسار،",
-      "startMs": 10238,
-      "endMs": 10670
+      "startMs": 12694,
+      "endMs": 13110
     },
     {
       "text": "توقف",
-      "startMs": 10910,
-      "endMs": 11310
+      "startMs": 13530,
+      "endMs": 13990
     },
     {
       "text": "الطريق",
-      "startMs": 11370,
-      "endMs": 11790
+      "startMs": 14050,
+      "endMs": 14470
     },
     {
       "text": "كله.",
-      "startMs": 11897,
-      "endMs": 12190
+      "startMs": 14550,
+      "endMs": 14790
     }
   ]
 }
