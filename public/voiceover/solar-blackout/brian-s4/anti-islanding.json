@@ -1,0 +1,165 @@
+{
+  "hash": "d8c2ac9e7f4ca96fbb886086490d4b6011e6c30b",
+  "mode": "single",
+  "model": "eleven_multilingual_v2",
+  "seed": 91,
+  "spoken": "عشان كذا، الإنفيرتر يراقب كهرباء الشارع طول الوقت. إذا انقطعت، يفصل نفسه فوراً، عشان يكون الخط مفصول فعلاً. يعني إذا طفى بيتك وقت الانقطاع… ألواحك ما خربت. الإنفيرتر قاعد يحمي الفنّي.",
+  "durationMs": 14248,
+  "words": [
+    {
+      "text": "عشان",
+      "startMs": 70,
+      "endMs": 395
+    },
+    {
+      "text": "كذا،",
+      "startMs": 464,
+      "endMs": 801
+    },
+    {
+      "text": "الإنفيرتر",
+      "startMs": 1033,
+      "endMs": 1695
+    },
+    {
+      "text": "يراقب",
+      "startMs": 1753,
+      "endMs": 2171
+    },
+    {
+      "text": "كهرباء",
+      "startMs": 2218,
+      "endMs": 2612
+    },
+    {
+      "text": "الشارع",
+      "startMs": 2647,
+      "endMs": 2961
+    },
+    {
+      "text": "طول",
+      "startMs": 3019,
+      "endMs": 3170
+    },
+    {
+      "text": "الوقت.",
+      "startMs": 3204,
+      "endMs": 3530
+    },
+    {
+      "text": "إذا",
+      "startMs": 3959,
+      "endMs": 4180
+    },
+    {
+      "text": "انقطعت،",
+      "startMs": 4203,
+      "endMs": 4830
+    },
+    {
+      "text": "يفصل",
+      "startMs": 5062,
+      "endMs": 5399
+    },
+    {
+      "text": "نفسه",
+      "startMs": 5434,
+      "endMs": 5677
+    },
+    {
+      "text": "فوراً،",
+      "startMs": 5701,
+      "endMs": 6014
+    },
+    {
+      "text": "عشان",
+      "startMs": 6362,
+      "endMs": 6699
+    },
+    {
+      "text": "يكون",
+      "startMs": 6722,
+      "endMs": 7012
+    },
+    {
+      "text": "الخط",
+      "startMs": 7036,
+      "endMs": 7349
+    },
+    {
+      "text": "مفصول",
+      "startMs": 7407,
+      "endMs": 7756
+    },
+    {
+      "text": "فعلاً.",
+      "startMs": 7814,
+      "endMs": 8104
+    },
+    {
+      "text": "يعني",
+      "startMs": 8545,
+      "endMs": 8789
+    },
+    {
+      "text": "إذا",
+      "startMs": 8812,
+      "endMs": 8986
+    },
+    {
+      "text": "طفى",
+      "startMs": 9068,
+      "endMs": 9346
+    },
+    {
+      "text": "بيتك",
+      "startMs": 9404,
+      "endMs": 9683
+    },
+    {
+      "text": "وقت",
+      "startMs": 9753,
+      "endMs": 9904
+    },
+    {
+      "text": "الانقطاع…",
+      "startMs": 9950,
+      "endMs": 10565
+    },
+    {
+      "text": "ألواحك",
+      "startMs": 11018,
+      "endMs": 11506
+    },
+    {
+      "text": "ما",
+      "startMs": 11564,
+      "endMs": 11610
+    },
+    {
+      "text": "خربت.",
+      "startMs": 11668,
+      "endMs": 12121
+    },
+    {
+      "text": "الإنفيرتر",
+      "startMs": 12493,
+      "endMs": 13120
+    },
+    {
+      "text": "قاعد",
+      "startMs": 13178,
+      "endMs": 13445
+    },
+    {
+      "text": "يحمي",
+      "startMs": 13491,
+      "endMs": 13712
+    },
+    {
+      "text": "الفني.",
+      "startMs": 13723,
+      "endMs": 14188
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "hash": "37b2d8855a886266987f9a63e8d809fe24a245b5",
+  "mode": "single",
+  "model": "eleven_multilingual_v2",
+  "seed": 7,
+  "spoken": "تبدأ بلوح واحد على السطح، وتوصّله بلمبة… ومبروك، صار عندك طاقة شمسيّة.",
+  "durationMs": 5459,
+  "words": [
+    {
+      "text": "تبدأ",
+      "startMs": 70,
+      "endMs": 337
+    },
+    {
+      "text": "بلوح",
+      "startMs": 372,
+      "endMs": 616
+    },
+    {
+      "text": "واحد",
+      "startMs": 685,
+      "endMs": 941
+    },
+    {
+      "text": "على",
+      "startMs": 999,
+      "endMs": 1127
+    },
+    {
+      "text": "السطح،",
+      "startMs": 1161,
+      "endMs": 1603
+    },
+    {
+      "text": "وتوصله",
+      "startMs": 1904,
+      "endMs": 2415
+    },
+    {
+      "text": "بلمبة…",
+      "startMs": 2450,
+      "endMs": 2880
+    },
+    {
+      "text": "ومبروك،",
+      "startMs": 3251,
+      "endMs": 3878
+    },
+    {
+      "text": "صار",
+      "startMs": 4168,
+      "endMs": 4331
+    },
+    {
+      "text": "عندك",
+      "startMs": 4354,
+      "endMs": 4563
+    },
+    {
+      "text": "طاقة",
+      "startMs": 4621,
+      "endMs": 4842
+    },
+    {
+      "text": "شمسية.",
+      "startMs": 4877,
+      "endMs": 5399
+    }
+  ]
+}

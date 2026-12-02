@@ -1,0 +1,145 @@
+{
+  "hash": "0d3ffcd3d2e8bf87e61a08691ce31c8e9e83a25b",
+  "mode": "single",
+  "model": "eleven_multilingual_v2",
+  "seed": 1404,
+  "spoken": "فتبدّل الإنفيرتر بواحد هَجين، وتضيف بطاريات تخزّن الزايد من الظهر. وإذا انقطعت الكهرباء، يفصل بيتك عن الشارع… فالفنّي بأمان، وأنوارك شغّالة من البطاريات. وهذا هو: النظام الهَجين.",
+  "durationMs": 14886,
+  "words": [
+    {
+      "text": "فتبدّل",
+      "startMs": 70,
+      "endMs": 686
+    },
+    {
+      "text": "الإنفيرتر",
+      "startMs": 744,
+      "endMs": 1371
+    },
+    {
+      "text": "بواحد",
+      "startMs": 1417,
+      "endMs": 1766
+    },
+    {
+      "text": "هجين،",
+      "startMs": 1824,
+      "endMs": 2288
+    },
+    {
+      "text": "وتضيف",
+      "startMs": 2613,
+      "endMs": 3043
+    },
+    {
+      "text": "بطاريات",
+      "startMs": 3101,
+      "endMs": 3670
+    },
+    {
+      "text": "تخزّن",
+      "startMs": 3704,
+      "endMs": 4215
+    },
+    {
+      "text": "الزايد",
+      "startMs": 4262,
+      "endMs": 4622
+    },
+    {
+      "text": "من",
+      "startMs": 4668,
+      "endMs": 4773
+    },
+    {
+      "text": "الظهر.",
+      "startMs": 4807,
+      "endMs": 5190
+    },
+    {
+      "text": "وإذا",
+      "startMs": 5620,
+      "endMs": 5899
+    },
+    {
+      "text": "انقطعت",
+      "startMs": 5922,
+      "endMs": 6397
+    },
+    {
+      "text": "الكهرباء،",
+      "startMs": 6455,
+      "endMs": 7164
+    },
+    {
+      "text": "يفصل",
+      "startMs": 7396,
+      "endMs": 7756
+    },
+    {
+      "text": "بيتك",
+      "startMs": 7802,
+      "endMs": 8116
+    },
+    {
+      "text": "عن",
+      "startMs": 8174,
+      "endMs": 8267
+    },
+    {
+      "text": "الشارع…",
+      "startMs": 8301,
+      "endMs": 8789
+    },
+    {
+      "text": "فالفني",
+      "startMs": 9300,
+      "endMs": 9799
+    },
+    {
+      "text": "بأمان،",
+      "startMs": 9857,
+      "endMs": 10391
+    },
+    {
+      "text": "وأنوارك",
+      "startMs": 10635,
+      "endMs": 11158
+    },
+    {
+      "text": "شغالة",
+      "startMs": 11227,
+      "endMs": 11634
+    },
+    {
+      "text": "من",
+      "startMs": 11657,
+      "endMs": 11738
+    },
+    {
+      "text": "البطاريات.",
+      "startMs": 11773,
+      "endMs": 12493
+    },
+    {
+      "text": "وهذا",
+      "startMs": 12818,
+      "endMs": 13189
+    },
+    {
+      "text": "هو:",
+      "startMs": 13247,
+      "endMs": 13491
+    },
+    {
+      "text": "النظام",
+      "startMs": 13839,
+      "endMs": 14304
+    },
+    {
+      "text": "الهجين.",
+      "startMs": 14350,
+      "endMs": 14826
+    }
+  ]
+}

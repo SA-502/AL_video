@@ -4,12 +4,15 @@
 
 | take | mode | mean drift | worst scene |
 |---|---|---|---|
-| charlie-v3 | single | 1.93 | 3.53 |
-| brian-v2 | single | 2.13 | 3.82 |
-| charlie-v2 | single | 2.18 | 3.59 |
-| brian-v3 | single | 2.44 | 4.19 |
-| charlie | per-scene | 2.98 | 4.06 |
-| brian | per-scene | 3.18 | 5.13 |
+| brian-s4 | single | 1.75 | 3.73 |
+| charlie-v3 | single | 2.03 | 3.51 |
+| brian-s3 | single | 2.04 | 3.82 |
+| brian-s2 | single | 2.13 | 4.50 |
+| brian-v2 | single | 2.29 | 4.03 |
+| charlie-v2 | single | 2.29 | 3.70 |
+| brian-v3 | single | 2.60 | 4.51 |
+| charlie | per-scene | 3.15 | 4.36 |
+| brian | per-scene | 3.38 | 5.54 |
 
 Spread between scenes (standard deviation). **Lower = steadier, sounds like one person in one mood.**
 
@@ -17,9 +20,12 @@ Spread between scenes (standard deviation). **Lower = steadier, sounds like one 
 |---|---|---|---|---|---|---|
 | brian | per-scene | 0.49 | 1.35 | 120 | 0.51 | 0.47 |
 | brian-v2 | single | 0.72 | 1.40 | 363 | 0.63 | 0.36 |
+| brian-s4 | single | 0.89 | 1.60 | 160 | 0.42 | 0.45 |
 | charlie-v3 | single | 1.00 | 2.80 | 52 | 0.48 | 0.50 |
+| brian-s3 | single | 1.01 | 2.50 | 175 | 0.36 | 0.39 |
 | charlie | per-scene | 1.09 | 3.65 | 73 | 1.14 | 0.77 |
 | brian-v3 | single | 1.10 | 3.30 | 126 | 0.30 | 0.63 |
+| brian-s2 | single | 1.21 | 2.45 | 263 | 0.35 | 0.45 |
 | charlie-v2 | single | 1.41 | 2.10 | 78 | 0.59 | 0.61 |
 
 ## brian (per-scene)
@@ -45,6 +51,78 @@ Spread between scenes (standard deviation). **Lower = steadier, sounds like one 
 | batteries | -1.8 | 12.8 | 2190 | -18.0 | 9.7 |
 | hybrid | -1.3 | 11.7 | 2172 | -18.1 | 9.4 |
 | cta | -0.9 | 10.4 | 2305 | -17.9 | 9.4 |
+
+## brian-s2 (single)
+
+| scene | pitch | range | brightness | loudness | rate |
+|---|---|---|---|---|---|
+| hook | -2.1 | 13.1 | 2316 | -23.5 | 10.0 |
+| one-panel | -2.9 | 8.9 | 2048 | -24.3 | 10.4 |
+| more-power | -1.4 | 8.8 | 2061 | -23.5 | 10.4 |
+| series | -3.7 | 6.7 | 1901 | -24.0 | 10.8 |
+| flat | -2.8 | 5.6 | 1725 | -23.4 | 10.5 |
+| tilt | -3.2 | 6.1 | 1665 | -24.1 | 11.1 |
+| dc-ac | -2.9 | 8.8 | 1914 | -24.2 | 10.3 |
+| inverter | -1.7 | 11.5 | 2226 | -23.1 | 9.9 |
+| night | 0.7 | 10.3 | 2375 | -23.6 | 11.4 |
+| grid | -1.7 | 8.8 | 2243 | -23.9 | 10.6 |
+| surplus | -2.5 | 8.1 | 2231 | -24.3 | 10.3 |
+| meter | -3.3 | 5.9 | 2139 | -24.5 | 11.0 |
+| shade | -3.2 | 4.9 | 1816 | -24.0 | 9.4 |
+| bypass | -4.2 | 4.3 | 1933 | -23.7 | 10.0 |
+| lineworker | -4.8 | 6.1 | 1552 | -23.9 | 10.4 |
+| anti-islanding | -4.0 | 6.0 | 1609 | -23.8 | 10.4 |
+| batteries | -2.4 | 5.7 | 1615 | -23.8 | 10.5 |
+| hybrid | -3.9 | 6.3 | 1626 | -23.8 | 10.0 |
+| cta | -2.4 | 6.4 | 1705 | -23.6 | 10.6 |
+
+## brian-s3 (single)
+
+| scene | pitch | range | brightness | loudness | rate |
+|---|---|---|---|---|---|
+| hook | 0.1 | 9.4 | 2391 | -23.8 | 10.3 |
+| one-panel | -1.1 | 12.1 | 2071 | -23.9 | 9.9 |
+| more-power | -2.3 | 6.3 | 1880 | -23.5 | 10.2 |
+| series | -3.7 | 7.5 | 2042 | -24.1 | 10.5 |
+| flat | -2.3 | 5.7 | 1950 | -23.1 | 11.0 |
+| tilt | -2.6 | 7.3 | 1899 | -24.1 | 10.9 |
+| dc-ac | -3.1 | 5.7 | 1929 | -24.0 | 10.3 |
+| inverter | -3.8 | 4.4 | 1895 | -24.1 | 10.4 |
+| night | -1.3 | 11.5 | 2194 | -23.7 | 10.3 |
+| grid | -2.8 | 7.2 | 2196 | -24.6 | 10.8 |
+| surplus | -3.1 | 8.9 | 2238 | -24.2 | 10.4 |
+| meter | -3.2 | 10.2 | 2317 | -24.2 | 11.0 |
+| shade | -2.3 | 8.7 | 1972 | -23.8 | 9.6 |
+| bypass | -3.0 | 5.6 | 1818 | -24.0 | 10.0 |
+| lineworker | -4.2 | 10.2 | 1790 | -24.8 | 10.1 |
+| anti-islanding | -3.4 | 8.0 | 1940 | -24.0 | 10.6 |
+| batteries | -2.1 | 8.7 | 1805 | -24.0 | 10.8 |
+| hybrid | -3.5 | 6.2 | 1845 | -24.3 | 9.9 |
+| cta | -2.3 | 6.9 | 2041 | -24.0 | 10.6 |
+
+## brian-s4 (single)
+
+| scene | pitch | range | brightness | loudness | rate |
+|---|---|---|---|---|---|
+| hook | -0.1 | 13.0 | 2335 | -23.6 | 10.7 |
+| one-panel | -1.5 | 9.3 | 1931 | -23.9 | 9.8 |
+| more-power | -3.1 | 6.3 | 1900 | -23.4 | 9.7 |
+| series | -3.5 | 7.7 | 2217 | -23.5 | 10.1 |
+| flat | -3.3 | 5.7 | 1926 | -23.3 | 11.4 |
+| tilt | -2.8 | 7.2 | 1803 | -24.0 | 10.9 |
+| dc-ac | -3.1 | 6.2 | 1814 | -24.1 | 10.3 |
+| inverter | -3.5 | 6.6 | 1862 | -23.4 | 10.1 |
+| night | -2.7 | 5.9 | 2064 | -23.3 | 10.3 |
+| grid | -3.0 | 5.9 | 2084 | -24.1 | 10.4 |
+| surplus | -3.2 | 8.5 | 2159 | -24.4 | 10.6 |
+| meter | -3.8 | 5.4 | 1875 | -24.3 | 10.7 |
+| shade | -2.8 | 6.7 | 1765 | -23.5 | 9.7 |
+| bypass | -3.5 | 4.7 | 1765 | -23.5 | 9.9 |
+| lineworker | -4.1 | 6.3 | 1773 | -24.0 | 10.0 |
+| anti-islanding | -3.6 | 7.0 | 1880 | -24.1 | 10.7 |
+| batteries | -3.2 | 6.6 | 1799 | -24.6 | 10.6 |
+| hybrid | -3.5 | 8.2 | 1859 | -24.2 | 9.8 |
+| cta | -4.0 | 6.8 | 1896 | -24.5 | 10.3 |
 
 ## brian-v2 (single)
 

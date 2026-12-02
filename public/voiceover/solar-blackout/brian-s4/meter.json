@@ -1,0 +1,115 @@
+{
+  "hash": "d8c2ac9e7f4ca96fbb886086490d4b6011e6c30b",
+  "mode": "single",
+  "model": "eleven_multilingual_v2",
+  "seed": 91,
+  "spoken": "فتركّب لك شركة الكهرباء عداد ثنائي الاتجاه: يحسب اللي تسحبه بالليل، واللي تصدّره بالنهار… والفايض ينحسب لك في الفاتورة. وتنزل فاتورتك.",
+  "durationMs": 10637,
+  "words": [
+    {
+      "text": "فتركّب",
+      "startMs": 70,
+      "endMs": 558
+    },
+    {
+      "text": "لك",
+      "startMs": 604,
+      "endMs": 697
+    },
+    {
+      "text": "شركة",
+      "startMs": 744,
+      "endMs": 1069
+    },
+    {
+      "text": "الكهرباء",
+      "startMs": 1115,
+      "endMs": 1684
+    },
+    {
+      "text": "عداد",
+      "startMs": 1765,
+      "endMs": 2125
+    },
+    {
+      "text": "ثنائي",
+      "startMs": 2183,
+      "endMs": 2578
+    },
+    {
+      "text": "الاتجاه:",
+      "startMs": 2601,
+      "endMs": 3205
+    },
+    {
+      "text": "يحسب",
+      "startMs": 3634,
+      "endMs": 4041
+    },
+    {
+      "text": "اللي",
+      "startMs": 4087,
+      "endMs": 4227
+    },
+    {
+      "text": "تسحبه",
+      "startMs": 4261,
+      "endMs": 4633
+    },
+    {
+      "text": "بالليل،",
+      "startMs": 4679,
+      "endMs": 5190
+    },
+    {
+      "text": "واللي",
+      "startMs": 5515,
+      "endMs": 5759
+    },
+    {
+      "text": "تصدّره",
+      "startMs": 5794,
+      "endMs": 6270
+    },
+    {
+      "text": "بالنهار…",
+      "startMs": 6316,
+      "endMs": 6850
+    },
+    {
+      "text": "والفايض",
+      "startMs": 7245,
+      "endMs": 7768
+    },
+    {
+      "text": "ينحسب",
+      "startMs": 7814,
+      "endMs": 8220
+    },
+    {
+      "text": "لك",
+      "startMs": 8267,
+      "endMs": 8360
+    },
+    {
+      "text": "في",
+      "startMs": 8418,
+      "endMs": 8464
+    },
+    {
+      "text": "الفاتورة.",
+      "startMs": 8487,
+      "endMs": 9045
+    },
+    {
+      "text": "وتنزل",
+      "startMs": 9474,
+      "endMs": 10008
+    },
+    {
+      "text": "فاتورتك.",
+      "startMs": 10055,
+      "endMs": 10577
+    }
+  ]
+}

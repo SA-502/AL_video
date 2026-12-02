@@ -1,0 +1,115 @@
+{
+  "hash": "0d3ffcd3d2e8bf87e61a08691ce31c8e9e83a25b",
+  "mode": "single",
+  "model": "eleven_multilingual_v2",
+  "seed": 1404,
+  "spoken": "فتركّب لك شركة الكهرباء عداد ثنائي الاتجاه: يحسب اللي تسحبه بالليل، واللي تصدّره بالنهار… والفايض ينحسب لك في الفاتورة. وتنزل فاتورتك.",
+  "durationMs": 10393,
+  "words": [
+    {
+      "text": "فتركّب",
+      "startMs": 70,
+      "endMs": 534
+    },
+    {
+      "text": "لك",
+      "startMs": 581,
+      "endMs": 662
+    },
+    {
+      "text": "شركة",
+      "startMs": 720,
+      "endMs": 1034
+    },
+    {
+      "text": "الكهرباء",
+      "startMs": 1080,
+      "endMs": 1753
+    },
+    {
+      "text": "عداد",
+      "startMs": 1916,
+      "endMs": 2253
+    },
+    {
+      "text": "ثنائي",
+      "startMs": 2311,
+      "endMs": 2717
+    },
+    {
+      "text": "الاتجاه:",
+      "startMs": 2752,
+      "endMs": 3367
+    },
+    {
+      "text": "يحسب",
+      "startMs": 3750,
+      "endMs": 4110
+    },
+    {
+      "text": "اللي",
+      "startMs": 4145,
+      "endMs": 4238
+    },
+    {
+      "text": "تسحبه",
+      "startMs": 4273,
+      "endMs": 4656
+    },
+    {
+      "text": "بالليل،",
+      "startMs": 4702,
+      "endMs": 5190
+    },
+    {
+      "text": "واللي",
+      "startMs": 5457,
+      "endMs": 5654
+    },
+    {
+      "text": "تصدّره",
+      "startMs": 5689,
+      "endMs": 6084
+    },
+    {
+      "text": "بالنهار…",
+      "startMs": 6096,
+      "endMs": 6595
+    },
+    {
+      "text": "والفايض",
+      "startMs": 7059,
+      "endMs": 7535
+    },
+    {
+      "text": "ينحسب",
+      "startMs": 7582,
+      "endMs": 7988
+    },
+    {
+      "text": "لك",
+      "startMs": 8034,
+      "endMs": 8127
+    },
+    {
+      "text": "في",
+      "startMs": 8174,
+      "endMs": 8220
+    },
+    {
+      "text": "الفاتورة.",
+      "startMs": 8243,
+      "endMs": 8801
+    },
+    {
+      "text": "وتنزل",
+      "startMs": 9207,
+      "endMs": 9730
+    },
+    {
+      "text": "فاتورتك.",
+      "startMs": 9788,
+      "endMs": 10333
+    }
+  ]
+}
