@@ -202,32 +202,30 @@ const tts = async (text, extra = {}) => {
 };
 
 // ---------------------------------------------------------------------------------------------
-// Homograph guard: words with more than one reading (src/videos/homographs.json). The voice picks
-// the wrong one even with a shadda (owner 2026-12-02: «تطلّع» read as «تطلَع», «تصفّ» as «تصِف»/«تُصفّى»).
-// Refuse the script before spending credits. --allow-homographs skips it.
+// Homograph WARNING (not a block): words with more than one reading (src/videos/homographs.json).
+// The owner rejected rewriting his words to dodge a pronunciation error («حليت الأعراض بس», lesson 26):
+// the fix belongs in the voice pipeline. This list only tells the owner which words to listen to,
+// and it is the test set of the voice-bench comparison (experiment 8).
 // ---------------------------------------------------------------------------------------------
 {
-  const strip = (w) => w.replace(/[ً-ْٰـ]/g, "");
+  const strip = (w) => w.replace(/[\u064B-\u0652\u0670\u0640]/g, "");
   let homographs = {};
   try {
     homographs = JSON.parse(fs.readFileSync(path.join("src", "videos", "homographs.json"), "utf8")).words ?? {};
   } catch {
     // no list: nothing to check
   }
-  const banned = new Map(Object.entries(homographs).map(([w, alt]) => [strip(w), alt]));
+  const watch = new Map(Object.entries(homographs).map(([w, note]) => [strip(w), note]));
   const hits = [];
   for (const scene of script.scenes) {
     for (const tok of scene.text.split(/\s+/)) {
       const core = strip(tok.match(PUNCT)?.[2] ?? tok);
-      // also with a leading و (and): «وفتركّبها»
-      const hit = [core, core.replace(/^و/, "")].find((w) => banned.has(w));
-      if (hit) hits.push(`  ${scene.id}: «${core}» → ${banned.get(hit)}`);
+      const hit = [core, core.replace(/^و/, "")].find((w) => watch.has(w));
+      if (hit) hits.push(`  ${scene.id}: «${core}» (${watch.get(hit)})`);
     }
   }
-  if (hits.length && !args.includes("--allow-homographs")) {
-    console.error(`Script has words with more than one reading (src/videos/homographs.json):\n${hits.join("\n")}`);
-    console.error("Rewrite them (lesson 25 in AGENTS.md), or pass --allow-homographs if the default reading is the one you want.");
-    process.exit(1);
+  if (hits.length) {
+    console.warn(`⚠ Words with more than one reading. Listen to these in the result:\n${hits.join("\n")}`);
   }
 }
 
