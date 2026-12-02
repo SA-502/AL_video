@@ -1,10 +1,10 @@
 {
-  "hash": "56c15c06ea4f5852b3b6f26fcc361ffd8a438ba0",
+  "hash": "ada5826efcedfa726ea0607a3db40939d906d8ff",
   "mode": "single",
   "model": "eleven_multilingual_v2",
   "seed": 20261201,
   "spoken": "عشان كذا، الإنفيرتر يراقب كهرباء الشارع طول الوقت. إذا انقطعت، يفصل نفسه فوراً، عشان يكون الخط مفصول فعلاً. يعني إذا طفى بيتك وقت الانقطاع… ألواحك ما خربت. الإنفيرتر قاعد يحمي الفنّي.",
-  "durationMs": 14295,
+  "durationMs": 14307,
   "words": [
     {
       "text": "عشان",
@@ -138,28 +138,28 @@
     },
     {
       "text": "خربت.",
-      "startMs": 11785,
-      "endMs": 12192
+      "startMs": 11762,
+      "endMs": 12145
     },
     {
       "text": "الإنفيرتر",
-      "startMs": 12610,
-      "endMs": 13248
+      "startMs": 12540,
+      "endMs": 13225
     },
     {
       "text": "قاعد",
-      "startMs": 13306,
-      "endMs": 13527
+      "startMs": 13295,
+      "endMs": 13538
     },
     {
       "text": "يحمي",
-      "startMs": 13573,
-      "endMs": 13771
+      "startMs": 13585,
+      "endMs": 13782
     },
     {
       "text": "الفني.",
-      "startMs": 13794,
-      "endMs": 14235
+      "startMs": 13805,
+      "endMs": 14247
     }
   ]
 }

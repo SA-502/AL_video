@@ -1,5 +1,5 @@
 === brian-v2 (nPczCjzI2devNBz1zQrb, eleven_multilingual_v2)
-… one request: 2241 chars, 19 scenes, model eleven_multilingual_v2, seed 20261201
+… one request: 2245 chars, 19 scenes, model eleven_multilingual_v2, seed 20261201
 ✓ hook 9.1s, 19 words
 ✓ one-panel 5.6s, 12 words
 ✓ more-power 4.9s, 11 words
@@ -17,30 +17,7 @@
 ✓ lineworker 10.5s, 22 words
 ✓ anti-islanding 14.3s, 31 words
 ✓ batteries 5.9s, 14 words
-✓ hybrid 14.8s, 27 words
-✓ cta 8.4s, 21 words
+✓ hybrid 14.9s, 27 words
+✓ cta 9.0s, 21 words
 
 Done (single request). Full take kept in public/voiceover/solar-blackout/brian-v2/_full.mp3
-=== charlie-v3 (IKne3meq5aSn9XLyUdCD, eleven_v3)
-… one request: 2241 chars, 19 scenes, model eleven_v3, seed 20261201
-✓ hook 10.1s, 19 words
-✓ one-panel 6.4s, 12 words
-✓ more-power 6.2s, 11 words
-✓ series 11.5s, 20 words
-✓ flat 8.3s, 17 words
-✓ tilt 14.0s, 25 words
-✓ dc-ac 15.9s, 27 words
-✓ inverter 6.3s, 11 words
-✓ night 3.1s, 7 words
-✓ grid 16.4s, 25 words
-✓ surplus 8.3s, 17 words
-✓ meter 13.1s, 21 words
-✓ shade 15.3s, 29 words
-✓ bypass 13.1s, 24 words
-✓ lineworker 12.7s, 22 words
-✓ anti-islanding 18.4s, 31 words
-✓ batteries 6.7s, 14 words
-✓ hybrid 17.9s, 27 words
-✓ cta 10.0s, 21 words
-
-Done (single request). Full take kept in public/voiceover/solar-blackout/charlie-v3/_full.mp3

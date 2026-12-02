@@ -1,80 +1,80 @@
 {
-  "hash": "56c15c06ea4f5852b3b6f26fcc361ffd8a438ba0",
+  "hash": "ada5826efcedfa726ea0607a3db40939d906d8ff",
   "mode": "single",
   "model": "eleven_multilingual_v2",
   "seed": 20261201,
-  "spoken": "وإذا تبي الكهرباء ما تنقطع عنك، حتى لو طفى الحي كلّه؟ نظامك ناقصه بطاريات.",
-  "durationMs": 5877,
+  "spoken": "وإذا تِبي الكهرباء ما تنقطع عنك، حتى لو طفى الحي كلّه؟ نظامك ناقصه بطاريات.",
+  "durationMs": 5900,
   "words": [
     {
       "text": "وإذا",
       "startMs": 70,
-      "endMs": 430
+      "endMs": 419
     },
     {
       "text": "تبي",
-      "startMs": 488,
-      "endMs": 674
+      "startMs": 453,
+      "endMs": 639
     },
     {
       "text": "الكهرباء",
-      "startMs": 697,
-      "endMs": 1301
+      "startMs": 662,
+      "endMs": 1220
     },
     {
       "text": "ما",
-      "startMs": 1359,
-      "endMs": 1428
+      "startMs": 1255,
+      "endMs": 1324
     },
     {
       "text": "تنقطع",
-      "startMs": 1463,
-      "endMs": 1858
+      "startMs": 1371,
+      "endMs": 1754
     },
     {
       "text": "عنك،",
-      "startMs": 1939,
-      "endMs": 2287
+      "startMs": 1812,
+      "endMs": 2125
     },
     {
       "text": "حتى",
-      "startMs": 2636,
-      "endMs": 2891
+      "startMs": 2497,
+      "endMs": 2857
     },
     {
       "text": "لو",
-      "startMs": 2926,
-      "endMs": 3019
+      "startMs": 2903,
+      "endMs": 3008
     },
     {
       "text": "طفى",
-      "startMs": 3065,
-      "endMs": 3239
+      "startMs": 3077,
+      "endMs": 3263
     },
     {
       "text": "الحي",
-      "startMs": 3263,
-      "endMs": 3565
+      "startMs": 3286,
+      "endMs": 3611
     },
     {
       "text": "كله؟",
-      "startMs": 3634,
-      "endMs": 3983
+      "startMs": 3681,
+      "endMs": 4006
     },
     {
       "text": "نظامك",
-      "startMs": 4377,
+      "startMs": 4401,
       "endMs": 4807
     },
     {
       "text": "ناقصه",
-      "startMs": 4876,
-      "endMs": 5167
+      "startMs": 4888,
+      "endMs": 5190
     },
     {
       "text": "بطاريات.",
-      "startMs": 5190,
-      "endMs": 5817
+      "startMs": 5214,
+      "endMs": 5840
     }
   ]
 }
