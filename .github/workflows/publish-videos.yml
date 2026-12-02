@@ -1,0 +1,22 @@
+# Puts videos that are already in renders/ on the Videos page (Releases → "videos").
+# Actions → Publish videos → Run workflow → files: e.g. "renders/ep02-v5-nasser.mp4 renders/x.mp4"
+name: Publish videos
+on:
+  workflow_dispatch:
+    inputs:
+      files:
+        description: "Paths in renders/ separated by spaces"
+        required: true
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { lfs: false }
+      - name: Upload to the Videos page
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FILES: ${{ inputs.files }}
+        run: bash scripts/publish-video.sh $FILES

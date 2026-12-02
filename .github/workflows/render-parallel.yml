@@ -223,3 +223,8 @@ jobs:
           git commit -m "Render: $OUTPUT ($COMP)"
           git pull --rebase origin "$GITHUB_REF_NAME"
           git push origin "HEAD:$GITHUB_REF_NAME"
+      - name: Publish on the Videos page (Releases → "videos")
+        if: needs.plan.outputs.save != 'no'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/publish-video.sh "renders/$OUTPUT.mp4"
