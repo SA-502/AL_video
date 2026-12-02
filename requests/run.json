@@ -1,8 +1,6 @@
 {
-  "task": "voice-test",
-  "video": "energy-cost",
-  "stability": 0.5,
-  "voices": [
-    { "name": "nasser", "id": "cFUFIbKkO2iZFwS8cRnY", "model": "eleven_v3", "seed": 20261201 }
-  ]
+  "task": "voice-from-recording",
+  "video": "rec-test",
+  "recording": "requests/recordings/hook.m4a",
+  "out": "nasser-rec"
 }
