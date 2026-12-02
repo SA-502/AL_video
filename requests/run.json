@@ -1,5 +1,11 @@
 {
-  "task": "asr-check",
+  "task": "voice-test",
   "video": "solar-blackout",
-  "takes": ["brian-v2"]
+  "stability": 0.6,
+  "style": 0.15,
+  "voices": [
+    { "name": "brian-s2", "id": "nPczCjzI2devNBz1zQrb", "model": "eleven_multilingual_v2", "seed": 7 },
+    { "name": "brian-s3", "id": "nPczCjzI2devNBz1zQrb", "model": "eleven_multilingual_v2", "seed": 1404 },
+    { "name": "brian-s4", "id": "nPczCjzI2devNBz1zQrb", "model": "eleven_multilingual_v2", "seed": 91 }
+  ]
 }

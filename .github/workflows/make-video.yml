@@ -120,7 +120,8 @@ jobs:
                 model=$(echo "$v" | jq -r ".model // \"$ELEVENLABS_MODEL_ID\"")
                 extra=""; [ "$(echo "$v" | jq -r '.mode // ""')" = "per-scene" ] && extra="--per-scene"
                 echo "=== $name ($id, $model)"
-                ELEVENLABS_MODEL_ID="$model" node scripts/voiceover.mjs "$VIDEO" --voice "$id" --out "$name" --force $extra || echo "FAILED: $name"
+                seed=$(echo "$v" | jq -r '.seed // 20261201')
+                ELEVENLABS_SEED="$seed" ELEVENLABS_MODEL_ID="$model" node scripts/voiceover.mjs "$VIDEO" --voice "$id" --out "$name" --force $extra || echo "FAILED: $name"
               done ;;
             render-only) echo "No voice step." ;;
             asr-check)
