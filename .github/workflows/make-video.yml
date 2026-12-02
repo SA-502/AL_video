@@ -130,6 +130,9 @@ jobs:
                 echo "=== $name ($id, $model)"
                 seed=$(echo "$v" | jq -r '.seed // 20261201')
                 ELEVENLABS_SEED="$seed" ELEVENLABS_MODEL_ID="$model" node scripts/voiceover.mjs "$VIDEO" --voice "$id" --out "$name" --force $extra || echo "FAILED: $name"
+                # Each take goes on the Videos page (Releases) so the owner can listen from the phone.
+                f="public/voiceover/$VIDEO/$name/_full.mp3"
+                [ -f "$f" ] && cp "$f" "/tmp/$VIDEO-$name.mp3" && GH_TOKEN="${{ github.token }}" bash scripts/publish-video.sh "/tmp/$VIDEO-$name.mp3" || true
               done ;;
             render-only) echo "No voice step." ;;
             voice-from-recording)

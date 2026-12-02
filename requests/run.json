@@ -1,6 +1,9 @@
 {
-  "task": "voice-from-recording",
+  "task": "voice-test",
   "video": "rec-test",
-  "recording": "requests/recordings/hook.m4a",
-  "out": "nasser-rec"
+  "stability": 0.5,
+  "voices": [
+    { "name": "nasser-v4", "id": "cFUFIbKkO2iZFwS8cRnY", "model": "eleven_v4", "seed": 20261201 },
+    { "name": "nasser-v3", "id": "cFUFIbKkO2iZFwS8cRnY", "model": "eleven_v3", "seed": 20261201 }
+  ]
 }
