@@ -1,0 +1,100 @@
+{
+  "hash": "efd81bb2976bb4c46284f0e3a5baa633fa807f0d",
+  "mode": "single",
+  "model": "eleven_v3",
+  "seed": 20261201,
+  "spoken": "وللأمانة: الرياح كمان رخيصة عالمياً، ثلاث سنت وشوي. بس شمسنا قوية طول السنة، وهذا اللي كسر الأرقام عندنا.",
+  "durationMs": 10130,
+  "words": [
+    {
+      "text": "وللأمانة:",
+      "startMs": 70,
+      "endMs": 950
+    },
+    {
+      "text": "الرياح",
+      "startMs": 1163,
+      "endMs": 1830
+    },
+    {
+      "text": "كمان",
+      "startMs": 1910,
+      "endMs": 2230
+    },
+    {
+      "text": "رخيصة",
+      "startMs": 2310,
+      "endMs": 2790
+    },
+    {
+      "text": "عالمياً،",
+      "startMs": 2854,
+      "endMs": 3270
+    },
+    {
+      "text": "ثلاث",
+      "startMs": 3622,
+      "endMs": 4070
+    },
+    {
+      "text": "سنت",
+      "startMs": 4170,
+      "endMs": 4470
+    },
+    {
+      "text": "وشوي.",
+      "startMs": 4550,
+      "endMs": 4870
+    },
+    {
+      "text": "بس",
+      "startMs": 5217,
+      "endMs": 5590
+    },
+    {
+      "text": "شمسنا",
+      "startMs": 5670,
+      "endMs": 5990
+    },
+    {
+      "text": "قوية",
+      "startMs": 6070,
+      "endMs": 6550
+    },
+    {
+      "text": "طول",
+      "startMs": 6690,
+      "endMs": 7110
+    },
+    {
+      "text": "السنة،",
+      "startMs": 7190,
+      "endMs": 7510
+    },
+    {
+      "text": "وهذا",
+      "startMs": 7883,
+      "endMs": 8470
+    },
+    {
+      "text": "اللي",
+      "startMs": 8497,
+      "endMs": 8630
+    },
+    {
+      "text": "كسر",
+      "startMs": 8710,
+      "endMs": 8950
+    },
+    {
+      "text": "الأرقام",
+      "startMs": 9010,
+      "endMs": 9670
+    },
+    {
+      "text": "عندنا.",
+      "startMs": 9750,
+      "endMs": 10070
+    }
+  ]
+}

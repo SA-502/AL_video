@@ -1,0 +1,125 @@
+{
+  "hash": "efd81bb2976bb4c46284f0e3a5baa633fa807f0d",
+  "mode": "single",
+  "model": "eleven_v3",
+  "seed": 20261201,
+  "spoken": "والخبر الحلو: تكلفة الكهرباء من الشمس نزلت حوالي تسعين بالمية، من ألفين وعشرة إلى ألفين وأربعة وعشرين. هذا حسب الوكالة الدولية للطاقة المتجددة.",
+  "durationMs": 13090,
+  "words": [
+    {
+      "text": "والخبر",
+      "startMs": 70,
+      "endMs": 790
+    },
+    {
+      "text": "الحلو:",
+      "startMs": 850,
+      "endMs": 1190
+    },
+    {
+      "text": "تكلفة",
+      "startMs": 1537,
+      "endMs": 2230
+    },
+    {
+      "text": "الكهرباء",
+      "startMs": 2294,
+      "endMs": 2870
+    },
+    {
+      "text": "من",
+      "startMs": 2923,
+      "endMs": 3030
+    },
+    {
+      "text": "الشمس",
+      "startMs": 3090,
+      "endMs": 3590
+    },
+    {
+      "text": "نزلت",
+      "startMs": 3670,
+      "endMs": 4150
+    },
+    {
+      "text": "حوالي",
+      "startMs": 4230,
+      "endMs": 4710
+    },
+    {
+      "text": "تسعين",
+      "startMs": 4817,
+      "endMs": 5430
+    },
+    {
+      "text": "بالمية،",
+      "startMs": 5510,
+      "endMs": 5990
+    },
+    {
+      "text": "من",
+      "startMs": 6283,
+      "endMs": 6550
+    },
+    {
+      "text": "ألفين",
+      "startMs": 6610,
+      "endMs": 6870
+    },
+    {
+      "text": "وعشرة",
+      "startMs": 6950,
+      "endMs": 7510
+    },
+    {
+      "text": "إلى",
+      "startMs": 7610,
+      "endMs": 7910
+    },
+    {
+      "text": "ألفين",
+      "startMs": 8010,
+      "endMs": 8470
+    },
+    {
+      "text": "وأربعة",
+      "startMs": 8577,
+      "endMs": 8950
+    },
+    {
+      "text": "وعشرين.",
+      "startMs": 9030,
+      "endMs": 9350
+    },
+    {
+      "text": "هذا",
+      "startMs": 9690,
+      "endMs": 10230
+    },
+    {
+      "text": "حسب",
+      "startMs": 10310,
+      "endMs": 10550
+    },
+    {
+      "text": "الوكالة",
+      "startMs": 10630,
+      "endMs": 11110
+    },
+    {
+      "text": "الدولية",
+      "startMs": 11163,
+      "endMs": 11670
+    },
+    {
+      "text": "للطاقة",
+      "startMs": 11777,
+      "endMs": 12310
+    },
+    {
+      "text": "المتجددة.",
+      "startMs": 12374,
+      "endMs": 13030
+    }
+  ]
+}

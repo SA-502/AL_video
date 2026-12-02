@@ -1,0 +1,115 @@
+{
+  "hash": "efd81bb2976bb4c46284f0e3a5baa633fa807f0d",
+  "mode": "single",
+  "model": "eleven_v3",
+  "seed": 20261201,
+  "spoken": "نبدأ بالأغلى: النووي. من أربعة عشر سنت، إلى اثنين وعشرين سنت للكيلوواط ساعة. لأن بناء المحطة يكلّف مليارات، ويبي سنين طويلة.",
+  "durationMs": 11890,
+  "words": [
+    {
+      "text": "نبدأ",
+      "startMs": 70,
+      "endMs": 550
+    },
+    {
+      "text": "بالأغلى:",
+      "startMs": 630,
+      "endMs": 1110
+    },
+    {
+      "text": "النووي.",
+      "startMs": 1510,
+      "endMs": 1990
+    },
+    {
+      "text": "من",
+      "startMs": 2257,
+      "endMs": 2630
+    },
+    {
+      "text": "أربعة",
+      "startMs": 2670,
+      "endMs": 3110
+    },
+    {
+      "text": "عشر",
+      "startMs": 3170,
+      "endMs": 3350
+    },
+    {
+      "text": "سنت،",
+      "startMs": 3470,
+      "endMs": 3830
+    },
+    {
+      "text": "إلى",
+      "startMs": 4080,
+      "endMs": 4230
+    },
+    {
+      "text": "اثنين",
+      "startMs": 4310,
+      "endMs": 4630
+    },
+    {
+      "text": "وعشرين",
+      "startMs": 4710,
+      "endMs": 5110
+    },
+    {
+      "text": "سنت",
+      "startMs": 5250,
+      "endMs": 5670
+    },
+    {
+      "text": "للكيلوواط",
+      "startMs": 5750,
+      "endMs": 6470
+    },
+    {
+      "text": "ساعة.",
+      "startMs": 6590,
+      "endMs": 6950
+    },
+    {
+      "text": "لأن",
+      "startMs": 7290,
+      "endMs": 7830
+    },
+    {
+      "text": "بناء",
+      "startMs": 7883,
+      "endMs": 8150
+    },
+    {
+      "text": "المحطة",
+      "startMs": 8214,
+      "endMs": 8710
+    },
+    {
+      "text": "يكلّف",
+      "startMs": 8870,
+      "endMs": 9430
+    },
+    {
+      "text": "مليارات،",
+      "startMs": 9490,
+      "endMs": 10150
+    },
+    {
+      "text": "ويبي",
+      "startMs": 10363,
+      "endMs": 10790
+    },
+    {
+      "text": "سنين",
+      "startMs": 10870,
+      "endMs": 11350
+    },
+    {
+      "text": "طويلة.",
+      "startMs": 11430,
+      "endMs": 11830
+    }
+  ]
+}

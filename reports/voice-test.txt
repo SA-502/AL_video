@@ -1,92 +1,19 @@
-=== nasser-s1 (cFUFIbKkO2iZFwS8cRnY, eleven_v3)
-… one request: 2256 chars, 19 scenes, model eleven_v3, seed 20261201
-✓ hook 8.5s, 19 words
-✓ one-panel 5.3s, 12 words
-✓ more-power 4.9s, 11 words
-✓ series 10.5s, 22 words
-✓ flat 7.7s, 17 words
-✓ tilt 12.2s, 25 words
-✓ dc-ac 13.8s, 27 words
-✓ inverter 6.0s, 11 words
-✓ night 2.3s, 7 words
-✓ grid 14.4s, 25 words
-✓ surplus 7.8s, 17 words
-✓ meter 11.7s, 22 words
-✓ shade 14.3s, 29 words
-✓ bypass 12.8s, 24 words
-✓ lineworker 11.1s, 23 words
-✓ anti-islanding 16.3s, 31 words
-✓ batteries 6.4s, 14 words
-✓ hybrid 17.3s, 28 words
-✓ cta 9.7s, 21 words
+=== nasser (cFUFIbKkO2iZFwS8cRnY, eleven_v3)
+… one request: 1988 chars, 15 scenes, model eleven_v3, seed 20261201
+✓ hook 12.9s, 24 words
+✓ unit 18.9s, 34 words
+✓ nuclear 11.9s, 21 words
+✓ coal 7.9s, 17 words
+✓ gas 8.3s, 17 words
+✓ fuel 8.4s, 15 words
+✓ solar 13.3s, 22 words
+✓ saudi 15.1s, 27 words
+✓ experiment 18.2s, 34 words
+✓ whynot 12.5s, 22 words
+✓ drop 13.1s, 23 words
+✓ wind 10.1s, 18 words
+✓ roof 10.8s, 21 words
+✓ hybrid 9.6s, 17 words
+✓ cta 14.3s, 28 words
 
-Done (single request). Full take kept in public/voiceover/solar-blackout/nasser-s1/_full.mp3
-=== nasser-s2 (cFUFIbKkO2iZFwS8cRnY, eleven_v3)
-… one request: 2256 chars, 19 scenes, model eleven_v3, seed 7
-✓ hook 9.3s, 19 words
-✓ one-panel 5.7s, 12 words
-✓ more-power 5.0s, 11 words
-✓ series 10.4s, 22 words
-✓ flat 7.5s, 17 words
-✓ tilt 12.8s, 25 words
-✓ dc-ac 14.2s, 27 words
-✓ inverter 5.6s, 11 words
-✓ night 2.3s, 7 words
-✓ grid 14.2s, 25 words
-✓ surplus 7.9s, 17 words
-✓ meter 11.9s, 22 words
-✓ shade 13.6s, 29 words
-✓ bypass 12.6s, 24 words
-✓ lineworker 11.4s, 23 words
-✓ anti-islanding 16.8s, 31 words
-✓ batteries 6.4s, 14 words
-✓ hybrid 16.4s, 28 words
-✓ cta 9.4s, 21 words
-
-Done (single request). Full take kept in public/voiceover/solar-blackout/nasser-s2/_full.mp3
-=== nasser-s3 (cFUFIbKkO2iZFwS8cRnY, eleven_v3)
-… one request: 2256 chars, 19 scenes, model eleven_v3, seed 1404
-✓ hook 7.9s, 19 words
-✓ one-panel 5.4s, 12 words
-✓ more-power 5.3s, 11 words
-✓ series 10.5s, 22 words
-✓ flat 7.7s, 17 words
-✓ tilt 12.4s, 25 words
-✓ dc-ac 13.6s, 27 words
-✓ inverter 5.8s, 11 words
-✓ night 2.3s, 7 words
-✓ grid 14.0s, 25 words
-✓ surplus 7.4s, 17 words
-✓ meter 11.7s, 22 words
-✓ shade 13.8s, 29 words
-✓ bypass 12.6s, 24 words
-✓ lineworker 10.6s, 23 words
-✓ anti-islanding 16.7s, 31 words
-✓ batteries 6.0s, 14 words
-✓ hybrid 16.6s, 28 words
-✓ cta 9.2s, 21 words
-
-Done (single request). Full take kept in public/voiceover/solar-blackout/nasser-s3/_full.mp3
-=== nasser-s4 (cFUFIbKkO2iZFwS8cRnY, eleven_v3)
-… one request: 2256 chars, 19 scenes, model eleven_v3, seed 91
-✓ hook 9.3s, 19 words
-✓ one-panel 6.1s, 12 words
-✓ more-power 5.5s, 11 words
-✓ series 11.2s, 22 words
-✓ flat 8.4s, 17 words
-✓ tilt 14.2s, 25 words
-✓ dc-ac 16.0s, 27 words
-✓ inverter 6.4s, 11 words
-✓ night 2.7s, 7 words
-✓ grid 14.6s, 25 words
-✓ surplus 8.2s, 17 words
-✓ meter 12.7s, 22 words
-✓ shade 15.1s, 29 words
-✓ bypass 13.9s, 24 words
-✓ lineworker 11.8s, 23 words
-✓ anti-islanding 18.1s, 31 words
-✓ batteries 6.7s, 14 words
-✓ hybrid 17.2s, 28 words
-✓ cta 9.8s, 21 words
-
-Done (single request). Full take kept in public/voiceover/solar-blackout/nasser-s4/_full.mp3
+Done (single request). Full take kept in public/voiceover/energy-cost/nasser/_full.mp3

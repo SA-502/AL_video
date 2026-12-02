@@ -1,0 +1,120 @@
+{
+  "hash": "efd81bb2976bb4c46284f0e3a5baa633fa807f0d",
+  "mode": "single",
+  "model": "eleven_v3",
+  "seed": 20261201,
+  "spoken": "طيب، لو الشمس بهالرخص، ليش لسه نحرق نفط؟ لأن هذي الأسعار لمحطات ضخمة، والشمس تغيب بالليل. وبيتك يبي كهرباء أربع وعشرين ساعة.",
+  "durationMs": 12490,
+  "words": [
+    {
+      "text": "طيب،",
+      "startMs": 70,
+      "endMs": 510
+    },
+    {
+      "text": "لو",
+      "startMs": 777,
+      "endMs": 910
+    },
+    {
+      "text": "الشمس",
+      "startMs": 990,
+      "endMs": 1390
+    },
+    {
+      "text": "بهالرخص،",
+      "startMs": 1443,
+      "endMs": 2030
+    },
+    {
+      "text": "ليش",
+      "startMs": 2310,
+      "endMs": 2750
+    },
+    {
+      "text": "لسه",
+      "startMs": 2830,
+      "endMs": 3070
+    },
+    {
+      "text": "نحرق",
+      "startMs": 3150,
+      "endMs": 3470
+    },
+    {
+      "text": "نفط؟",
+      "startMs": 3550,
+      "endMs": 3790
+    },
+    {
+      "text": "لأن",
+      "startMs": 4130,
+      "endMs": 4670
+    },
+    {
+      "text": "هذي",
+      "startMs": 4750,
+      "endMs": 4990
+    },
+    {
+      "text": "الأسعار",
+      "startMs": 5038,
+      "endMs": 5550
+    },
+    {
+      "text": "لمحطات",
+      "startMs": 5630,
+      "endMs": 6510
+    },
+    {
+      "text": "ضخمة،",
+      "startMs": 6590,
+      "endMs": 6910
+    },
+    {
+      "text": "والشمس",
+      "startMs": 7370,
+      "endMs": 7950
+    },
+    {
+      "text": "تغيب",
+      "startMs": 8057,
+      "endMs": 8430
+    },
+    {
+      "text": "بالليل.",
+      "startMs": 8470,
+      "endMs": 8830
+    },
+    {
+      "text": "وبيتك",
+      "startMs": 9110,
+      "endMs": 9790
+    },
+    {
+      "text": "يبي",
+      "startMs": 9870,
+      "endMs": 10110
+    },
+    {
+      "text": "كهرباء",
+      "startMs": 10190,
+      "endMs": 10670
+    },
+    {
+      "text": "أربع",
+      "startMs": 10830,
+      "endMs": 11310
+    },
+    {
+      "text": "وعشرين",
+      "startMs": 11390,
+      "endMs": 11870
+    },
+    {
+      "text": "ساعة.",
+      "startMs": 11990,
+      "endMs": 12430
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "hash": "efd81bb2976bb4c46284f0e3a5baa633fa807f0d",
+  "mode": "single",
+  "model": "eleven_v3",
+  "seed": 20261201,
+  "spoken": "كم تكلّف الطاقة الشمسيّة عندك؟ تختلف من بيت لبيت. راسل مهندس طاقات بديلة على الواتساب، ويحسبها لك على فاتورتك. وأرسل المقطع لصاحبك اللي ما يصدّق إن الشمس أرخص.",
+  "durationMs": 14343,
+  "words": [
+    {
+      "text": "كم",
+      "startMs": 70,
+      "endMs": 283
+    },
+    {
+      "text": "تكلّف",
+      "startMs": 403,
+      "endMs": 843
+    },
+    {
+      "text": "الطاقة",
+      "startMs": 883,
+      "endMs": 1243
+    },
+    {
+      "text": "الشمسية",
+      "startMs": 1291,
+      "endMs": 1803
+    },
+    {
+      "text": "عندك؟",
+      "startMs": 1883,
+      "endMs": 2203
+    },
+    {
+      "text": "تختلف",
+      "startMs": 2563,
+      "endMs": 3163
+    },
+    {
+      "text": "من",
+      "startMs": 3216,
+      "endMs": 3323
+    },
+    {
+      "text": "بيت",
+      "startMs": 3443,
+      "endMs": 3803
+    },
+    {
+      "text": "لبيت.",
+      "startMs": 3883,
+      "endMs": 4203
+    },
+    {
+      "text": "راسل",
+      "startMs": 4603,
+      "endMs": 5083
+    },
+    {
+      "text": "مهندس",
+      "startMs": 5147,
+      "endMs": 5483
+    },
+    {
+      "text": "طاقات",
+      "startMs": 5563,
+      "endMs": 5963
+    },
+    {
+      "text": "بديلة",
+      "startMs": 6043,
+      "endMs": 6363
+    },
+    {
+      "text": "على",
+      "startMs": 6403,
+      "endMs": 6523
+    },
+    {
+      "text": "الواتساب،",
+      "startMs": 6576,
+      "endMs": 7083
+    },
+    {
+      "text": "ويحسبها",
+      "startMs": 7323,
+      "endMs": 8043
+    },
+    {
+      "text": "لك",
+      "startMs": 8150,
+      "endMs": 8363
+    },
+    {
+      "text": "على",
+      "startMs": 8443,
+      "endMs": 8683
+    },
+    {
+      "text": "فاتورتك.",
+      "startMs": 8763,
+      "endMs": 9323
+    },
+    {
+      "text": "وأرسل",
+      "startMs": 9643,
+      "endMs": 10283
+    },
+    {
+      "text": "المقطع",
+      "startMs": 10343,
+      "endMs": 10763
+    },
+    {
+      "text": "لصاحبك",
+      "startMs": 10843,
+      "endMs": 11403
+    },
+    {
+      "text": "اللي",
+      "startMs": 11510,
+      "endMs": 11803
+    },
+    {
+      "text": "ما",
+      "startMs": 11883,
+      "endMs": 12043
+    },
+    {
+      "text": "يصدّق",
+      "startMs": 12123,
+      "endMs": 12683
+    },
+    {
+      "text": "إن",
+      "startMs": 12816,
+      "endMs": 13083
+    },
+    {
+      "text": "الشمس",
+      "startMs": 13163,
+      "endMs": 13723
+    },
+    {
+      "text": "أرخص.",
+      "startMs": 13803,
+      "endMs": 14283
+    }
+  ]
+}

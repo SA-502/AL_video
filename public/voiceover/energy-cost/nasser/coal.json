@@ -1,0 +1,95 @@
+{
+  "hash": "efd81bb2976bb4c46284f0e3a5baa633fa807f0d",
+  "mode": "single",
+  "model": "eleven_v3",
+  "seed": 20261201,
+  "spoken": "الفحم أرخص شوي: من سبعة، إلى سبعة عشر سنت. بس أنت تشتري الوقود، طول ما المحطة شغّالة.",
+  "durationMs": 7870,
+  "words": [
+    {
+      "text": "الفحم",
+      "startMs": 70,
+      "endMs": 610
+    },
+    {
+      "text": "أرخص",
+      "startMs": 717,
+      "endMs": 1090
+    },
+    {
+      "text": "شوي:",
+      "startMs": 1210,
+      "endMs": 1490
+    },
+    {
+      "text": "من",
+      "startMs": 1730,
+      "endMs": 2050
+    },
+    {
+      "text": "سبعة،",
+      "startMs": 2157,
+      "endMs": 2450
+    },
+    {
+      "text": "إلى",
+      "startMs": 2610,
+      "endMs": 2850
+    },
+    {
+      "text": "سبعة",
+      "startMs": 2957,
+      "endMs": 3410
+    },
+    {
+      "text": "عشر",
+      "startMs": 3470,
+      "endMs": 3650
+    },
+    {
+      "text": "سنت.",
+      "startMs": 3770,
+      "endMs": 4130
+    },
+    {
+      "text": "بس",
+      "startMs": 4397,
+      "endMs": 4770
+    },
+    {
+      "text": "أنت",
+      "startMs": 4850,
+      "endMs": 5090
+    },
+    {
+      "text": "تشتري",
+      "startMs": 5170,
+      "endMs": 5490
+    },
+    {
+      "text": "الوقود،",
+      "startMs": 5517,
+      "endMs": 6050
+    },
+    {
+      "text": "طول",
+      "startMs": 6350,
+      "endMs": 6530
+    },
+    {
+      "text": "ما",
+      "startMs": 6583,
+      "endMs": 6690
+    },
+    {
+      "text": "المحطة",
+      "startMs": 6738,
+      "endMs": 7250
+    },
+    {
+      "text": "شغّالة.",
+      "startMs": 7370,
+      "endMs": 7810
+    }
+  ]
+}
