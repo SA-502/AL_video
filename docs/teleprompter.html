@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="ar" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>شاشة القراءة</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;900&display=swap">
+<style>
+  /* Layout: one tall reading stage, a thin top bar, a thumb-reach control strip at the bottom. Dark on purpose: it is read in a dim room, next to a mic. */
+  :root {
+    --bg: #0d1117;
+    --panel: #161c26;
+    --line: #263042;
+    --fg: #f3f6fb;
+    --dim: #5b6a82;
+    --accent: #f5b83d;
+    --ok: #3fd98a;
+    --font: "Cairo", "Segoe UI", Tahoma, sans-serif;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--font);
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    -webkit-tap-highlight-color: transparent;
+  }
+  button, select, input { font: inherit; color: inherit; }
+  button:focus-visible, select:focus-visible, input:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+  .bar { display: flex; align-items: center; gap: 10px; padding-block: 10px; flex-wrap: wrap; }
+  .bar select {
+    flex: 1 1 200px; min-width: 0; background: var(--panel); border: 1px solid var(--line);
+    border-radius: 12px; padding: 10px 12px; font-size: 16px; font-weight: 700;
+  }
+  .tabs { display: flex; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 3px; }
+  .tabs button { background: none; border: 0; padding: 8px 14px; border-radius: 9px; font-weight: 700; font-size: 15px; color: var(--dim); cursor: pointer; }
+  .tabs button[aria-pressed="true"] { background: var(--accent); color: #1a1405; }
+
+  .meta { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding-bottom: 6px; color: var(--dim); font-size: 15px; font-weight: 700; }
+  .meta b { color: var(--fg); font-size: 18px; }
+  .meta .done { color: var(--ok); }
+  .dots { display: flex; gap: 4px; padding-bottom: 8px; }
+  .dots i { flex: 1; height: 5px; border-radius: 3px; background: var(--line); }
+  .dots i.rec { background: var(--ok); }
+  .dots i.cur { background: var(--accent); }
+
+  .stage { flex: 1 1 auto; min-height: 0; overflow-y: auto; position: relative; padding-block: 6vh 30vh; scroll-behavior: auto; }
+  .stage.mirror { transform: scaleX(-1); }
+  .line { font-weight: 900; line-height: 1.55; margin: 0 0 0.55em; color: var(--dim); transition: color .15s; text-wrap: balance; cursor: pointer; }
+  .line.act { color: var(--fg); }
+  .line.past { color: #3a4659; }
+  .sep { margin: 1.2em 0 0.4em; color: var(--accent); font-size: 15px; font-weight: 700; letter-spacing: .02em; border-top: 1px dashed var(--line); padding-top: 10px; }
+
+  .ctrl { display: grid; grid-template-columns: 1fr 1.6fr 1fr; gap: 10px; padding-block: 10px; }
+  .ctrl button {
+    border: 0; border-radius: 16px; padding: 16px 8px; font-size: 20px; font-weight: 900; cursor: pointer;
+    background: var(--panel); border: 1px solid var(--line);
+  }
+  .ctrl .go { background: var(--accent); color: #1a1405; border-color: var(--accent); }
+  .ctrl .rec { background: var(--ok); color: #05200f; border-color: var(--ok); }
+  .opts { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; padding-bottom: calc(10px + env(safe-area-inset-bottom, 0px)); color: var(--dim); font-size: 14px; font-weight: 700; }
+  .opts label { display: flex; align-items: center; gap: 8px; }
+  .opts input[type="range"] { width: 120px; accent-color: var(--accent); }
+  .hint { color: var(--dim); font-size: 14px; padding-bottom: 6px; line-height: 1.5; }
+  @media (prefers-reduced-motion: reduce) { .line { transition: none; } }
+</style>
+</head>
+<body>
+
+
+<div class="bar">
+  <select id="ep" aria-label="الحلقة"></select>
+  <div class="tabs" role="group" aria-label="طريقة العرض">
+    <button id="tabStep" aria-pressed="true">جملة جملة</button>
+    <button id="tabScroll" aria-pressed="false">تمرير</button>
+  </div>
+</div>
+<div class="meta"><span>المشهد <b id="sc">1</b> من <span id="tot">0</span> · <span id="wc"></span> كلمة</span><span id="state"></span></div>
+<div class="dots" id="dots" aria-hidden="true"></div>
+
+<div class="stage" id="stage" tabindex="0"></div>
+
+<p class="hint" id="hint"></p>
+<div class="ctrl">
+  <button id="prev" aria-label="السابق">السابق</button>
+  <button id="next" class="go">التالي</button>
+  <button id="mark" class="rec">سجّلته ✓</button>
+</div>
+<div class="opts">
+  <label>حجم الخط <input id="size" type="range" min="28" max="84" value="52"></label>
+  <label id="speedWrap" hidden>السرعة <input id="speed" type="range" min="10" max="140" value="45"></label>
+  <label><input id="mirror" type="checkbox"> مقلوب (للمرآة)</label>
+</div>
+
+<script>
+const DATA = {"ep3": {"title": "الحلقة 3: وش أرخص مصدر للكهرباء؟", "scenes": [{"id": "hook", "text": "كل صيف، السعودية تحرق حوالي ستمية ألف برميل نفط… كل يوم… عشان تبرّد بيوتنا. طيب، وش أرخص مصدر نولّد منه الكهرباء؟ والجواب يمكن يفاجئك."}, {"id": "unit", "text": "عشان نقارن بالعدل، نحتاج مقياس واحد: كم يكلّف الكيلوواط ساعة؟ يعني مكيف صغير يشتغل ساعة كاملة. ونحسبها على عمر المحطة كله: كل اللي صرفناه على البناء والصيانة والوقود، مقسوم على كل الكهرباء اللي طلّعتها."}, {"id": "nuclear", "text": "نبدأ بالأغلى: النووي. من أربعة عشر سنت، إلى اثنين وعشرين سنت للكيلوواط ساعة. لأن بناء المحطة يكلّف مليارات، ويبي سنين طويلة."}, {"id": "coal", "text": "الفحم أرخص شوي: من سبعة، إلى سبعة عشر سنت. بس أنت تشتري الوقود، طول ما المحطة شغّالة."}, {"id": "gas", "text": "والغاز أحسن: من خمسة، إلى أحد عشر سنت. بس برضه، كل ما شغّلت المحطة، تدفع ثمن الغاز."}, {"id": "fuel", "text": "يعني كل هالمصادر تشترك في شي واحد: عدّاد الوقود ما يوقف. والفاتورة تكبر كل ساعة."}, {"id": "solar", "text": "ومحطة الطاقة الشمسية؟ تدفع تكلفتها مرة وحدة، وبعدها الشمس تشتغل مجاناً. المتوسط العالمي في ألفين وأربعة وعشرين: أربعة سنت للكيلوواط ساعة تقريباً."}, {"id": "saudi", "text": "والسعودية عندها قصة أحلى. في ألفين وواحد وعشرين، مشروع الشعيبة قدّم عرض: سنت واحد وأربعة بالمية للكيلوواط ساعة. أرخص عرض في العالم وقتها. يعني حوالي أربع هللات!"}, {"id": "experiment", "text": "خلنا نجرّب بالأرقام. معك ريال واحد، كم كيلوواط ساعة يشتري؟ من النووي: كيلو ونص تقريباً. من الفحم: اثنين. من الغاز: ثلاثة وشوي. من الشمس عالمياً: ستة. ومن الشمس في السعودية؟ أكثر من خمسة وعشرين!"}, {"id": "whynot", "text": "طيب، لو الشمس بهالرخص، ليش لسه نحرق نفط؟ لأن هذي الأسعار لمحطات ضخمة، والشمس تغيب بالليل. وبيتك يبي كهرباء أربع وعشرين ساعة."}, {"id": "drop", "text": "والخبر الحلو: تكلفة الكهرباء من الشمس نزلت حوالي تسعين بالمية، من ألفين وعشرة إلى ألفين وأربعة وعشرين. هذا حسب الوكالة الدولية للطاقة المتجددة."}, {"id": "wind", "text": "وللأمانة: الرياح كمان رخيصة عالمياً، ثلاث سنت وشوي. بس شمسنا قوية طول السنة، وهذا اللي كسر الأرقام عندنا."}, {"id": "roof", "text": "وعلى سطح بيتك؟ التكلفة أعلى من المحطات الضخمة. بس دراسة على الرياض قدّرت استرداد تكلفة النظام بين سبع وإحدى عشرة سنة."}, {"id": "hybrid", "text": "والليل؟ حليناه في الحلقة اللي فاتت: ألواح، وإنفيرتر هجين، وبطاريات. فتستفيد من الشمس حتى بعد ما تغيب."}, {"id": "cta", "text": "كم تكلّف الطاقة الشمسية عندك؟ تختلف من بيت لبيت. راسل مهندس طاقات بديلة على الواتساب، ويحسبها لك على فاتورتك. وأرسل المقطع لصاحبك اللي ما يصدّق إن الشمس أرخص."}]}, "ep2": {"title": "الحلقة 2: ليش الألواح تطفي وقت الانقطاع؟", "scenes": [{"id": "hook", "text": "ليش الألواح الشمسية تطفي، أول ما تنقطع الكهرباء… والشمس في عز قوتها؟ خلنا نبني النظام من الصفر، ونعرف السبب."}, {"id": "one-panel", "text": "تبدأ بلوح واحد على السطح، وتوصله بلمبة… ومبروك، صار عندك طاقة شمسية."}, {"id": "more-power", "text": "بس اللوح الواحد يشغّل كم لمبة بس… والمكيف يبي أضعاف هالطاقة."}, {"id": "series", "text": "فتصفّ عشرة ألواح، وتشبك كل لوح في اللي بعده. عشرة ألواح، تعطيك عشرة أضعاف الطاقة. وهذا اسمه: التوصيل على التوالي."}, {"id": "flat", "text": "بس وهي نايمة على السطح، الغبار يتكدّس عليها… والشمس عندنا تمر من جهة الجنوب، فتضربها بزاوية مايلة."}, {"id": "tilt", "text": "فتركّبها على هياكل مايلة باتجاه الجنوب، بزاوية قريبة من خط العرض. في الرياض، حوالي خمس وعشرين درجة. الشمس تضربها مباشرة، والغبار ما يثبت عليها بسهولة."}, {"id": "dc-ac", "text": "بس الألواح تطلّع تيار مستمر، يمشي باتجاه واحد. وبيتك يشتغل على تيار متردد، يروح ويرجع ستين مرة في الثانية. وعلى التيار المستمر، ضاغط المكيف ما يدور أصلاً."}, {"id": "inverter", "text": "فتحط جهاز يقلب التيار رايح جاي، بنفس السرعة… وهذا هو الإنفيرتر."}, {"id": "night", "text": "بس في الليل… الألواح ما تطلّع شي."}, {"id": "grid", "text": "فتخليك موصول بكهرباء الشارع. الإنفيرتر يدخل على لوحة الكهرباء، جنب خط الشركة. بالنهار، بيتك ياخذ من الشمس، وبالليل من الشبكة. وهذا اسمه: النظام المتصل بالشبكة."}, {"id": "surplus", "text": "بس وقت الظهر، الألواح تنتج أكثر من حاجة بيتك… والزايد يطلع للشارع، بدون ما أحد يحسبه لك."}, {"id": "meter", "text": "فتركّب لك شركة الكهرباء عداد ثنائي الاتجاه: يحسب اللي تسحبه بالليل، واللي تصدّره بالنهار… والفايض ينحسب لك في الفاتورة. وتنزل فاتورتك."}, {"id": "shade", "text": "لين جا يوم، وظل خزان الماء غطى لوح واحد بس. ولأن الألواح كلها على خط واحد، هاللوح يبطّئ التيار عن الكل… مثل سيارة واقفة بنص المسار، توقف الطريق كله."}, {"id": "bypass", "text": "والحل في الصندوق الأسود ورا كل لوح: فيه دايودات، تفتح للتيار طريق جانبي يتجاوز الخلايا المظللة. فالظل على لوح واحد… ما يوقف الصف كله."}, {"id": "lineworker", "text": "طيب، ليش ألواحك تطفي يوم تنقطع الكهرباء عن الحي؟ لو كمّلت ترسل كهرباء للشارع، فني الكهرباء اللي يصلّح الخط بيحسبه مفصول… ويتكهرب."}, {"id": "anti-islanding", "text": "عشان كذا، الإنفيرتر يراقب كهرباء الشارع طول الوقت. إذا انقطعت، يفصل نفسه فوراً، عشان يكون الخط مفصول فعلاً. يعني إذا طفى بيتك وقت الانقطاع… ألواحك ما خربت. الإنفيرتر قاعد يحمي الفني."}, {"id": "batteries", "text": "وإذا تبي الكهرباء ما تنقطع عنك، حتى لو طفى الحي كله؟ نظامك ناقصه بطاريات."}, {"id": "hybrid", "text": "فتبدّل الإنفيرتر بواحد هجين، وتضيف بطاريات تخزّن الزايد من الظهر. وإذا انقطعت الكهرباء، يفصل بيتك عن الشارع… فالفني بأمان، وأنوارك شغالة من البطاريات. وهذا هو: النظام الهجين."}, {"id": "cta", "text": "أرسل المقطع لصاحبك اللي كل سنة يقول: بركّب طاقة شمسية. وإذا تبي نحسب لك نظامك، راسل مهندس طاقات بديلة على الواتساب."}]}};
+const $ = (id) => document.getElementById(id);
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
+};
+const state = { ep: store.get("ep", "ep3"), mode: "step", scene: 0, line: 0, playing: false, raf: 0, last: 0 };
+
+const split = (t) => t.split(/(?<=[.؟!…])\s+/).map((s) => s.trim()).filter(Boolean);
+const scenes = () => DATA[state.ep].scenes.map((s) => ({ ...s, lines: split(s.text) }));
+const wordsOf = (t) => t.split(/\s+/).filter(Boolean).length;
+const recKey = () => "rec-" + state.ep;
+const recorded = () => store.get(recKey(), {});
+
+function setSize() {
+  const px = +$("size").value;
+  $("stage").style.fontSize = px + "px";
+  store.set("size", px);
+}
+
+function renderDots() {
+  const sc = scenes(), rec = recorded();
+  $("dots").innerHTML = sc.map((s, i) => `<i class="${rec[s.id] ? "rec" : ""} ${i === state.scene ? "cur" : ""}"></i>`).join("");
+  $("tot").textContent = sc.length;
+}
+
+function renderStep() {
+  const sc = scenes(), s = sc[state.scene];
+  $("sc").textContent = state.scene + 1;
+  $("wc").textContent = wordsOf(s.text);
+  const isRec = !!recorded()[s.id];
+  $("state").innerHTML = isRec ? '<span class="done">✓ مسجّل</span>' : "لم يُسجَّل بعد";
+  $("mark").textContent = isRec ? "ألغِ التسجيل" : "سجّلته ✓";
+  $("stage").innerHTML = s.lines.map((l, i) => `<p class="line ${i === state.line ? "act" : i < state.line ? "past" : ""}" data-i="${i}" dir="rtl">${l}</p>`).join("");
+  $("stage").scrollTop = 0;
+  const act = $("stage").querySelector(".act");
+  if (act) act.scrollIntoView({ block: "center" });
+  renderDots();
+}
+
+function renderScroll() {
+  const sc = scenes();
+  $("stage").innerHTML = sc.map((s, i) => `<div class="sep" dir="rtl">المشهد ${i + 1} من ${sc.length}</div>` + s.lines.map((l) => `<p class="line act" dir="rtl">${l}</p>`).join("")).join("");
+  $("stage").scrollTop = 0;
+  $("sc").textContent = "-";
+  $("wc").textContent = sc.reduce((n, s) => n + wordsOf(s.text), 0);
+  $("state").textContent = "";
+  renderDots();
+}
+
+function render() {
+  stopScroll();
+  const scroll = state.mode === "scroll";
+  $("tabStep").setAttribute("aria-pressed", String(!scroll));
+  $("tabScroll").setAttribute("aria-pressed", String(scroll));
+  $("speedWrap").hidden = !scroll;
+  $("mark").hidden = scroll;
+  $("prev").hidden = scroll;
+  $("next").textContent = scroll ? "ابدأ التمرير" : "التالي";
+  $("hint").textContent = scroll
+    ? "اضغط ابدأ التمرير، واقرأ بالسرعة اللي تناسبك. اضغط أي مكان على النص للإيقاف."
+    : "اقرأ الجملة اللي مضيّئة، واضغط التالي (أو لمس النص) تنتقل للجملة اللي بعدها. سجّل كل مشهد بملف صوتي لحاله.";
+  scroll ? renderScroll() : renderStep();
+}
+
+function next() {
+  const sc = scenes();
+  if (state.mode === "scroll") return toggleScroll();
+  const s = sc[state.scene];
+  if (state.line < s.lines.length - 1) { state.line++; }
+  else if (state.scene < sc.length - 1) { state.scene++; state.line = 0; }
+  persist(); renderStep();
+}
+function prev() {
+  const sc = scenes();
+  if (state.line > 0) { state.line--; }
+  else if (state.scene > 0) { state.scene--; state.line = sc[state.scene].lines.length - 1; }
+  persist(); renderStep();
+}
+function persist() { store.set("pos-" + state.ep, [state.scene, state.line]); }
+
+function toggleScroll() {
+  if (state.playing) return stopScroll();
+  state.playing = true; state.last = 0;
+  $("next").textContent = "إيقاف";
+  const tick = (t) => {
+    if (!state.playing) return;
+    if (state.last) $("stage").scrollTop += ((+$("speed").value) * (t - state.last)) / 1000;
+    state.last = t;
+    state.raf = requestAnimationFrame(tick);
+  };
+  state.raf = requestAnimationFrame(tick);
+}
+function stopScroll() {
+  state.playing = false;
+  cancelAnimationFrame(state.raf);
+  if (state.mode === "scroll") $("next").textContent = "ابدأ التمرير";
+}
+
+$("ep").innerHTML = Object.entries(DATA).map(([k, v]) => `<option value="${k}">${v.title}</option>`).join("");
+$("ep").value = state.ep;
+$("ep").onchange = () => {
+  state.ep = $("ep").value; store.set("ep", state.ep);
+  const p = store.get("pos-" + state.ep, [0, 0]); state.scene = p[0]; state.line = p[1];
+  render();
+};
+$("tabStep").onclick = () => { state.mode = "step"; render(); };
+$("tabScroll").onclick = () => { state.mode = "scroll"; render(); };
+$("next").onclick = next;
+$("prev").onclick = prev;
+$("mark").onclick = () => {
+  const s = scenes()[state.scene], r = recorded();
+  r[s.id] = !r[s.id]; store.set(recKey(), r);
+  if (r[s.id] && state.scene < scenes().length - 1) { state.scene++; state.line = 0; persist(); }
+  renderStep();
+};
+$("size").oninput = setSize;
+$("mirror").onchange = () => $("stage").classList.toggle("mirror", $("mirror").checked);
+$("stage").onclick = (e) => {
+  if (state.mode === "scroll") { if (state.playing) stopScroll(); return; }
+  const p = e.target.closest(".line");
+  if (p) { state.line = +p.dataset.i; persist(); renderStep(); }
+};
+document.addEventListener("keydown", (e) => {
+  if (e.key === "ArrowLeft" || e.key === " " || e.key === "Enter") { e.preventDefault(); next(); }
+  if (e.key === "ArrowRight") { e.preventDefault(); prev(); }
+});
+
+$("size").value = store.get("size", 52);
+setSize();
+{ const p = store.get("pos-" + state.ep, [0, 0]); state.scene = Math.min(p[0], scenes().length - 1); state.line = Math.min(p[1], scenes()[state.scene].lines.length - 1); }
+render();
+</script>
+
+</body>
+</html>
