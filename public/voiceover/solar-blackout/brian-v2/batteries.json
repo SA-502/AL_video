@@ -1,80 +1,80 @@
 {
-  "hash": "294369bbc3679bc9e997587fece94d31ea653b76",
+  "hash": "26ff96ca8456c3f221b79d3ea140738c3d4cf7f6",
   "mode": "single",
   "model": "eleven_multilingual_v2",
   "seed": 20261201,
   "spoken": "وإذا تِبي الكهرباء ما تنقطع عنك، حتى لو طفى الحي كلّه؟ نظامك ناقصه بطاريات.",
-  "durationMs": 6040,
+  "durationMs": 5923,
   "words": [
     {
       "text": "وإذا",
       "startMs": 70,
-      "endMs": 419
+      "endMs": 418
     },
     {
       "text": "تبي",
       "startMs": 465,
-      "endMs": 651
+      "endMs": 662
     },
     {
       "text": "الكهرباء",
-      "startMs": 674,
-      "endMs": 1173
+      "startMs": 685,
+      "endMs": 1219
     },
     {
       "text": "ما",
-      "startMs": 1197,
-      "endMs": 1255
+      "startMs": 1254,
+      "endMs": 1335
     },
     {
       "text": "تنقطع",
-      "startMs": 1301,
-      "endMs": 1707
+      "startMs": 1382,
+      "endMs": 1765
     },
     {
       "text": "عنك،",
-      "startMs": 1742,
-      "endMs": 2102
+      "startMs": 1812,
+      "endMs": 2160
     },
     {
       "text": "حتى",
-      "startMs": 2462,
-      "endMs": 2752
+      "startMs": 2485,
+      "endMs": 2810
     },
     {
       "text": "لو",
-      "startMs": 2799,
-      "endMs": 2868
+      "startMs": 2856,
+      "endMs": 2938
     },
     {
       "text": "طفى",
-      "startMs": 2915,
-      "endMs": 3112
+      "startMs": 3007,
+      "endMs": 3205
     },
     {
       "text": "الحي",
-      "startMs": 3135,
-      "endMs": 3437
+      "startMs": 3228,
+      "endMs": 3530
     },
     {
       "text": "كله؟",
-      "startMs": 3519,
-      "endMs": 3844
+      "startMs": 3565,
+      "endMs": 3901
     },
     {
       "text": "نظامك",
-      "startMs": 4447,
-      "endMs": 4865
+      "startMs": 4319,
+      "endMs": 4749
     },
     {
       "text": "ناقصه",
-      "startMs": 4935,
-      "endMs": 5283
+      "startMs": 4842,
+      "endMs": 5155
     },
     {
       "text": "بطاريات.",
-      "startMs": 5306,
-      "endMs": 5980
+      "startMs": 5190,
+      "endMs": 5863
     }
   ]
 }

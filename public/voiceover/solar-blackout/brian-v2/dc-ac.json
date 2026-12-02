@@ -1,145 +1,145 @@
 {
-  "hash": "294369bbc3679bc9e997587fece94d31ea653b76",
+  "hash": "26ff96ca8456c3f221b79d3ea140738c3d4cf7f6",
   "mode": "single",
   "model": "eleven_multilingual_v2",
   "seed": 20261201,
   "spoken": "بس الألواح تطلّع تيار مستمر، يمشي باتجاه واحد. وبيتك يشتغل على تيار متردّد، يروح ويرجع ستّين مرة في الثانية. وعلى التيار المستمر، ضاغط المكيّف ما يدور أصلاً.",
-  "durationMs": 12180,
+  "durationMs": 12379,
   "words": [
     {
       "text": "بس",
       "startMs": 70,
-      "endMs": 279
+      "endMs": 268
     },
     {
       "text": "الألواح",
-      "startMs": 325,
-      "endMs": 778
+      "startMs": 326,
+      "endMs": 790
     },
     {
       "text": "تطلّع",
-      "startMs": 848,
-      "endMs": 1242
+      "startMs": 883,
+      "endMs": 1208
     },
     {
       "text": "تيار",
-      "startMs": 1300,
-      "endMs": 1544
+      "startMs": 1278,
+      "endMs": 1545
     },
     {
       "text": "مستمر،",
-      "startMs": 1591,
-      "endMs": 2055
+      "startMs": 1568,
+      "endMs": 2044
     },
     {
       "text": "يمشي",
-      "startMs": 2427,
-      "endMs": 2752
+      "startMs": 2474,
+      "endMs": 2810
     },
     {
       "text": "باتجاه",
-      "startMs": 2798,
-      "endMs": 3239
+      "startMs": 2857,
+      "endMs": 3263
     },
     {
       "text": "واحد.",
-      "startMs": 3286,
-      "endMs": 3669
+      "startMs": 3321,
+      "endMs": 3704
     },
     {
       "text": "وبيتك",
-      "startMs": 4052,
-      "endMs": 4563
+      "startMs": 4145,
+      "endMs": 4598
     },
     {
       "text": "يشتغل",
-      "startMs": 4621,
-      "endMs": 4958
+      "startMs": 4645,
+      "endMs": 5028
     },
     {
       "text": "على",
-      "startMs": 5016,
-      "endMs": 5120
+      "startMs": 5109,
+      "endMs": 5225
     },
     {
       "text": "تيار",
-      "startMs": 5189,
-      "endMs": 5410
+      "startMs": 5295,
+      "endMs": 5574
     },
     {
       "text": "متردد،",
-      "startMs": 5445,
-      "endMs": 5979
+      "startMs": 5608,
+      "endMs": 6166
     },
     {
       "text": "يروح",
-      "startMs": 6350,
-      "endMs": 6675
+      "startMs": 6514,
+      "endMs": 6851
     },
     {
       "text": "ويرجع",
-      "startMs": 6722,
-      "endMs": 7082
+      "startMs": 6909,
+      "endMs": 7245
     },
     {
       "text": "ستين",
-      "startMs": 7151,
-      "endMs": 7511
+      "startMs": 7315,
+      "endMs": 7628
     },
     {
       "text": "مرة",
-      "startMs": 7569,
-      "endMs": 7778
+      "startMs": 7675,
+      "endMs": 7896
     },
     {
       "text": "في",
-      "startMs": 7802,
-      "endMs": 7848
+      "startMs": 7919,
+      "endMs": 7977
     },
     {
       "text": "الثانية.",
-      "startMs": 7871,
-      "endMs": 8289
+      "startMs": 8000,
+      "endMs": 8453
     },
     {
       "text": "وعلى",
-      "startMs": 8742,
-      "endMs": 9021
+      "startMs": 8952,
+      "endMs": 9242
     },
     {
       "text": "التيار",
-      "startMs": 9055,
-      "endMs": 9450
+      "startMs": 9277,
+      "endMs": 9707
     },
     {
       "text": "المستمر،",
-      "startMs": 9485,
-      "endMs": 10100
+      "startMs": 9730,
+      "endMs": 10334
     },
     {
       "text": "ضاغط",
-      "startMs": 10391,
-      "endMs": 10750
+      "startMs": 10705,
+      "endMs": 11088
     },
     {
       "text": "المكيف",
-      "startMs": 10809,
-      "endMs": 11296
+      "startMs": 11135,
+      "endMs": 11576
     },
     {
       "text": "ما",
-      "startMs": 11377,
-      "endMs": 11459
+      "startMs": 11646,
+      "endMs": 11715
     },
     {
       "text": "يدور",
-      "startMs": 11494,
-      "endMs": 11737
+      "startMs": 11750,
+      "endMs": 11959
     },
     {
       "text": "أصلاً.",
-      "startMs": 11772,
-      "endMs": 12120
+      "startMs": 11982,
+      "endMs": 12319
     }
   ]
 }
