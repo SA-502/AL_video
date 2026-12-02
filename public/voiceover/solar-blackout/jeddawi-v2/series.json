@@ -1,0 +1,110 @@
+{
+  "hash": "63765ca76723b883c2a8a93c9c1395a015141951",
+  "mode": "single",
+  "model": "eleven_multilingual_v2",
+  "seed": 20261201,
+  "spoken": "فتصف عشرة ألواح، وتشبك كل لوح في اللي بعده. عشرة ألواح، تعطيك عشرة أضعاف الطاقة. وهذا اسمه: التوصيل على التوالي.",
+  "durationMs": 8965,
+  "words": [
+    {
+      "text": "فتصفّ",
+      "startMs": 70,
+      "endMs": 476
+    },
+    {
+      "text": "عشرة",
+      "startMs": 522,
+      "endMs": 824
+    },
+    {
+      "text": "ألواح،",
+      "startMs": 882,
+      "endMs": 1300
+    },
+    {
+      "text": "وتشبك",
+      "startMs": 1544,
+      "endMs": 2055
+    },
+    {
+      "text": "كل",
+      "startMs": 2078,
+      "endMs": 2241
+    },
+    {
+      "text": "لوح",
+      "startMs": 2287,
+      "endMs": 2508
+    },
+    {
+      "text": "في",
+      "startMs": 2566,
+      "endMs": 2612
+    },
+    {
+      "text": "اللي",
+      "startMs": 2624,
+      "endMs": 2740
+    },
+    {
+      "text": "بعده.",
+      "startMs": 2786,
+      "endMs": 3077
+    },
+    {
+      "text": "عشرة",
+      "startMs": 3715,
+      "endMs": 4052
+    },
+    {
+      "text": "ألواح،",
+      "startMs": 4098,
+      "endMs": 4551
+    },
+    {
+      "text": "تعطيك",
+      "startMs": 5039,
+      "endMs": 5341
+    },
+    {
+      "text": "عشرة",
+      "startMs": 5410,
+      "endMs": 5689
+    },
+    {
+      "text": "أضعاف",
+      "startMs": 5724,
+      "endMs": 6014
+    },
+    {
+      "text": "الطاقة.",
+      "startMs": 6049,
+      "endMs": 6420
+    },
+    {
+      "text": "وهذا",
+      "startMs": 6641,
+      "endMs": 6989
+    },
+    {
+      "text": "اسمه:",
+      "startMs": 7012,
+      "endMs": 7396
+    },
+    {
+      "text": "التوصيل",
+      "startMs": 7663,
+      "endMs": 8243
+    },
+    {
+      "text": "على",
+      "startMs": 8289,
+      "endMs": 8394
+    },
+    {
+      "text": "التوالي.",
+      "startMs": 8429,
+      "endMs": 8905
+    }
+  ]
+}

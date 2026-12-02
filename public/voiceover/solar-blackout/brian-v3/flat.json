@@ -1,95 +1,95 @@
 {
-  "hash": "6321327dfef9f7a5caa7174b12c3e3d62d2f941a",
+  "hash": "87898b026fa3c20518966bd72f98897b88eb7a66",
   "mode": "single",
   "model": "eleven_v3",
   "seed": 20261201,
-  "spoken": "بس وهي نايمة على السطح، الغبار يتكدّس عليها… والشمس عندنا تمرّ من جهة الجنوب، فتضربها بزاوية مايلة.",
-  "durationMs": 8583,
+  "spoken": "بس وهي نايمة على السطح، الغبار يتكدّس عليها… والشمس عندنا تمر من جهة الجنوب، فتضربها بزاوية مايلة.",
+  "durationMs": 8148,
   "words": [
     {
       "text": "بس",
       "startMs": 70,
-      "endMs": 283
+      "endMs": 248
     },
     {
       "text": "وهي",
-      "startMs": 363,
-      "endMs": 603
+      "startMs": 308,
+      "endMs": 488
     },
     {
       "text": "نايمة",
-      "startMs": 643,
-      "endMs": 923
+      "startMs": 528,
+      "endMs": 808
     },
     {
       "text": "على",
-      "startMs": 963,
-      "endMs": 1083
+      "startMs": 848,
+      "endMs": 968
     },
     {
       "text": "السطح،",
-      "startMs": 1143,
-      "endMs": 1563
+      "startMs": 1028,
+      "endMs": 1448
     },
     {
       "text": "الغبار",
-      "startMs": 1963,
-      "endMs": 2363
+      "startMs": 1688,
+      "endMs": 2328
     },
     {
       "text": "يتكدّس",
-      "startMs": 2443,
-      "endMs": 2923
+      "startMs": 2408,
+      "endMs": 3088
     },
     {
       "text": "عليها…",
-      "startMs": 2990,
-      "endMs": 3323
+      "startMs": 3121,
+      "endMs": 3288
     },
     {
       "text": "والشمس",
-      "startMs": 3943,
-      "endMs": 4363
+      "startMs": 3548,
+      "endMs": 4328
     },
     {
       "text": "عندنا",
-      "startMs": 4463,
-      "endMs": 4843
+      "startMs": 4388,
+      "endMs": 4728
     },
     {
       "text": "تمر",
-      "startMs": 4943,
-      "endMs": 5243
+      "startMs": 4808,
+      "endMs": 5048
     },
     {
       "text": "من",
-      "startMs": 5376,
-      "endMs": 5483
+      "startMs": 5101,
+      "endMs": 5208
     },
     {
       "text": "جهة",
-      "startMs": 5563,
-      "endMs": 5803
+      "startMs": 5261,
+      "endMs": 5528
     },
     {
       "text": "الجنوب،",
-      "startMs": 5867,
-      "endMs": 6283
+      "startMs": 5576,
+      "endMs": 6008
     },
     {
       "text": "فتضربها",
-      "startMs": 6790,
-      "endMs": 7483
+      "startMs": 6515,
+      "endMs": 7128
     },
     {
       "text": "بزاوية",
-      "startMs": 7603,
-      "endMs": 8123
+      "startMs": 7208,
+      "endMs": 7688
     },
     {
       "text": "مايلة.",
-      "startMs": 8203,
-      "endMs": 8523
+      "startMs": 7741,
+      "endMs": 8088
     }
   ]
 }

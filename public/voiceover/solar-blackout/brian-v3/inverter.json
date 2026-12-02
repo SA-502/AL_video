@@ -1,65 +1,65 @@
 {
-  "hash": "6321327dfef9f7a5caa7174b12c3e3d62d2f941a",
+  "hash": "87898b026fa3c20518966bd72f98897b88eb7a66",
   "mode": "single",
   "model": "eleven_v3",
   "seed": 20261201,
-  "spoken": "فتحطّ جهاز يقلب التيار رايح جاي، بنفس السرعة… وهذا هو الإنفيرتر.",
-  "durationMs": 6010,
+  "spoken": "فتحط جهاز يقلب التيار رايح جاي، بنفس السرعة… وهذا هو الإنفيرتر.",
+  "durationMs": 5870,
   "words": [
     {
       "text": "فتحط",
       "startMs": 70,
-      "endMs": 510
+      "endMs": 450
     },
     {
       "text": "جهاز",
-      "startMs": 670,
-      "endMs": 990
+      "startMs": 530,
+      "endMs": 930
     },
     {
       "text": "يقلب",
-      "startMs": 1230,
-      "endMs": 1870
+      "startMs": 1010,
+      "endMs": 1530
     },
     {
       "text": "التيار",
-      "startMs": 1902,
-      "endMs": 2190
+      "startMs": 1570,
+      "endMs": 1890
     },
     {
       "text": "رايح",
-      "startMs": 2270,
-      "endMs": 2590
+      "startMs": 1970,
+      "endMs": 2370
     },
     {
       "text": "جاي،",
-      "startMs": 2670,
-      "endMs": 2990
+      "startMs": 2450,
+      "endMs": 2690
     },
     {
       "text": "بنفس",
-      "startMs": 3257,
-      "endMs": 3790
+      "startMs": 2983,
+      "endMs": 3410
     },
     {
       "text": "السرعة…",
-      "startMs": 3870,
-      "endMs": 4270
+      "startMs": 3470,
+      "endMs": 3890
     },
     {
       "text": "وهذا",
-      "startMs": 4910,
-      "endMs": 5150
+      "startMs": 4637,
+      "endMs": 4930
     },
     {
       "text": "هو",
-      "startMs": 5230,
-      "endMs": 5390
+      "startMs": 5010,
+      "endMs": 5170
     },
     {
       "text": "الإنفيرتر.",
-      "startMs": 5422,
-      "endMs": 5950
+      "startMs": 5218,
+      "endMs": 5810
     }
   ]
 }

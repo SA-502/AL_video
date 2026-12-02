@@ -1,0 +1,115 @@
+{
+  "hash": "3d434d41873cf13750b6915658c3e5839e46dd0f",
+  "mode": "single",
+  "model": "eleven_multilingual_v2",
+  "seed": 20261201,
+  "spoken": "فتركّب لك شركة الكهرباء عداد ثنائي الاتجاه: يحسب اللي تسحبه بالليل، واللي تصدّره بالنهار… والفايض ينحسب لك في الفاتورة. وتنزل فاتورتك.",
+  "durationMs": 10648,
+  "words": [
+    {
+      "text": "فتركّب",
+      "startMs": 70,
+      "endMs": 522
+    },
+    {
+      "text": "لك",
+      "startMs": 557,
+      "endMs": 638
+    },
+    {
+      "text": "شركة",
+      "startMs": 697,
+      "endMs": 975
+    },
+    {
+      "text": "الكهرباء",
+      "startMs": 1033,
+      "endMs": 1672
+    },
+    {
+      "text": "عداد",
+      "startMs": 1974,
+      "endMs": 2322
+    },
+    {
+      "text": "ثنائي",
+      "startMs": 2368,
+      "endMs": 2693
+    },
+    {
+      "text": "الاتجاه:",
+      "startMs": 2717,
+      "endMs": 3251
+    },
+    {
+      "text": "يحسب",
+      "startMs": 3657,
+      "endMs": 4110
+    },
+    {
+      "text": "اللي",
+      "startMs": 4156,
+      "endMs": 4261
+    },
+    {
+      "text": "تسحبه",
+      "startMs": 4296,
+      "endMs": 4690
+    },
+    {
+      "text": "بالليل،",
+      "startMs": 4725,
+      "endMs": 5143
+    },
+    {
+      "text": "واللي",
+      "startMs": 5515,
+      "endMs": 5735
+    },
+    {
+      "text": "تصدّره",
+      "startMs": 5758,
+      "endMs": 6153
+    },
+    {
+      "text": "بالنهار…",
+      "startMs": 6188,
+      "endMs": 6687
+    },
+    {
+      "text": "والفايض",
+      "startMs": 7372,
+      "endMs": 7906
+    },
+    {
+      "text": "ينحسب",
+      "startMs": 7941,
+      "endMs": 8289
+    },
+    {
+      "text": "لك",
+      "startMs": 8336,
+      "endMs": 8429
+    },
+    {
+      "text": "في",
+      "startMs": 8487,
+      "endMs": 8533
+    },
+    {
+      "text": "الفاتورة.",
+      "startMs": 8545,
+      "endMs": 9091
+    },
+    {
+      "text": "وتنزل",
+      "startMs": 9508,
+      "endMs": 9961
+    },
+    {
+      "text": "فاتورتك.",
+      "startMs": 10008,
+      "endMs": 10588
+    }
+  ]
+}

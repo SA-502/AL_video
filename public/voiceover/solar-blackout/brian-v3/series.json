@@ -1,110 +1,110 @@
 {
-  "hash": "6321327dfef9f7a5caa7174b12c3e3d62d2f941a",
+  "hash": "87898b026fa3c20518966bd72f98897b88eb7a66",
   "mode": "single",
   "model": "eleven_v3",
   "seed": 20261201,
-  "spoken": "فتصفّ عشرة ألواح، وتشبك كلّ لوح في اللي بعده. عشرة ألواح، تعطيك عشرة أضعاف الطاقة. وهذا اسمه: التوصيل على التوالي.",
-  "durationMs": 10910,
+  "spoken": "فتصف عشرة ألواح، وتشبك كل لوح في اللي بعده. عشرة ألواح، تعطيك عشرة أضعاف الطاقة. وهذا اسمه: التوصيل على التوالي.",
+  "durationMs": 10730,
   "words": [
     {
       "text": "فتصفّ",
       "startMs": 70,
-      "endMs": 610
+      "endMs": 670
     },
     {
       "text": "عشرة",
-      "startMs": 770,
-      "endMs": 1170
+      "startMs": 777,
+      "endMs": 1150
     },
     {
       "text": "ألواح،",
-      "startMs": 1210,
-      "endMs": 1570
+      "startMs": 1190,
+      "endMs": 1630
     },
     {
       "text": "وتشبك",
-      "startMs": 2130,
-      "endMs": 2530
+      "startMs": 1950,
+      "endMs": 2790
     },
     {
       "text": "كل",
-      "startMs": 2610,
-      "endMs": 2770
+      "startMs": 2830,
+      "endMs": 2910
     },
     {
       "text": "لوح",
-      "startMs": 2983,
-      "endMs": 3170
+      "startMs": 2990,
+      "endMs": 3230
     },
     {
       "text": "في",
-      "startMs": 3223,
-      "endMs": 3330
+      "startMs": 3257,
+      "endMs": 3310
     },
     {
       "text": "اللي",
-      "startMs": 3343,
-      "endMs": 3410
+      "startMs": 3337,
+      "endMs": 3470
     },
     {
       "text": "بعده.",
-      "startMs": 3490,
-      "endMs": 3810
+      "startMs": 3550,
+      "endMs": 3870
     },
     {
       "text": "عشرة",
-      "startMs": 4130,
-      "endMs": 4850
+      "startMs": 4190,
+      "endMs": 4910
     },
     {
       "text": "ألواح،",
-      "startMs": 4890,
-      "endMs": 5330
+      "startMs": 4950,
+      "endMs": 5310
     },
     {
       "text": "تعطيك",
-      "startMs": 5570,
-      "endMs": 6210
+      "startMs": 5603,
+      "endMs": 6190
     },
     {
       "text": "عشرة",
-      "startMs": 6317,
-      "endMs": 6770
+      "startMs": 6270,
+      "endMs": 6670
     },
     {
       "text": "أضعاف",
-      "startMs": 6810,
-      "endMs": 7170
+      "startMs": 6710,
+      "endMs": 6990
     },
     {
       "text": "الطاقة.",
-      "startMs": 7230,
-      "endMs": 7650
+      "startMs": 7050,
+      "endMs": 7470
     },
     {
       "text": "وهذا",
-      "startMs": 7970,
-      "endMs": 8610
+      "startMs": 7870,
+      "endMs": 8430
     },
     {
       "text": "اسمه:",
-      "startMs": 8690,
-      "endMs": 9010
+      "startMs": 8510,
+      "endMs": 8830
     },
     {
       "text": "التوصيل",
-      "startMs": 9430,
-      "endMs": 10130
+      "startMs": 9070,
+      "endMs": 9950
     },
     {
       "text": "على",
-      "startMs": 10170,
-      "endMs": 10290
+      "startMs": 9990,
+      "endMs": 10110
     },
     {
       "text": "التوالي.",
-      "startMs": 10354,
-      "endMs": 10850
+      "startMs": 10158,
+      "endMs": 10670
     }
   ]
 }

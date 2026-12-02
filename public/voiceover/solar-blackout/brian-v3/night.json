@@ -1,45 +1,45 @@
 {
-  "hash": "6321327dfef9f7a5caa7174b12c3e3d62d2f941a",
+  "hash": "87898b026fa3c20518966bd72f98897b88eb7a66",
   "mode": "single",
   "model": "eleven_v3",
   "seed": 20261201,
   "spoken": "بس في الليل… الألواح ما تطلّع شي.",
-  "durationMs": 2397,
+  "durationMs": 2770,
   "words": [
     {
       "text": "بس",
       "startMs": 70,
-      "endMs": 257
+      "endMs": 310
     },
     {
       "text": "في",
-      "startMs": 284,
-      "endMs": 337
+      "startMs": 337,
+      "endMs": 390
     },
     {
       "text": "الليل…",
-      "startMs": 397,
-      "endMs": 737
+      "startMs": 450,
+      "endMs": 870
     },
     {
       "text": "الألواح",
-      "startMs": 937,
-      "endMs": 1617
+      "startMs": 1330,
+      "endMs": 1910
     },
     {
       "text": "ما",
-      "startMs": 1670,
-      "endMs": 1777
+      "startMs": 1963,
+      "endMs": 2070
     },
     {
       "text": "تطلّع",
-      "startMs": 1817,
-      "endMs": 2097
+      "startMs": 2150,
+      "endMs": 2470
     },
     {
       "text": "شي.",
-      "startMs": 2177,
-      "endMs": 2337
+      "startMs": 2550,
+      "endMs": 2710
     }
   ]
 }

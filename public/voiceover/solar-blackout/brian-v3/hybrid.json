@@ -1,145 +1,145 @@
 {
-  "hash": "6321327dfef9f7a5caa7174b12c3e3d62d2f941a",
+  "hash": "87898b026fa3c20518966bd72f98897b88eb7a66",
   "mode": "single",
   "model": "eleven_v3",
   "seed": 20261201,
-  "spoken": "فتبدّل الإنفيرتر بواحد هجين، وتضيف بطاريات تخزّن الزايد من الظهر. وإذا انقطعت الكهرباء، يفصل بيتك عن الشارع… فالفنّي بأمان، وأنوارك شغّالة من البطاريات. وهذا هو: النظام الهجين.",
-  "durationMs": 16490,
+  "spoken": "فتبدّل الإنفيرتر بواحد هَجين، وتضيف بطاريات تخزّن الزايد من الظهر. وإذا انقطعت الكهرباء، يفصل بيتك عن الشارع… فالفنّي بأمان، وأنوارك شغّالة من البطاريات. وهذا هو: النظام الهَجين.",
+  "durationMs": 16797,
   "words": [
     {
       "text": "فتبدّل",
       "startMs": 70,
-      "endMs": 830
+      "endMs": 577
     },
     {
       "text": "الإنفيرتر",
-      "startMs": 878,
-      "endMs": 1470
+      "startMs": 625,
+      "endMs": 1137
     },
     {
       "text": "بواحد",
-      "startMs": 1577,
-      "endMs": 2030
+      "startMs": 1217,
+      "endMs": 1617
     },
     {
       "text": "هجين،",
-      "startMs": 2110,
-      "endMs": 2510
+      "startMs": 1657,
+      "endMs": 2097
     },
     {
       "text": "وتضيف",
-      "startMs": 2777,
-      "endMs": 3390
+      "startMs": 2657,
+      "endMs": 2977
     },
     {
       "text": "بطاريات",
-      "startMs": 3497,
-      "endMs": 4190
+      "startMs": 3084,
+      "endMs": 3777
     },
     {
       "text": "تخزّن",
-      "startMs": 4323,
-      "endMs": 4990
+      "startMs": 3964,
+      "endMs": 4657
     },
     {
       "text": "الزايد",
-      "startMs": 5030,
-      "endMs": 5310
+      "startMs": 4717,
+      "endMs": 5137
     },
     {
       "text": "من",
-      "startMs": 5363,
-      "endMs": 5470
+      "startMs": 5190,
+      "endMs": 5297
     },
     {
       "text": "الظهر.",
-      "startMs": 5530,
-      "endMs": 5870
+      "startMs": 5357,
+      "endMs": 5697
     },
     {
       "text": "وإذا",
-      "startMs": 6163,
-      "endMs": 6670
+      "startMs": 6310,
+      "endMs": 6577
     },
     {
       "text": "انقطعت",
-      "startMs": 6697,
-      "endMs": 7150
+      "startMs": 6604,
+      "endMs": 7057
     },
     {
       "text": "الكهرباء،",
-      "startMs": 7214,
-      "endMs": 7710
+      "startMs": 7121,
+      "endMs": 7617
     },
     {
       "text": "يفصل",
-      "startMs": 8110,
-      "endMs": 8510
+      "startMs": 8097,
+      "endMs": 8497
     },
     {
       "text": "بيتك",
-      "startMs": 8590,
-      "endMs": 8910
+      "startMs": 8597,
+      "endMs": 8977
     },
     {
       "text": "عن",
-      "startMs": 8937,
-      "endMs": 8990
+      "startMs": 9004,
+      "endMs": 9057
     },
     {
       "text": "الشارع…",
-      "startMs": 9050,
-      "endMs": 9550
+      "startMs": 9117,
+      "endMs": 9537
     },
     {
       "text": "فالفني",
-      "startMs": 10110,
-      "endMs": 10590
+      "startMs": 9977,
+      "endMs": 10657
     },
     {
       "text": "بأمان،",
-      "startMs": 10670,
-      "endMs": 11070
+      "startMs": 10710,
+      "endMs": 11137
     },
     {
       "text": "وأنوارك",
-      "startMs": 11370,
-      "endMs": 12190
+      "startMs": 11457,
+      "endMs": 12257
     },
     {
       "text": "شغالة",
-      "startMs": 12270,
-      "endMs": 12750
+      "startMs": 12377,
+      "endMs": 12817
     },
     {
       "text": "من",
-      "startMs": 12830,
-      "endMs": 12990
+      "startMs": 12870,
+      "endMs": 12977
     },
     {
       "text": "البطاريات.",
-      "startMs": 13050,
-      "endMs": 13790
+      "startMs": 13037,
+      "endMs": 13777
     },
     {
       "text": "وهذا",
-      "startMs": 14083,
-      "endMs": 14590
+      "startMs": 14150,
+      "endMs": 14737
     },
     {
       "text": "هو:",
-      "startMs": 14697,
-      "endMs": 14910
+      "startMs": 14817,
+      "endMs": 14977
     },
     {
       "text": "النظام",
-      "startMs": 15127,
-      "endMs": 15950
+      "startMs": 15217,
+      "endMs": 16177
     },
     {
       "text": "الهجين.",
-      "startMs": 16010,
-      "endMs": 16430
+      "startMs": 16217,
+      "endMs": 16737
     }
   ]
 }

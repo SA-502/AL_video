@@ -1,0 +1,65 @@
+{
+  "hash": "3d434d41873cf13750b6915658c3e5839e46dd0f",
+  "mode": "single",
+  "model": "eleven_multilingual_v2",
+  "seed": 20261201,
+  "spoken": "فتحط جهاز يقلب التيار رايح جاي، بنفس السرعة… وهذا هو الإنفيرتر.",
+  "durationMs": 4937,
+  "words": [
+    {
+      "text": "فتحط",
+      "startMs": 70,
+      "endMs": 396
+    },
+    {
+      "text": "جهاز",
+      "startMs": 454,
+      "endMs": 767
+    },
+    {
+      "text": "يقلب",
+      "startMs": 825,
+      "endMs": 1150
+    },
+    {
+      "text": "التيار",
+      "startMs": 1197,
+      "endMs": 1649
+    },
+    {
+      "text": "رايح",
+      "startMs": 1824,
+      "endMs": 2079
+    },
+    {
+      "text": "جاي،",
+      "startMs": 2160,
+      "endMs": 2392
+    },
+    {
+      "text": "بنفس",
+      "startMs": 2671,
+      "endMs": 2950
+    },
+    {
+      "text": "السرعة…",
+      "startMs": 2985,
+      "endMs": 3321
+    },
+    {
+      "text": "وهذا",
+      "startMs": 3832,
+      "endMs": 4122
+    },
+    {
+      "text": "هو",
+      "startMs": 4169,
+      "endMs": 4238
+    },
+    {
+      "text": "الإنفيرتر.",
+      "startMs": 4262,
+      "endMs": 4877
+    }
+  ]
+}
