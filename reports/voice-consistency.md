@@ -4,15 +4,15 @@
 
 | take | mode | mean drift | worst scene |
 |---|---|---|---|
-| nasser-v2 | single | 1.46 | 2.80 |
-| charlie-v3 | single | 1.72 | 3.14 |
-| jeddawi-v2 | single | 1.74 | 2.38 |
-| nasser-v3 | single | 1.91 | 3.38 |
-| charlie-v2 | single | 1.91 | 3.21 |
-| brian-v2 | single | 2.00 | 3.77 |
-| brian-v3 | single | 2.16 | 3.86 |
-| charlie | per-scene | 2.59 | 3.76 |
-| brian | per-scene | 2.78 | 4.47 |
+| nasser-v2 | single | 1.46 | 2.77 |
+| charlie-v3 | single | 1.71 | 3.10 |
+| jeddawi-v2 | single | 1.73 | 2.35 |
+| nasser-v3 | single | 1.84 | 2.75 |
+| charlie-v2 | single | 1.89 | 3.12 |
+| brian-v2 | single | 1.99 | 3.72 |
+| brian-v3 | single | 2.15 | 3.83 |
+| charlie | per-scene | 2.58 | 3.72 |
+| brian | per-scene | 2.77 | 4.46 |
 
 Spread between scenes (standard deviation). **Lower = steadier, sounds like one person in one mood.**
 
@@ -23,10 +23,10 @@ Spread between scenes (standard deviation). **Lower = steadier, sounds like one 
 | jeddawi-v2 | single | 0.95 | 2.60 | 51 | 0.95 | 0.92 |
 | charlie-v3 | single | 1.00 | 2.80 | 52 | 0.48 | 0.50 |
 | charlie | per-scene | 1.09 | 3.65 | 73 | 1.14 | 0.77 |
-| nasser-v3 | single | 1.13 | 4.80 | 70 | 0.97 | 0.72 |
 | nasser-v2 | single | 1.30 | 3.50 | 104 | 0.99 | 0.96 |
 | brian-v3 | single | 1.33 | 4.35 | 136 | 0.41 | 0.43 |
 | charlie-v2 | single | 1.41 | 2.10 | 78 | 0.59 | 0.61 |
+| nasser-v3 | single | 1.48 | 4.90 | 69 | 0.94 | 0.63 |
 
 ## brian (per-scene)
 
@@ -224,22 +224,22 @@ Spread between scenes (standard deviation). **Lower = steadier, sounds like one 
 
 | scene | pitch | range | brightness | loudness | rate |
 |---|---|---|---|---|---|
-| hook | 3.8 | 8.2 | 1727 | -17.2 | 9.9 |
-| one-panel | 2.0 | 7.6 | 1614 | -18.7 | 9.6 |
-| more-power | 2.3 | 9.0 | 1770 | -16.8 | 8.9 |
-| series | 2.3 | 8.3 | 1839 | -20.4 | 9.4 |
-| flat | 2.1 | 9.2 | 1687 | -18.0 | 10.0 |
-| tilt | 2.6 | 9.4 | 1758 | -19.2 | 9.7 |
-| dc-ac | 2.7 | 8.0 | 1770 | -18.8 | 8.3 |
-| inverter | 1.6 | 6.5 | 1649 | -19.7 | 7.7 |
-| night | 6.4 | 5.8 | 1589 | -17.8 | 11.0 |
-| grid | 1.6 | 9.5 | 1700 | -19.5 | 8.9 |
-| surplus | 2.4 | 9.1 | 1794 | -18.8 | 9.3 |
-| meter | 1.4 | 8.1 | 1774 | -20.5 | 9.9 |
-| shade | 2.2 | 7.8 | 1602 | -18.3 | 8.4 |
-| bypass | 2.0 | 9.6 | 1758 | -18.4 | 8.5 |
-| lineworker | 1.1 | 9.2 | 1790 | -18.4 | 9.5 |
-| anti-islanding | 1.7 | 7.4 | 1803 | -19.2 | 9.2 |
-| batteries | 2.2 | 10.2 | 1708 | -17.6 | 9.5 |
-| hybrid | 2.0 | 8.8 | 1743 | -18.8 | 9.2 |
-| cta | 1.4 | 8.4 | 1683 | -18.0 | 9.6 |
+| hook | 0.4 | 10.0 | 1611 | -18.8 | 11.1 |
+| one-panel | 1.1 | 8.1 | 1527 | -20.4 | 10.6 |
+| more-power | 4.4 | 7.7 | 1613 | -17.5 | 11.0 |
+| series | 2.8 | 9.6 | 1655 | -21.2 | 10.7 |
+| flat | 2.2 | 8.3 | 1683 | -19.1 | 11.6 |
+| tilt | 2.4 | 9.9 | 1673 | -19.0 | 11.3 |
+| dc-ac | 2.6 | 8.0 | 1618 | -19.5 | 10.4 |
+| inverter | 2.8 | 8.0 | 1616 | -18.6 | 9.9 |
+| night | 6.7 | 6.3 | 1604 | -19.4 | 12.5 |
+| grid | 1.8 | 9.3 | 1670 | -19.8 | 11.2 |
+| surplus | 3.1 | 9.5 | 1777 | -21.1 | 10.9 |
+| meter | 0.4 | 8.8 | 1645 | -20.9 | 11.6 |
+| shade | 2.0 | 8.0 | 1526 | -18.8 | 9.8 |
+| bypass | 2.4 | 8.0 | 1739 | -19.3 | 10.4 |
+| lineworker | 1.0 | 8.4 | 1598 | -18.9 | 11.7 |
+| anti-islanding | 2.6 | 6.7 | 1542 | -19.9 | 10.7 |
+| batteries | 1.2 | 7.2 | 1536 | -18.3 | 10.9 |
+| hybrid | 0.3 | 8.2 | 1591 | -19.8 | 10.6 |
+| cta | 1.6 | 7.7 | 1527 | -19.0 | 10.8 |

@@ -1,135 +1,135 @@
 {
-  "hash": "b31687e0b2693c3914015d21ded7ccefbedb4d37",
+  "hash": "b13541f3f02f3b7e72bd9541b44760a5b7b0126b",
   "mode": "single",
   "model": "eleven_v3",
   "seed": 20261201,
   "spoken": "فتخلّيك موصول بكهرباء الشارع. الإنفيرتر يدخل على لوحة الكهرباء، جنب خط الشركة. بالنهار، بيتك ياخذ من الشمس، وبالليل من الشبكة. وهذا اسمه: النظام المتّصل بالشبكة.",
-  "durationMs": 15197,
+  "durationMs": 12023,
   "words": [
     {
       "text": "فتخليك",
       "startMs": 70,
-      "endMs": 737
+      "endMs": 603
     },
     {
       "text": "موصول",
-      "startMs": 817,
-      "endMs": 1217
+      "startMs": 656,
+      "endMs": 1003
     },
     {
       "text": "بكهرباء",
-      "startMs": 1324,
-      "endMs": 1857
+      "startMs": 1083,
+      "endMs": 1563
     },
     {
       "text": "الشارع.",
-      "startMs": 1897,
-      "endMs": 2257
+      "startMs": 1623,
+      "endMs": 1964
     },
     {
       "text": "الإنفيرتر",
-      "startMs": 2481,
-      "endMs": 3457
+      "startMs": 2251,
+      "endMs": 2843
     },
     {
       "text": "يدخل",
-      "startMs": 3670,
-      "endMs": 4257
+      "startMs": 2923,
+      "endMs": 3243
     },
     {
       "text": "على",
-      "startMs": 4317,
-      "endMs": 4497
+      "startMs": 3283,
+      "endMs": 3403
     },
     {
       "text": "لوحة",
-      "startMs": 4577,
-      "endMs": 4897
+      "startMs": 3483,
+      "endMs": 3803
     },
     {
       "text": "الكهرباء،",
-      "startMs": 4945,
-      "endMs": 5537
+      "startMs": 3851,
+      "endMs": 4363
     },
     {
       "text": "جنب",
-      "startMs": 5937,
-      "endMs": 6177
+      "startMs": 4576,
+      "endMs": 4763
     },
     {
       "text": "خط",
-      "startMs": 6284,
-      "endMs": 6497
+      "startMs": 4843,
+      "endMs": 5003
     },
     {
       "text": "الشركة.",
-      "startMs": 6566,
-      "endMs": 6977
+      "startMs": 5060,
+      "endMs": 5403
     },
     {
       "text": "بالنهار،",
-      "startMs": 7277,
-      "endMs": 8017
+      "startMs": 5643,
+      "endMs": 6203
     },
     {
       "text": "بيتك",
-      "startMs": 8337,
-      "endMs": 8897
+      "startMs": 6443,
+      "endMs": 6763
     },
     {
       "text": "ياخذ",
-      "startMs": 8937,
-      "endMs": 9217
+      "startMs": 6803,
+      "endMs": 7083
     },
     {
       "text": "من",
-      "startMs": 9244,
-      "endMs": 9297
+      "startMs": 7136,
+      "endMs": 7243
     },
     {
       "text": "الشمس،",
-      "startMs": 9357,
-      "endMs": 9777
+      "startMs": 7303,
+      "endMs": 7643
     },
     {
       "text": "وبالليل",
-      "startMs": 10057,
-      "endMs": 10737
+      "startMs": 7883,
+      "endMs": 8363
     },
     {
       "text": "من",
-      "startMs": 10870,
-      "endMs": 11137
+      "startMs": 8416,
+      "endMs": 8523
     },
     {
       "text": "الشبكة.",
-      "startMs": 11197,
-      "endMs": 11617
+      "startMs": 8563,
+      "endMs": 9003
     },
     {
       "text": "وهذا",
-      "startMs": 11937,
-      "endMs": 12417
+      "startMs": 9190,
+      "endMs": 9563
     },
     {
       "text": "اسمه:",
-      "startMs": 12497,
-      "endMs": 12817
+      "startMs": 9643,
+      "endMs": 9883
     },
     {
       "text": "النظام",
-      "startMs": 13034,
-      "endMs": 13857
+      "startMs": 10089,
+      "endMs": 10843
     },
     {
       "text": "المتصل",
-      "startMs": 13937,
-      "endMs": 14577
+      "startMs": 10907,
+      "endMs": 11403
     },
     {
       "text": "بالشبكة.",
-      "startMs": 14617,
-      "endMs": 15137
+      "startMs": 11463,
+      "endMs": 11963
     }
   ]
 }

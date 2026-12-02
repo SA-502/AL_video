@@ -1,24 +1,24 @@
 {
-  "hash": "b31687e0b2693c3914015d21ded7ccefbedb4d37",
+  "hash": "b13541f3f02f3b7e72bd9541b44760a5b7b0126b",
   "mode": "single",
   "model": "eleven_v3",
   "seed": 20261201,
   "spoken": "فتبدّل الإنفيرتر بواحد هَجين، وتضيف بطاريات تخزّن الزايد من الظهر. وإذا انقطعت الكهرباء، يفصل بيتك عن الشارع… فالفنّي بأمان، وأنوارك شغّالة من البطاريات. وهذا هو: النظام الهَجين.",
-  "durationMs": 16090,
+  "durationMs": 13930,
   "words": [
     {
       "text": "فتبدّل",
       "startMs": 70,
-      "endMs": 670
+      "endMs": 590
     },
     {
       "text": "الإنفيرتر",
-      "startMs": 718,
+      "startMs": 654,
       "endMs": 1310
     },
     {
       "text": "بواحد",
-      "startMs": 1390,
+      "startMs": 1417,
       "endMs": 1870
     },
     {
@@ -28,118 +28,118 @@
     },
     {
       "text": "وتضيف",
-      "startMs": 2723,
-      "endMs": 3070
+      "startMs": 2510,
+      "endMs": 2830
     },
     {
       "text": "بطاريات",
-      "startMs": 3150,
-      "endMs": 3790
+      "startMs": 2937,
+      "endMs": 3550
     },
     {
       "text": "تخزّن",
-      "startMs": 3923,
-      "endMs": 4510
+      "startMs": 3657,
+      "endMs": 4270
     },
     {
       "text": "الزايد",
-      "startMs": 4570,
-      "endMs": 4990
+      "startMs": 4310,
+      "endMs": 4670
     },
     {
       "text": "من",
-      "startMs": 5043,
-      "endMs": 5150
+      "startMs": 4723,
+      "endMs": 4830
     },
     {
       "text": "الظهر.",
-      "startMs": 5210,
-      "endMs": 5550
+      "startMs": 4890,
+      "endMs": 5230
     },
     {
       "text": "وإذا",
-      "startMs": 5817,
-      "endMs": 6270
+      "startMs": 5443,
+      "endMs": 5630
     },
     {
       "text": "انقطعت",
-      "startMs": 6297,
-      "endMs": 6670
+      "startMs": 5657,
+      "endMs": 6030
     },
     {
       "text": "الكهرباء،",
-      "startMs": 6734,
-      "endMs": 7310
+      "startMs": 6094,
+      "endMs": 6590
     },
     {
       "text": "يفصل",
-      "startMs": 7710,
-      "endMs": 8270
+      "startMs": 6830,
+      "endMs": 7230
     },
     {
       "text": "بيتك",
-      "startMs": 8370,
-      "endMs": 8750
+      "startMs": 7310,
+      "endMs": 7630
     },
     {
       "text": "عن",
-      "startMs": 8803,
-      "endMs": 8910
+      "startMs": 7657,
+      "endMs": 7710
     },
     {
       "text": "الشارع…",
-      "startMs": 8950,
-      "endMs": 9310
+      "startMs": 7770,
+      "endMs": 8190
     },
     {
       "text": "فالفني",
-      "startMs": 9790,
-      "endMs": 10390
+      "startMs": 8350,
+      "endMs": 8830
     },
     {
       "text": "بأمان،",
-      "startMs": 10430,
-      "endMs": 10750
+      "startMs": 8883,
+      "endMs": 9310
     },
     {
       "text": "وأنوارك",
-      "startMs": 11050,
-      "endMs": 11790
+      "startMs": 9550,
+      "endMs": 10190
     },
     {
       "text": "شغالة",
-      "startMs": 11910,
-      "endMs": 12430
+      "startMs": 10270,
+      "endMs": 10670
     },
     {
       "text": "من",
-      "startMs": 12483,
-      "endMs": 12590
+      "startMs": 10723,
+      "endMs": 10830
     },
     {
       "text": "البطاريات.",
-      "startMs": 12650,
-      "endMs": 13390
+      "startMs": 10870,
+      "endMs": 11630
     },
     {
       "text": "وهذا",
-      "startMs": 13737,
-      "endMs": 14270
+      "startMs": 11870,
+      "endMs": 12350
     },
     {
       "text": "هو:",
-      "startMs": 14350,
-      "endMs": 14510
+      "startMs": 12430,
+      "endMs": 12590
     },
     {
       "text": "النظام",
-      "startMs": 14716,
-      "endMs": 15470
+      "startMs": 12773,
+      "endMs": 13390
     },
     {
       "text": "الهجين.",
-      "startMs": 15530,
-      "endMs": 16030
+      "startMs": 13430,
+      "endMs": 13870
     }
   ]
 }

@@ -1,10 +1,10 @@
 {
-  "hash": "b31687e0b2693c3914015d21ded7ccefbedb4d37",
+  "hash": "b13541f3f02f3b7e72bd9541b44760a5b7b0126b",
   "mode": "single",
   "model": "eleven_v3",
   "seed": 20261201,
   "spoken": "بس وهي نايمة على السطح، الغبار يتكدّس عليها… والشمس عندنا تمر من جهة الجنوب، فتضربها بزاوية مايلة.",
-  "durationMs": 8183,
+  "durationMs": 7063,
   "words": [
     {
       "text": "بس",
@@ -23,73 +23,73 @@
     },
     {
       "text": "على",
-      "startMs": 803,
-      "endMs": 923
+      "startMs": 823,
+      "endMs": 1003
     },
     {
       "text": "السطح،",
-      "startMs": 983,
-      "endMs": 1403
+      "startMs": 1043,
+      "endMs": 1323
     },
     {
       "text": "الغبار",
-      "startMs": 1603,
-      "endMs": 2283
+      "startMs": 1483,
+      "endMs": 1963
     },
     {
       "text": "يتكدّس",
-      "startMs": 2336,
-      "endMs": 2763
+      "startMs": 2043,
+      "endMs": 2523
     },
     {
       "text": "عليها…",
-      "startMs": 2830,
-      "endMs": 3163
+      "startMs": 2590,
+      "endMs": 2923
     },
     {
       "text": "والشمس",
-      "startMs": 3703,
-      "endMs": 4123
+      "startMs": 3103,
+      "endMs": 3643
     },
     {
       "text": "عندنا",
-      "startMs": 4183,
-      "endMs": 4603
+      "startMs": 3723,
+      "endMs": 4043
     },
     {
       "text": "تمر",
-      "startMs": 4803,
-      "endMs": 5403
+      "startMs": 4143,
+      "endMs": 4443
     },
     {
       "text": "من",
-      "startMs": 5456,
-      "endMs": 5563
+      "startMs": 4496,
+      "endMs": 4603
     },
     {
       "text": "جهة",
-      "startMs": 5616,
-      "endMs": 5883
+      "startMs": 4683,
+      "endMs": 4923
     },
     {
       "text": "الجنوب،",
-      "startMs": 5931,
-      "endMs": 6283
+      "startMs": 4971,
+      "endMs": 5323
     },
     {
       "text": "فتضربها",
-      "startMs": 6736,
-      "endMs": 7243
+      "startMs": 5563,
+      "endMs": 6123
     },
     {
       "text": "بزاوية",
-      "startMs": 7283,
-      "endMs": 7723
+      "startMs": 6203,
+      "endMs": 6683
     },
     {
       "text": "مايلة.",
-      "startMs": 7776,
-      "endMs": 8123
+      "startMs": 6736,
+      "endMs": 7003
     }
   ]
 }
