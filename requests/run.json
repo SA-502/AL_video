@@ -1,5 +1,9 @@
 {
-  "task": "asr-check",
+  "task": "voice-test",
   "video": "solar-blackout",
-  "takes": ["nasser-v3"]
+  "stability": 0.6,
+  "style": 0.15,
+  "voices": [
+    { "name": "nasser-v3", "id": "cFUFIbKkO2iZFwS8cRnY", "model": "eleven_v3" }
+  ]
 }
