@@ -1,0 +1,130 @@
+{
+  "hash": "467b3f5839d6b1fae7e1973c935a93837b092807",
+  "mode": "single",
+  "model": "eleven_v3",
+  "seed": 20261201,
+  "spoken": "كل صيف، السعودية تحرق حوالي ستمية ألف برميل نفط… كل يوم… عشان تبرّد بيوتنا. طيب، وش أرخص مصدر نولّد منه الكهرباء؟ والجواب يمكن يفاجئك.",
+  "durationMs": 12860,
+  "words": [
+    {
+      "text": "كل",
+      "startMs": 0,
+      "endMs": 160
+    },
+    {
+      "text": "صيف،",
+      "startMs": 200,
+      "endMs": 560
+    },
+    {
+      "text": "السعودية",
+      "startMs": 711,
+      "endMs": 1280
+    },
+    {
+      "text": "تحرق",
+      "startMs": 1360,
+      "endMs": 1680
+    },
+    {
+      "text": "حوالي",
+      "startMs": 1760,
+      "endMs": 2080
+    },
+    {
+      "text": "ستمية",
+      "startMs": 2200,
+      "endMs": 2800
+    },
+    {
+      "text": "ألف",
+      "startMs": 2900,
+      "endMs": 3200
+    },
+    {
+      "text": "برميل",
+      "startMs": 3280,
+      "endMs": 3680
+    },
+    {
+      "text": "نفط…",
+      "startMs": 3760,
+      "endMs": 4080
+    },
+    {
+      "text": "كل",
+      "startMs": 4640,
+      "endMs": 4800
+    },
+    {
+      "text": "يوم…",
+      "startMs": 4880,
+      "endMs": 5120
+    },
+    {
+      "text": "عشان",
+      "startMs": 5560,
+      "endMs": 5760
+    },
+    {
+      "text": "تبرّد",
+      "startMs": 5840,
+      "endMs": 6160
+    },
+    {
+      "text": "بيوتنا.",
+      "startMs": 6213,
+      "endMs": 6640
+    },
+    {
+      "text": "طيب،",
+      "startMs": 7120,
+      "endMs": 7680
+    },
+    {
+      "text": "وش",
+      "startMs": 8027,
+      "endMs": 8400
+    },
+    {
+      "text": "أرخص",
+      "startMs": 8453,
+      "endMs": 8800
+    },
+    {
+      "text": "مصدر",
+      "startMs": 8880,
+      "endMs": 9280
+    },
+    {
+      "text": "نولّد",
+      "startMs": 9400,
+      "endMs": 9760
+    },
+    {
+      "text": "منه",
+      "startMs": 9820,
+      "endMs": 10000
+    },
+    {
+      "text": "الكهرباء؟",
+      "startMs": 10064,
+      "endMs": 10560
+    },
+    {
+      "text": "والجواب",
+      "startMs": 11000,
+      "endMs": 11600
+    },
+    {
+      "text": "يمكن",
+      "startMs": 11728,
+      "endMs": 12240
+    },
+    {
+      "text": "يفاجئك.",
+      "startMs": 12280,
+      "endMs": 12800
+    }
+  ]
+}
