@@ -25,6 +25,7 @@ on:
           - render-only
           - asr-check
           - voice-bench
+          - voice-from-recording
       video:
         description: "Video folder in src/videos"
         default: solar-house-3d
@@ -131,6 +132,15 @@ jobs:
                 ELEVENLABS_SEED="$seed" ELEVENLABS_MODEL_ID="$model" node scripts/voiceover.mjs "$VIDEO" --voice "$id" --out "$name" --force $extra || echo "FAILED: $name"
               done ;;
             render-only) echo "No voice step." ;;
+            voice-from-recording)
+              # The owner's own reading → Nasser's voice (speech-to-speech): his pronunciation, timing and emotion, Nasser's timbre.
+              # requests/run.json: {"task":"voice-from-recording","video":"<video>","recording":"requests/recordings/<file>","out":"nasser-rec"}
+              REC=$(jq -r '.recording' requests/run.json); OUT=$(jq -r '.out // "nasser-rec"' requests/run.json)
+              node scripts/sts.mjs "$REC" "public/voiceover/$VIDEO/$OUT/_full.mp3"
+              pip install --quiet faster-whisper
+              python3 scripts/align-recording.py "$VIDEO" "$OUT"
+              python3 scripts/asr-check.py "$VIDEO" "$OUT" > reports/asr-check.md
+              cat reports/asr-check.md ;;
             voice-bench)
               # Same general test script through every engine that has a key, then Whisper on each take.
               # Result: reports/voice-bench.md + public/voiceover/<video>/<engine>/{_full,targets}.mp3

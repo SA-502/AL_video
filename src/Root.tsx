@@ -50,6 +50,16 @@ export const RemotionRoot: React.FC = () => {
           calculateMetadata={calculateSolarBlackoutMetadata}
         />
         <Composition
+          id="SolarBlackout-Recording"
+          component={SolarBlackout}
+          durationInFrames={4500}
+          fps={30}
+          width={1080}
+          height={1920}
+          defaultProps={{ timings: [], voice: "nasser-rec", speed: 1.0 }}
+          calculateMetadata={calculateSolarBlackoutMetadata}
+        />
+        <Composition
           id="SolarHouse3D"
           component={SolarHouse3D}
           durationInFrames={1800}

@@ -134,4 +134,13 @@
   - `AZURE_SPEECH_KEY` و`AZURE_SPEECH_REGION` في GitHub Secrets.
   - اختياري: `OPENAI_API_KEY` و`ANTHROPIC_API_KEY`.
   - اختياري: تسجيل بصوته (`requests/recordings/README.md`).
-- **النتيجة:** ⏳ جارية.
+- **ملاحظة المالك على العيّنات:** `targets.mp3` (الكلمات الصعبة مقصوصة ورا بعض) طلع «متقطع وغريب». الدرس: إذا أرسلت عيّنة مقصوصة، قل له وش هي قبل يسمعها.
+- **فكرة المالك (2026-12-02):** يسجّل النص بصوته ونطقه الصحيح ومشاعره، ونحوّله لصوت ناصر بـ ElevenLabs Speech-to-Speech.
+  **هذا هو الحل الجذري:** النطق يجي من إنسان، والنبرة من ناصر، وينفع لأي مقطع. وAzure صار مجرد بديل لو ما سجّل.
+  - **التجهيز:**
+    - `scripts/sts.mjs`: التحويل، ويقسم التسجيل لقطع أقل من 4 دقايق عند الوقفات.
+    - `scripts/align-recording.py`: Whisper يعطي توقيت كل كلمة، فيتقص الصوت على المشاهد بنفس صيغة `voiceover.mjs`.
+    - مهمة `voice-from-recording` في الـ workflow، والتركيبة `SolarBlackout-Recording` (`nasser-rec`، بالسرعة الطبيعية 1.0).
+  - **نص الحلقة 2 للتسجيل:** `requests/recordings/ep02.md`.
+  - **نص الاختبار:** `requests/recordings/README.md` (أول تجربة، حوالي دقيقة).
+- **النتيجة:** ⏳ بانتظار تسجيل المالك.

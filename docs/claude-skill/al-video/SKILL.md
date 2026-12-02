@@ -27,7 +27,9 @@ description: Entry point for the owner's AL_video project (SA-502/AL_video): hig
 
 ## 3. خطوات أي مقطع
 1. **النص:** بلهجة سعودية بيضاء طبيعية، بدون صراخ ولا مبالغة (تجربة 2). **لا تبدّل كلمات المالك عشان تتفادى خطأ نطق** (درس 26).
-2. **الصوت:** طلب واحد، ثم `asr-check` (Whisper) و`voice-consistency`. الأخطاء **الحقيقية** المطلوبة = 0.
+2. **الصوت:** **الطريق المعتمد لنطق صحيح 100%** (فكرة المالك): المالك يسجّل النص بجواله، ثم مهمة `voice-from-recording`
+   تحوّله لصوت ناصر (ElevenLabs Speech-to-Speech)، وWhisper يعطي توقيت الكابشن. أعطه النص فقرة فقرة، مثل `requests/recordings/ep02.md`.
+   **البديل بدون تسجيل:** ElevenLabs TTS بطلب واحد، ثم `asr-check` و`voice-consistency`. بس هذا فيه أخطاء نطق في الكلمات الملتبسة (تجربة 8).
 3. **اللقطات:** `node scripts/check-stills.mjs <Composition> out/check`، وشيّك كل خانة على قائمة quality-bar.
 4. **الرندر:** «Render (parallel)»، ثم فحص الإطارات والصوت.
 5. **التسليم:** أرسل الفيديو والعيّنات للمالك بـ **SendUserFile** (ما يقدر يفتح ملفات الحاوية). وأرسل معها رابط GitHub.
