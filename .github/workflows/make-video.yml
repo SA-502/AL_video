@@ -24,6 +24,7 @@ on:
           - voice-only
           - render-only
           - asr-check
+          - voice-bench
       video:
         description: "Video folder in src/videos"
         default: solar-house-3d
@@ -55,6 +56,11 @@ jobs:
     timeout-minutes: 120
     env:
       ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      # Optional, for the voice bench (experiment 8). Missing ones are skipped.
+      AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+      AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       ELEVENLABS_MODEL_ID: ${{ vars.ELEVENLABS_MODEL_ID || 'eleven_v3' }}
     steps:
       - uses: actions/checkout@v4
@@ -125,6 +131,14 @@ jobs:
                 ELEVENLABS_SEED="$seed" ELEVENLABS_MODEL_ID="$model" node scripts/voiceover.mjs "$VIDEO" --voice "$id" --out "$name" --force $extra || echo "FAILED: $name"
               done ;;
             render-only) echo "No voice step." ;;
+            voice-bench)
+              # Same general test script through every engine that has a key, then Whisper on each take.
+              # Result: reports/voice-bench.md + public/voiceover/<video>/<engine>/{_full,targets}.mp3
+              node scripts/voice-bench.mjs "$VIDEO"
+              pip install --quiet faster-whisper
+              { echo "# Voice bench: $VIDEO"; echo; echo '```'; cat reports/voice-bench-engines.txt; echo '```'; echo;
+                python3 scripts/asr-check.py "$VIDEO" $(cat "public/voiceover/$VIDEO/takes.txt"); } > reports/voice-bench.md
+              cat reports/voice-bench.md ;;
             asr-check)
               # Pronunciation check: Whisper transcribes each take; requests/run.json → "takes": ["brian-v2", ...]
               pip install --quiet faster-whisper

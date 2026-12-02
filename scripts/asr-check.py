@@ -48,8 +48,8 @@ def skeleton(words: list[str]) -> str:
     return re.sub("[اءأإآ]", "", joined)
 
 
-ref_words = [norm(w) for s in script["scenes"] for w in s["text"].split()]
-ref_words = [w for w in ref_words if w]
+raw_tokens = [w for s in script["scenes"] for w in s["text"].split() if norm(w)]
+ref_words = [norm(w) for w in raw_tokens]
 
 model = WhisperModel("large-v3", device="cpu", compute_type="int8")
 print(f"# Pronunciation check (Whisper large-v3): {video}\n")
@@ -102,6 +102,45 @@ for take in takes:
     print(f"## {take}\n")
     print(f"**REAL errors: {real}** (target 0) · all differences: {errors} · word error rate: {wer:.1%} · script words: {len(ref_words)}\n")
     print(f"Jeem (ج) words heard with ج: **{jeem_total - len(jeem_bad)}/{jeem_total}**" + (f" · lost: {'، '.join(jeem_bad)}" if jeem_bad else "") + "\n")
+    # Target words (voice-bench): what was heard for each, plus a clip of every target in a row
+    # (targets.mp3), so the owner can judge shadda / vowels by ear in under a minute.
+    targets = [norm(t["word"]) for t in script.get("targets", [])]
+    if targets:
+        ref2hyp = {}
+        for op, a0, a1, b0, b1 in sm.get_opcodes():
+            for k in range(a0, a1):
+                ref2hyp[k] = min(b0 + (k - a0), max(b0, b1 - 1)) if b1 > b0 else None
+        clips = []
+        print("| target | heard | expected reading (judge by ear) |")
+        print("|---|---|---|")
+        # match each target by its WRITTEN form (with shadda), so «ركّب» and «ركب» stay two targets
+        written = [PUNCT.sub("", t) for t in raw_tokens]
+        used = set()
+        for t in script["targets"]:
+            k = next((i for i, w in enumerate(written) if w == PUNCT.sub("", t["word"]) and i not in used), None)
+            if k is None:
+                print(f"| {t['word']} | (not in script) | {t['expect']} |")
+                continue
+            used.add(k)
+            h = ref2hyp.get(k)
+            heard = hyp_words[h] if h is not None and h < len(hyp_words) else "—"
+            print(f"| {t['word']} | {heard} | {t['expect']} |")
+            if h is not None and h < len(hyp):
+                clips.append(max(0.0, hyp[h][1] - 0.45))
+        print()
+        if clips:
+            out = audio.parent / "targets.mp3"
+            parts = []
+            for i, t0 in enumerate(clips):
+                part = audio.parent / f"_t{i:02d}.wav"
+                subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{t0:.2f}", "-t", "1.9", "-i", str(audio),
+                                "-af", "afade=t=in:d=0.05,afade=t=out:st=1.75:d=0.15,apad=pad_dur=0.5", "-ar", "44100", "-ac", "1", str(part)], check=True)
+                parts.append(part)
+            lst = audio.parent / "_t.txt"
+            lst.write_text("".join(f"file '{p.resolve()}'\n" for p in parts))
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c:a", "libmp3lame", "-b:a", "128k", str(out)], check=True)
+            for p in parts + [lst]:
+                p.unlink()
     print("| time | script | heard | kind |")
     print("|---|---|---|---|")
     for r in sorted(rows, key=lambda r: r[3] != "**REAL**"):
