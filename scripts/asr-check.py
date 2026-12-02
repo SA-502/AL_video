@@ -69,8 +69,21 @@ for take in takes:
         t = hyp[b0][1] if b0 < len(hyp) else (hyp[-1][1] if hyp else 0)
         rows.append((f"{int(t // 60)}:{t % 60:04.1f}", " ".join(ref_words[a0:a1]) or "—", " ".join(hyp_words[b0:b1]) or "—"))
     wer = errors / max(1, len(ref_words))
+    # Jeem check (owner 2026-12-02: «الجيم تصير g مثل المصري»): every script word with ج,
+    # was it heard with ج? A hard Egyptian g is usually written ق / ك / غ by the recogniser.
+    jeem_total = sum(1 for w in ref_words if "ج" in w)
+    jeem_bad = []
+    for op, a0, a1, b0, b1 in sm.get_opcodes():
+        if op == "equal":
+            continue
+        for k in range(a0, a1):
+            if "ج" in ref_words[k]:
+                heard = " ".join(hyp_words[b0:b1])
+                if "ج" not in heard:
+                    jeem_bad.append(f"{ref_words[k]} → {heard or '—'}")
     print(f"## {take}\n")
     print(f"Script words: {len(ref_words)} · heard differently: {errors} · word error rate: **{wer:.1%}**\n")
+    print(f"Jeem (ج) words heard with ج: **{jeem_total - len(jeem_bad)}/{jeem_total}**" + (f" · lost: {'، '.join(jeem_bad)}" if jeem_bad else "") + "\n")
     print("| time | script | heard |")
     print("|---|---|---|")
     for r in rows:
