@@ -12,7 +12,7 @@ const usePop = (at: number, damping = 11) => {
   return frame < at ? 0 : spring({ frame: frame - at, fps, config: { damping, stiffness: 200 } });
 };
 
-const num = (v: number) => (Number.isInteger(v) ? String(v) : v.toFixed(v < 10 && v * 100 !== Math.round(v * 100) ? 2 : 1).replace(/\.?0+$/, ""));
+const num = (v: number) => (v < 10 ? v.toFixed(2) : v.toFixed(1)).replace(/\.?0+$/, "");
 const hal = (cents: number) => {
   const h = halalas(cents);
   return h < 10 ? h.toFixed(1) : String(Math.round(h));
