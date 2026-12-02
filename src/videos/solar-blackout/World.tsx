@@ -1,11 +1,17 @@
-import React, { useLayoutEffect } from "react";
+import React, { useLayoutEffect, useMemo } from "react";
 import { useThree } from "@react-three/fiber";
 import * as THREE from "three";
+import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
+import { softBlob } from "../../three/textures";
 import { interpolate, interpolateColors, random, useCurrentFrame } from "remotion";
-import { Cloud, Dune, PAL, PalmTree } from "../../three/objects";
 import { Cable, Flow, Part, type V3 } from "../../three/toon";
 import {
   AcOutdoor,
+  Cloud,
+  Dune,
+  Ground,
+  Mc4,
+  PalmTree,
   BatteryStack,
   BoundaryWall,
   BreakerPanel,
@@ -24,7 +30,7 @@ import {
   WallInverter,
   WaterTank,
   Worker,
-} from "../../three/villa";
+} from "../../three/studio";
 import {
   AC_UNIT,
   BATTERY,
@@ -64,29 +70,61 @@ const CameraRig: React.FC<{ pos: V3; target: V3 }> = ({ pos, target }) => {
 
 const range = [0, 1, 2];
 
-const Lights: React.FC<{ sky: number; sunDir: V3; haze: number; focus: V3 }> = ({ sky, sunDir, haze, focus }) => {
-  const d = 40;
+/** Reflections for metal / glass: a soft studio room baked once into an env map (no network). */
+const StudioEnvironment: React.FC<{ intensity: number }> = ({ intensity }) => {
+  const gl = useThree((st) => st.gl);
+  const scene = useThree((st) => st.scene);
+  const tex = useMemo(() => {
+    const pm = new THREE.PMREMGenerator(gl);
+    const t = pm.fromScene(new RoomEnvironment(), 0.04).texture;
+    pm.dispose();
+    return t;
+  }, [gl]);
+  useLayoutEffect(() => {
+    scene.environment = tex;
+    scene.environmentIntensity = intensity;
+  }, [scene, tex, intensity]);
+  return null;
+};
+
+/**
+ * Sun + sky light. The shadow box follows the shot (camera target) and shrinks with the camera
+ * distance, so close-ups get crisp, accurate shadows instead of blurry, jagged ones.
+ */
+const Lights: React.FC<{ sky: number; sunDir: V3; haze: number; focus: V3; reach: number }> = ({ sky, sunDir, haze, focus, reach }) => {
+  const d = 60;
   const fogColor = interpolateColors(haze, [0, 1], [interpolateColors(sky, range, SKY_HORIZON), "#D9B98A"]);
+  const half = Math.min(30, Math.max(3.2, reach));
   return (
     <>
-      <ambientLight intensity={interpolate(sky, range, [1.3, 1.0, 0.62])} color={interpolateColors(sky, range, ["#ffffff", "#ffd9b8", "#7f9cff"])} />
+      <StudioEnvironment intensity={interpolate(sky, range, [0.4, 0.32, 0.1])} />
+      <hemisphereLight
+        args={[interpolateColors(sky, range, ["#CFE6FF", "#FFD2B0", "#5C74C8"]), interpolateColors(sky, range, ["#D8B98C", "#B98A66", "#1B2238"])]}
+        intensity={interpolate(sky, range, [1.05, 0.9, 0.55])}
+      />
       <directionalLight
         castShadow
         position={[focus[0] + sunDir[0] * d, focus[1] + sunDir[1] * d, focus[2] + sunDir[2] * d]}
-        intensity={interpolate(sky, range, [2.4, 1.6, 0.35])}
-        color={interpolateColors(sky, range, ["#ffffff", "#ffb070", "#a9c1ff"])}
-        shadow-mapSize={[2048, 2048]}
-        shadow-camera-left={-26}
-        shadow-camera-right={26}
-        shadow-camera-top={26}
-        shadow-camera-bottom={-26}
+        intensity={interpolate(sky, range, [2.5, 1.9, 0.45])}
+        color={interpolateColors(sky, range, ["#FFF6E8", "#FFB070", "#A9C1FF"])}
+        shadow-mapSize={[4096, 4096]}
+        shadow-camera-left={-half}
+        shadow-camera-right={half}
+        shadow-camera-top={half}
+        shadow-camera-bottom={-half}
         shadow-camera-near={1}
-        shadow-camera-far={110}
-        shadow-bias={-0.0005}
+        shadow-camera-far={d * 2.2}
+        shadow-bias={-0.0002}
+        shadow-normalBias={0.012 * (half / 6)}
+        shadow-radius={2.5}
       >
         <object3D attach="target" position={focus} />
       </directionalLight>
-      <fog attach="fog" args={["#CDEBFF", 60, 200]} color={fogColor} near={interpolate(haze, [0, 1], [60, 6])} far={interpolate(haze, [0, 1], [200, 60])} />
+      {/* soft fill from the opposite side so shadowed faces keep their shape */}
+      <directionalLight position={[focus[0] - sunDir[0] * d, focus[1] + 20, focus[2] - sunDir[2] * d]} intensity={interpolate(sky, range, [0.35, 0.3, 0.15])} color="#BFD8FF">
+        <object3D attach="target" position={focus} />
+      </directionalLight>
+      <fog attach="fog" args={["#CDEBFF", 60, 200]} color={fogColor} near={interpolate(haze, [0, 1], [70, 6])} far={interpolate(haze, [0, 1], [260, 60])} />
     </>
   );
 };
@@ -165,18 +203,14 @@ const Connector: React.FC<{ g: number; plug: number; visible: number }> = ({ g, 
       {/* lead from each panel's junction box */}
       <Cable points={[[x - 0.5, ROOF_Y + 0.05, -0.7], [x - 0.35, y, z], [x - 0.2 - off, y, z]]} radius={0.022} />
       <Cable points={[[x + 0.5, ROOF_Y + 0.05, -0.7], [x + 0.35, y, z], [x + 0.2, y, z]]} radius={0.022} />
-      {/* male (+, red ring) */}
-      <group position={[x - 0.1 - off, y, z]} rotation={[0, 0, Math.PI / 2]}>
-        <Part shape="cylinder" args={[0.05, 0.05, 0.22, 14]} color="#1d2129" outline={0.01} />
-        <Part shape="cylinder" args={[0.053, 0.053, 0.04, 14]} color="#E5484D" position={[0, 0.03, 0]} outline={0} />
-        <Part shape="cylinder" args={[0.022, 0.022, 0.08, 10]} color="#C0C6D0" position={[0, -0.14, 0]} outline={0.006} />
-      </group>
-      {/* female (−, blue ring) */}
-      <group position={[x + 0.1, y, z]} rotation={[0, 0, Math.PI / 2]}>
-        <Part shape="cylinder" args={[0.06, 0.06, 0.22, 14]} color="#1d2129" outline={0.01} />
-        <Part shape="cylinder" args={[0.063, 0.063, 0.04, 14]} color="#2F6FE4" position={[0, -0.03, 0]} outline={0} />
-      </group>
-      {glow ? <Part shape="sphere" args={[0.14, 14, 10]} basic color="#FFE14D" opacity={0.35} position={[x, y, z]} shadow={false} /> : null}
+      {/* male (+, red) and female (−, blue) MC4 halves */}
+      <Mc4 male position={[x - 0.1 - off, y, z]} rotation={[0, 0, -Math.PI / 2]} scale={1.15} />
+      <Mc4 male={false} position={[x + 0.12, y, z]} rotation={[0, 0, Math.PI / 2]} scale={1.15} />
+      {glow ? (
+        <sprite position={[x, y, z]} scale={[0.5, 0.5, 1]}>
+          <spriteMaterial map={softBlob()} color="#FFE14D" transparent opacity={0.6} depthWrite={false} toneMapped={false} />
+        </sprite>
+      ) : null}
     </group>
   );
 };
@@ -254,30 +288,89 @@ const AngleMark: React.FC<{ k: number; tilt: number }> = ({ k, tilt }) => {
 };
 
 /** Backdrop for the close-up "lab" shots (DC/AC wires, motor). */
+/**
+ * A real cable, cut open in the middle: coloured jacket on both ends, twisted copper strands
+ * in the window, current flowing inside the copper.
+ */
+const CutCable: React.FC<{ y: number; draw: number; jacket: string; flow: string; mode: "dc" | "ac"; on: boolean }> = ({ y, draw, jacket, flow, mode, on }) => {
+  const x0 = WIRES[0];
+  const L = 2.6;
+  const win = 1.45; // half width of the stripped window
+  const core: V3[] = [[x0 + L, y, 0], [x0 - L, y, 0]];
+  const strands = useMemo(
+    () =>
+      new Array(7).fill(0).map((_, k) => {
+        const pts: V3[] = [];
+        for (let i = 0; i <= 60; i++) {
+          const t = i / 60;
+          const x = x0 + win - t * win * 2;
+          const a = (k / 7) * Math.PI * 2 + t * Math.PI * 6;
+          pts.push([x, y + Math.cos(a) * 0.075, Math.sin(a) * 0.075]);
+        }
+        return pts;
+      }),
+    [x0, y],
+  );
+  if (draw <= 0.01) return null;
+  const grow = Math.min(1, draw * 1.2);
+  return (
+    <group>
+      {/* inner insulation + copper core (grows in) */}
+      <Cable points={core} draw={grow} radius={0.06} color="#C8783E" rough={0.28} metal={0.9} />
+      {draw > 0.5
+        ? strands.map((pts, k) => <Cable key={k} points={pts} draw={Math.min(1, (draw - 0.5) * 2)} radius={0.034} color="#D98B4B" rough={0.25} metal={0.95} />)
+        : null}
+      {/* jacket on both ends, with a lighter cut face */}
+      {[
+        [x0 + L, x0 + win],
+        [x0 - win, x0 - L],
+      ].map(([a, b], i) =>
+        draw > (i === 0 ? 0.05 : 0.85) ? (
+          <group key={i}>
+            <Cable points={[[a, y, 0], [b, y, 0]]} radius={0.16} color={jacket} rough={0.5} />
+            <Part shape="cylinder" args={[0.163, 0.163, 0.02, 48]} color="#E9E4D8" rough={0.7} position={[i === 0 ? b : a, y, 0]} rotation={[0, 0, Math.PI / 2]} />
+          </group>
+        ) : null,
+      )}
+      {/* current: glowing charges on the copper face (towards the camera) */}
+      <Flow points={core.map((p) => [p[0], p[1], 0.12] as V3)} amount={on ? 1 : 0} color={flow} count={11} speed={0.4} mode={mode} size={0.075} />
+    </group>
+  );
+};
+
+/** Backdrop for the close-up "lab" shots (DC/AC wires, motor): soft studio sweep, no hard box. */
 const Lab: React.FC<{ w: WorldState }> = ({ w }) => (
   <group>
-    <Part shape="box" args={[80, 50, 1]} color="#20304F" position={[1015, 0, -6]} outline={0} shadow={false} />
-    <Cable points={PATHS.wireDC} draw={w.wireDC} radius={0.09} color="#2B3242" />
-    <Flow points={PATHS.wireDC} amount={w.wireDC > 0.9 ? 1 : 0} color={DC} count={9} speed={0.4} size={0.16} />
-    <Cable points={PATHS.wireAC} draw={w.wireAC} radius={0.09} color="#2B3242" />
-    <Flow points={PATHS.wireAC} amount={w.wireAC > 0.9 ? 1 : 0} color={AC} count={9} mode="ac" size={0.16} />
+    <mesh position={[1015, 0, -7]}>
+      <planeGeometry args={[90, 60]} />
+      <meshBasicMaterial color="#1B2A47" toneMapped={false} />
+    </mesh>
+    <sprite position={[1004, 0.5, -6.5]} scale={[22, 22, 1]}>
+      <spriteMaterial map={softBlob()} color="#3B5C99" transparent opacity={0.75} depthWrite={false} toneMapped={false} />
+    </sprite>
+    <sprite position={[1030, 0.5, -6.5]} scale={[16, 16, 1]}>
+      <spriteMaterial map={softBlob()} color="#3B5C99" transparent opacity={0.6} depthWrite={false} toneMapped={false} />
+    </sprite>
+    <CutCable y={WIRES[1] + 0.6} draw={w.wireDC} jacket="#B3262A" flow={DC} mode="dc" on={w.wireDC > 0.9} />
+    <CutCable y={WIRES[1] - 1.4} draw={w.wireAC} jacket="#2D3540" flow={AC} mode="ac" on={w.wireAC > 0.9} />
     <MotorCutaway position={MOTOR} spin={w.motorSpin} coils={w.motorCoils} jitter={w.motorJitter} />
   </group>
 );
 
 export const World: React.FC<{ w: WorldState }> = ({ w }) => {
-  const focus: V3 = w.cam.target[0] > 500 ? [w.cam.target[0], 0, 0] : [0, 3, 3];
+  const focus: V3 = w.cam.target;
+  const reach = Math.hypot(w.cam.pos[0] - focus[0], w.cam.pos[1] - focus[1], w.cam.pos[2] - focus[2]) * 0.85;
   const tilt9 = w.panels[PANEL_COUNT - 1];
   const sh = w.panels[SHADED];
   const rowIn = w.panels.filter((p) => p.lift !== null && p.lift < 0.05).length;
   return (
     <>
       <CameraRig pos={w.cam.pos} target={w.cam.target} />
-      <Lights sky={w.sky} sunDir={w.sunDir} haze={w.haze} focus={focus} />
+      <Lights sky={w.sky} sunDir={w.sunDir} haze={w.haze} focus={focus} reach={reach} />
       <SkyBodies sky={w.sky} sunDir={w.sunDir} />
 
       {/* landscape */}
-      <Part shape="box" args={[700, 0.1, 700]} color={PAL.sand} position={[0, -0.05, 0]} outline={0} />
+      <Ground />
       <Dune position={[-60, -1, -115]} scale={[55, 11, 26]} />
       <Dune position={[25, -1, -125]} scale={[65, 15, 30]} />
       <Dune position={[90, -1, -95]} scale={[45, 9, 22]} />

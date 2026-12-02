@@ -1,0 +1,135 @@
+{
+  "hash": "63765ca76723b883c2a8a93c9c1395a015141951",
+  "mode": "single",
+  "model": "eleven_multilingual_v2",
+  "seed": 20261201,
+  "spoken": "فتركّبها على هياكل مايلة باتجاه الجنوب، بزاوية قريبة من خط العرض. في الرياض، حوالي خمس وعشرين درجة. الشمس تضربها مباشرة، والغبار ما يثبت عليها بسهولة.",
+  "durationMs": 11473,
+  "words": [
+    {
+      "text": "فتركّبها",
+      "startMs": 70,
+      "endMs": 767
+    },
+    {
+      "text": "على",
+      "startMs": 825,
+      "endMs": 952
+    },
+    {
+      "text": "هياكل",
+      "startMs": 999,
+      "endMs": 1324
+    },
+    {
+      "text": "مايلة",
+      "startMs": 1370,
+      "endMs": 1602
+    },
+    {
+      "text": "باتجاه",
+      "startMs": 1649,
+      "endMs": 1997
+    },
+    {
+      "text": "الجنوب،",
+      "startMs": 2020,
+      "endMs": 2404
+    },
+    {
+      "text": "بزاوية",
+      "startMs": 2787,
+      "endMs": 3158
+    },
+    {
+      "text": "قريبة",
+      "startMs": 3193,
+      "endMs": 3495
+    },
+    {
+      "text": "من",
+      "startMs": 3518,
+      "endMs": 3588
+    },
+    {
+      "text": "خط",
+      "startMs": 3646,
+      "endMs": 3843
+    },
+    {
+      "text": "العرض.",
+      "startMs": 3913,
+      "endMs": 4191
+    },
+    {
+      "text": "في",
+      "startMs": 4714,
+      "endMs": 4807
+    },
+    {
+      "text": "الرياض،",
+      "startMs": 4830,
+      "endMs": 5294
+    },
+    {
+      "text": "حوالي",
+      "startMs": 5608,
+      "endMs": 6026
+    },
+    {
+      "text": "خمس",
+      "startMs": 6095,
+      "endMs": 6316
+    },
+    {
+      "text": "وعشرين",
+      "startMs": 6374,
+      "endMs": 6722
+    },
+    {
+      "text": "درجة.",
+      "startMs": 6769,
+      "endMs": 7140
+    },
+    {
+      "text": "الشمس",
+      "startMs": 7674,
+      "endMs": 8092
+    },
+    {
+      "text": "تضربها",
+      "startMs": 8174,
+      "endMs": 8510
+    },
+    {
+      "text": "مباشرة،",
+      "startMs": 8557,
+      "endMs": 9068
+    },
+    {
+      "text": "والغبار",
+      "startMs": 9509,
+      "endMs": 10054
+    },
+    {
+      "text": "ما",
+      "startMs": 10136,
+      "endMs": 10217
+    },
+    {
+      "text": "يثبت",
+      "startMs": 10252,
+      "endMs": 10577
+    },
+    {
+      "text": "عليها",
+      "startMs": 10623,
+      "endMs": 10809
+    },
+    {
+      "text": "بسهولة.",
+      "startMs": 10856,
+      "endMs": 11413
+    }
+  ]
+}

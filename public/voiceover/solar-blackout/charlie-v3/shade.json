@@ -1,0 +1,155 @@
+{
+  "hash": "59be5b9b6c28ea571b0772e74bf5a8f86e0a07bc",
+  "mode": "single",
+  "model": "eleven_v3",
+  "seed": 20261201,
+  "spoken": "لين جا يوم، وظل خزان الماء غطّى لوح واحد بس. ولأن الألواح كلها على خط واحد، هاللوح يبطّئ التيار عن الكل… مثل سيّارة واقفة بنص المسار، توقّف الطريق كلّه.",
+  "durationMs": 15290,
+  "words": [
+    {
+      "text": "لين",
+      "startMs": 70,
+      "endMs": 510
+    },
+    {
+      "text": "جا",
+      "startMs": 563,
+      "endMs": 670
+    },
+    {
+      "text": "يوم،",
+      "startMs": 750,
+      "endMs": 990
+    },
+    {
+      "text": "وظل",
+      "startMs": 1283,
+      "endMs": 1790
+    },
+    {
+      "text": "خزان",
+      "startMs": 1870,
+      "endMs": 2190
+    },
+    {
+      "text": "الماء",
+      "startMs": 2250,
+      "endMs": 2590
+    },
+    {
+      "text": "غطى",
+      "startMs": 2830,
+      "endMs": 3390
+    },
+    {
+      "text": "لوح",
+      "startMs": 3470,
+      "endMs": 3710
+    },
+    {
+      "text": "واحد",
+      "startMs": 3774,
+      "endMs": 4030
+    },
+    {
+      "text": "بس.",
+      "startMs": 4163,
+      "endMs": 4430
+    },
+    {
+      "text": "ولأن",
+      "startMs": 4883,
+      "endMs": 5790
+    },
+    {
+      "text": "الألواح",
+      "startMs": 5830,
+      "endMs": 6270
+    },
+    {
+      "text": "كلها",
+      "startMs": 6377,
+      "endMs": 6750
+    },
+    {
+      "text": "على",
+      "startMs": 6810,
+      "endMs": 6990
+    },
+    {
+      "text": "خط",
+      "startMs": 7070,
+      "endMs": 7230
+    },
+    {
+      "text": "واحد،",
+      "startMs": 7310,
+      "endMs": 7630
+    },
+    {
+      "text": "هاللوح",
+      "startMs": 8310,
+      "endMs": 8830
+    },
+    {
+      "text": "يبطّئ",
+      "startMs": 8990,
+      "endMs": 9470
+    },
+    {
+      "text": "التيار",
+      "startMs": 9550,
+      "endMs": 10030
+    },
+    {
+      "text": "عن",
+      "startMs": 10083,
+      "endMs": 10190
+    },
+    {
+      "text": "الكل…",
+      "startMs": 10250,
+      "endMs": 10590
+    },
+    {
+      "text": "مثل",
+      "startMs": 11310,
+      "endMs": 11550
+    },
+    {
+      "text": "سيارة",
+      "startMs": 11630,
+      "endMs": 12030
+    },
+    {
+      "text": "واقفة",
+      "startMs": 12110,
+      "endMs": 12430
+    },
+    {
+      "text": "بنص",
+      "startMs": 12510,
+      "endMs": 12750
+    },
+    {
+      "text": "المسار،",
+      "startMs": 12814,
+      "endMs": 13310
+    },
+    {
+      "text": "توقف",
+      "startMs": 13890,
+      "endMs": 14350
+    },
+    {
+      "text": "الطريق",
+      "startMs": 14410,
+      "endMs": 14830
+    },
+    {
+      "text": "كله.",
+      "startMs": 14910,
+      "endMs": 15230
+    }
+  ]
+}

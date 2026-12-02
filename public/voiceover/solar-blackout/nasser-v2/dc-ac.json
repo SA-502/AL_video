@@ -1,0 +1,145 @@
+{
+  "hash": "3d434d41873cf13750b6915658c3e5839e46dd0f",
+  "mode": "single",
+  "model": "eleven_multilingual_v2",
+  "seed": 20261201,
+  "spoken": "بس الألواح تطلّع تيار مستمر، يمشي باتجاه واحد. وبيتك يشتغل على تيار متردّد، يروح ويرجع ستّين مرة في الثانية. وعلى التيار المستمر، ضاغط المكيّف ما يدور أصلاً.",
+  "durationMs": 12866,
+  "words": [
+    {
+      "text": "بس",
+      "startMs": 70,
+      "endMs": 244
+    },
+    {
+      "text": "الألواح",
+      "startMs": 302,
+      "endMs": 709
+    },
+    {
+      "text": "تطلّع",
+      "startMs": 778,
+      "endMs": 1150
+    },
+    {
+      "text": "تيار",
+      "startMs": 1231,
+      "endMs": 1521
+    },
+    {
+      "text": "مستمر،",
+      "startMs": 1568,
+      "endMs": 2032
+    },
+    {
+      "text": "يمشي",
+      "startMs": 2531,
+      "endMs": 2833
+    },
+    {
+      "text": "باتجاه",
+      "startMs": 2868,
+      "endMs": 3274
+    },
+    {
+      "text": "واحد.",
+      "startMs": 3321,
+      "endMs": 3669
+    },
+    {
+      "text": "وبيتك",
+      "startMs": 4238,
+      "endMs": 4702
+    },
+    {
+      "text": "يشتغل",
+      "startMs": 4737,
+      "endMs": 5039
+    },
+    {
+      "text": "على",
+      "startMs": 5097,
+      "endMs": 5213
+    },
+    {
+      "text": "تيار",
+      "startMs": 5283,
+      "endMs": 5573
+    },
+    {
+      "text": "متردد،",
+      "startMs": 5608,
+      "endMs": 6107
+    },
+    {
+      "text": "يروح",
+      "startMs": 6537,
+      "endMs": 6873
+    },
+    {
+      "text": "ويرجع",
+      "startMs": 6896,
+      "endMs": 7210
+    },
+    {
+      "text": "ستين",
+      "startMs": 7280,
+      "endMs": 7802
+    },
+    {
+      "text": "مرة",
+      "startMs": 8104,
+      "endMs": 8359
+    },
+    {
+      "text": "في",
+      "startMs": 8383,
+      "endMs": 8429
+    },
+    {
+      "text": "الثانية.",
+      "startMs": 8452,
+      "endMs": 8835
+    },
+    {
+      "text": "وعلى",
+      "startMs": 9706,
+      "endMs": 9961
+    },
+    {
+      "text": "التيار",
+      "startMs": 9985,
+      "endMs": 10472
+    },
+    {
+      "text": "المستمر،",
+      "startMs": 10496,
+      "endMs": 11006
+    },
+    {
+      "text": "ضاغط",
+      "startMs": 11239,
+      "endMs": 11587
+    },
+    {
+      "text": "المكيف",
+      "startMs": 11633,
+      "endMs": 12086
+    },
+    {
+      "text": "ما",
+      "startMs": 12156,
+      "endMs": 12237
+    },
+    {
+      "text": "يدور",
+      "startMs": 12272,
+      "endMs": 12481
+    },
+    {
+      "text": "أصلاً.",
+      "startMs": 12539,
+      "endMs": 12806
+    }
+  ]
+}

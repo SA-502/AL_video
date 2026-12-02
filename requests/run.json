@@ -1,10 +1,4 @@
 {
-  "task": "voice-test",
-  "video": "energy-cost",
-  "stability": 0.5,
-  "style": 0.3,
-  "voices": [
-    { "name": "charlie", "id": "IKne3meq5aSn9XLyUdCD" },
-    { "name": "brian", "id": "nPczCjzI2devNBz1zQrb" }
-  ]
+  "task": "voice-bench",
+  "video": "voice-bench"
 }

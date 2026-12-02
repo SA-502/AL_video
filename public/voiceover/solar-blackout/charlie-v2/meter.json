@@ -1,0 +1,115 @@
+{
+  "hash": "72492a1538273eeb8e9015a672fe3bcd4e89ffe9",
+  "mode": "single",
+  "model": "eleven_multilingual_v2",
+  "seed": 20261201,
+  "spoken": "فتركّب لك شركة الكهرباء عداد ثنائي الاتجاه: يحسب اللي تسحبه بالليل، واللي تصدّره بالنهار… والفايض ينحسب لك في الفاتورة. وتنزل فاتورتك.",
+  "durationMs": 9906,
+  "words": [
+    {
+      "text": "فتركّب",
+      "startMs": 70,
+      "endMs": 535
+    },
+    {
+      "text": "لك",
+      "startMs": 558,
+      "endMs": 651
+    },
+    {
+      "text": "شركة",
+      "startMs": 686,
+      "endMs": 976
+    },
+    {
+      "text": "الكهرباء",
+      "startMs": 1022,
+      "endMs": 1614
+    },
+    {
+      "text": "عداد",
+      "startMs": 1789,
+      "endMs": 2137
+    },
+    {
+      "text": "ثنائي",
+      "startMs": 2207,
+      "endMs": 2578
+    },
+    {
+      "text": "الاتجاه:",
+      "startMs": 2613,
+      "endMs": 3182
+    },
+    {
+      "text": "يحسب",
+      "startMs": 3658,
+      "endMs": 3983
+    },
+    {
+      "text": "اللي",
+      "startMs": 4018,
+      "endMs": 4134
+    },
+    {
+      "text": "تسحبه",
+      "startMs": 4169,
+      "endMs": 4529
+    },
+    {
+      "text": "بالليل،",
+      "startMs": 4563,
+      "endMs": 5005
+    },
+    {
+      "text": "واللي",
+      "startMs": 5272,
+      "endMs": 5515
+    },
+    {
+      "text": "تصدّره",
+      "startMs": 5539,
+      "endMs": 5922
+    },
+    {
+      "text": "بالنهار…",
+      "startMs": 5957,
+      "endMs": 6433
+    },
+    {
+      "text": "والفايض",
+      "startMs": 6781,
+      "endMs": 7210
+    },
+    {
+      "text": "ينحسب",
+      "startMs": 7245,
+      "endMs": 7570
+    },
+    {
+      "text": "لك",
+      "startMs": 7605,
+      "endMs": 7698
+    },
+    {
+      "text": "في",
+      "startMs": 7745,
+      "endMs": 7791
+    },
+    {
+      "text": "الفاتورة.",
+      "startMs": 7814,
+      "endMs": 8337
+    },
+    {
+      "text": "وتنزل",
+      "startMs": 8894,
+      "endMs": 9323
+    },
+    {
+      "text": "فاتورتك.",
+      "startMs": 9370,
+      "endMs": 9846
+    }
+  ]
+}

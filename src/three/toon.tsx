@@ -1,5 +1,6 @@
-import React, { useEffect, useMemo } from "react";
+import React, { createContext, useContext, useEffect, useMemo } from "react";
 import * as THREE from "three";
+import { RoundedBoxGeometry } from "three/examples/jsm/geometries/RoundedBoxGeometry.js";
 import { mergeVertices } from "three/examples/jsm/utils/BufferGeometryUtils.js";
 import { useCurrentFrame, useVideoConfig } from "remotion";
 
@@ -9,6 +10,16 @@ import { useCurrentFrame, useVideoConfig } from "remotion";
  */
 
 export type V3 = [number, number, number];
+
+/**
+ * Two looks share the same parts:
+ *  - "toon":   flat 3-band colour + thick ink outline (episode 1, kept for reference).
+ *  - "studio": the quality look (2026-12-01): bevelled edges, physically based materials
+ *              (rough / metal / glass), soft lighting, no ink outline. Use this for every new video.
+ */
+export type Look = "toon" | "studio";
+export const LookContext = createContext<Look>("toon");
+export const useLook = () => useContext(LookContext);
 
 let gradientMap: THREE.DataTexture | null = null;
 const getGradient = () => {
@@ -72,12 +83,23 @@ const makeGeometry = (shape: Shape, a: number[]): THREE.BufferGeometry => {
   }
 };
 
+/** Bevel radius for a box: real objects never have razor-sharp edges. */
+const bevelOf = (a: number[]) => Math.min(0.035, Math.min(a[0], a[1], a[2]) * 0.18);
+
 const geometryCache = new Map<string, { geo: THREE.BufferGeometry; hull: THREE.BufferGeometry }>();
-const getGeometry = (shape: Shape, args: number[]) => {
-  const key = `${shape}:${args.join(",")}`;
+const getGeometry = (shape: Shape, args: number[], look: Look = "toon", bevel?: number) => {
+  const key = `${shape}:${args.join(",")}:${look}:${bevel ?? ""}`;
   let entry = geometryCache.get(key);
   if (!entry) {
-    const geo = makeGeometry(shape, args);
+    const r = bevel ?? bevelOf(args);
+    const geo =
+      look === "studio" && shape === "box" && r > 0.002
+        ? new RoundedBoxGeometry(args[0], args[1], args[2], 3, r)
+        : look === "studio" && shape === "cylinder"
+          ? new THREE.CylinderGeometry(args[0], args[1], args[2], Math.max(args[3] ?? 20, 32))
+          : look === "studio" && shape === "sphere"
+            ? new THREE.SphereGeometry(args[0], Math.max(args[1] ?? 20, 32), Math.max(args[2] ?? 14, 24))
+            : makeGeometry(shape, args);
     // Welded copy with averaged normals, so the outline wraps corners without gaps.
     const welded = geo.clone();
     welded.deleteAttribute("uv");
@@ -107,6 +129,17 @@ export type PartProps = {
   fog?: boolean;
   /** Optional texture (screens, panel cells). */
   map?: THREE.Texture;
+  /** Studio look: surface roughness (0 mirror … 1 chalk). */
+  rough?: number;
+  /** Studio look: metalness (0 … 1). */
+  metal?: number;
+  /** Studio look: glassy clear coat (0 … 1), e.g. panel glass, glossy plastic. */
+  coat?: number;
+  /** Studio look: bevel radius of a box in metres (default: automatic). */
+  bevel?: number;
+  /** Studio look: bump / roughness detail texture. */
+  bump?: THREE.Texture;
+  bumpScale?: number;
 };
 
 /** One toon-shaded primitive with an ink outline. */
@@ -125,9 +158,58 @@ export const Part: React.FC<PartProps> = ({
   basic = false,
   fog = true,
   map,
+  rough = 0.72,
+  metal = 0,
+  coat = 0,
+  bevel,
+  bump,
+  bumpScale = 1,
 }) => {
-  const { geo, hull } = getGeometry(shape, args);
+  const look = useLook();
+  const { geo, hull } = getGeometry(shape, args, look, bevel);
   const transparent = opacity < 1;
+  if (look === "studio") {
+    return (
+      <group position={position} rotation={rotation} scale={scale}>
+        <mesh geometry={geo} castShadow={shadow && !transparent} receiveShadow={shadow}>
+          {basic ? (
+            <meshBasicMaterial color={color} map={map ?? null} transparent={transparent} opacity={opacity} toneMapped={false} fog={fog} depthWrite={!transparent} />
+          ) : coat > 0 ? (
+            <meshPhysicalMaterial
+              color={color}
+              map={map ?? null}
+              roughness={rough}
+              metalness={metal}
+              clearcoat={coat}
+              clearcoatRoughness={0.08}
+              emissive={emissive ?? "#000000"}
+              emissiveIntensity={emissiveIntensity}
+              transparent={transparent}
+              opacity={opacity}
+              fog={fog}
+              bumpMap={bump ?? null}
+              bumpScale={bumpScale}
+            />
+          ) : (
+            <meshStandardMaterial
+              color={color}
+              map={map ?? null}
+              roughness={rough}
+              metalness={metal}
+              emissive={emissive ?? "#000000"}
+              emissiveIntensity={emissiveIntensity}
+              transparent={transparent}
+              opacity={opacity}
+              fog={fog}
+              depthWrite={!transparent}
+              bumpMap={bump ?? null}
+              bumpScale={bumpScale}
+            />
+          )}
+        </mesh>
+      </group>
+    );
+  }
   return (
     <group position={position} rotation={rotation} scale={scale}>
       <mesh geometry={geo} castShadow={shadow && !transparent} receiveShadow={shadow}>
@@ -155,25 +237,28 @@ const toCurve = (points: V3[]) =>
   new THREE.CatmullRomCurve3(points.map((p) => new THREE.Vector3(p[0], p[1], p[2])));
 
 /** A cable that can "grow" along its path (draw 0 → 1). */
-export const Cable: React.FC<{ points: V3[]; draw?: number; radius?: number; color?: string }> = ({
+export const Cable: React.FC<{ points: V3[]; draw?: number; radius?: number; color?: string; rough?: number; metal?: number }> = ({
   points,
   draw = 1,
   radius = 0.045,
   color = "#1f2633",
+  rough = 0.45,
+  metal = 0,
 }) => {
+  const look = useLook();
   const key = JSON.stringify(points);
   const curve = useMemo(() => toCurve(points), [key]); // eslint-disable-line react-hooks/exhaustive-deps
   const steps = Math.round(Math.max(0, Math.min(1, draw)) * 64);
   const geo = useMemo(() => {
     if (steps < 2) return null;
     const pts = curve.getSpacedPoints(64).slice(0, steps + 1);
-    return new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), Math.max(steps, 4), radius, 8, false);
-  }, [curve, steps, radius]);
+    return new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), Math.max(steps * 2, 8), radius, look === "studio" ? 16 : 8, false);
+  }, [curve, steps, radius, look]);
   useEffect(() => () => geo?.dispose(), [geo]);
   if (!geo) return null;
   return (
-    <mesh geometry={geo} castShadow>
-      <meshToonMaterial color={color} gradientMap={getGradient()} />
+    <mesh geometry={geo} castShadow receiveShadow={look === "studio"}>
+      {look === "studio" ? <meshStandardMaterial color={color} roughness={rough} metalness={metal} /> : <meshToonMaterial color={color} gradientMap={getGradient()} />}
     </mesh>
   );
 };

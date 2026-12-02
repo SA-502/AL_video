@@ -1,0 +1,95 @@
+{
+  "hash": "63765ca76723b883c2a8a93c9c1395a015141951",
+  "mode": "single",
+  "model": "eleven_multilingual_v2",
+  "seed": 20261201,
+  "spoken": "بس وهي نايمة على السطح، الغبار يتكدّس عليها… والشمس عندنا تمر من جهة الجنوب، فتضربها بزاوية مايلة.",
+  "durationMs": 6632,
+  "words": [
+    {
+      "text": "بس",
+      "startMs": 70,
+      "endMs": 233
+    },
+    {
+      "text": "وهي",
+      "startMs": 268,
+      "endMs": 430
+    },
+    {
+      "text": "نايمة",
+      "startMs": 500,
+      "endMs": 767
+    },
+    {
+      "text": "على",
+      "startMs": 778,
+      "endMs": 895
+    },
+    {
+      "text": "السطح،",
+      "startMs": 929,
+      "endMs": 1289
+    },
+    {
+      "text": "الغبار",
+      "startMs": 1556,
+      "endMs": 2021
+    },
+    {
+      "text": "يتكدّس",
+      "startMs": 2044,
+      "endMs": 2473
+    },
+    {
+      "text": "عليها…",
+      "startMs": 2555,
+      "endMs": 2903
+    },
+    {
+      "text": "والشمس",
+      "startMs": 3147,
+      "endMs": 3542
+    },
+    {
+      "text": "عندنا",
+      "startMs": 3600,
+      "endMs": 3925
+    },
+    {
+      "text": "تمر",
+      "startMs": 3983,
+      "endMs": 4169
+    },
+    {
+      "text": "من",
+      "startMs": 4215,
+      "endMs": 4296
+    },
+    {
+      "text": "جهة",
+      "startMs": 4343,
+      "endMs": 4528
+    },
+    {
+      "text": "الجنوب،",
+      "startMs": 4586,
+      "endMs": 4958
+    },
+    {
+      "text": "فتضربها",
+      "startMs": 5202,
+      "endMs": 5725
+    },
+    {
+      "text": "بزاوية",
+      "startMs": 5783,
+      "endMs": 6177
+    },
+    {
+      "text": "مايلة.",
+      "startMs": 6247,
+      "endMs": 6572
+    }
+  ]
+}

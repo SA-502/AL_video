@@ -1,0 +1,64 @@
+# Takes the "video" artifact of a finished Render (parallel) run that was too big for git (> 95 MB),
+# re-encodes it (x264 slow, CRF 20 → 26 until it fits) and commits renders/<output>.mp4 to the branch.
+#   gh api -X POST repos/SA-502/AL_video/actions/workflows/compress-render.yml/dispatches \
+#     -f ref=<branch> -f 'inputs[run_id]=<run id>' -f 'inputs[output]=<name without .mp4>'
+name: Compress render
+
+# From any branch: push a change to requests/compress.json: {"run_id": "123", "output": "ep02-v2-brian"}
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Run ID of the Render (parallel) run"
+        required: true
+      output:
+        description: "File name in renders/ (without .mp4)"
+        required: true
+  push:
+    paths: ["requests/compress.json"]
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  compress:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read the request
+        id: req
+        env:
+          IN_RUN: ${{ inputs.run_id }}
+          IN_OUT: ${{ inputs.output }}
+        run: |
+          if [ -z "$IN_RUN" ]; then IN_RUN=$(jq -r .run_id requests/compress.json); IN_OUT=$(jq -r .output requests/compress.json); fi
+          echo "run=$IN_RUN" >> "$GITHUB_OUTPUT"
+          echo "out=$IN_OUT" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - run: npm ci
+      - uses: actions/download-artifact@v4
+        with:
+          name: video
+          path: in
+          run-id: ${{ steps.req.outputs.run }}
+          github-token: ${{ github.token }}
+      - name: Re-encode until it fits git
+        env:
+          OUTPUT: ${{ steps.req.outputs.out }}
+        run: |
+          mkdir -p renders
+          src=$(ls in/*.mp4 | head -1)
+          for crf in 20 23 26; do
+            npx remotion ffmpeg -y -i "$src" -c:v libx264 -preset slow -crf $crf -pix_fmt yuv420p -c:a copy -movflags +faststart "renders/$OUTPUT.mp4"
+            size=$(stat -c %s "renders/$OUTPUT.mp4"); echo "CRF $crf: $size bytes"
+            [ "$size" -le 95000000 ] && break
+          done
+          [ "$size" -le 95000000 ] || { echo "Still too big"; exit 1; }
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "renders/$OUTPUT.mp4"
+          git commit -m "Render: $OUTPUT (compressed, run ${{ steps.req.outputs.run }})"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"

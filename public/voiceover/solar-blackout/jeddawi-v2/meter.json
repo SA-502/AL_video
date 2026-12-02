@@ -1,0 +1,115 @@
+{
+  "hash": "63765ca76723b883c2a8a93c9c1395a015141951",
+  "mode": "single",
+  "model": "eleven_multilingual_v2",
+  "seed": 20261201,
+  "spoken": "فتركّب لك شركة الكهرباء عداد ثنائي الاتجاه: يحسب اللي تسحبه بالليل، واللي تصدّره بالنهار… والفايض ينحسب لك في الفاتورة. وتنزل فاتورتك.",
+  "durationMs": 9616,
+  "words": [
+    {
+      "text": "فتركّب",
+      "startMs": 70,
+      "endMs": 465
+    },
+    {
+      "text": "لك",
+      "startMs": 511,
+      "endMs": 581
+    },
+    {
+      "text": "شركة",
+      "startMs": 639,
+      "endMs": 860
+    },
+    {
+      "text": "الكهرباء",
+      "startMs": 906,
+      "endMs": 1487
+    },
+    {
+      "text": "عداد",
+      "startMs": 1603,
+      "endMs": 1858
+    },
+    {
+      "text": "ثنائي",
+      "startMs": 1905,
+      "endMs": 2207
+    },
+    {
+      "text": "الاتجاه:",
+      "startMs": 2218,
+      "endMs": 2659
+    },
+    {
+      "text": "يحسب",
+      "startMs": 3379,
+      "endMs": 3658
+    },
+    {
+      "text": "اللي",
+      "startMs": 3704,
+      "endMs": 3809
+    },
+    {
+      "text": "تسحبه",
+      "startMs": 3832,
+      "endMs": 4145
+    },
+    {
+      "text": "بالليل،",
+      "startMs": 4192,
+      "endMs": 4621
+    },
+    {
+      "text": "واللي",
+      "startMs": 4888,
+      "endMs": 5086
+    },
+    {
+      "text": "تصدّره",
+      "startMs": 5097,
+      "endMs": 5504
+    },
+    {
+      "text": "بالنهار…",
+      "startMs": 5539,
+      "endMs": 5991
+    },
+    {
+      "text": "والفايض",
+      "startMs": 6583,
+      "endMs": 7059
+    },
+    {
+      "text": "ينحسب",
+      "startMs": 7106,
+      "endMs": 7443
+    },
+    {
+      "text": "لك",
+      "startMs": 7477,
+      "endMs": 7559
+    },
+    {
+      "text": "في",
+      "startMs": 7605,
+      "endMs": 7640
+    },
+    {
+      "text": "الفاتورة.",
+      "startMs": 7663,
+      "endMs": 8104
+    },
+    {
+      "text": "وتنزل",
+      "startMs": 8569,
+      "endMs": 8975
+    },
+    {
+      "text": "فاتورتك.",
+      "startMs": 9010,
+      "endMs": 9556
+    }
+  ]
+}
