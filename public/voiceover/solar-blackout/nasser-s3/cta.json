@@ -1,0 +1,115 @@
+{
+  "hash": "ce431237cd72e4ad1356fd0b910073e0d1a9d489",
+  "mode": "single",
+  "model": "eleven_v3",
+  "seed": 1404,
+  "spoken": "أرسل المقطع لصاحبك اللي كل سنة يقول: بحط طاقة شمسيّة. وإذا تِبي نحسب لك نظامك، راسل مهندس طاقات بديلة على الواتساب.",
+  "durationMs": 9230,
+  "words": [
+    {
+      "text": "أرسل",
+      "startMs": 70,
+      "endMs": 450
+    },
+    {
+      "text": "المقطع",
+      "startMs": 510,
+      "endMs": 930
+    },
+    {
+      "text": "لصاحبك",
+      "startMs": 970,
+      "endMs": 1490
+    },
+    {
+      "text": "اللي",
+      "startMs": 1570,
+      "endMs": 1810
+    },
+    {
+      "text": "كل",
+      "startMs": 1890,
+      "endMs": 2050
+    },
+    {
+      "text": "سنة",
+      "startMs": 2110,
+      "endMs": 2290
+    },
+    {
+      "text": "يقول:",
+      "startMs": 2370,
+      "endMs": 2690
+    },
+    {
+      "text": "بحط",
+      "startMs": 2903,
+      "endMs": 3330
+    },
+    {
+      "text": "طاقة",
+      "startMs": 3370,
+      "endMs": 3650
+    },
+    {
+      "text": "شمسية.",
+      "startMs": 3730,
+      "endMs": 4130
+    },
+    {
+      "text": "وإذا",
+      "startMs": 4477,
+      "endMs": 4930
+    },
+    {
+      "text": "تبي",
+      "startMs": 4970,
+      "endMs": 5170
+    },
+    {
+      "text": "نحسب",
+      "startMs": 5250,
+      "endMs": 5570
+    },
+    {
+      "text": "لك",
+      "startMs": 5623,
+      "endMs": 5730
+    },
+    {
+      "text": "نظامك،",
+      "startMs": 5810,
+      "endMs": 6290
+    },
+    {
+      "text": "راسل",
+      "startMs": 6570,
+      "endMs": 7010
+    },
+    {
+      "text": "مهندس",
+      "startMs": 7090,
+      "endMs": 7490
+    },
+    {
+      "text": "طاقات",
+      "startMs": 7530,
+      "endMs": 7890
+    },
+    {
+      "text": "بديلة",
+      "startMs": 7970,
+      "endMs": 8370
+    },
+    {
+      "text": "على",
+      "startMs": 8430,
+      "endMs": 8610
+    },
+    {
+      "text": "الواتساب.",
+      "startMs": 8663,
+      "endMs": 9170
+    }
+  ]
+}

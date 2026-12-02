@@ -1,0 +1,135 @@
+{
+  "hash": "ce431237cd72e4ad1356fd0b910073e0d1a9d489",
+  "mode": "single",
+  "model": "eleven_v3",
+  "seed": 1404,
+  "spoken": "فترفعها على هياكل مايلة باتجاه الجنوب، بزاوية قريبة من خط العرض. في الرياض، حوالي خمس وعشرين درجة. الشمس تضربها مباشرة، والغبار ما يثبت عليها بسهولة.",
+  "durationMs": 12450,
+  "words": [
+    {
+      "text": "فترفعها",
+      "startMs": 70,
+      "endMs": 710
+    },
+    {
+      "text": "على",
+      "startMs": 790,
+      "endMs": 1030
+    },
+    {
+      "text": "هياكل",
+      "startMs": 1083,
+      "endMs": 1510
+    },
+    {
+      "text": "مايلة",
+      "startMs": 1590,
+      "endMs": 1910
+    },
+    {
+      "text": "باتجاه",
+      "startMs": 2010,
+      "endMs": 2470
+    },
+    {
+      "text": "الجنوب،",
+      "startMs": 2534,
+      "endMs": 2950
+    },
+    {
+      "text": "بزاوية",
+      "startMs": 3390,
+      "endMs": 3830
+    },
+    {
+      "text": "قريبة",
+      "startMs": 3910,
+      "endMs": 4230
+    },
+    {
+      "text": "من",
+      "startMs": 4283,
+      "endMs": 4390
+    },
+    {
+      "text": "خط",
+      "startMs": 4497,
+      "endMs": 4710
+    },
+    {
+      "text": "العرض.",
+      "startMs": 4750,
+      "endMs": 5030
+    },
+    {
+      "text": "في",
+      "startMs": 5217,
+      "endMs": 5430
+    },
+    {
+      "text": "الرياض،",
+      "startMs": 5499,
+      "endMs": 5910
+    },
+    {
+      "text": "حوالي",
+      "startMs": 6123,
+      "endMs": 6630
+    },
+    {
+      "text": "خمس",
+      "startMs": 6710,
+      "endMs": 6950
+    },
+    {
+      "text": "وعشرين",
+      "startMs": 7030,
+      "endMs": 7350
+    },
+    {
+      "text": "درجة.",
+      "startMs": 7430,
+      "endMs": 7750
+    },
+    {
+      "text": "الشمس",
+      "startMs": 8130,
+      "endMs": 8950
+    },
+    {
+      "text": "تضربها",
+      "startMs": 9003,
+      "endMs": 9430
+    },
+    {
+      "text": "مباشرة،",
+      "startMs": 9510,
+      "endMs": 9910
+    },
+    {
+      "text": "والغبار",
+      "startMs": 10430,
+      "endMs": 10950
+    },
+    {
+      "text": "ما",
+      "startMs": 11057,
+      "endMs": 11270
+    },
+    {
+      "text": "يثبت",
+      "startMs": 11310,
+      "endMs": 11590
+    },
+    {
+      "text": "عليها",
+      "startMs": 11643,
+      "endMs": 11910
+    },
+    {
+      "text": "بسهولة.",
+      "startMs": 11950,
+      "endMs": 12390
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "hash": "42257c75464c543075553f7d5ce8b12df12d5ab8",
+  "mode": "single",
+  "model": "eleven_v3",
+  "seed": 91,
+  "spoken": "بس اللوح الواحد يكفي كم لمبة بس… والمكيّف يبي أضعاف هالطاقة.",
+  "durationMs": 5517,
+  "words": [
+    {
+      "text": "بس",
+      "startMs": 70,
+      "endMs": 337
+    },
+    {
+      "text": "اللوح",
+      "startMs": 377,
+      "endMs": 657
+    },
+    {
+      "text": "الواحد",
+      "startMs": 697,
+      "endMs": 1217
+    },
+    {
+      "text": "يكفي",
+      "startMs": 1404,
+      "endMs": 2017
+    },
+    {
+      "text": "كم",
+      "startMs": 2097,
+      "endMs": 2257
+    },
+    {
+      "text": "لمبة",
+      "startMs": 2310,
+      "endMs": 2577
+    },
+    {
+      "text": "بس…",
+      "startMs": 2684,
+      "endMs": 2897
+    },
+    {
+      "text": "والمكيف",
+      "startMs": 3425,
+      "endMs": 4097
+    },
+    {
+      "text": "يبي",
+      "startMs": 4177,
+      "endMs": 4417
+    },
+    {
+      "text": "أضعاف",
+      "startMs": 4457,
+      "endMs": 4897
+    },
+    {
+      "text": "هالطاقة.",
+      "startMs": 4937,
+      "endMs": 5457
+    }
+  ]
+}

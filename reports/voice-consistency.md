@@ -4,15 +4,19 @@
 
 | take | mode | mean drift | worst scene |
 |---|---|---|---|
-| nasser-v2 | single | 1.46 | 2.79 |
-| charlie-v3 | single | 1.73 | 3.16 |
-| jeddawi-v2 | single | 1.74 | 2.39 |
-| nasser-v3 | single | 1.80 | 3.06 |
-| charlie-v2 | single | 1.92 | 3.22 |
-| brian-v2 | single | 2.01 | 3.81 |
-| brian-v3 | single | 2.17 | 3.87 |
-| charlie | per-scene | 2.60 | 3.75 |
-| brian | per-scene | 2.79 | 4.47 |
+| nasser-v2 | single | 1.59 | 2.98 |
+| charlie-v3 | single | 1.85 | 3.36 |
+| jeddawi-v2 | single | 1.90 | 2.53 |
+| nasser-v3 | single | 1.94 | 3.33 |
+| nasser-s1 | single | 1.99 | 2.77 |
+| nasser-s4 | single | 2.05 | 3.51 |
+| nasser-s2 | single | 2.07 | 3.71 |
+| charlie-v2 | single | 2.08 | 3.36 |
+| brian-v2 | single | 2.21 | 4.04 |
+| nasser-s3 | single | 2.22 | 4.03 |
+| brian-v3 | single | 2.35 | 4.20 |
+| charlie | per-scene | 2.82 | 4.10 |
+| brian | per-scene | 3.02 | 4.88 |
 
 Spread between scenes (standard deviation). **Lower = steadier, sounds like one person in one mood.**
 
@@ -20,13 +24,17 @@ Spread between scenes (standard deviation). **Lower = steadier, sounds like one 
 |---|---|---|---|---|---|---|
 | brian | per-scene | 0.49 | 1.35 | 120 | 0.51 | 0.47 |
 | nasser-v3 | single | 0.57 | 1.60 | 84 | 0.65 | 0.62 |
+| nasser-s2 | single | 0.68 | 1.90 | 105 | 0.73 | 0.62 |
 | brian-v2 | single | 0.72 | 1.40 | 363 | 0.63 | 0.36 |
+| nasser-s4 | single | 0.82 | 3.10 | 117 | 0.69 | 0.58 |
+| nasser-s1 | single | 0.91 | 2.40 | 76 | 0.77 | 0.77 |
 | jeddawi-v2 | single | 0.95 | 2.60 | 51 | 0.95 | 0.92 |
 | charlie-v3 | single | 1.00 | 2.80 | 52 | 0.48 | 0.50 |
 | charlie | per-scene | 1.09 | 3.65 | 73 | 1.14 | 0.77 |
 | nasser-v2 | single | 1.30 | 3.50 | 104 | 0.99 | 0.96 |
 | brian-v3 | single | 1.33 | 4.35 | 136 | 0.41 | 0.43 |
 | charlie-v2 | single | 1.41 | 2.10 | 78 | 0.59 | 0.61 |
+| nasser-s3 | single | 1.46 | 6.90 | 99 | 0.76 | 0.79 |
 
 ## brian (per-scene)
 
@@ -195,6 +203,102 @@ Spread between scenes (standard deviation). **Lower = steadier, sounds like one 
 | batteries | 2.8 | 9.3 | 1693 | -20.7 | 10.2 |
 | hybrid | 2.9 | 9.2 | 1689 | -20.4 | 9.6 |
 | cta | 4.9 | 10.0 | 1649 | -20.2 | 8.6 |
+
+## nasser-s1 (single)
+
+| scene | pitch | range | brightness | loudness | rate |
+|---|---|---|---|---|---|
+| hook | 3.8 | 9.8 | 1586 | -18.2 | 10.5 |
+| one-panel | 3.3 | 10.0 | 1673 | -20.0 | 10.7 |
+| more-power | 2.2 | 7.7 | 1858 | -18.7 | 10.0 |
+| series | 2.3 | 9.9 | 1599 | -20.7 | 9.4 |
+| flat | 0.8 | 9.5 | 1711 | -18.6 | 10.8 |
+| tilt | 2.0 | 10.8 | 1671 | -18.6 | 10.3 |
+| dc-ac | 2.9 | 7.9 | 1720 | -19.0 | 9.3 |
+| inverter | 1.9 | 9.1 | 1645 | -20.1 | 8.8 |
+| night | 1.8 | 8.4 | 1647 | -20.3 | 11.2 |
+| grid | 1.9 | 8.6 | 1628 | -19.8 | 9.3 |
+| surplus | 2.1 | 10.9 | 1837 | -19.9 | 9.3 |
+| meter | 0.2 | 11.1 | 1714 | -20.6 | 9.9 |
+| shade | 2.1 | 7.8 | 1579 | -19.0 | 8.4 |
+| bypass | 1.5 | 8.7 | 1756 | -20.1 | 8.6 |
+| lineworker | 0.4 | 8.8 | 1690 | -19.9 | 9.8 |
+| anti-islanding | 2.8 | 8.8 | 1672 | -19.9 | 9.4 |
+| batteries | 2.5 | 11.6 | 1611 | -18.8 | 9.4 |
+| hybrid | 1.1 | 9.9 | 1640 | -19.9 | 8.7 |
+| cta | 2.8 | 9.5 | 1597 | -18.3 | 9.6 |
+
+## nasser-s2 (single)
+
+| scene | pitch | range | brightness | loudness | rate |
+|---|---|---|---|---|---|
+| hook | 2.1 | 7.3 | 1746 | -19.3 | 9.7 |
+| one-panel | 2.4 | 9.1 | 1577 | -19.5 | 9.9 |
+| more-power | 2.9 | 8.8 | 1641 | -17.8 | 9.7 |
+| series | 2.0 | 7.5 | 1685 | -20.5 | 9.5 |
+| flat | 1.9 | 8.4 | 1614 | -18.5 | 11.1 |
+| tilt | 1.5 | 9.9 | 1614 | -18.8 | 9.7 |
+| dc-ac | 1.7 | 8.8 | 1666 | -18.7 | 9.0 |
+| inverter | 1.3 | 8.0 | 1569 | -19.3 | 9.4 |
+| night | 3.2 | 6.8 | 1676 | -18.7 | 11.1 |
+| grid | 1.6 | 7.5 | 1793 | -19.1 | 9.5 |
+| surplus | 1.0 | 12.1 | 2007 | -19.0 | 9.1 |
+| meter | 2.0 | 6.5 | 1815 | -19.7 | 9.8 |
+| shade | 2.2 | 7.4 | 1594 | -17.6 | 8.8 |
+| bypass | 1.8 | 6.8 | 1813 | -17.7 | 8.8 |
+| lineworker | 1.5 | 9.2 | 1753 | -18.9 | 9.5 |
+| anti-islanding | 2.2 | 8.1 | 1788 | -18.6 | 9.1 |
+| batteries | 0.8 | 7.4 | 1686 | -18.5 | 9.4 |
+| hybrid | 0.2 | 8.3 | 1770 | -19.4 | 9.2 |
+| cta | 2.0 | 11.2 | 1729 | -17.8 | 9.9 |
+
+## nasser-s3 (single)
+
+| scene | pitch | range | brightness | loudness | rate |
+|---|---|---|---|---|---|
+| hook | 1.0 | 10.2 | 1646 | -19.1 | 11.4 |
+| one-panel | 1.7 | 11.3 | 1552 | -20.4 | 10.6 |
+| more-power | 3.1 | 7.2 | 1727 | -18.7 | 9.3 |
+| series | 1.7 | 9.3 | 1687 | -20.7 | 9.4 |
+| flat | 1.9 | 9.8 | 1703 | -19.0 | 10.8 |
+| tilt | 1.8 | 8.4 | 1615 | -19.2 | 10.0 |
+| dc-ac | 2.8 | 7.6 | 1642 | -19.5 | 9.4 |
+| inverter | 1.0 | 7.8 | 1598 | -19.3 | 9.1 |
+| night | 7.9 | 6.1 | 1787 | -17.8 | 11.5 |
+| grid | 1.7 | 8.7 | 1563 | -20.2 | 9.6 |
+| surplus | 2.2 | 9.0 | 1858 | -19.2 | 9.8 |
+| meter | 2.0 | 8.2 | 1828 | -20.7 | 9.9 |
+| shade | 2.4 | 8.3 | 1509 | -19.0 | 8.7 |
+| bypass | 2.0 | 6.8 | 1778 | -19.6 | 8.7 |
+| lineworker | 2.2 | 7.1 | 1750 | -19.5 | 10.3 |
+| anti-islanding | 1.7 | 7.5 | 1796 | -20.1 | 9.1 |
+| batteries | 1.3 | 7.3 | 1561 | -18.8 | 9.9 |
+| hybrid | 0.9 | 7.0 | 1715 | -20.0 | 9.1 |
+| cta | 2.3 | 6.1 | 1634 | -18.6 | 10.1 |
+
+## nasser-s4 (single)
+
+| scene | pitch | range | brightness | loudness | rate |
+|---|---|---|---|---|---|
+| hook | 2.7 | 11.1 | 1631 | -17.9 | 9.7 |
+| one-panel | 1.7 | 7.8 | 1691 | -19.6 | 9.3 |
+| more-power | 3.4 | 9.1 | 2005 | -18.4 | 8.9 |
+| series | 3.1 | 11.3 | 1792 | -19.5 | 8.8 |
+| flat | 2.7 | 8.9 | 1716 | -17.8 | 9.9 |
+| tilt | 2.8 | 8.6 | 1715 | -17.9 | 8.8 |
+| dc-ac | 3.4 | 9.3 | 1740 | -18.0 | 8.0 |
+| inverter | 1.1 | 9.8 | 1793 | -19.4 | 8.3 |
+| night | 4.2 | 8.9 | 1866 | -17.4 | 9.7 |
+| grid | 3.3 | 10.0 | 1845 | -18.7 | 9.2 |
+| surplus | 2.5 | 9.8 | 1922 | -18.9 | 8.8 |
+| meter | 1.3 | 9.5 | 2007 | -19.3 | 9.1 |
+| shade | 3.1 | 10.5 | 1763 | -18.5 | 7.9 |
+| bypass | 2.6 | 9.4 | 2014 | -18.9 | 7.9 |
+| lineworker | 2.9 | 10.1 | 1838 | -18.0 | 9.2 |
+| anti-islanding | 2.0 | 9.0 | 1787 | -19.2 | 8.4 |
+| batteries | 1.2 | 10.8 | 1649 | -17.9 | 8.9 |
+| hybrid | 1.8 | 9.6 | 1713 | -18.8 | 8.7 |
+| cta | 2.8 | 10.0 | 1664 | -17.5 | 9.5 |
 
 ## nasser-v2 (single)
 

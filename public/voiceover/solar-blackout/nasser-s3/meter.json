@@ -1,0 +1,120 @@
+{
+  "hash": "ce431237cd72e4ad1356fd0b910073e0d1a9d489",
+  "mode": "single",
+  "model": "eleven_v3",
+  "seed": 1404,
+  "spoken": "فتجيك شركة الكهرباء وتحط لك عداد ثنائي الاتجاه: يحسب اللي تسحبه بالليل، واللي ترسله بالنهار… والفايض ينحسب لك في الفاتورة. وتنزل فاتورتك.",
+  "durationMs": 11703,
+  "words": [
+    {
+      "text": "فتجيك",
+      "startMs": 70,
+      "endMs": 603
+    },
+    {
+      "text": "شركة",
+      "startMs": 683,
+      "endMs": 1003
+    },
+    {
+      "text": "الكهرباء",
+      "startMs": 1051,
+      "endMs": 1563
+    },
+    {
+      "text": "وتحط",
+      "startMs": 1776,
+      "endMs": 2443
+    },
+    {
+      "text": "لك",
+      "startMs": 2523,
+      "endMs": 2683
+    },
+    {
+      "text": "عداد",
+      "startMs": 2723,
+      "endMs": 3163
+    },
+    {
+      "text": "ثنائي",
+      "startMs": 3243,
+      "endMs": 3643
+    },
+    {
+      "text": "الاتجاه:",
+      "startMs": 3707,
+      "endMs": 4123
+    },
+    {
+      "text": "يحسب",
+      "startMs": 4763,
+      "endMs": 5163
+    },
+    {
+      "text": "اللي",
+      "startMs": 5176,
+      "endMs": 5243
+    },
+    {
+      "text": "تسحبه",
+      "startMs": 5323,
+      "endMs": 5643
+    },
+    {
+      "text": "بالليل،",
+      "startMs": 5703,
+      "endMs": 6123
+    },
+    {
+      "text": "واللي",
+      "startMs": 6323,
+      "endMs": 6763
+    },
+    {
+      "text": "ترسله",
+      "startMs": 6843,
+      "endMs": 7163
+    },
+    {
+      "text": "بالنهار…",
+      "startMs": 7203,
+      "endMs": 7643
+    },
+    {
+      "text": "والفايض",
+      "startMs": 8103,
+      "endMs": 8683
+    },
+    {
+      "text": "ينحسب",
+      "startMs": 8790,
+      "endMs": 9323
+    },
+    {
+      "text": "لك",
+      "startMs": 9376,
+      "endMs": 9483
+    },
+    {
+      "text": "في",
+      "startMs": 9510,
+      "endMs": 9563
+    },
+    {
+      "text": "الفاتورة.",
+      "startMs": 9603,
+      "endMs": 10043
+    },
+    {
+      "text": "وتنزل",
+      "startMs": 10603,
+      "endMs": 11083
+    },
+    {
+      "text": "فاتورتك.",
+      "startMs": 11123,
+      "endMs": 11643
+    }
+  ]
+}

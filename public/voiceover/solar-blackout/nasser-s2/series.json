@@ -1,0 +1,120 @@
+{
+  "hash": "0234e2b4ecd8b8bd12d047c4ea5154d74e186973",
+  "mode": "single",
+  "model": "eleven_v3",
+  "seed": 7,
+  "spoken": "فتحط عشرة ألواح جنب بعض، وتشبك كل لوح في اللي بعده. عشرة ألواح، تعطيك عشرة أضعاف الطاقة. وهذا اسمه: التوصيل على التوالي.",
+  "durationMs": 10380,
+  "words": [
+    {
+      "text": "فتحط",
+      "startMs": 70,
+      "endMs": 480
+    },
+    {
+      "text": "عشرة",
+      "startMs": 560,
+      "endMs": 960
+    },
+    {
+      "text": "ألواح",
+      "startMs": 1000,
+      "endMs": 1360
+    },
+    {
+      "text": "جنب",
+      "startMs": 1413,
+      "endMs": 1600
+    },
+    {
+      "text": "بعض،",
+      "startMs": 1680,
+      "endMs": 1920
+    },
+    {
+      "text": "وتشبك",
+      "startMs": 2187,
+      "endMs": 2800
+    },
+    {
+      "text": "كل",
+      "startMs": 2880,
+      "endMs": 3040
+    },
+    {
+      "text": "لوح",
+      "startMs": 3120,
+      "endMs": 3360
+    },
+    {
+      "text": "في",
+      "startMs": 3387,
+      "endMs": 3440
+    },
+    {
+      "text": "اللي",
+      "startMs": 3467,
+      "endMs": 3640
+    },
+    {
+      "text": "بعده.",
+      "startMs": 3680,
+      "endMs": 3920
+    },
+    {
+      "text": "عشرة",
+      "startMs": 4240,
+      "endMs": 4880
+    },
+    {
+      "text": "ألواح،",
+      "startMs": 4920,
+      "endMs": 5360
+    },
+    {
+      "text": "تعطيك",
+      "startMs": 5600,
+      "endMs": 6160
+    },
+    {
+      "text": "عشرة",
+      "startMs": 6240,
+      "endMs": 6640
+    },
+    {
+      "text": "أضعاف",
+      "startMs": 6680,
+      "endMs": 6960
+    },
+    {
+      "text": "الطاقة.",
+      "startMs": 7020,
+      "endMs": 7440
+    },
+    {
+      "text": "وهذا",
+      "startMs": 7733,
+      "endMs": 8240
+    },
+    {
+      "text": "اسمه:",
+      "startMs": 8320,
+      "endMs": 8640
+    },
+    {
+      "text": "التوصيل",
+      "startMs": 8860,
+      "endMs": 9600
+    },
+    {
+      "text": "على",
+      "startMs": 9640,
+      "endMs": 9760
+    },
+    {
+      "text": "التوالي.",
+      "startMs": 9824,
+      "endMs": 10320
+    }
+  ]
+}

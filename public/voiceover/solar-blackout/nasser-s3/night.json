@@ -1,0 +1,45 @@
+{
+  "hash": "ce431237cd72e4ad1356fd0b910073e0d1a9d489",
+  "mode": "single",
+  "model": "eleven_v3",
+  "seed": 1404,
+  "spoken": "بس في الليل… الألواح ما تعطي شي.",
+  "durationMs": 2263,
+  "words": [
+    {
+      "text": "بس",
+      "startMs": 70,
+      "endMs": 283
+    },
+    {
+      "text": "في",
+      "startMs": 310,
+      "endMs": 363
+    },
+    {
+      "text": "الليل…",
+      "startMs": 423,
+      "endMs": 763
+    },
+    {
+      "text": "الألواح",
+      "startMs": 983,
+      "endMs": 1483
+    },
+    {
+      "text": "ما",
+      "startMs": 1536,
+      "endMs": 1643
+    },
+    {
+      "text": "تعطي",
+      "startMs": 1696,
+      "endMs": 1963
+    },
+    {
+      "text": "شي.",
+      "startMs": 2043,
+      "endMs": 2203
+    }
+  ]
+}
