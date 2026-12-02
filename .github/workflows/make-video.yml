@@ -81,8 +81,9 @@ jobs:
             STYLE=$(jq -r '.style // empty' $f); [ -n "$STYLE" ] && echo "ELEVENLABS_STYLE=$STYLE" >> "$GITHUB_ENV"
             MODEL=$(jq -r '.model // empty' $f); [ -n "$MODEL" ] && echo "ELEVENLABS_MODEL_ID=$MODEL" >> "$GITHUB_ENV"
           fi
-          # Default narrator: Fahad (Saudi, warm, conversational). Override with the ELEVENLABS_VOICE_ID variable.
-          [ -z "$IN_VOICE" ] && IN_VOICE="${VAR_VOICE:-YCN2uLvOoKxKJtRmeub3}"
+          # Default narrator (owner's pick 2026-12-02): Nasser AlJubaily, Saudi white dialect, on eleven_v3.
+          # Override with the ELEVENLABS_VOICE_ID variable or "voice_id" in the request.
+          [ -z "$IN_VOICE" ] && IN_VOICE="${VAR_VOICE:-cFUFIbKkO2iZFwS8cRnY}"
           {
             echo "TASK=$IN_TASK"
             echo "VIDEO=$IN_VIDEO"

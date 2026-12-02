@@ -11,6 +11,9 @@ description: Mandatory quality standard for EVERY video made from this repo (voi
 
 ## 1. الصوت
 
+> **الصوت المعتمد (اختيار المالك 2026-12-02):** ناصر الجبيلي `cFUFIbKkO2iZFwS8cRnY`، لهجة سعودية بيضاء، على `eleven_v3`،
+> و`stability 0.5`، وسرعة 1.12. **الأصوات العالمية (brian وcharlie) تنطق الجيم g مثل المصري**، ما تستخدمها للسلسلة.
+
 1. **طلب واحد للمقطع كامل** (الوضع الافتراضي في `scripts/voiceover.mjs`). السكربت يقص الطلب على المشاهد
    (`scripts/voice-split.mjs`). **ممنوع** ترجع لطلب لكل مشهد (`--per-scene`): كل طلب «أداء» جديد، فتتغير النبرة واللهجة.
 2. **`seed` ثابت** (`ELEVENLABS_SEED`، الافتراضي 20261201)، عشان التكرار يطلع نفس الأداء.

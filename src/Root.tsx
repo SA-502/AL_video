@@ -25,7 +25,8 @@ export const RemotionRoot: React.FC = () => {
           fps={30}
           width={1080}
           height={1920}
-          defaultProps={{ timings: [], voice: "brian-v2", speed: 1.0 }}
+          // Owner's pick 2026-12-02: Nasser AlJubaily (Saudi white dialect) on eleven_v3.
+          defaultProps={{ timings: [], voice: "nasser-v3", speed: 1.12 }}
           calculateMetadata={calculateSolarBlackoutMetadata}
         />
         <Composition
@@ -39,13 +40,13 @@ export const RemotionRoot: React.FC = () => {
           calculateMetadata={calculateSolarBlackoutMetadata}
         />
         <Composition
-          id="SolarBlackout-Nasser"
+          id="SolarBlackout-Brian"
           component={SolarBlackout}
           durationInFrames={4500}
           fps={30}
           width={1080}
           height={1920}
-          defaultProps={{ timings: [], voice: "nasser-v3", speed: 1.12 }}
+          defaultProps={{ timings: [], voice: "brian-v2", speed: 1.0 }}
           calculateMetadata={calculateSolarBlackoutMetadata}
         />
         <Composition
