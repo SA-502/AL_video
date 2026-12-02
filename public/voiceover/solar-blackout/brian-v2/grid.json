@@ -1,10 +1,10 @@
 {
-  "hash": "ada5826efcedfa726ea0607a3db40939d906d8ff",
+  "hash": "294369bbc3679bc9e997587fece94d31ea653b76",
   "mode": "single",
   "model": "eleven_multilingual_v2",
   "seed": 20261201,
   "spoken": "فتخلّيك موصول بكهرباء الشارع. الإنفيرتر يدخل على لوحة الكهرباء، جنب خط الشركة. بالنهار، بيتك ياخذ من الشمس، وبالليل من الشبكة. وهذا اسمه: النظام المتّصل بالشبكة.",
-  "durationMs": 12703,
+  "durationMs": 12784,
   "words": [
     {
       "text": "فتخليك",
@@ -54,82 +54,82 @@
     {
       "text": "جنب",
       "startMs": 4818,
-      "endMs": 5039
+      "endMs": 5027
     },
     {
       "text": "خط",
-      "startMs": 5108,
-      "endMs": 5282
+      "startMs": 5097,
+      "endMs": 5271
     },
     {
       "text": "الشركة.",
-      "startMs": 5341,
-      "endMs": 5817
+      "startMs": 5329,
+      "endMs": 5793
     },
     {
       "text": "بالنهار،",
-      "startMs": 6246,
-      "endMs": 6803
+      "startMs": 6211,
+      "endMs": 6757
     },
     {
       "text": "بيتك",
-      "startMs": 7117,
+      "startMs": 7059,
       "endMs": 7384
     },
     {
       "text": "ياخذ",
-      "startMs": 7454,
-      "endMs": 7686
+      "startMs": 7465,
+      "endMs": 7709
     },
     {
       "text": "من",
-      "startMs": 7721,
-      "endMs": 7825
+      "startMs": 7744,
+      "endMs": 7860
     },
     {
       "text": "الشمس،",
-      "startMs": 7871,
-      "endMs": 8278
+      "startMs": 7906,
+      "endMs": 8313
     },
     {
       "text": "وبالليل",
-      "startMs": 8510,
-      "endMs": 8905
+      "startMs": 8591,
+      "endMs": 9009
     },
     {
       "text": "من",
-      "startMs": 8951,
-      "endMs": 9044
+      "startMs": 9056,
+      "endMs": 9149
     },
     {
       "text": "الشبكة.",
-      "startMs": 9079,
-      "endMs": 9590
+      "startMs": 9195,
+      "endMs": 9706
     },
     {
       "text": "وهذا",
-      "startMs": 9973,
-      "endMs": 10310
+      "startMs": 10124,
+      "endMs": 10530
     },
     {
       "text": "اسمه:",
-      "startMs": 10333,
-      "endMs": 10762
+      "startMs": 10553,
+      "endMs": 10960
     },
     {
       "text": "النظام",
-      "startMs": 11087,
-      "endMs": 11540
+      "startMs": 11238,
+      "endMs": 11633
     },
     {
       "text": "المتصل",
-      "startMs": 11587,
-      "endMs": 12063
+      "startMs": 11680,
+      "endMs": 12144
     },
     {
       "text": "بالشبكة.",
-      "startMs": 12098,
-      "endMs": 12643
+      "startMs": 12190,
+      "endMs": 12724
     }
   ]
 }

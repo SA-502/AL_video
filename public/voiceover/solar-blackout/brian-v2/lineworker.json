@@ -1,120 +1,120 @@
 {
-  "hash": "ada5826efcedfa726ea0607a3db40939d906d8ff",
+  "hash": "294369bbc3679bc9e997587fece94d31ea653b76",
   "mode": "single",
   "model": "eleven_multilingual_v2",
   "seed": 20261201,
   "spoken": "طيب، ليش ألواحك تطفي يوم تنقطع الكهرباء عن الحي؟ لو كمّلت ترسل كهرباء للشارع، فني الكهرباء اللي يصلّح الخط بيحسبه مفصول… ويتكهرب.",
-  "durationMs": 10451,
+  "durationMs": 10637,
   "words": [
     {
       "text": "طيب،",
       "startMs": 70,
-      "endMs": 360
+      "endMs": 361
     },
     {
       "text": "ليش",
-      "startMs": 407,
-      "endMs": 627
+      "startMs": 732,
+      "endMs": 930
     },
     {
       "text": "ألواحك",
-      "startMs": 697,
-      "endMs": 1173
+      "startMs": 988,
+      "endMs": 1406
     },
     {
       "text": "تطفي",
-      "startMs": 1254,
-      "endMs": 1533
+      "startMs": 1464,
+      "endMs": 1742
     },
     {
       "text": "يوم",
-      "startMs": 1579,
-      "endMs": 1719
+      "startMs": 1800,
+      "endMs": 2090
     },
     {
       "text": "تنقطع",
-      "startMs": 1777,
-      "endMs": 2253
+      "startMs": 2241,
+      "endMs": 2706
     },
     {
       "text": "الكهرباء",
-      "startMs": 2276,
-      "endMs": 2799
+      "startMs": 2764,
+      "endMs": 3275
     },
     {
       "text": "عن",
-      "startMs": 2822,
-      "endMs": 2915
+      "startMs": 3298,
+      "endMs": 3414
     },
     {
       "text": "الحي؟",
-      "startMs": 2949,
-      "endMs": 3309
+      "startMs": 3449,
+      "endMs": 3785
     },
     {
       "text": "لو",
-      "startMs": 3832,
-      "endMs": 3971
+      "startMs": 4227,
+      "endMs": 4354
     },
     {
       "text": "كمّلت",
-      "startMs": 4029,
-      "endMs": 4366
+      "startMs": 4412,
+      "endMs": 4749
     },
     {
       "text": "ترسل",
-      "startMs": 4482,
-      "endMs": 4865
+      "startMs": 4854,
+      "endMs": 5237
     },
     {
       "text": "كهرباء",
-      "startMs": 4935,
-      "endMs": 5364
+      "startMs": 5306,
+      "endMs": 5736
     },
     {
       "text": "للشارع،",
-      "startMs": 5399,
-      "endMs": 5956
+      "startMs": 5771,
+      "endMs": 6328
     },
     {
       "text": "فني",
-      "startMs": 6293,
-      "endMs": 6607
+      "startMs": 6665,
+      "endMs": 6967
     },
     {
       "text": "الكهرباء",
-      "startMs": 6630,
-      "endMs": 7175
+      "startMs": 7001,
+      "endMs": 7605
     },
     {
       "text": "اللي",
-      "startMs": 7199,
-      "endMs": 7315
+      "startMs": 7640,
+      "endMs": 7733
     },
     {
       "text": "يصلّح",
-      "startMs": 7338,
-      "endMs": 7768
+      "startMs": 7756,
+      "endMs": 8139
     },
     {
       "text": "الخط",
-      "startMs": 7826,
-      "endMs": 8162
+      "startMs": 8197,
+      "endMs": 8580
     },
     {
       "text": "بيحسبه",
-      "startMs": 8278,
-      "endMs": 8685
+      "startMs": 8720,
+      "endMs": 9114
     },
     {
       "text": "مفصول…",
-      "startMs": 8731,
-      "endMs": 9230
+      "startMs": 9149,
+      "endMs": 9590
     },
     {
       "text": "ويتكهرب.",
-      "startMs": 9730,
-      "endMs": 10391
+      "startMs": 9915,
+      "endMs": 10577
     }
   ]
 }
