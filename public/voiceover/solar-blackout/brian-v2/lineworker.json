@@ -1,0 +1,120 @@
+{
+  "hash": "ada5826efcedfa726ea0607a3db40939d906d8ff",
+  "mode": "single",
+  "model": "eleven_multilingual_v2",
+  "seed": 20261201,
+  "spoken": "طيب، ليش ألواحك تطفي يوم تنقطع الكهرباء عن الحي؟ لو كمّلت ترسل كهرباء للشارع، فني الكهرباء اللي يصلّح الخط بيحسبه مفصول… ويتكهرب.",
+  "durationMs": 10451,
+  "words": [
+    {
+      "text": "طيب،",
+      "startMs": 70,
+      "endMs": 360
+    },
+    {
+      "text": "ليش",
+      "startMs": 407,
+      "endMs": 627
+    },
+    {
+      "text": "ألواحك",
+      "startMs": 697,
+      "endMs": 1173
+    },
+    {
+      "text": "تطفي",
+      "startMs": 1254,
+      "endMs": 1533
+    },
+    {
+      "text": "يوم",
+      "startMs": 1579,
+      "endMs": 1719
+    },
+    {
+      "text": "تنقطع",
+      "startMs": 1777,
+      "endMs": 2253
+    },
+    {
+      "text": "الكهرباء",
+      "startMs": 2276,
+      "endMs": 2799
+    },
+    {
+      "text": "عن",
+      "startMs": 2822,
+      "endMs": 2915
+    },
+    {
+      "text": "الحي؟",
+      "startMs": 2949,
+      "endMs": 3309
+    },
+    {
+      "text": "لو",
+      "startMs": 3832,
+      "endMs": 3971
+    },
+    {
+      "text": "كمّلت",
+      "startMs": 4029,
+      "endMs": 4366
+    },
+    {
+      "text": "ترسل",
+      "startMs": 4482,
+      "endMs": 4865
+    },
+    {
+      "text": "كهرباء",
+      "startMs": 4935,
+      "endMs": 5364
+    },
+    {
+      "text": "للشارع،",
+      "startMs": 5399,
+      "endMs": 5956
+    },
+    {
+      "text": "فني",
+      "startMs": 6293,
+      "endMs": 6607
+    },
+    {
+      "text": "الكهرباء",
+      "startMs": 6630,
+      "endMs": 7175
+    },
+    {
+      "text": "اللي",
+      "startMs": 7199,
+      "endMs": 7315
+    },
+    {
+      "text": "يصلّح",
+      "startMs": 7338,
+      "endMs": 7768
+    },
+    {
+      "text": "الخط",
+      "startMs": 7826,
+      "endMs": 8162
+    },
+    {
+      "text": "بيحسبه",
+      "startMs": 8278,
+      "endMs": 8685
+    },
+    {
+      "text": "مفصول…",
+      "startMs": 8731,
+      "endMs": 9230
+    },
+    {
+      "text": "ويتكهرب.",
+      "startMs": 9730,
+      "endMs": 10391
+    }
+  ]
+}

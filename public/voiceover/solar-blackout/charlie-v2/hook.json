@@ -1,0 +1,105 @@
+{
+  "hash": "72492a1538273eeb8e9015a672fe3bcd4e89ffe9",
+  "mode": "single",
+  "model": "eleven_multilingual_v2",
+  "seed": 20261201,
+  "spoken": "ليش الألواح الشمسيّة تطفي، أول ما تنقطع الكهرباء… والشمس في عز قوّتها؟ خلّنا نبني النظام من الصفر، ونعرف السبب.",
+  "durationMs": 8965,
+  "words": [
+    {
+      "text": "ليش",
+      "startMs": 0,
+      "endMs": 279
+    },
+    {
+      "text": "الألواح",
+      "startMs": 337,
+      "endMs": 697
+    },
+    {
+      "text": "الشمسية",
+      "startMs": 731,
+      "endMs": 1254
+    },
+    {
+      "text": "تطفي،",
+      "startMs": 1277,
+      "endMs": 1707
+    },
+    {
+      "text": "أول",
+      "startMs": 2171,
+      "endMs": 2473
+    },
+    {
+      "text": "ما",
+      "startMs": 2531,
+      "endMs": 2577
+    },
+    {
+      "text": "تنقطع",
+      "startMs": 2624,
+      "endMs": 2972
+    },
+    {
+      "text": "الكهرباء…",
+      "startMs": 3007,
+      "endMs": 3611
+    },
+    {
+      "text": "والشمس",
+      "startMs": 4040,
+      "endMs": 4447
+    },
+    {
+      "text": "في",
+      "startMs": 4493,
+      "endMs": 4551
+    },
+    {
+      "text": "عز",
+      "startMs": 4586,
+      "endMs": 4737
+    },
+    {
+      "text": "قوتها؟",
+      "startMs": 4830,
+      "endMs": 5294
+    },
+    {
+      "text": "خلنا",
+      "startMs": 6026,
+      "endMs": 6467
+    },
+    {
+      "text": "نبني",
+      "startMs": 6525,
+      "endMs": 6780
+    },
+    {
+      "text": "النظام",
+      "startMs": 6803,
+      "endMs": 7175
+    },
+    {
+      "text": "من",
+      "startMs": 7198,
+      "endMs": 7291
+    },
+    {
+      "text": "الصفر،",
+      "startMs": 7338,
+      "endMs": 7744
+    },
+    {
+      "text": "ونعرف",
+      "startMs": 8022,
+      "endMs": 8464
+    },
+    {
+      "text": "السبب.",
+      "startMs": 8510,
+      "endMs": 8905
+    }
+  ]
+}

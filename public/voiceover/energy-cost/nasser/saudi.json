@@ -1,0 +1,145 @@
+{
+  "hash": "efd81bb2976bb4c46284f0e3a5baa633fa807f0d",
+  "mode": "single",
+  "model": "eleven_v3",
+  "seed": 20261201,
+  "spoken": "والسعودية عندها قصة أحلى. في ألفين وواحد وعشرين، مشروع الشعيبة قدّم عرض: سنت واحد وأربعة بالمية للكيلوواط ساعة. أرخص عرض في العالم وقتها. يعني حوالي أربع هللات!",
+  "durationMs": 15058,
+  "words": [
+    {
+      "text": "والسعودية",
+      "startMs": 70,
+      "endMs": 838
+    },
+    {
+      "text": "عندها",
+      "startMs": 998,
+      "endMs": 1558
+    },
+    {
+      "text": "قصة",
+      "startMs": 1678,
+      "endMs": 2038
+    },
+    {
+      "text": "أحلى.",
+      "startMs": 2145,
+      "endMs": 2438
+    },
+    {
+      "text": "في",
+      "startMs": 2785,
+      "endMs": 3158
+    },
+    {
+      "text": "ألفين",
+      "startMs": 3218,
+      "endMs": 3478
+    },
+    {
+      "text": "وواحد",
+      "startMs": 3558,
+      "endMs": 3918
+    },
+    {
+      "text": "وعشرين،",
+      "startMs": 3958,
+      "endMs": 4358
+    },
+    {
+      "text": "مشروع",
+      "startMs": 4625,
+      "endMs": 4918
+    },
+    {
+      "text": "الشعيبة",
+      "startMs": 4978,
+      "endMs": 5558
+    },
+    {
+      "text": "قدّم",
+      "startMs": 5691,
+      "endMs": 6118
+    },
+    {
+      "text": "عرض:",
+      "startMs": 6198,
+      "endMs": 6438
+    },
+    {
+      "text": "سنت",
+      "startMs": 6738,
+      "endMs": 7398
+    },
+    {
+      "text": "واحد",
+      "startMs": 7478,
+      "endMs": 7798
+    },
+    {
+      "text": "وأربعة",
+      "startMs": 7878,
+      "endMs": 8198
+    },
+    {
+      "text": "بالمية",
+      "startMs": 8278,
+      "endMs": 8758
+    },
+    {
+      "text": "للكيلوواط",
+      "startMs": 8865,
+      "endMs": 9718
+    },
+    {
+      "text": "ساعة.",
+      "startMs": 9798,
+      "endMs": 10118
+    },
+    {
+      "text": "أرخص",
+      "startMs": 10571,
+      "endMs": 11158
+    },
+    {
+      "text": "عرض",
+      "startMs": 11218,
+      "endMs": 11398
+    },
+    {
+      "text": "في",
+      "startMs": 11425,
+      "endMs": 11478
+    },
+    {
+      "text": "العالم",
+      "startMs": 11558,
+      "endMs": 12038
+    },
+    {
+      "text": "وقتها.",
+      "startMs": 12098,
+      "endMs": 12438
+    },
+    {
+      "text": "يعني",
+      "startMs": 12705,
+      "endMs": 13158
+    },
+    {
+      "text": "حوالي",
+      "startMs": 13238,
+      "endMs": 13798
+    },
+    {
+      "text": "أربع",
+      "startMs": 13958,
+      "endMs": 14438
+    },
+    {
+      "text": "هللات!",
+      "startMs": 14491,
+      "endMs": 14998
+    }
+  ]
+}

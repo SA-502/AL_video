@@ -1,6 +1,8 @@
 import React, { useMemo } from "react";
 import { Audio } from "@remotion/media";
 import { ThreeCanvas } from "@remotion/three";
+import * as THREE from "three";
+import { LookContext } from "../../three/toon";
 import {
   AbsoluteFill,
   type CalculateMetadataFunction,
@@ -24,7 +26,7 @@ import { eventsOf, PANEL_COUNT, worldAt } from "./story";
 import { SKY_HORIZON, SKY_TOP, World } from "./World";
 
 /**
- * Episode 2: «ليش الألواح الشمسية تطفي وقت انقطاع الكهرباء؟»
+ * Episode 2: «ليش الألواح الشمسية تطفى وقت انقطاع الكهرباء؟»
  * Builds a Riyadh rooftop system piece by piece (series → tilt → inverter → grid-tied →
  * two-way meter → bypass diodes → anti-islanding → hybrid), one problem → one fix at a time.
  *
@@ -87,7 +89,8 @@ export const SolarBlackout: React.FC<SolarBlackoutProps> = ({ timings, speed = 1
   const lab = w.cam.target[0] > 500;
   // Speed streaks right after hard cuts.
   const cuts = [E.build, E.row, E.sunArc - s(0.3), E.side, E.dc, E.motor, S("inverter"), E.motorOn, E.grid, E.meterClose, S("shade"), E.box, E.outage, E.watch, E.swap, E.blackout];
-  const streaks = Math.max(0, ...cuts.map((c) => interpolate(frame - c, [0, s(0.5)], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })));
+  // Only AFTER a cut (before it, frame - c < 0 and a left clamp would return 1 = lines on all the time; owner found them too many).
+  const streaks = Math.max(0, ...cuts.map((c) => (frame < c ? 0 : interpolate(frame - c, [0, s(0.5)], [1, 0], { extrapolateRight: "clamp" }))));
   const flash = interpolate(frame - E.build, [0, 4, 10], [0, 0.9, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
 
   return (
@@ -102,15 +105,16 @@ export const SolarBlackout: React.FC<SolarBlackoutProps> = ({ timings, speed = 1
       <ThreeCanvas
         width={width}
         height={height}
-        shadows
-        flat
+        shadows={{ type: THREE.PCFShadowMap }}
         camera={{ fov: 50, near: 0.1, far: 700, position: [22, 19, 32] }}
-        gl={{ antialias: true, alpha: true }}
+        gl={{ antialias: true, alpha: true, toneMapping: THREE.NeutralToneMapping, toneMappingExposure: 1.0 }}
       >
-        <World w={w} />
+        <LookContext.Provider value="studio">
+          <World w={w} />
+        </LookContext.Provider>
       </ThreeCanvas>
       {w.haze > 0.01 ? <AbsoluteFill style={{ backgroundColor: "#C9A56E", opacity: w.haze * 0.28 }} /> : null}
-      <SpeedLines intensity={streaks * 0.8} />
+      <SpeedLines intensity={streaks * 0.5} />
       {flash > 0 ? <AbsoluteFill style={{ backgroundColor: "white", opacity: flash }} /> : null}
 
       {/* 2D story helpers */}

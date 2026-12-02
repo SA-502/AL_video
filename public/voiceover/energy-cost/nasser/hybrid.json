@@ -1,0 +1,95 @@
+{
+  "hash": "efd81bb2976bb4c46284f0e3a5baa633fa807f0d",
+  "mode": "single",
+  "model": "eleven_v3",
+  "seed": 20261201,
+  "spoken": "والليل؟ حليناه في الحلقة اللي فاتت: ألواح، وإنفيرتر هَجين، وبطاريات. فتستفيد من الشمس حتى بعد ما تغيب.",
+  "durationMs": 9590,
+  "words": [
+    {
+      "text": "والليل؟",
+      "startMs": 70,
+      "endMs": 570
+    },
+    {
+      "text": "حليناه",
+      "startMs": 1050,
+      "endMs": 1610
+    },
+    {
+      "text": "في",
+      "startMs": 1663,
+      "endMs": 1770
+    },
+    {
+      "text": "الحلقة",
+      "startMs": 1818,
+      "endMs": 2170
+    },
+    {
+      "text": "اللي",
+      "startMs": 2197,
+      "endMs": 2330
+    },
+    {
+      "text": "فاتت:",
+      "startMs": 2370,
+      "endMs": 2730
+    },
+    {
+      "text": "ألواح،",
+      "startMs": 3250,
+      "endMs": 3770
+    },
+    {
+      "text": "وإنفيرتر",
+      "startMs": 3970,
+      "endMs": 4650
+    },
+    {
+      "text": "هجين،",
+      "startMs": 4690,
+      "endMs": 5130
+    },
+    {
+      "text": "وبطاريات.",
+      "startMs": 5450,
+      "endMs": 6170
+    },
+    {
+      "text": "فتستفيد",
+      "startMs": 6463,
+      "endMs": 7290
+    },
+    {
+      "text": "من",
+      "startMs": 7343,
+      "endMs": 7450
+    },
+    {
+      "text": "الشمس",
+      "startMs": 7530,
+      "endMs": 8010
+    },
+    {
+      "text": "حتى",
+      "startMs": 8150,
+      "endMs": 8570
+    },
+    {
+      "text": "بعد",
+      "startMs": 8670,
+      "endMs": 8970
+    },
+    {
+      "text": "ما",
+      "startMs": 9023,
+      "endMs": 9130
+    },
+    {
+      "text": "تغيب.",
+      "startMs": 9210,
+      "endMs": 9530
+    }
+  ]
+}

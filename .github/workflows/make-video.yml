@@ -23,6 +23,9 @@ on:
           - voice-and-render
           - voice-only
           - render-only
+          - asr-check
+          - voice-bench
+          - voice-from-recording
       video:
         description: "Video folder in src/videos"
         default: solar-house-3d
@@ -54,6 +57,11 @@ jobs:
     timeout-minutes: 120
     env:
       ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      # Optional, for the voice bench (experiment 8). Missing ones are skipped.
+      AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+      AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       ELEVENLABS_MODEL_ID: ${{ vars.ELEVENLABS_MODEL_ID || 'eleven_v3' }}
     steps:
       - uses: actions/checkout@v4
@@ -80,8 +88,9 @@ jobs:
             STYLE=$(jq -r '.style // empty' $f); [ -n "$STYLE" ] && echo "ELEVENLABS_STYLE=$STYLE" >> "$GITHUB_ENV"
             MODEL=$(jq -r '.model // empty' $f); [ -n "$MODEL" ] && echo "ELEVENLABS_MODEL_ID=$MODEL" >> "$GITHUB_ENV"
           fi
-          # Default narrator: Fahad (Saudi, warm, conversational). Override with the ELEVENLABS_VOICE_ID variable.
-          [ -z "$IN_VOICE" ] && IN_VOICE="${VAR_VOICE:-YCN2uLvOoKxKJtRmeub3}"
+          # Default narrator (owner's pick 2026-12-02): Nasser AlJubaily, Saudi white dialect, on eleven_v3.
+          # Override with the ELEVENLABS_VOICE_ID variable or "voice_id" in the request.
+          [ -z "$IN_VOICE" ] && IN_VOICE="${VAR_VOICE:-cFUFIbKkO2iZFwS8cRnY}"
           {
             echo "TASK=$IN_TASK"
             echo "VIDEO=$IN_VIDEO"
@@ -99,6 +108,9 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Make sure ffmpeg is there (cuts the single take into scenes)
+        run: command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+
       - name: Run ElevenLabs task
         run: |
           mkdir -p reports
@@ -110,15 +122,48 @@ jobs:
             voice-and-render|voice-only) node scripts/voiceover.mjs "$VIDEO" ;;
             voice-test)
               # Same script, several voices: requests/run.json → "voices": [{"name": "...", "id": "..."}]
+              # Optional per voice: "model" (eleven_v3 / eleven_multilingual_v2), "mode": "per-scene" (old way).
               jq -c '.voices[]' requests/run.json | while read -r v; do
                 name=$(echo "$v" | jq -r .name); id=$(echo "$v" | jq -r .id)
-                echo "=== $name ($id)"
-                node scripts/voiceover.mjs "$VIDEO" --voice "$id" --out "$name" --force || echo "FAILED: $name"
+                model=$(echo "$v" | jq -r ".model // \"$ELEVENLABS_MODEL_ID\"")
+                extra=""; [ "$(echo "$v" | jq -r '.mode // ""')" = "per-scene" ] && extra="--per-scene"
+                echo "=== $name ($id, $model)"
+                seed=$(echo "$v" | jq -r '.seed // 20261201')
+                ELEVENLABS_SEED="$seed" ELEVENLABS_MODEL_ID="$model" node scripts/voiceover.mjs "$VIDEO" --voice "$id" --out "$name" --force $extra || echo "FAILED: $name"
               done ;;
             render-only) echo "No voice step." ;;
+            voice-from-recording)
+              # The owner's own reading → Nasser's voice (speech-to-speech): his pronunciation, timing and emotion, Nasser's timbre.
+              # requests/run.json: {"task":"voice-from-recording","video":"<video>","recording":"requests/recordings/<file>","out":"nasser-rec"}
+              REC=$(jq -r '.recording' requests/run.json); OUT=$(jq -r '.out // "nasser-rec"' requests/run.json)
+              node scripts/sts.mjs "$REC" "public/voiceover/$VIDEO/$OUT/_full.mp3"
+              pip install --quiet faster-whisper
+              python3 scripts/align-recording.py "$VIDEO" "$OUT"
+              python3 scripts/asr-check.py "$VIDEO" "$OUT" > reports/asr-check.md
+              cat reports/asr-check.md ;;
+            voice-bench)
+              # Same general test script through every engine that has a key, then Whisper on each take.
+              # Result: reports/voice-bench.md + public/voiceover/<video>/<engine>/{_full,targets}.mp3
+              node scripts/voice-bench.mjs "$VIDEO"
+              pip install --quiet faster-whisper
+              { echo "# Voice bench: $VIDEO"; echo; echo '```'; cat reports/voice-bench-engines.txt; echo '```'; echo;
+                python3 scripts/asr-check.py "$VIDEO" $(cat "public/voiceover/$VIDEO/takes.txt"); } > reports/voice-bench.md
+              cat reports/voice-bench.md ;;
+            asr-check)
+              # Pronunciation check: Whisper transcribes each take; requests/run.json → "takes": ["brian-v2", ...]
+              pip install --quiet faster-whisper
+              python3 scripts/asr-check.py "$VIDEO" $(jq -r '.takes[]' requests/run.json) > reports/asr-check.md
+              cat reports/asr-check.md ;;
             *) echo "Unknown task: $TASK"; exit 1 ;;
           esac 2>&1 | tee "reports/$TASK.txt"
           exit "${PIPESTATUS[0]}"
+
+      - name: Measure voice consistency (scene to scene)
+        if: env.TASK == 'voice-test' || env.TASK == 'voice-only' || env.TASK == 'voice-and-render'
+        continue-on-error: true
+        run: |
+          pip install --quiet librosa
+          python3 scripts/voice-consistency.py "public/voiceover/$VIDEO" | tee reports/voice-consistency.md
 
       - name: Save results to the repository
         if: always()

@@ -14,10 +14,22 @@ import {
   SolarBlackout,
 } from "./videos/solar-blackout/SolarBlackout";
 
+import { calculateEnergyCostMetadata, EnergyCost } from "./videos/energy-cost/EnergyCost";
+
 export const RemotionRoot: React.FC = () => {
   return (
     <>
       <Folder name="Taqat-Badila">
+        <Composition
+          id="EnergyCost"
+          component={EnergyCost}
+          durationInFrames={5400}
+          fps={30}
+          width={1080}
+          height={1920}
+          defaultProps={{ timings: [], voice: "nasser", speed: 1.12 }}
+          calculateMetadata={calculateEnergyCostMetadata}
+        />
         <Composition
           id="SolarBlackout"
           component={SolarBlackout}
@@ -25,7 +37,18 @@ export const RemotionRoot: React.FC = () => {
           fps={30}
           width={1080}
           height={1920}
-          defaultProps={{ timings: [], voice: "charlie", speed: 1.12 }}
+          // Owner's pick 2026-12-02: Nasser AlJubaily (Saudi white dialect) on eleven_v3.
+          defaultProps={{ timings: [], voice: "nasser-v3", speed: 1.12 }}
+          calculateMetadata={calculateSolarBlackoutMetadata}
+        />
+        <Composition
+          id="SolarBlackout-Charlie"
+          component={SolarBlackout}
+          durationInFrames={4500}
+          fps={30}
+          width={1080}
+          height={1920}
+          defaultProps={{ timings: [], voice: "charlie-v3", speed: 1.12 }}
           calculateMetadata={calculateSolarBlackoutMetadata}
         />
         <Composition
@@ -35,7 +58,17 @@ export const RemotionRoot: React.FC = () => {
           fps={30}
           width={1080}
           height={1920}
-          defaultProps={{ timings: [], voice: "brian", speed: 1.12 }}
+          defaultProps={{ timings: [], voice: "brian-v2", speed: 1.0 }}
+          calculateMetadata={calculateSolarBlackoutMetadata}
+        />
+        <Composition
+          id="SolarBlackout-Recording"
+          component={SolarBlackout}
+          durationInFrames={4500}
+          fps={30}
+          width={1080}
+          height={1920}
+          defaultProps={{ timings: [], voice: "nasser-rec", speed: 1.0 }}
           calculateMetadata={calculateSolarBlackoutMetadata}
         />
         <Composition

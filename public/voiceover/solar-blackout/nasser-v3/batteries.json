@@ -1,0 +1,80 @@
+{
+  "hash": "191593c234d4ff147a80ad13d7338ba774b675ba",
+  "mode": "single",
+  "model": "eleven_v3",
+  "seed": 20261201,
+  "spoken": "وإذا تِبي الكهرباء ما تنقطع عنك، حتى لو طفى الحي كلّه؟ نظامك ناقصه بطاريات.",
+  "durationMs": 6370,
+  "words": [
+    {
+      "text": "وإذا",
+      "startMs": 70,
+      "endMs": 390
+    },
+    {
+      "text": "تبي",
+      "startMs": 430,
+      "endMs": 630
+    },
+    {
+      "text": "الكهرباء",
+      "startMs": 678,
+      "endMs": 1190
+    },
+    {
+      "text": "ما",
+      "startMs": 1243,
+      "endMs": 1350
+    },
+    {
+      "text": "تنقطع",
+      "startMs": 1430,
+      "endMs": 1830
+    },
+    {
+      "text": "عنك،",
+      "startMs": 1937,
+      "endMs": 2310
+    },
+    {
+      "text": "حتى",
+      "startMs": 2530,
+      "endMs": 2950
+    },
+    {
+      "text": "لو",
+      "startMs": 3003,
+      "endMs": 3110
+    },
+    {
+      "text": "طفى",
+      "startMs": 3190,
+      "endMs": 3510
+    },
+    {
+      "text": "الحي",
+      "startMs": 3542,
+      "endMs": 3670
+    },
+    {
+      "text": "كله؟",
+      "startMs": 3750,
+      "endMs": 3990
+    },
+    {
+      "text": "نظامك",
+      "startMs": 4342,
+      "endMs": 5190
+    },
+    {
+      "text": "ناقصه",
+      "startMs": 5270,
+      "endMs": 5590
+    },
+    {
+      "text": "بطاريات.",
+      "startMs": 5670,
+      "endMs": 6310
+    }
+  ]
+}

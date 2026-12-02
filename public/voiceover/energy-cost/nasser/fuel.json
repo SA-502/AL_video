@@ -1,0 +1,85 @@
+{
+  "hash": "efd81bb2976bb4c46284f0e3a5baa633fa807f0d",
+  "mode": "single",
+  "model": "eleven_v3",
+  "seed": 20261201,
+  "spoken": "يعني كل هالمصادر تشترك في شي واحد: عدّاد الوقود ما يوقّف. والفاتورة تكبر كل ساعة.",
+  "durationMs": 8370,
+  "words": [
+    {
+      "text": "يعني",
+      "startMs": 70,
+      "endMs": 390
+    },
+    {
+      "text": "كل",
+      "startMs": 497,
+      "endMs": 710
+    },
+    {
+      "text": "هالمصادر",
+      "startMs": 750,
+      "endMs": 1510
+    },
+    {
+      "text": "تشترك",
+      "startMs": 1643,
+      "endMs": 2150
+    },
+    {
+      "text": "في",
+      "startMs": 2203,
+      "endMs": 2310
+    },
+    {
+      "text": "شي",
+      "startMs": 2443,
+      "endMs": 2710
+    },
+    {
+      "text": "واحد:",
+      "startMs": 2806,
+      "endMs": 3190
+    },
+    {
+      "text": "عدّاد",
+      "startMs": 3697,
+      "endMs": 4150
+    },
+    {
+      "text": "الوقود",
+      "startMs": 4203,
+      "endMs": 4790
+    },
+    {
+      "text": "ما",
+      "startMs": 4923,
+      "endMs": 5190
+    },
+    {
+      "text": "يوقف.",
+      "startMs": 5230,
+      "endMs": 5670
+    },
+    {
+      "text": "والفاتورة",
+      "startMs": 5870,
+      "endMs": 6790
+    },
+    {
+      "text": "تكبر",
+      "startMs": 6977,
+      "endMs": 7510
+    },
+    {
+      "text": "كل",
+      "startMs": 7617,
+      "endMs": 7830
+    },
+    {
+      "text": "ساعة.",
+      "startMs": 7910,
+      "endMs": 8310
+    }
+  ]
+}

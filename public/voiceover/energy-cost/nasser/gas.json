@@ -1,0 +1,95 @@
+{
+  "hash": "efd81bb2976bb4c46284f0e3a5baa633fa807f0d",
+  "mode": "single",
+  "model": "eleven_v3",
+  "seed": 20261201,
+  "spoken": "والغاز أحسن: من خمسة، إلى أحد عشر سنت. بس برضه، كل ما شغّلت المحطة، تدفع ثمن الغاز.",
+  "durationMs": 8320,
+  "words": [
+    {
+      "text": "والغاز",
+      "startMs": 70,
+      "endMs": 740
+    },
+    {
+      "text": "أحسن:",
+      "startMs": 847,
+      "endMs": 1300
+    },
+    {
+      "text": "من",
+      "startMs": 1540,
+      "endMs": 1860
+    },
+    {
+      "text": "خمسة،",
+      "startMs": 1967,
+      "endMs": 2340
+    },
+    {
+      "text": "إلى",
+      "startMs": 2500,
+      "endMs": 2740
+    },
+    {
+      "text": "أحد",
+      "startMs": 2820,
+      "endMs": 3060
+    },
+    {
+      "text": "عشر",
+      "startMs": 3140,
+      "endMs": 3380
+    },
+    {
+      "text": "سنت.",
+      "startMs": 3500,
+      "endMs": 3860
+    },
+    {
+      "text": "بس",
+      "startMs": 4127,
+      "endMs": 4500
+    },
+    {
+      "text": "برضه،",
+      "startMs": 4580,
+      "endMs": 4900
+    },
+    {
+      "text": "كل",
+      "startMs": 5140,
+      "endMs": 5460
+    },
+    {
+      "text": "ما",
+      "startMs": 5513,
+      "endMs": 5620
+    },
+    {
+      "text": "شغّلت",
+      "startMs": 5700,
+      "endMs": 6100
+    },
+    {
+      "text": "المحطة،",
+      "startMs": 6148,
+      "endMs": 6580
+    },
+    {
+      "text": "تدفع",
+      "startMs": 6847,
+      "endMs": 7380
+    },
+    {
+      "text": "ثمن",
+      "startMs": 7500,
+      "endMs": 7780
+    },
+    {
+      "text": "الغاز.",
+      "startMs": 7840,
+      "endMs": 8260
+    }
+  ]
+}

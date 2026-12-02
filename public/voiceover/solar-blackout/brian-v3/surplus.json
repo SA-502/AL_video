@@ -1,0 +1,95 @@
+{
+  "hash": "87898b026fa3c20518966bd72f98897b88eb7a66",
+  "mode": "single",
+  "model": "eleven_v3",
+  "seed": 20261201,
+  "spoken": "بس وقت الظهر، الألواح تنتج أكثر من حاجة بيتك… والزايد يطلع للشارع، بدون ما أحد يحسبه لك.",
+  "durationMs": 7943,
+  "words": [
+    {
+      "text": "بس",
+      "startMs": 70,
+      "endMs": 603
+    },
+    {
+      "text": "وقت",
+      "startMs": 663,
+      "endMs": 843
+    },
+    {
+      "text": "الظهر،",
+      "startMs": 903,
+      "endMs": 1243
+    },
+    {
+      "text": "الألواح",
+      "startMs": 1703,
+      "endMs": 2203
+    },
+    {
+      "text": "تنتج",
+      "startMs": 2283,
+      "endMs": 2683
+    },
+    {
+      "text": "أكثر",
+      "startMs": 2747,
+      "endMs": 3003
+    },
+    {
+      "text": "من",
+      "startMs": 3056,
+      "endMs": 3163
+    },
+    {
+      "text": "حاجة",
+      "startMs": 3223,
+      "endMs": 3483
+    },
+    {
+      "text": "بيتك…",
+      "startMs": 3563,
+      "endMs": 3883
+    },
+    {
+      "text": "والزايد",
+      "startMs": 4503,
+      "endMs": 5083
+    },
+    {
+      "text": "يطلع",
+      "startMs": 5123,
+      "endMs": 5403
+    },
+    {
+      "text": "للشارع،",
+      "startMs": 5456,
+      "endMs": 5963
+    },
+    {
+      "text": "بدون",
+      "startMs": 6171,
+      "endMs": 6683
+    },
+    {
+      "text": "ما",
+      "startMs": 6736,
+      "endMs": 6843
+    },
+    {
+      "text": "أحد",
+      "startMs": 6923,
+      "endMs": 7163
+    },
+    {
+      "text": "يحسبه",
+      "startMs": 7216,
+      "endMs": 7643
+    },
+    {
+      "text": "لك.",
+      "startMs": 7723,
+      "endMs": 7883
+    }
+  ]
+}

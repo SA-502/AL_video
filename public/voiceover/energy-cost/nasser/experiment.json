@@ -1,0 +1,180 @@
+{
+  "hash": "efd81bb2976bb4c46284f0e3a5baa633fa807f0d",
+  "mode": "single",
+  "model": "eleven_v3",
+  "seed": 20261201,
+  "spoken": "خلّنا نجرّب بالأرقام. معك ريال واحد، كم كيلوواط ساعة يشتري؟ من النووي: كيلو ونص تقريباً. من الفحم: اثنين. من الغاز: ثلاثة وشوي. من الشمس عالمياً: ستة. ومن الشمس في السعودية؟ أكثر من خمسة وعشرين!",
+  "durationMs": 18210,
+  "words": [
+    {
+      "text": "خلنا",
+      "startMs": 70,
+      "endMs": 390
+    },
+    {
+      "text": "نجرّب",
+      "startMs": 430,
+      "endMs": 910
+    },
+    {
+      "text": "بالأرقام.",
+      "startMs": 934,
+      "endMs": 1350
+    },
+    {
+      "text": "معك",
+      "startMs": 1643,
+      "endMs": 2230
+    },
+    {
+      "text": "ريال",
+      "startMs": 2283,
+      "endMs": 2550
+    },
+    {
+      "text": "واحد،",
+      "startMs": 2646,
+      "endMs": 3030
+    },
+    {
+      "text": "كم",
+      "startMs": 3243,
+      "endMs": 3510
+    },
+    {
+      "text": "كيلوواط",
+      "startMs": 3570,
+      "endMs": 4150
+    },
+    {
+      "text": "ساعة",
+      "startMs": 4230,
+      "endMs": 4550
+    },
+    {
+      "text": "يشتري؟",
+      "startMs": 4630,
+      "endMs": 5030
+    },
+    {
+      "text": "من",
+      "startMs": 5297,
+      "endMs": 5670
+    },
+    {
+      "text": "النووي:",
+      "startMs": 5734,
+      "endMs": 6230
+    },
+    {
+      "text": "كيلو",
+      "startMs": 6430,
+      "endMs": 6910
+    },
+    {
+      "text": "ونص",
+      "startMs": 6950,
+      "endMs": 7110
+    },
+    {
+      "text": "تقريباً.",
+      "startMs": 7190,
+      "endMs": 7670
+    },
+    {
+      "text": "من",
+      "startMs": 7963,
+      "endMs": 8230
+    },
+    {
+      "text": "الفحم:",
+      "startMs": 8290,
+      "endMs": 8710
+    },
+    {
+      "text": "اثنين.",
+      "startMs": 8923,
+      "endMs": 9350
+    },
+    {
+      "text": "من",
+      "startMs": 9643,
+      "endMs": 9910
+    },
+    {
+      "text": "الغاز:",
+      "startMs": 9990,
+      "endMs": 10470
+    },
+    {
+      "text": "ثلاثة",
+      "startMs": 10806,
+      "endMs": 11270
+    },
+    {
+      "text": "وشوي.",
+      "startMs": 11377,
+      "endMs": 11750
+    },
+    {
+      "text": "من",
+      "startMs": 12017,
+      "endMs": 12390
+    },
+    {
+      "text": "الشمس",
+      "startMs": 12450,
+      "endMs": 12870
+    },
+    {
+      "text": "عالمياً:",
+      "startMs": 12950,
+      "endMs": 13430
+    },
+    {
+      "text": "ستة.",
+      "startMs": 13910,
+      "endMs": 14230
+    },
+    {
+      "text": "ومن",
+      "startMs": 14450,
+      "endMs": 14870
+    },
+    {
+      "text": "الشمس",
+      "startMs": 14930,
+      "endMs": 15270
+    },
+    {
+      "text": "في",
+      "startMs": 15297,
+      "endMs": 15350
+    },
+    {
+      "text": "السعودية؟",
+      "startMs": 15421,
+      "endMs": 15990
+    },
+    {
+      "text": "أكثر",
+      "startMs": 16566,
+      "endMs": 16950
+    },
+    {
+      "text": "من",
+      "startMs": 17030,
+      "endMs": 17190
+    },
+    {
+      "text": "خمسة",
+      "startMs": 17323,
+      "endMs": 17670
+    },
+    {
+      "text": "وعشرين!",
+      "startMs": 17750,
+      "endMs": 18150
+    }
+  ]
+}

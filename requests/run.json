@@ -1,10 +1,8 @@
 {
   "task": "voice-test",
-  "video": "solar-blackout",
+  "video": "energy-cost",
   "stability": 0.5,
-  "style": 0.3,
   "voices": [
-    { "name": "charlie", "id": "IKne3meq5aSn9XLyUdCD" },
-    { "name": "brian", "id": "nPczCjzI2devNBz1zQrb" }
+    { "name": "nasser", "id": "cFUFIbKkO2iZFwS8cRnY", "model": "eleven_v3", "seed": 20261201 }
   ]
 }

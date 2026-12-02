@@ -1,0 +1,115 @@
+{
+  "hash": "efd81bb2976bb4c46284f0e3a5baa633fa807f0d",
+  "mode": "single",
+  "model": "eleven_v3",
+  "seed": 20261201,
+  "spoken": "وعلى سطح بيتك؟ التكلفة أعلى من المحطات الضخمة. بس دراسة على الرياض قدّرت استرداد تكلفة النظام بين سبع وإحدى عشرة سنة.",
+  "durationMs": 10797,
+  "words": [
+    {
+      "text": "وعلى",
+      "startMs": 70,
+      "endMs": 337
+    },
+    {
+      "text": "سطح",
+      "startMs": 437,
+      "endMs": 737
+    },
+    {
+      "text": "بيتك؟",
+      "startMs": 817,
+      "endMs": 1217
+    },
+    {
+      "text": "التكلفة",
+      "startMs": 1477,
+      "endMs": 2417
+    },
+    {
+      "text": "أعلى",
+      "startMs": 2497,
+      "endMs": 2737
+    },
+    {
+      "text": "من",
+      "startMs": 2790,
+      "endMs": 2897
+    },
+    {
+      "text": "المحطات",
+      "startMs": 2961,
+      "endMs": 3697
+    },
+    {
+      "text": "الضخمة.",
+      "startMs": 3777,
+      "endMs": 4257
+    },
+    {
+      "text": "بس",
+      "startMs": 4684,
+      "endMs": 4897
+    },
+    {
+      "text": "دراسة",
+      "startMs": 4977,
+      "endMs": 5377
+    },
+    {
+      "text": "على",
+      "startMs": 5417,
+      "endMs": 5537
+    },
+    {
+      "text": "الرياض",
+      "startMs": 5606,
+      "endMs": 6017
+    },
+    {
+      "text": "قدّرت",
+      "startMs": 6150,
+      "endMs": 6657
+    },
+    {
+      "text": "استرداد",
+      "startMs": 6737,
+      "endMs": 7297
+    },
+    {
+      "text": "تكلفة",
+      "startMs": 7404,
+      "endMs": 7937
+    },
+    {
+      "text": "النظام",
+      "startMs": 8006,
+      "endMs": 8417
+    },
+    {
+      "text": "بين",
+      "startMs": 8517,
+      "endMs": 8817
+    },
+    {
+      "text": "سبع",
+      "startMs": 8897,
+      "endMs": 9297
+    },
+    {
+      "text": "وإحدى",
+      "startMs": 9404,
+      "endMs": 9937
+    },
+    {
+      "text": "عشرة",
+      "startMs": 10017,
+      "endMs": 10337
+    },
+    {
+      "text": "سنة.",
+      "startMs": 10437,
+      "endMs": 10737
+    }
+  ]
+}

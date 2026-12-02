@@ -1,0 +1,115 @@
+{
+  "hash": "59be5b9b6c28ea571b0772e74bf5a8f86e0a07bc",
+  "mode": "single",
+  "model": "eleven_v3",
+  "seed": 20261201,
+  "spoken": "أرسل المقطع لصاحبك اللي كل سنة يقول: بركّب طاقة شمسيّة. وإذا تبي نحسب لك نظامك، راسل مهندس طاقات بديلة على الواتساب.",
+  "durationMs": 9970,
+  "words": [
+    {
+      "text": "أرسل",
+      "startMs": 70,
+      "endMs": 470
+    },
+    {
+      "text": "المقطع",
+      "startMs": 530,
+      "endMs": 950
+    },
+    {
+      "text": "لصاحبك",
+      "startMs": 1030,
+      "endMs": 1510
+    },
+    {
+      "text": "اللي",
+      "startMs": 1590,
+      "endMs": 1830
+    },
+    {
+      "text": "كل",
+      "startMs": 1910,
+      "endMs": 2070
+    },
+    {
+      "text": "سنة",
+      "startMs": 2150,
+      "endMs": 2390
+    },
+    {
+      "text": "يقول:",
+      "startMs": 2443,
+      "endMs": 2710
+    },
+    {
+      "text": "بركّب",
+      "startMs": 2977,
+      "endMs": 3590
+    },
+    {
+      "text": "طاقة",
+      "startMs": 3670,
+      "endMs": 3910
+    },
+    {
+      "text": "شمسية.",
+      "startMs": 3990,
+      "endMs": 4550
+    },
+    {
+      "text": "وإذا",
+      "startMs": 5137,
+      "endMs": 5590
+    },
+    {
+      "text": "تبي",
+      "startMs": 5670,
+      "endMs": 5830
+    },
+    {
+      "text": "نحسب",
+      "startMs": 5883,
+      "endMs": 6150
+    },
+    {
+      "text": "لك",
+      "startMs": 6203,
+      "endMs": 6310
+    },
+    {
+      "text": "نظامك،",
+      "startMs": 6390,
+      "endMs": 6790
+    },
+    {
+      "text": "راسل",
+      "startMs": 7070,
+      "endMs": 7590
+    },
+    {
+      "text": "مهندس",
+      "startMs": 7670,
+      "endMs": 8070
+    },
+    {
+      "text": "طاقات",
+      "startMs": 8110,
+      "endMs": 8470
+    },
+    {
+      "text": "بديلة",
+      "startMs": 8550,
+      "endMs": 8870
+    },
+    {
+      "text": "على",
+      "startMs": 9010,
+      "endMs": 9430
+    },
+    {
+      "text": "الواتساب.",
+      "startMs": 9457,
+      "endMs": 9910
+    }
+  ]
+}

@@ -125,6 +125,10 @@ const voiceSettings = {
   style: Number(process.env.ELEVENLABS_STYLE ?? 0.35),
   use_speaker_boost: true,
 };
+// eleven_v3 only accepts stability 0.0 (Creative), 0.5 (Natural) or 1.0 (Robust).
+if (modelId === "eleven_v3") {
+  voiceSettings.stability = [0, 0.5, 1].reduce((a, b) => (Math.abs(b - voiceSettings.stability) < Math.abs(a - voiceSettings.stability) ? b : a));
+}
 
 const scriptPath = path.join("src", "videos", videoId, "script.json");
 const script = JSON.parse(fs.readFileSync(scriptPath, "utf8"));
@@ -155,6 +159,128 @@ const toWords = (alignment) => {
     .map((w) => ({ ...w, startMs: Math.round(w.startMs), endMs: Math.round(w.endMs) }));
 };
 
+// ---------------------------------------------------------------------------------------------
+// Pronunciation: shadda on the words that need it (src/videos/pronunciation.json), applied to the
+// spoken text only. Captions keep the clean text. Light diacritics only: full tashkeel turns the
+// dialect into MSA.
+// ---------------------------------------------------------------------------------------------
+const lexicon = (() => {
+  try {
+    return JSON.parse(fs.readFileSync(path.join("src", "videos", "pronunciation.json"), "utf8")).words ?? {};
+  } catch {
+    return {};
+  }
+})();
+const PUNCT = /^([«"(]*)(.*?)([.,،؛:؟?!…»")]*)$/u;
+// A shadda on the LAST letter makes the voice add a vowel ("الكلّ" → "al-kulla", Whisper hears "الكله").
+// Arabic drops it in pausal form anyway, so strip it.
+const dropFinalShadda = (w) => w.replace(/\u0651(?=[\u064B-\u0652]*$)/u, "");
+const toSpoken = (scene) =>
+  scene.speak ??
+  scene.text
+    .split(/(\s+)/)
+    .map((tok) => {
+      const m = tok.match(PUNCT);
+      if (!m) return tok;
+      const word = dropFinalShadda(lexicon[m[2]] ?? m[2]);
+      return m[1] + word + m[3];
+    })
+    .join("");
+
+const SEED = Number(process.env.ELEVENLABS_SEED ?? 20261201);
+const tts = async (text, extra = {}) => {
+  const res = await fetch(`${API}/text-to-speech/${voiceId}/with-timestamps?output_format=mp3_44100_128`, {
+    method: "POST",
+    headers: { "xi-api-key": key, "Content-Type": "application/json" },
+    body: JSON.stringify({ text, model_id: modelId, voice_settings: voiceSettings, seed: SEED, ...extra }),
+  });
+  if (!res.ok) {
+    console.error(`\nElevenLabs ${res.status}: ${await res.text()}`);
+    process.exit(1);
+  }
+  return res.json();
+};
+
+// ---------------------------------------------------------------------------------------------
+// Homograph WARNING (not a block): words with more than one reading (src/videos/homographs.json).
+// The owner rejected rewriting his words to dodge a pronunciation error («حليت الأعراض بس», lesson 26):
+// the fix belongs in the voice pipeline. This list only tells the owner which words to listen to,
+// and it is the test set of the voice-bench comparison (experiment 8).
+// ---------------------------------------------------------------------------------------------
+{
+  const strip = (w) => w.replace(/[\u064B-\u0652\u0670\u0640]/g, "");
+  let homographs = {};
+  try {
+    homographs = JSON.parse(fs.readFileSync(path.join("src", "videos", "homographs.json"), "utf8")).words ?? {};
+  } catch {
+    // no list: nothing to check
+  }
+  const watch = new Map(Object.entries(homographs).map(([w, note]) => [strip(w), note]));
+  const hits = [];
+  for (const scene of script.scenes) {
+    for (const tok of scene.text.split(/\s+/)) {
+      const core = strip(tok.match(PUNCT)?.[2] ?? tok);
+      const hit = [core, core.replace(/^و/, "")].find((w) => watch.has(w));
+      if (hit) hits.push(`  ${scene.id}: «${core}» (${watch.get(hit)})`);
+    }
+  }
+  if (hits.length) {
+    console.warn(`⚠ Words with more than one reading. Listen to these in the result:\n${hits.join("\n")}`);
+  }
+}
+
+// ---------------------------------------------------------------------------------------------
+// Default mode: the WHOLE script in ONE request, then cut per scene.
+// One generation = one performance: the tone, accent and loudness cannot drift between scenes
+// (the old one-request-per-scene mode made 19 separate "performances").
+// ---------------------------------------------------------------------------------------------
+if (!args.includes("--per-scene")) {
+  const { execFileSync } = await import("node:child_process");
+  const { splitScenes } = await import("./voice-split.mjs");
+  const spoken = script.scenes.map(toSpoken);
+  // A blank line between scenes gives a natural breath; we trim it when cutting.
+  const full = spoken.join("\n\n");
+  const hash = createHash("sha1").update(JSON.stringify([full, voiceId, modelId, voiceSettings, SEED, "single-v2"])).digest("hex");
+  const allSame =
+    !args.includes("--force") &&
+    script.scenes.every((s) => {
+      try {
+        return JSON.parse(fs.readFileSync(path.join(outDir, `${s.id}.json`), "utf8")).hash === hash;
+      } catch {
+        return false;
+      }
+    });
+  if (allSame) {
+    console.log("✓ unchanged (single request)");
+    process.exit(0);
+  }
+  console.log(`… one request: ${full.length} chars, ${script.scenes.length} scenes, model ${modelId}, seed ${SEED}`);
+  const data = await tts(full);
+  const alignment = data.alignment ?? data.normalized_alignment;
+  const fullMp3 = path.join(outDir, "_full.mp3");
+  fs.writeFileSync(fullMp3, Buffer.from(data.audio_base64, "base64"));
+  const parts = splitScenes({ alignment, spoken, captions: script.scenes.map((s) => s.text) });
+  for (const [i, scene] of script.scenes.entries()) {
+    const p = parts[i];
+    if (p.warning) console.warn(`! ${scene.id}: ${p.warning}`);
+    execFileSync("ffmpeg", [
+      "-v", "error", "-y", "-i", fullMp3,
+      "-ss", (p.cutStartMs / 1000).toFixed(3), "-to", (p.cutEndMs / 1000).toFixed(3),
+      "-af", "afade=t=in:d=0.02,areverse,afade=t=in:d=0.04,areverse",
+      "-c:a", "libmp3lame", "-b:a", "192k",
+      path.join(outDir, `${scene.id}.mp3`),
+    ]);
+    fs.writeFileSync(
+      path.join(outDir, `${scene.id}.json`),
+      JSON.stringify({ hash, mode: "single", model: modelId, seed: SEED, spoken: spoken[i], durationMs: p.durationMs, words: p.words }, null, 2),
+    );
+    console.log(`✓ ${scene.id} ${(p.durationMs / 1000).toFixed(1)}s, ${p.words.length} words`);
+  }
+  console.log(`\nDone (single request). Full take kept in ${fullMp3}`);
+  process.exit(0);
+}
+
+// Legacy mode (--per-scene): one request per scene. Kept for comparison only.
 for (const scene of script.scenes) {
   const jsonPath = path.join(outDir, `${scene.id}.json`);
   const mp3Path = path.join(outDir, `${scene.id}.mp3`);
