@@ -4,112 +4,112 @@
   "model": "eleven_v3",
   "seed": 20261201,
   "spoken": "وعلى سطح بيتك؟ التكلفة أعلى من المحطات الضخمة. بس دراسة على الرياض قدّرت استرداد تكلفة النظام بين سبع وإحدى عشرة سنة.",
-  "durationMs": 10797,
+  "durationMs": 10397,
   "words": [
     {
       "text": "وعلى",
       "startMs": 70,
-      "endMs": 337
+      "endMs": 417
     },
     {
       "text": "سطح",
-      "startMs": 437,
+      "startMs": 497,
       "endMs": 737
     },
     {
       "text": "بيتك؟",
       "startMs": 817,
-      "endMs": 1217
+      "endMs": 1137
     },
     {
       "text": "التكلفة",
-      "startMs": 1477,
-      "endMs": 2417
+      "startMs": 1417,
+      "endMs": 2337
     },
     {
       "text": "أعلى",
-      "startMs": 2497,
-      "endMs": 2737
+      "startMs": 2417,
+      "endMs": 2657
     },
     {
       "text": "من",
-      "startMs": 2790,
-      "endMs": 2897
+      "startMs": 2710,
+      "endMs": 2817
     },
     {
       "text": "المحطات",
-      "startMs": 2961,
-      "endMs": 3697
+      "startMs": 2865,
+      "endMs": 3297
     },
     {
       "text": "الضخمة.",
-      "startMs": 3777,
-      "endMs": 4257
+      "startMs": 3357,
+      "endMs": 3777
     },
     {
       "text": "بس",
-      "startMs": 4684,
-      "endMs": 4897
+      "startMs": 4070,
+      "endMs": 4497
     },
     {
       "text": "دراسة",
-      "startMs": 4977,
-      "endMs": 5377
+      "startMs": 4577,
+      "endMs": 4977
     },
     {
       "text": "على",
-      "startMs": 5417,
-      "endMs": 5537
+      "startMs": 5017,
+      "endMs": 5137
     },
     {
       "text": "الرياض",
-      "startMs": 5606,
-      "endMs": 6017
+      "startMs": 5206,
+      "endMs": 5617
     },
     {
       "text": "قدّرت",
-      "startMs": 6150,
-      "endMs": 6657
+      "startMs": 5750,
+      "endMs": 6257
     },
     {
       "text": "استرداد",
-      "startMs": 6737,
-      "endMs": 7297
+      "startMs": 6337,
+      "endMs": 6897
     },
     {
       "text": "تكلفة",
-      "startMs": 7404,
-      "endMs": 7937
+      "startMs": 6977,
+      "endMs": 7457
     },
     {
       "text": "النظام",
-      "startMs": 8006,
-      "endMs": 8417
+      "startMs": 7537,
+      "endMs": 8017
     },
     {
       "text": "بين",
-      "startMs": 8517,
-      "endMs": 8817
+      "startMs": 8177,
+      "endMs": 8657
     },
     {
       "text": "سبع",
-      "startMs": 8897,
-      "endMs": 9297
+      "startMs": 8737,
+      "endMs": 9057
     },
     {
       "text": "وإحدى",
-      "startMs": 9404,
-      "endMs": 9937
+      "startMs": 9190,
+      "endMs": 9617
     },
     {
       "text": "عشرة",
-      "startMs": 10017,
-      "endMs": 10337
+      "startMs": 9697,
+      "endMs": 10017
     },
     {
       "text": "سنة.",
-      "startMs": 10437,
-      "endMs": 10737
+      "startMs": 10097,
+      "endMs": 10337
     }
   ]
 }

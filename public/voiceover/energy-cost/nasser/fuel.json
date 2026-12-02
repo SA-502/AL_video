@@ -4,82 +4,82 @@
   "model": "eleven_v3",
   "seed": 20261201,
   "spoken": "يعني كل هالمصادر تشترك في شي واحد: عدّاد الوقود ما يوقّف. والفاتورة تكبر كل ساعة.",
-  "durationMs": 8370,
+  "durationMs": 8157,
   "words": [
     {
       "text": "يعني",
       "startMs": 70,
-      "endMs": 390
+      "endMs": 417
     },
     {
       "text": "كل",
-      "startMs": 497,
-      "endMs": 710
+      "startMs": 550,
+      "endMs": 817
     },
     {
       "text": "هالمصادر",
-      "startMs": 750,
-      "endMs": 1510
+      "startMs": 897,
+      "endMs": 1537
     },
     {
       "text": "تشترك",
-      "startMs": 1643,
-      "endMs": 2150
+      "startMs": 1670,
+      "endMs": 2177
     },
     {
       "text": "في",
-      "startMs": 2203,
-      "endMs": 2310
+      "startMs": 2230,
+      "endMs": 2337
     },
     {
       "text": "شي",
-      "startMs": 2443,
-      "endMs": 2710
+      "startMs": 2417,
+      "endMs": 2577
     },
     {
       "text": "واحد:",
-      "startMs": 2806,
-      "endMs": 3190
+      "startMs": 2657,
+      "endMs": 2977
     },
     {
       "text": "عدّاد",
-      "startMs": 3697,
-      "endMs": 4150
+      "startMs": 3564,
+      "endMs": 4097
     },
     {
       "text": "الوقود",
-      "startMs": 4203,
-      "endMs": 4790
+      "startMs": 4150,
+      "endMs": 4737
     },
     {
       "text": "ما",
-      "startMs": 4923,
-      "endMs": 5190
+      "startMs": 4870,
+      "endMs": 5137
     },
     {
       "text": "يوقف.",
-      "startMs": 5230,
-      "endMs": 5670
+      "startMs": 5177,
+      "endMs": 5617
     },
     {
       "text": "والفاتورة",
-      "startMs": 5870,
-      "endMs": 6790
+      "startMs": 5897,
+      "endMs": 6737
     },
     {
       "text": "تكبر",
-      "startMs": 6977,
-      "endMs": 7510
+      "startMs": 6924,
+      "endMs": 7457
     },
     {
       "text": "كل",
-      "startMs": 7617,
-      "endMs": 7830
+      "startMs": 7537,
+      "endMs": 7697
     },
     {
       "text": "ساعة.",
-      "startMs": 7910,
-      "endMs": 8310
+      "startMs": 7777,
+      "endMs": 8097
     }
   ]
 }

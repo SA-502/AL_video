@@ -4,92 +4,92 @@
   "model": "eleven_v3",
   "seed": 20261201,
   "spoken": "والغاز أحسن: من خمسة، إلى أحد عشر سنت. بس برضه، كل ما شغّلت المحطة، تدفع ثمن الغاز.",
-  "durationMs": 8320,
+  "durationMs": 7680,
   "words": [
     {
       "text": "والغاز",
       "startMs": 70,
-      "endMs": 740
+      "endMs": 660
     },
     {
       "text": "أحسن:",
-      "startMs": 847,
-      "endMs": 1300
+      "startMs": 767,
+      "endMs": 1140
     },
     {
       "text": "من",
-      "startMs": 1540,
-      "endMs": 1860
+      "startMs": 1433,
+      "endMs": 1700
     },
     {
       "text": "خمسة،",
-      "startMs": 1967,
-      "endMs": 2340
+      "startMs": 1807,
+      "endMs": 2100
     },
     {
       "text": "إلى",
-      "startMs": 2500,
-      "endMs": 2740
+      "startMs": 2380,
+      "endMs": 2500
     },
     {
       "text": "أحد",
-      "startMs": 2820,
-      "endMs": 3060
+      "startMs": 2560,
+      "endMs": 2740
     },
     {
       "text": "عشر",
-      "startMs": 3140,
-      "endMs": 3380
+      "startMs": 2800,
+      "endMs": 2980
     },
     {
       "text": "سنت.",
-      "startMs": 3500,
-      "endMs": 3860
+      "startMs": 3060,
+      "endMs": 3300
     },
     {
       "text": "بس",
-      "startMs": 4127,
-      "endMs": 4500
+      "startMs": 3567,
+      "endMs": 3940
     },
     {
       "text": "برضه،",
-      "startMs": 4580,
-      "endMs": 4900
+      "startMs": 4020,
+      "endMs": 4300
     },
     {
       "text": "كل",
-      "startMs": 5140,
-      "endMs": 5460
+      "startMs": 4580,
+      "endMs": 5060
     },
     {
       "text": "ما",
-      "startMs": 5513,
-      "endMs": 5620
+      "startMs": 5113,
+      "endMs": 5220
     },
     {
       "text": "شغّلت",
-      "startMs": 5700,
-      "endMs": 6100
+      "startMs": 5300,
+      "endMs": 5700
     },
     {
       "text": "المحطة،",
-      "startMs": 6148,
-      "endMs": 6580
+      "startMs": 5748,
+      "endMs": 6180
     },
     {
       "text": "تدفع",
-      "startMs": 6847,
-      "endMs": 7380
+      "startMs": 6420,
+      "endMs": 6900
     },
     {
       "text": "ثمن",
-      "startMs": 7500,
-      "endMs": 7780
+      "startMs": 6980,
+      "endMs": 7220
     },
     {
       "text": "الغاز.",
-      "startMs": 7840,
-      "endMs": 8260
+      "startMs": 7280,
+      "endMs": 7620
     }
   ]
 }

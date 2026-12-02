@@ -4,142 +4,142 @@
   "model": "eleven_v3",
   "seed": 20261201,
   "spoken": "والسعودية عندها قصة أحلى. في ألفين وواحد وعشرين، مشروع الشعيبة قدّم عرض: سنت واحد وأربعة بالمية للكيلوواط ساعة. أرخص عرض في العالم وقتها. يعني حوالي أربع هللات!",
-  "durationMs": 15058,
+  "durationMs": 15506,
   "words": [
     {
       "text": "والسعودية",
       "startMs": 70,
-      "endMs": 838
+      "endMs": 806
     },
     {
       "text": "عندها",
-      "startMs": 998,
-      "endMs": 1558
+      "startMs": 966,
+      "endMs": 1446
     },
     {
       "text": "قصة",
-      "startMs": 1678,
-      "endMs": 2038
+      "startMs": 1526,
+      "endMs": 1846
     },
     {
       "text": "أحلى.",
-      "startMs": 2145,
-      "endMs": 2438
+      "startMs": 1926,
+      "endMs": 2166
     },
     {
       "text": "في",
-      "startMs": 2785,
-      "endMs": 3158
+      "startMs": 2833,
+      "endMs": 2886
     },
     {
       "text": "ألفين",
-      "startMs": 3218,
-      "endMs": 3478
+      "startMs": 2946,
+      "endMs": 3206
     },
     {
       "text": "وواحد",
-      "startMs": 3558,
-      "endMs": 3918
+      "startMs": 3286,
+      "endMs": 3646
     },
     {
       "text": "وعشرين،",
-      "startMs": 3958,
-      "endMs": 4358
+      "startMs": 3686,
+      "endMs": 4006
     },
     {
       "text": "مشروع",
-      "startMs": 4625,
-      "endMs": 4918
+      "startMs": 4326,
+      "endMs": 4726
     },
     {
       "text": "الشعيبة",
-      "startMs": 4978,
-      "endMs": 5558
+      "startMs": 4766,
+      "endMs": 5366
     },
     {
       "text": "قدّم",
-      "startMs": 5691,
-      "endMs": 6118
+      "startMs": 5473,
+      "endMs": 5766
     },
     {
       "text": "عرض:",
-      "startMs": 6198,
-      "endMs": 6438
+      "startMs": 5866,
+      "endMs": 6166
     },
     {
       "text": "سنت",
-      "startMs": 6738,
-      "endMs": 7398
+      "startMs": 6526,
+      "endMs": 7366
     },
     {
       "text": "واحد",
-      "startMs": 7478,
-      "endMs": 7798
+      "startMs": 7446,
+      "endMs": 7766
     },
     {
       "text": "وأربعة",
-      "startMs": 7878,
-      "endMs": 8198
+      "startMs": 7846,
+      "endMs": 8246
     },
     {
       "text": "بالمية",
-      "startMs": 8278,
-      "endMs": 8758
+      "startMs": 8326,
+      "endMs": 8806
     },
     {
       "text": "للكيلوواط",
-      "startMs": 8865,
-      "endMs": 9718
+      "startMs": 8966,
+      "endMs": 9846
     },
     {
       "text": "ساعة.",
-      "startMs": 9798,
-      "endMs": 10118
+      "startMs": 9966,
+      "endMs": 10326
     },
     {
       "text": "أرخص",
-      "startMs": 10571,
-      "endMs": 11158
+      "startMs": 10726,
+      "endMs": 11606
     },
     {
       "text": "عرض",
-      "startMs": 11218,
-      "endMs": 11398
+      "startMs": 11706,
+      "endMs": 12006
     },
     {
       "text": "في",
-      "startMs": 11425,
-      "endMs": 11478
+      "startMs": 12033,
+      "endMs": 12086
     },
     {
       "text": "العالم",
-      "startMs": 11558,
-      "endMs": 12038
+      "startMs": 12155,
+      "endMs": 12566
     },
     {
       "text": "وقتها.",
-      "startMs": 12098,
-      "endMs": 12438
+      "startMs": 12646,
+      "endMs": 12966
     },
     {
       "text": "يعني",
-      "startMs": 12705,
-      "endMs": 13158
+      "startMs": 13286,
+      "endMs": 13686
     },
     {
       "text": "حوالي",
-      "startMs": 13238,
-      "endMs": 13798
+      "startMs": 13766,
+      "endMs": 14326
     },
     {
       "text": "أربع",
-      "startMs": 13958,
-      "endMs": 14438
+      "startMs": 14446,
+      "endMs": 14886
     },
     {
       "text": "هللات!",
-      "startMs": 14491,
-      "endMs": 14998
+      "startMs": 14939,
+      "endMs": 15446
     }
   ]
 }

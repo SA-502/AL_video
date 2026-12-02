@@ -4,92 +4,92 @@
   "model": "eleven_v3",
   "seed": 20261201,
   "spoken": "الفحم أرخص شوي: من سبعة، إلى سبعة عشر سنت. بس أنت تشتري الوقود، طول ما المحطة شغّالة.",
-  "durationMs": 7870,
+  "durationMs": 7370,
   "words": [
     {
       "text": "الفحم",
       "startMs": 70,
-      "endMs": 610
+      "endMs": 670
     },
     {
       "text": "أرخص",
-      "startMs": 717,
-      "endMs": 1090
+      "startMs": 803,
+      "endMs": 1230
     },
     {
       "text": "شوي:",
-      "startMs": 1210,
-      "endMs": 1490
+      "startMs": 1310,
+      "endMs": 1550
     },
     {
       "text": "من",
-      "startMs": 1730,
-      "endMs": 2050
+      "startMs": 1870,
+      "endMs": 2190
     },
     {
       "text": "سبعة،",
-      "startMs": 2157,
-      "endMs": 2450
+      "startMs": 2297,
+      "endMs": 2670
     },
     {
       "text": "إلى",
-      "startMs": 2610,
-      "endMs": 2850
+      "startMs": 2870,
+      "endMs": 2990
     },
     {
       "text": "سبعة",
-      "startMs": 2957,
-      "endMs": 3410
+      "startMs": 3043,
+      "endMs": 3390
     },
     {
       "text": "عشر",
-      "startMs": 3470,
-      "endMs": 3650
+      "startMs": 3450,
+      "endMs": 3630
     },
     {
       "text": "سنت.",
-      "startMs": 3770,
-      "endMs": 4130
+      "startMs": 3710,
+      "endMs": 3950
     },
     {
       "text": "بس",
-      "startMs": 4397,
-      "endMs": 4770
+      "startMs": 4243,
+      "endMs": 4670
     },
     {
       "text": "أنت",
-      "startMs": 4850,
-      "endMs": 5090
+      "startMs": 4723,
+      "endMs": 4910
     },
     {
       "text": "تشتري",
-      "startMs": 5170,
-      "endMs": 5490
+      "startMs": 4963,
+      "endMs": 5310
     },
     {
       "text": "الوقود،",
-      "startMs": 5517,
-      "endMs": 6050
+      "startMs": 5337,
+      "endMs": 5870
     },
     {
       "text": "طول",
-      "startMs": 6350,
-      "endMs": 6530
+      "startMs": 6120,
+      "endMs": 6270
     },
     {
       "text": "ما",
-      "startMs": 6583,
-      "endMs": 6690
+      "startMs": 6323,
+      "endMs": 6430
     },
     {
       "text": "المحطة",
-      "startMs": 6738,
-      "endMs": 7250
+      "startMs": 6478,
+      "endMs": 6830
     },
     {
       "text": "شغّالة.",
-      "startMs": 7370,
-      "endMs": 7810
+      "startMs": 6910,
+      "endMs": 7310
     }
   ]
 }

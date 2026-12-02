@@ -4,177 +4,177 @@
   "model": "eleven_v3",
   "seed": 20261201,
   "spoken": "عشان نقارن بالعدل، نحتاج مقياس واحد: كم يكلّف الكيلوواط ساعة؟ يعني مكيف صغير يشتغل ساعة كاملة. ونحسبها على عمر المحطة كلّه: كل اللي صرفناه على البناء والصيانة والوقود، مقسوم على كل الكهرباء اللي طلّعتها.",
-  "durationMs": 18870,
+  "durationMs": 19050,
   "words": [
     {
       "text": "عشان",
       "startMs": 70,
-      "endMs": 410
+      "endMs": 430
     },
     {
       "text": "نقارن",
-      "startMs": 490,
-      "endMs": 890
+      "startMs": 483,
+      "endMs": 870
     },
     {
       "text": "بالعدل،",
-      "startMs": 950,
-      "endMs": 1370
+      "startMs": 900,
+      "endMs": 1230
     },
     {
       "text": "نحتاج",
-      "startMs": 1570,
-      "endMs": 2090
+      "startMs": 1510,
+      "endMs": 1870
     },
     {
       "text": "مقياس",
-      "startMs": 2170,
-      "endMs": 2650
+      "startMs": 1923,
+      "endMs": 2190
     },
     {
       "text": "واحد:",
-      "startMs": 2730,
-      "endMs": 3050
+      "startMs": 2270,
+      "endMs": 2590
     },
     {
       "text": "كم",
-      "startMs": 3690,
-      "endMs": 3850
+      "startMs": 3257,
+      "endMs": 3470
     },
     {
       "text": "يكلّف",
-      "startMs": 3930,
-      "endMs": 4450
+      "startMs": 3510,
+      "endMs": 4030
     },
     {
       "text": "الكيلوواط",
-      "startMs": 4480,
-      "endMs": 5130
+      "startMs": 4130,
+      "endMs": 5070
     },
     {
       "text": "ساعة؟",
-      "startMs": 5290,
-      "endMs": 5690
+      "startMs": 5230,
+      "endMs": 5630
     },
     {
       "text": "يعني",
-      "startMs": 6037,
-      "endMs": 6570
+      "startMs": 5950,
+      "endMs": 6510
     },
     {
       "text": "مكيف",
-      "startMs": 6677,
-      "endMs": 7130
+      "startMs": 6590,
+      "endMs": 6990
     },
     {
       "text": "صغير",
-      "startMs": 7210,
-      "endMs": 7610
+      "startMs": 7070,
+      "endMs": 7390
     },
     {
       "text": "يشتغل",
-      "startMs": 7690,
-      "endMs": 8170
+      "startMs": 7550,
+      "endMs": 8110
     },
     {
       "text": "ساعة",
-      "startMs": 8290,
-      "endMs": 8650
+      "startMs": 8230,
+      "endMs": 8590
     },
     {
       "text": "كاملة.",
-      "startMs": 8730,
-      "endMs": 9050
+      "startMs": 8670,
+      "endMs": 8990
     },
     {
       "text": "ونحسبها",
-      "startMs": 9370,
-      "endMs": 10170
+      "startMs": 9390,
+      "endMs": 10350
     },
     {
       "text": "على",
-      "startMs": 10230,
-      "endMs": 10410
+      "startMs": 10450,
+      "endMs": 10750
     },
     {
       "text": "عمر",
-      "startMs": 10490,
-      "endMs": 10730
+      "startMs": 10810,
+      "endMs": 10990
     },
     {
       "text": "المحطة",
-      "startMs": 10794,
-      "endMs": 11370
+      "startMs": 11070,
+      "endMs": 11630
     },
     {
       "text": "كله:",
-      "startMs": 11450,
-      "endMs": 11690
+      "startMs": 11737,
+      "endMs": 12030
     },
     {
       "text": "كل",
-      "startMs": 12277,
-      "endMs": 12490
+      "startMs": 12777,
+      "endMs": 12990
     },
     {
       "text": "اللي",
-      "startMs": 12503,
-      "endMs": 12570
+      "startMs": 13017,
+      "endMs": 13150
     },
     {
       "text": "صرفناه",
-      "startMs": 12670,
-      "endMs": 13130
+      "startMs": 13250,
+      "endMs": 13710
     },
     {
       "text": "على",
-      "startMs": 13190,
-      "endMs": 13370
+      "startMs": 13770,
+      "endMs": 13950
     },
     {
       "text": "البناء",
-      "startMs": 13410,
-      "endMs": 13850
+      "startMs": 13990,
+      "endMs": 14510
     },
     {
       "text": "والصيانة",
-      "startMs": 13950,
-      "endMs": 14730
+      "startMs": 14570,
+      "endMs": 15230
     },
     {
       "text": "والوقود،",
-      "startMs": 14830,
-      "endMs": 15530
+      "startMs": 15290,
+      "endMs": 15870
     },
     {
       "text": "مقسوم",
-      "startMs": 15823,
-      "endMs": 16490
+      "startMs": 16163,
+      "endMs": 16910
     },
     {
       "text": "على",
-      "startMs": 16550,
-      "endMs": 16730
+      "startMs": 16970,
+      "endMs": 17150
     },
     {
       "text": "كل",
-      "startMs": 16890,
-      "endMs": 17210
+      "startMs": 17310,
+      "endMs": 17630
     },
     {
       "text": "الكهرباء",
-      "startMs": 17274,
-      "endMs": 17850
+      "startMs": 17694,
+      "endMs": 18190
     },
     {
       "text": "اللي",
-      "startMs": 17930,
-      "endMs": 18250
+      "startMs": 18270,
+      "endMs": 18510
     },
     {
       "text": "طلّعتها.",
-      "startMs": 18303,
-      "endMs": 18810
+      "startMs": 18563,
+      "endMs": 18990
     }
   ]
 }

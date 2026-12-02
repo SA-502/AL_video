@@ -1,19 +1,19 @@
 === nasser (cFUFIbKkO2iZFwS8cRnY, eleven_v3)
 … one request: 1988 chars, 15 scenes, model eleven_v3, seed 20261201
-✓ hook 12.9s, 24 words
-✓ unit 18.9s, 34 words
-✓ nuclear 11.9s, 21 words
-✓ coal 7.9s, 17 words
-✓ gas 8.3s, 17 words
-✓ fuel 8.4s, 15 words
-✓ solar 13.3s, 22 words
-✓ saudi 15.1s, 27 words
-✓ experiment 18.2s, 34 words
-✓ whynot 12.5s, 22 words
-✓ drop 13.1s, 23 words
-✓ wind 10.1s, 18 words
-✓ roof 10.8s, 21 words
-✓ hybrid 9.6s, 17 words
-✓ cta 14.3s, 28 words
+✓ hook 13.3s, 24 words
+✓ unit 19.1s, 34 words
+✓ nuclear 11.1s, 21 words
+✓ coal 7.4s, 17 words
+✓ gas 7.7s, 17 words
+✓ fuel 8.2s, 15 words
+✓ solar 13.2s, 22 words
+✓ saudi 15.5s, 27 words
+✓ experiment 19.6s, 34 words
+✓ whynot 12.3s, 22 words
+✓ drop 11.8s, 23 words
+✓ wind 9.4s, 18 words
+✓ roof 10.4s, 21 words
+✓ hybrid 9.4s, 17 words
+✓ cta 13.5s, 28 words
 
 Done (single request). Full take kept in public/voiceover/energy-cost/nasser/_full.mp3

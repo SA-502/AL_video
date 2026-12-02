@@ -4,122 +4,122 @@
   "model": "eleven_v3",
   "seed": 20261201,
   "spoken": "والخبر الحلو: تكلفة الكهرباء من الشمس نزلت حوالي تسعين بالمية، من ألفين وعشرة إلى ألفين وأربعة وعشرين. هذا حسب الوكالة الدولية للطاقة المتجددة.",
-  "durationMs": 13090,
+  "durationMs": 11790,
   "words": [
     {
       "text": "والخبر",
       "startMs": 70,
-      "endMs": 790
+      "endMs": 530
     },
     {
       "text": "الحلو:",
-      "startMs": 850,
-      "endMs": 1190
+      "startMs": 590,
+      "endMs": 930
     },
     {
       "text": "تكلفة",
-      "startMs": 1537,
-      "endMs": 2230
+      "startMs": 1303,
+      "endMs": 2050
     },
     {
       "text": "الكهرباء",
-      "startMs": 2294,
-      "endMs": 2870
+      "startMs": 2114,
+      "endMs": 2610
     },
     {
       "text": "من",
-      "startMs": 2923,
-      "endMs": 3030
+      "startMs": 2663,
+      "endMs": 2770
     },
     {
       "text": "الشمس",
-      "startMs": 3090,
-      "endMs": 3590
+      "startMs": 2830,
+      "endMs": 3250
     },
     {
       "text": "نزلت",
-      "startMs": 3670,
-      "endMs": 4150
+      "startMs": 3370,
+      "endMs": 3810
     },
     {
       "text": "حوالي",
-      "startMs": 4230,
-      "endMs": 4710
+      "startMs": 3890,
+      "endMs": 4290
     },
     {
       "text": "تسعين",
-      "startMs": 4817,
-      "endMs": 5430
+      "startMs": 4397,
+      "endMs": 4930
     },
     {
       "text": "بالمية،",
-      "startMs": 5510,
-      "endMs": 5990
+      "startMs": 5010,
+      "endMs": 5410
     },
     {
       "text": "من",
-      "startMs": 6283,
-      "endMs": 6550
+      "startMs": 5730,
+      "endMs": 6050
     },
     {
       "text": "ألفين",
-      "startMs": 6610,
-      "endMs": 6870
+      "startMs": 6110,
+      "endMs": 6370
     },
     {
       "text": "وعشرة",
-      "startMs": 6950,
-      "endMs": 7510
+      "startMs": 6450,
+      "endMs": 6850
     },
     {
       "text": "إلى",
-      "startMs": 7610,
-      "endMs": 7910
+      "startMs": 6950,
+      "endMs": 7250
     },
     {
       "text": "ألفين",
-      "startMs": 8010,
-      "endMs": 8470
+      "startMs": 7310,
+      "endMs": 7650
     },
     {
       "text": "وأربعة",
-      "startMs": 8577,
-      "endMs": 8950
+      "startMs": 7730,
+      "endMs": 8050
     },
     {
       "text": "وعشرين.",
-      "startMs": 9030,
-      "endMs": 9350
+      "startMs": 8103,
+      "endMs": 8450
     },
     {
       "text": "هذا",
-      "startMs": 9690,
-      "endMs": 10230
+      "startMs": 8790,
+      "endMs": 9330
     },
     {
       "text": "حسب",
-      "startMs": 10310,
-      "endMs": 10550
+      "startMs": 9410,
+      "endMs": 9650
     },
     {
       "text": "الوكالة",
-      "startMs": 10630,
-      "endMs": 11110
+      "startMs": 9710,
+      "endMs": 10130
     },
     {
       "text": "الدولية",
-      "startMs": 11163,
-      "endMs": 11670
+      "startMs": 10183,
+      "endMs": 10610
     },
     {
       "text": "للطاقة",
-      "startMs": 11777,
-      "endMs": 12310
+      "startMs": 10690,
+      "endMs": 11010
     },
     {
       "text": "المتجددة.",
-      "startMs": 12374,
-      "endMs": 13030
+      "startMs": 11074,
+      "endMs": 11730
     }
   ]
 }

@@ -4,117 +4,117 @@
   "model": "eleven_v3",
   "seed": 20261201,
   "spoken": "ومحطة الطاقة الشمسيّة؟ تدفع تكلفتها مرة وحدة، وبعدها الشمس تشتغل مجاناً. المتوسط العالمي في ألفين وأربعة وعشرين: أربعة سنت للكيلوواط ساعة تقريباً.",
-  "durationMs": 13330,
+  "durationMs": 13223,
   "words": [
     {
       "text": "ومحطة",
       "startMs": 70,
-      "endMs": 630
+      "endMs": 683
     },
     {
       "text": "الطاقة",
-      "startMs": 670,
-      "endMs": 1030
+      "startMs": 723,
+      "endMs": 1003
     },
     {
       "text": "الشمسية؟",
-      "startMs": 1078,
-      "endMs": 1590
+      "startMs": 1051,
+      "endMs": 1563
     },
     {
       "text": "تدفع",
-      "startMs": 1883,
-      "endMs": 2470
+      "startMs": 1910,
+      "endMs": 2603
     },
     {
       "text": "تكلفتها",
-      "startMs": 2550,
-      "endMs": 3190
+      "startMs": 2643,
+      "endMs": 3243
     },
     {
       "text": "مرة",
-      "startMs": 3350,
-      "endMs": 3830
+      "startMs": 3363,
+      "endMs": 3723
     },
     {
       "text": "وحدة،",
-      "startMs": 3894,
-      "endMs": 4150
+      "startMs": 3787,
+      "endMs": 4043
     },
     {
       "text": "وبعدها",
-      "startMs": 4470,
-      "endMs": 5190
+      "startMs": 4523,
+      "endMs": 5043
     },
     {
       "text": "الشمس",
-      "startMs": 5230,
-      "endMs": 5590
+      "startMs": 5073,
+      "endMs": 5403
     },
     {
       "text": "تشتغل",
-      "startMs": 5750,
-      "endMs": 6390
+      "startMs": 5603,
+      "endMs": 6203
     },
     {
       "text": "مجاناً.",
-      "startMs": 6497,
-      "endMs": 6870
+      "startMs": 6310,
+      "endMs": 6683
     },
     {
       "text": "المتوسط",
-      "startMs": 7254,
-      "endMs": 8150
+      "startMs": 7035,
+      "endMs": 8123
     },
     {
       "text": "العالمي",
-      "startMs": 8219,
-      "endMs": 8710
+      "startMs": 8180,
+      "endMs": 8603
     },
     {
       "text": "في",
-      "startMs": 8763,
-      "endMs": 8870
+      "startMs": 8656,
+      "endMs": 8763
     },
     {
       "text": "ألفين",
-      "startMs": 8930,
-      "endMs": 9190
+      "startMs": 8823,
+      "endMs": 9083
     },
     {
       "text": "وأربعة",
-      "startMs": 9270,
-      "endMs": 9590
+      "startMs": 9163,
+      "endMs": 9483
     },
     {
       "text": "وعشرين:",
-      "startMs": 9670,
-      "endMs": 10070
+      "startMs": 9536,
+      "endMs": 9883
     },
     {
       "text": "أربعة",
-      "startMs": 10510,
-      "endMs": 10950
+      "startMs": 10323,
+      "endMs": 10843
     },
     {
       "text": "سنت",
-      "startMs": 11050,
-      "endMs": 11350
+      "startMs": 10963,
+      "endMs": 11323
     },
     {
       "text": "للكيلوواط",
       "startMs": 11430,
-      "endMs": 12150
+      "endMs": 12203
     },
     {
       "text": "ساعة",
-      "startMs": 12230,
-      "endMs": 12630
+      "startMs": 12323,
+      "endMs": 12683
     },
     {
       "text": "تقريباً.",
-      "startMs": 12763,
-      "endMs": 13270
+      "startMs": 12736,
+      "endMs": 13163
     }
   ]
 }

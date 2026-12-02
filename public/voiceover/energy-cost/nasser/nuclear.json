@@ -4,112 +4,112 @@
   "model": "eleven_v3",
   "seed": 20261201,
   "spoken": "نبدأ بالأغلى: النووي. من أربعة عشر سنت، إلى اثنين وعشرين سنت للكيلوواط ساعة. لأن بناء المحطة يكلّف مليارات، ويبي سنين طويلة.",
-  "durationMs": 11890,
+  "durationMs": 11130,
   "words": [
     {
       "text": "نبدأ",
       "startMs": 70,
-      "endMs": 550
+      "endMs": 430
     },
     {
       "text": "بالأغلى:",
-      "startMs": 630,
-      "endMs": 1110
+      "startMs": 494,
+      "endMs": 910
     },
     {
       "text": "النووي.",
-      "startMs": 1510,
-      "endMs": 1990
+      "startMs": 1102,
+      "endMs": 1710
     },
     {
       "text": "من",
-      "startMs": 2257,
-      "endMs": 2630
+      "startMs": 2030,
+      "endMs": 2510
     },
     {
       "text": "أربعة",
-      "startMs": 2670,
-      "endMs": 3110
+      "startMs": 2550,
+      "endMs": 2910
     },
     {
       "text": "عشر",
-      "startMs": 3170,
-      "endMs": 3350
+      "startMs": 2950,
+      "endMs": 3070
     },
     {
       "text": "سنت،",
-      "startMs": 3470,
-      "endMs": 3830
+      "startMs": 3190,
+      "endMs": 3550
     },
     {
       "text": "إلى",
-      "startMs": 4080,
-      "endMs": 4230
+      "startMs": 3750,
+      "endMs": 3870
     },
     {
       "text": "اثنين",
-      "startMs": 4310,
-      "endMs": 4630
+      "startMs": 3923,
+      "endMs": 4190
     },
     {
       "text": "وعشرين",
-      "startMs": 4710,
-      "endMs": 5110
+      "startMs": 4297,
+      "endMs": 4670
     },
     {
       "text": "سنت",
-      "startMs": 5250,
-      "endMs": 5670
+      "startMs": 4810,
+      "endMs": 5230
     },
     {
       "text": "للكيلوواط",
-      "startMs": 5750,
-      "endMs": 6470
+      "startMs": 5363,
+      "endMs": 6190
     },
     {
       "text": "ساعة.",
-      "startMs": 6590,
-      "endMs": 6950
+      "startMs": 6310,
+      "endMs": 6590
     },
     {
       "text": "لأن",
-      "startMs": 7290,
-      "endMs": 7830
+      "startMs": 6950,
+      "endMs": 7550
     },
     {
       "text": "بناء",
-      "startMs": 7883,
-      "endMs": 8150
+      "startMs": 7603,
+      "endMs": 7870
     },
     {
       "text": "المحطة",
-      "startMs": 8214,
-      "endMs": 8710
+      "startMs": 7918,
+      "endMs": 8430
     },
     {
       "text": "يكلّف",
-      "startMs": 8870,
-      "endMs": 9430
+      "startMs": 8550,
+      "endMs": 9070
     },
     {
       "text": "مليارات،",
-      "startMs": 9490,
-      "endMs": 10150
+      "startMs": 9130,
+      "endMs": 9630
     },
     {
       "text": "ويبي",
-      "startMs": 10363,
-      "endMs": 10790
+      "startMs": 9870,
+      "endMs": 10190
     },
     {
       "text": "سنين",
-      "startMs": 10870,
-      "endMs": 11350
+      "startMs": 10270,
+      "endMs": 10670
     },
     {
       "text": "طويلة.",
-      "startMs": 11430,
-      "endMs": 11830
+      "startMs": 10750,
+      "endMs": 11070
     }
   ]
 }

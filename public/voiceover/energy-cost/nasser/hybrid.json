@@ -4,92 +4,92 @@
   "model": "eleven_v3",
   "seed": 20261201,
   "spoken": "والليل؟ حليناه في الحلقة اللي فاتت: ألواح، وإنفيرتر هَجين، وبطاريات. فتستفيد من الشمس حتى بعد ما تغيب.",
-  "durationMs": 9590,
+  "durationMs": 9420,
   "words": [
     {
       "text": "والليل؟",
       "startMs": 70,
-      "endMs": 570
+      "endMs": 720
     },
     {
       "text": "حليناه",
-      "startMs": 1050,
-      "endMs": 1610
+      "startMs": 1013,
+      "endMs": 1760
     },
     {
       "text": "في",
-      "startMs": 1663,
-      "endMs": 1770
+      "startMs": 1787,
+      "endMs": 1840
     },
     {
       "text": "الحلقة",
-      "startMs": 1818,
-      "endMs": 2170
+      "startMs": 1888,
+      "endMs": 2160
     },
     {
       "text": "اللي",
-      "startMs": 2197,
-      "endMs": 2330
+      "startMs": 2187,
+      "endMs": 2320
     },
     {
       "text": "فاتت:",
-      "startMs": 2370,
-      "endMs": 2730
+      "startMs": 2360,
+      "endMs": 2720
     },
     {
       "text": "ألواح،",
-      "startMs": 3250,
-      "endMs": 3770
+      "startMs": 3040,
+      "endMs": 3840
     },
     {
       "text": "وإنفيرتر",
-      "startMs": 3970,
-      "endMs": 4650
+      "startMs": 4000,
+      "endMs": 4560
     },
     {
       "text": "هجين،",
-      "startMs": 4690,
-      "endMs": 5130
+      "startMs": 4600,
+      "endMs": 5040
     },
     {
       "text": "وبطاريات.",
-      "startMs": 5450,
-      "endMs": 6170
+      "startMs": 5360,
+      "endMs": 6000
     },
     {
       "text": "فتستفيد",
-      "startMs": 6463,
-      "endMs": 7290
+      "startMs": 6533,
+      "endMs": 7200
     },
     {
       "text": "من",
-      "startMs": 7343,
-      "endMs": 7450
+      "startMs": 7253,
+      "endMs": 7360
     },
     {
       "text": "الشمس",
-      "startMs": 7530,
-      "endMs": 8010
+      "startMs": 7420,
+      "endMs": 7920
     },
     {
       "text": "حتى",
-      "startMs": 8150,
-      "endMs": 8570
+      "startMs": 8060,
+      "endMs": 8480
     },
     {
       "text": "بعد",
-      "startMs": 8670,
-      "endMs": 8970
+      "startMs": 8580,
+      "endMs": 8880
     },
     {
       "text": "ما",
-      "startMs": 9023,
-      "endMs": 9130
+      "startMs": 8907,
+      "endMs": 8960
     },
     {
       "text": "تغيب.",
-      "startMs": 9210,
-      "endMs": 9530
+      "startMs": 9040,
+      "endMs": 9360
     }
   ]
 }

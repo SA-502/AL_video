@@ -4,15 +4,15 @@
 
 | take | mode | mean drift | worst scene |
 |---|---|---|---|
-| nasser | single | 2.22 | 3.11 |
-| charlie | per-scene | 2.88 | 4.50 |
-| brian | per-scene | 3.36 | 4.13 |
+| nasser | single | 2.05 | 2.56 |
+| charlie | per-scene | 2.96 | 4.69 |
+| brian | per-scene | 3.46 | 4.28 |
 
 Spread between scenes (standard deviation). **Lower = steadier, sounds like one person in one mood.**
 
 | take | mode | pitch (st) | biggest pitch jump (st) | brightness (Hz) | loudness (dB) | rate (letters/s) |
 |---|---|---|---|---|---|---|
-| nasser | single | 0.70 | 2.10 | 72 | 0.52 | 0.39 |
+| nasser | single | 0.82 | 1.15 | 106 | 0.59 | 0.59 |
 | brian | per-scene | 0.98 | 3.20 | 209 | 0.43 | 0.63 |
 | charlie | per-scene | 1.25 | 3.10 | 101 | 0.84 | 0.95 |
 
@@ -60,18 +60,18 @@ Spread between scenes (standard deviation). **Lower = steadier, sounds like one 
 
 | scene | pitch | range | brightness | loudness | rate |
 |---|---|---|---|---|---|
-| hook | 2.4 | 10.0 | 1720 | -19.0 | 8.6 |
-| unit | 1.7 | 9.6 | 1555 | -19.1 | 9.0 |
-| nuclear | 2.7 | 7.4 | 1551 | -18.7 | 8.7 |
-| coal | 3.5 | 10.3 | 1578 | -18.7 | 8.8 |
-| gas | 3.8 | 8.9 | 1770 | -19.2 | 8.1 |
-| fuel | 2.3 | 9.2 | 1617 | -20.2 | 7.9 |
-| solar | 2.3 | 8.6 | 1685 | -19.4 | 9.3 |
-| saudi | 2.4 | 7.8 | 1544 | -19.1 | 8.9 |
-| experiment | 3.1 | 10.4 | 1680 | -18.0 | 8.8 |
-| whynot | 1.0 | 9.9 | 1690 | -19.6 | 8.2 |
-| drop | 1.8 | 8.2 | 1597 | -18.5 | 9.2 |
-| wind | 1.9 | 9.8 | 1588 | -19.0 | 8.7 |
-| roof | 2.3 | 9.7 | 1520 | -19.0 | 9.0 |
-| hybrid | 2.8 | 10.4 | 1619 | -18.4 | 8.9 |
-| cta | 1.8 | 10.9 | 1689 | -18.6 | 9.1 |
+| hook | 3.1 | 8.9 | 1793 | -19.8 | 8.4 |
+| unit | 3.0 | 10.7 | 1678 | -18.2 | 8.9 |
+| nuclear | 3.1 | 8.9 | 1625 | -18.4 | 9.3 |
+| coal | 3.4 | 12.1 | 1716 | -19.5 | 9.4 |
+| gas | 2.3 | 8.3 | 1878 | -19.6 | 8.7 |
+| fuel | 1.6 | 8.0 | 1630 | -19.0 | 8.1 |
+| solar | 1.9 | 9.3 | 1659 | -19.2 | 9.4 |
+| saudi | 2.2 | 7.8 | 1548 | -19.2 | 8.6 |
+| experiment | 1.9 | 10.5 | 1837 | -18.3 | 8.1 |
+| whynot | 2.0 | 7.3 | 1704 | -19.5 | 8.4 |
+| drop | 0.8 | 7.9 | 1550 | -18.1 | 10.3 |
+| wind | 2.0 | 9.5 | 1693 | -18.2 | 9.4 |
+| roof | 1.5 | 9.2 | 1704 | -18.6 | 9.3 |
+| hybrid | 0.4 | 10.2 | 1787 | -18.9 | 9.0 |
+| cta | 1.5 | 10.6 | 1917 | -19.8 | 9.7 |

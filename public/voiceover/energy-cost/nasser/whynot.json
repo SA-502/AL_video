@@ -4,7 +4,7 @@
   "model": "eleven_v3",
   "seed": 20261201,
   "spoken": "طيب، لو الشمس بهالرخص، ليش لسه نحرق نفط؟ لأن هذي الأسعار لمحطات ضخمة، والشمس تغيب بالليل. وبيتك يبي كهرباء أربع وعشرين ساعة.",
-  "durationMs": 12490,
+  "durationMs": 12250,
   "words": [
     {
       "text": "طيب،",
@@ -13,87 +13,87 @@
     },
     {
       "text": "لو",
-      "startMs": 777,
+      "startMs": 803,
       "endMs": 910
     },
     {
       "text": "الشمس",
-      "startMs": 990,
-      "endMs": 1390
+      "startMs": 970,
+      "endMs": 1310
     },
     {
       "text": "بهالرخص،",
-      "startMs": 1443,
-      "endMs": 2030
+      "startMs": 1363,
+      "endMs": 1950
     },
     {
       "text": "ليش",
-      "startMs": 2310,
+      "startMs": 2270,
       "endMs": 2750
     },
     {
       "text": "لسه",
       "startMs": 2830,
-      "endMs": 3070
+      "endMs": 2990
     },
     {
       "text": "نحرق",
-      "startMs": 3150,
-      "endMs": 3470
+      "startMs": 3070,
+      "endMs": 3390
     },
     {
       "text": "نفط؟",
-      "startMs": 3550,
-      "endMs": 3790
+      "startMs": 3470,
+      "endMs": 3670
     },
     {
       "text": "لأن",
-      "startMs": 4130,
-      "endMs": 4670
+      "startMs": 3930,
+      "endMs": 4590
     },
     {
       "text": "هذي",
-      "startMs": 4750,
-      "endMs": 4990
+      "startMs": 4670,
+      "endMs": 4830
     },
     {
       "text": "الأسعار",
-      "startMs": 5038,
-      "endMs": 5550
+      "startMs": 4894,
+      "endMs": 5390
     },
     {
       "text": "لمحطات",
-      "startMs": 5630,
-      "endMs": 6510
+      "startMs": 5497,
+      "endMs": 6270
     },
     {
       "text": "ضخمة،",
-      "startMs": 6590,
-      "endMs": 6910
+      "startMs": 6350,
+      "endMs": 6670
     },
     {
       "text": "والشمس",
-      "startMs": 7370,
-      "endMs": 7950
+      "startMs": 7210,
+      "endMs": 7790
     },
     {
       "text": "تغيب",
-      "startMs": 8057,
-      "endMs": 8430
+      "startMs": 7897,
+      "endMs": 8270
     },
     {
       "text": "بالليل.",
-      "startMs": 8470,
-      "endMs": 8830
+      "startMs": 8310,
+      "endMs": 8670
     },
     {
       "text": "وبيتك",
-      "startMs": 9110,
-      "endMs": 9790
+      "startMs": 8990,
+      "endMs": 9710
     },
     {
       "text": "يبي",
-      "startMs": 9870,
+      "startMs": 9830,
       "endMs": 10110
     },
     {
@@ -109,12 +109,12 @@
     {
       "text": "وعشرين",
       "startMs": 11390,
-      "endMs": 11870
+      "endMs": 11790
     },
     {
       "text": "ساعة.",
-      "startMs": 11990,
-      "endMs": 12430
+      "startMs": 11870,
+      "endMs": 12190
     }
   ]
 }
