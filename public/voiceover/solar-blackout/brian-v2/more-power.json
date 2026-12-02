@@ -1,65 +1,65 @@
 {
-  "hash": "26ff96ca8456c3f221b79d3ea140738c3d4cf7f6",
+  "hash": "ada5826efcedfa726ea0607a3db40939d906d8ff",
   "mode": "single",
   "model": "eleven_multilingual_v2",
   "seed": 20261201,
   "spoken": "بس اللوح الواحد يشغّل كم لمبة بس… والمكيّف يبي أضعاف هالطاقة.",
-  "durationMs": 5238,
+  "durationMs": 4878,
   "words": [
     {
       "text": "بس",
       "startMs": 70,
-      "endMs": 267
+      "endMs": 279
     },
     {
       "text": "اللوح",
-      "startMs": 325,
-      "endMs": 639
+      "startMs": 337,
+      "endMs": 616
     },
     {
       "text": "الواحد",
-      "startMs": 697,
-      "endMs": 1161
+      "startMs": 674,
+      "endMs": 1080
     },
     {
       "text": "يشغّل",
-      "startMs": 1208,
-      "endMs": 1567
+      "startMs": 1127,
+      "endMs": 1498
     },
     {
       "text": "كم",
-      "startMs": 1637,
-      "endMs": 1776
+      "startMs": 1568,
+      "endMs": 1707
     },
     {
       "text": "لمبة",
-      "startMs": 1846,
-      "endMs": 2090
+      "startMs": 1777,
+      "endMs": 2055
     },
     {
       "text": "بس…",
-      "startMs": 2113,
+      "startMs": 2090,
       "endMs": 2334
     },
     {
       "text": "والمكيف",
-      "startMs": 2821,
-      "endMs": 3657
+      "startMs": 2798,
+      "endMs": 3483
     },
     {
       "text": "يبي",
-      "startMs": 3819,
-      "endMs": 4098
+      "startMs": 3565,
+      "endMs": 3750
     },
     {
       "text": "أضعاف",
-      "startMs": 4144,
-      "endMs": 4609
+      "startMs": 3785,
+      "endMs": 4203
     },
     {
       "text": "هالطاقة.",
-      "startMs": 4632,
-      "endMs": 5178
+      "startMs": 4261,
+      "endMs": 4818
     }
   ]
 }

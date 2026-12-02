@@ -385,7 +385,8 @@ export const worldAt = (frame: number, c: Clock): WorldState => {
     { at: E.meterClose, from: P([METER[0] + 0.5, 1.6, 9.4], METER), to: P([METER[0] + 0.1, 1.5, 8.0], METER), dur: s(1.4) },
     { at: S("shade"), from: P([-0.6, 8.6, 6.8], [-4.5, 4.3, 1.3]), to: P([-1.4, 7.9, 6.0], [-4.6, 4.3, 1.3]), dur: s(3) },
     { at: E.slow, from: P([7.8, 7.6, 6.4], [-1.5, 3.9, -0.2]), to: P([7.0, 7.0, 5.6], [-1.8, 3.9, -0.2]), dur: s(3) },
-    { at: E.box, from: P([-4.2, R + 1.1, -2.5], [panelX(SHADED), R + 0.35, -0.35]), to: P([-4.35, R + 0.9, -2.0], [panelX(SHADED), R + 0.35, -0.35]), dur: s(1.4) },
+    // behind the panel (north of the row), clear of the stair room (z < -2.1 is inside it)
+    { at: E.box, from: P([-5.2, R + 0.5, -1.75], [panelX(SHADED), R + 0.62, -0.36]), to: P([-5.0, R + 0.45, -1.45], [panelX(SHADED), R + 0.62, -0.36]), dur: s(1.4) },
     { at: E.detour - s(0.4), from: P([panelX(SHADED) + 0.15, R + 2.3, 2.7], [panelX(SHADED), R + 0.4, 0.15]), to: P([panelX(SHADED) + 0.1, R + 2.15, 2.4], [panelX(SHADED), R + 0.4, 0.15]), dur: s(2.5) },
     { at: E.rowOk, from: P([4.6, 8.8, 7.4], [-2.0, 4.0, 0.3]), to: P([3.8, 8.2, 6.6], [-2.0, 4.0, 0.3]), dur: s(2.5) },
     { at: E.outage, from: P([18, 7, 29], [0.5, 4, 8]), to: street, dur: s(2.2) },

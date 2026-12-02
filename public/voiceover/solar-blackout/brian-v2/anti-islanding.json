@@ -1,165 +1,165 @@
 {
-  "hash": "26ff96ca8456c3f221b79d3ea140738c3d4cf7f6",
+  "hash": "ada5826efcedfa726ea0607a3db40939d906d8ff",
   "mode": "single",
   "model": "eleven_multilingual_v2",
   "seed": 20261201,
   "spoken": "عشان كذا، الإنفيرتر يراقب كهرباء الشارع طول الوقت. إذا انقطعت، يفصل نفسه فوراً، عشان يكون الخط مفصول فعلاً. يعني إذا طفى بيتك وقت الانقطاع… ألواحك ما خربت. الإنفيرتر قاعد يحمي الفنّي.",
-  "durationMs": 13865,
+  "durationMs": 14307,
   "words": [
     {
       "text": "عشان",
       "startMs": 70,
-      "endMs": 372
+      "endMs": 349
     },
     {
       "text": "كذا،",
-      "startMs": 430,
-      "endMs": 778
+      "startMs": 407,
+      "endMs": 732
     },
     {
       "text": "الإنفيرتر",
-      "startMs": 1034,
-      "endMs": 1637
+      "startMs": 918,
+      "endMs": 1556
     },
     {
       "text": "يراقب",
-      "startMs": 1695,
-      "endMs": 2044
+      "startMs": 1603,
+      "endMs": 1974
     },
     {
       "text": "كهرباء",
-      "startMs": 2102,
-      "endMs": 2485
+      "startMs": 2033,
+      "endMs": 2416
     },
     {
       "text": "الشارع",
-      "startMs": 2520,
-      "endMs": 2856
+      "startMs": 2439,
+      "endMs": 2799
     },
     {
       "text": "طول",
-      "startMs": 2926,
-      "endMs": 3054
+      "startMs": 2868,
+      "endMs": 3066
     },
     {
       "text": "الوقت.",
-      "startMs": 3089,
-      "endMs": 3425
+      "startMs": 3101,
+      "endMs": 3437
     },
     {
       "text": "إذا",
-      "startMs": 3867,
-      "endMs": 4064
+      "startMs": 3855,
+      "endMs": 4076
     },
     {
       "text": "انقطعت،",
-      "startMs": 4087,
-      "endMs": 4668
+      "startMs": 4099,
+      "endMs": 4738
     },
     {
       "text": "يفصل",
-      "startMs": 4726,
-      "endMs": 5028
+      "startMs": 5132,
+      "endMs": 5481
     },
     {
       "text": "نفسه",
-      "startMs": 5086,
-      "endMs": 5364
+      "startMs": 5515,
+      "endMs": 5794
     },
     {
       "text": "فوراً،",
-      "startMs": 5387,
-      "endMs": 5724
+      "startMs": 5829,
+      "endMs": 6154
     },
     {
       "text": "عشان",
-      "startMs": 6107,
-      "endMs": 6421
+      "startMs": 6363,
+      "endMs": 6665
     },
     {
       "text": "يكون",
-      "startMs": 6456,
-      "endMs": 6699
+      "startMs": 6688,
+      "endMs": 6909
     },
     {
       "text": "الخط",
-      "startMs": 6746,
-      "endMs": 7013
+      "startMs": 6944,
+      "endMs": 7222
     },
     {
       "text": "مفصول",
-      "startMs": 7082,
-      "endMs": 7419
+      "startMs": 7303,
+      "endMs": 7687
     },
     {
       "text": "فعلاً.",
-      "startMs": 7477,
-      "endMs": 7767
+      "startMs": 7745,
+      "endMs": 8046
     },
     {
       "text": "يعني",
-      "startMs": 8197,
-      "endMs": 8429
+      "startMs": 8499,
+      "endMs": 8743
     },
     {
       "text": "إذا",
-      "startMs": 8464,
-      "endMs": 8627
+      "startMs": 8778,
+      "endMs": 8952
     },
     {
       "text": "طفى",
-      "startMs": 8685,
-      "endMs": 8906
+      "startMs": 9034,
+      "endMs": 9324
     },
     {
       "text": "بيتك",
-      "startMs": 8975,
-      "endMs": 9300
+      "startMs": 9394,
+      "endMs": 9707
     },
     {
       "text": "وقت",
-      "startMs": 9358,
-      "endMs": 9509
+      "startMs": 9777,
+      "endMs": 9928
     },
     {
       "text": "الانقطاع…",
-      "startMs": 9567,
-      "endMs": 10241
+      "startMs": 9963,
+      "endMs": 10601
     },
     {
       "text": "ألواحك",
-      "startMs": 10647,
-      "endMs": 11158
+      "startMs": 10996,
+      "endMs": 11565
     },
     {
       "text": "ما",
-      "startMs": 11228,
-      "endMs": 11286
+      "startMs": 11634,
+      "endMs": 11704
     },
     {
       "text": "خربت.",
-      "startMs": 11355,
-      "endMs": 11762
+      "startMs": 11762,
+      "endMs": 12145
     },
     {
       "text": "الإنفيرتر",
-      "startMs": 12180,
-      "endMs": 12818
+      "startMs": 12540,
+      "endMs": 13225
     },
     {
       "text": "قاعد",
-      "startMs": 12876,
-      "endMs": 13097
+      "startMs": 13295,
+      "endMs": 13538
     },
     {
       "text": "يحمي",
-      "startMs": 13143,
-      "endMs": 13341
+      "startMs": 13585,
+      "endMs": 13782
     },
     {
       "text": "الفني.",
-      "startMs": 13364,
-      "endMs": 13805
+      "startMs": 13805,
+      "endMs": 14247
     }
   ]
 }

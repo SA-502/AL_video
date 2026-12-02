@@ -1,95 +1,95 @@
 {
-  "hash": "26ff96ca8456c3f221b79d3ea140738c3d4cf7f6",
+  "hash": "ada5826efcedfa726ea0607a3db40939d906d8ff",
   "mode": "single",
   "model": "eleven_multilingual_v2",
   "seed": 20261201,
-  "spoken": "بس وقت الظهر، الألواح تِنْتِج أكثر من حاجة بيتك… والزايد يطلع للشارع، بدون ما أحد يحسبه لك.",
-  "durationMs": 6829,
+  "spoken": "بس وقت الظهر، الألواح تنتج أكثر من حاجة بيتك… والزايد يطلع للشارع، بدون ما أحد يحسبه لك.",
+  "durationMs": 6805,
   "words": [
     {
       "text": "بس",
       "startMs": 70,
-      "endMs": 255
+      "endMs": 267
     },
     {
       "text": "وقت",
-      "startMs": 302,
-      "endMs": 488
+      "startMs": 337,
+      "endMs": 511
     },
     {
       "text": "الظهر،",
-      "startMs": 534,
-      "endMs": 952
+      "startMs": 557,
+      "endMs": 975
     },
     {
       "text": "الألواح",
-      "startMs": 1266,
-      "endMs": 1742
+      "startMs": 1265,
+      "endMs": 1718
     },
     {
       "text": "تنتج",
-      "startMs": 1800,
-      "endMs": 2159
+      "startMs": 1776,
+      "endMs": 2078
     },
     {
       "text": "أكثر",
-      "startMs": 2276,
-      "endMs": 2636
+      "startMs": 2171,
+      "endMs": 2531
     },
     {
       "text": "من",
-      "startMs": 2682,
-      "endMs": 2775
+      "startMs": 2589,
+      "endMs": 2670
     },
     {
       "text": "حاجة",
-      "startMs": 2833,
-      "endMs": 3053
+      "startMs": 2728,
+      "endMs": 2995
     },
     {
       "text": "بيتك…",
-      "startMs": 3112,
-      "endMs": 3460
+      "startMs": 3042,
+      "endMs": 3390
     },
     {
       "text": "والزايد",
-      "startMs": 3959,
-      "endMs": 4412
+      "startMs": 3866,
+      "endMs": 4342
     },
     {
       "text": "يطلع",
-      "startMs": 4447,
-      "endMs": 4667
+      "startMs": 4400,
+      "endMs": 4644
     },
     {
       "text": "للشارع،",
-      "startMs": 4725,
-      "endMs": 5259
+      "startMs": 4690,
+      "endMs": 5248
     },
     {
       "text": "بدون",
-      "startMs": 5550,
-      "endMs": 5782
+      "startMs": 5491,
+      "endMs": 5758
     },
     {
       "text": "ما",
       "startMs": 5805,
-      "endMs": 5863
+      "endMs": 5875
     },
     {
       "text": "أحد",
-      "startMs": 5910,
-      "endMs": 6153
+      "startMs": 5909,
+      "endMs": 6165
     },
     {
       "text": "يحسبه",
-      "startMs": 6200,
-      "endMs": 6560
+      "startMs": 6211,
+      "endMs": 6513
     },
     {
       "text": "لك.",
-      "startMs": 6595,
-      "endMs": 6769
+      "startMs": 6548,
+      "endMs": 6745
     }
   ]
 }
