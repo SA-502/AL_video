@@ -136,11 +136,17 @@ jobs:
               # The owner's own reading → Nasser's voice (speech-to-speech): his pronunciation, timing and emotion, Nasser's timbre.
               # requests/run.json: {"task":"voice-from-recording","video":"<video>","recording":"requests/recordings/<file>","out":"nasser-rec"}
               REC=$(jq -r '.recording' requests/run.json); OUT=$(jq -r '.out // "nasser-rec"' requests/run.json)
+              # Any extension the phone saved (m4a, mp3, wav, ogg…) with the same name works.
+              [ -f "$REC" ] || REC=$(ls "${REC%.*}".* 2>/dev/null | head -1)
+              [ -f "$REC" ] || { echo "No recording yet: upload it to requests/recordings/"; exit 0; }
               node scripts/sts.mjs "$REC" "public/voiceover/$VIDEO/$OUT/_full.mp3"
               pip install --quiet faster-whisper
               python3 scripts/align-recording.py "$VIDEO" "$OUT"
               python3 scripts/asr-check.py "$VIDEO" "$OUT" > reports/asr-check.md
-              cat reports/asr-check.md ;;
+              cat reports/asr-check.md
+              # Put the owner's raw recording and Nasser's version side by side on the Videos page (Releases).
+              cp "$REC" "/tmp/$VIDEO-original.${REC##*.}"; cp "public/voiceover/$VIDEO/$OUT/_full.mp3" "/tmp/$VIDEO-$OUT.mp3"
+              GH_TOKEN="${{ github.token }}" bash scripts/publish-video.sh "/tmp/$VIDEO-original.${REC##*.}" "/tmp/$VIDEO-$OUT.mp3" || echo "publish failed" ;;
             voice-bench)
               # Same general test script through every engine that has a key, then Whisper on each take.
               # Result: reports/voice-bench.md + public/voiceover/<video>/<engine>/{_full,targets}.mp3
