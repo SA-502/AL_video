@@ -1,0 +1,91 @@
+{
+  "hash": "0a7eabd0562194070c53a4e134caf1187fc85805",
+  "durationMs": 10240,
+  "words": [
+    {
+      "text": "الفحم",
+      "startMs": 0,
+      "endMs": 560
+    },
+    {
+      "text": "أرخص",
+      "startMs": 667,
+      "endMs": 1040
+    },
+    {
+      "text": "شوي:",
+      "startMs": 1160,
+      "endMs": 1520
+    },
+    {
+      "text": "من",
+      "startMs": 1707,
+      "endMs": 2080
+    },
+    {
+      "text": "سبعة،",
+      "startMs": 2160,
+      "endMs": 2800
+    },
+    {
+      "text": "إلى",
+      "startMs": 2840,
+      "endMs": 2960
+    },
+    {
+      "text": "سبعة",
+      "startMs": 3040,
+      "endMs": 3440
+    },
+    {
+      "text": "عشر",
+      "startMs": 3500,
+      "endMs": 3680
+    },
+    {
+      "text": "سنت.",
+      "startMs": 3780,
+      "endMs": 4160
+    },
+    {
+      "text": "بس",
+      "startMs": 4453,
+      "endMs": 5040
+    },
+    {
+      "text": "أنت",
+      "startMs": 5093,
+      "endMs": 5280
+    },
+    {
+      "text": "تشتري",
+      "startMs": 5360,
+      "endMs": 5760
+    },
+    {
+      "text": "الوقود،",
+      "startMs": 5787,
+      "endMs": 6520
+    },
+    {
+      "text": "طول",
+      "startMs": 6590,
+      "endMs": 6800
+    },
+    {
+      "text": "ما",
+      "startMs": 6853,
+      "endMs": 6960
+    },
+    {
+      "text": "المحطة",
+      "startMs": 7024,
+      "endMs": 7440
+    },
+    {
+      "text": "شغّالة.",
+      "startMs": 7520,
+      "endMs": 10240
+    }
+  ]
+}

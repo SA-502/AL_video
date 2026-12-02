@@ -1,44 +1,36 @@
 === charlie (IKne3meq5aSn9XLyUdCD)
-… hook ✓ 9.8s, 19 words
-… one-panel ✓ 6.4s, 12 words
-… more-power ✓ 5.4s, 11 words
-… series ✓ 11.9s, 20 words
-… flat ✓ 9.4s, 17 words
-… tilt ✓ 16.9s, 25 words
-… dc-ac ✓ 14.9s, 27 words
-… inverter ✓ 8.7s, 11 words
-… night ✓ 3.0s, 7 words
-… grid ✓ 15.4s, 25 words
-… surplus ✓ 8.2s, 17 words
-… meter ✓ 13.1s, 21 words
-… shade ✓ 15.7s, 29 words
-… bypass ✓ 12.5s, 24 words
-… lineworker ✓ 11.8s, 22 words
-… anti-islanding ✓ 18.7s, 31 words
-… batteries ✓ 6.6s, 14 words
-… hybrid ✓ 17.2s, 27 words
-… cta ✓ 10.3s, 21 words
+… hook ✓ 14.1s, 24 words
+… unit ✓ 20.5s, 34 words
+… nuclear ✓ 13.0s, 21 words
+… coal ✓ 10.2s, 17 words
+… gas ✓ 9.4s, 17 words
+… fuel ✓ 10.0s, 15 words
+… solar ✓ 13.6s, 22 words
+… saudi ✓ 14.5s, 27 words
+… experiment ✓ 19.6s, 34 words
+… whynot ✓ 12.3s, 22 words
+… drop ✓ 13.2s, 23 words
+… wind ✓ 8.7s, 18 words
+… roof ✓ 10.8s, 21 words
+… hybrid ✓ 9.3s, 17 words
+… cta ✓ 15.8s, 28 words
 
 Done. Refresh Remotion Studio to hear the voice in sync.
 === brian (nPczCjzI2devNBz1zQrb)
-… hook ✓ 9.4s, 19 words
-… one-panel ✓ 6.6s, 12 words
-… more-power ✓ 5.8s, 11 words
-… series ✓ 10.6s, 20 words
-… flat ✓ 9.2s, 17 words
-… tilt ✓ 12.4s, 25 words
-… dc-ac ✓ 15.0s, 27 words
-… inverter ✓ 5.9s, 11 words
-… night ✓ 2.9s, 7 words
-… grid ✓ 15.1s, 25 words
-… surplus ✓ 7.8s, 17 words
-… meter ✓ 11.4s, 21 words
-… shade ✓ 14.3s, 29 words
-… bypass ✓ 12.0s, 24 words
-… lineworker ✓ 11.6s, 22 words
-… anti-islanding ✓ 16.5s, 31 words
-… batteries ✓ 6.2s, 14 words
-… hybrid ✓ 15.8s, 27 words
-… cta ✓ 10.1s, 21 words
+… hook ✓ 12.4s, 24 words
+… unit ✓ 18.0s, 34 words
+… nuclear ✓ 11.5s, 21 words
+… coal ✓ 7.4s, 17 words
+… gas ✓ 8.2s, 17 words
+… fuel ✓ 8.0s, 15 words
+… solar ✓ 12.3s, 22 words
+… saudi ✓ 15.0s, 27 words
+… experiment ✓ 19.2s, 34 words
+… whynot ✓ 11.2s, 22 words
+… drop ✓ 12.3s, 23 words
+… wind ✓ 9.5s, 18 words
+… roof ✓ 11.0s, 21 words
+… hybrid ✓ 9.5s, 17 words
+… cta ✓ 12.5s, 28 words
 
 Done. Refresh Remotion Studio to hear the voice in sync.

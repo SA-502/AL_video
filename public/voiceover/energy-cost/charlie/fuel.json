@@ -1,0 +1,81 @@
+{
+  "hash": "dc6c2a7e7cc6f300123c83bb312f5841c2896463",
+  "durationMs": 10000,
+  "words": [
+    {
+      "text": "يعني",
+      "startMs": 0,
+      "endMs": 320
+    },
+    {
+      "text": "كل",
+      "startMs": 427,
+      "endMs": 640
+    },
+    {
+      "text": "هالمصادر",
+      "startMs": 720,
+      "endMs": 1360
+    },
+    {
+      "text": "تشترك",
+      "startMs": 1520,
+      "endMs": 2160
+    },
+    {
+      "text": "في",
+      "startMs": 2187,
+      "endMs": 2240
+    },
+    {
+      "text": "شي",
+      "startMs": 2320,
+      "endMs": 2480
+    },
+    {
+      "text": "واحد:",
+      "startMs": 2576,
+      "endMs": 3520
+    },
+    {
+      "text": "عدّاد",
+      "startMs": 3627,
+      "endMs": 4080
+    },
+    {
+      "text": "الوقود",
+      "startMs": 4133,
+      "endMs": 4800
+    },
+    {
+      "text": "ما",
+      "startMs": 4960,
+      "endMs": 5280
+    },
+    {
+      "text": "يوقف.",
+      "startMs": 5320,
+      "endMs": 6280
+    },
+    {
+      "text": "والفاتورة",
+      "startMs": 6370,
+      "endMs": 7280
+    },
+    {
+      "text": "تكبر",
+      "startMs": 7333,
+      "endMs": 7760
+    },
+    {
+      "text": "كل",
+      "startMs": 7920,
+      "endMs": 8240
+    },
+    {
+      "text": "ساعة.",
+      "startMs": 8320,
+      "endMs": 10000
+    }
+  ]
+}
