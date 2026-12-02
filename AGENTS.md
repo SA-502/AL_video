@@ -73,6 +73,9 @@
 أول نسخة (charlie/brian، شكل toon، صوت مشهد بمشهد) **مرفوضة**: الصوت يتغير. النسخة الجديدة: ناصر بطلب واحد + قص الوقفات + شكل studio.
 **شاشة القراءة للتسجيل:** `docs/teleprompter.html` (جملة جملة، للمالك وهو يسجّل).
 
+**قص الوقفات (2026-12-02):** `src/videos/pauses.ts` (`tightenPauses` + `TightAudio`) يقص أي صمت بين كلمتين أطول من 320ms إلى 160ms، بنفس فكرة Descript «Shorten word gaps».
+عام لأي حلقة وأي صوت، والكابشن والأحداث تتزامن معه. مطبّق في `EnergyCost`، وطبّقه على أي حلقة جديدة. في الحلقة 3 شال 7.7 ثانية.
+
 **ناقص (غير النطق):**
 1. مراجعة مهندس الشركة للمعلومة التقنية في الحلقة 2: زاوية 25° للرياض، و«الفايض ينحسب لك في الفاتورة» (صافي القياس)، والحماية من التشغيل المعزول.
 2. التحقق من رقم الواتساب `+966 57 949 9886`.
@@ -118,6 +121,11 @@ npx remotion render SolarBlackout out/ep02.mp4   # SolarBlackout = nasser-v3 (ا
 - **لقطات الفحص لازم تكون مع `--muted`**. بدونه يطلع خطأ `EINVAL ... inline-audio-mixing` على ويندوز. تصدير MP4 الكامل ما فيه هالمشكلة.
 
 ## 5.1 الرندر الكامل على GitHub (الأسرع، بدون اللابتوب)
+
+> **المالك يشوف الفيديوهات من صفحة Releases (`videos`)**: <https://github.com/SA-502/AL_video/releases/tag/videos>، ورابطها أول شي في `README.md`.
+> «Render (parallel)» يرفع كل فيديو هناك تلقائياً (`scripts/publish-video.sh`)، و«Publish videos» يرفع فيديو موجود في `renders/`. أعطِ المالك الرابط المباشر:
+> `https://github.com/SA-502/AL_video/releases/download/videos/<output>.mp4`. حدّث جدول الفيديوهات في `README.md` لما تطلع حلقة جديدة.
+> **انتبه:** أي تعديل على `requests/render.json` (حتى بالدمج) يشغّل رندر. بعد أي merge شيّك الـ Actions ووقّف أي رندر ما تبيه.
 
 workflow **Render (parallel)** (`.github/workflows/render-parallel.yml`) يوزّع الفيديو على **19 جهاز** يرندرون بنفس الوقت (بدون GPU، بـ swangle)،
 بقطع صغيرة موزعة مثل ورق اللعب، ويرندر الصوت على جهاز منفصل، ثم يدمجهم ويحفظ `renders/<output>.mp4` في نفس الفرع (إذا أقل من 95MB) وكـ Artifact.
