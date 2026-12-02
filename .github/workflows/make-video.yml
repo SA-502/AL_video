@@ -158,6 +158,13 @@ jobs:
           esac 2>&1 | tee "reports/$TASK.txt"
           exit "${PIPESTATUS[0]}"
 
+      - name: Pronunciation check (Whisper, free, after every voice-test)
+        if: env.TASK == 'voice-test'
+        continue-on-error: true
+        run: |
+          pip install --quiet faster-whisper
+          python3 scripts/asr-check.py "$VIDEO" $(jq -r '.voices[].name' requests/run.json) | tee reports/asr-check.md
+
       - name: Measure voice consistency (scene to scene)
         if: env.TASK == 'voice-test' || env.TASK == 'voice-only' || env.TASK == 'voice-and-render'
         continue-on-error: true
