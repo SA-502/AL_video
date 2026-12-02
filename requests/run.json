@@ -1,4 +1,8 @@
 {
-  "task": "voice-bench",
-  "video": "voice-bench"
+  "task": "voice-test",
+  "video": "energy-cost",
+  "stability": 0.5,
+  "voices": [
+    { "name": "nasser", "id": "cFUFIbKkO2iZFwS8cRnY", "model": "eleven_v3", "seed": 20261201 }
+  ]
 }

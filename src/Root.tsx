@@ -27,17 +27,7 @@ export const RemotionRoot: React.FC = () => {
           fps={30}
           width={1080}
           height={1920}
-          defaultProps={{ timings: [], voice: "charlie", speed: 1.12 }}
-          calculateMetadata={calculateEnergyCostMetadata}
-        />
-        <Composition
-          id="EnergyCost-Brian"
-          component={EnergyCost}
-          durationInFrames={5400}
-          fps={30}
-          width={1080}
-          height={1920}
-          defaultProps={{ timings: [], voice: "brian", speed: 1.12 }}
+          defaultProps={{ timings: [], voice: "nasser", speed: 1.12 }}
           calculateMetadata={calculateEnergyCostMetadata}
         />
         <Composition

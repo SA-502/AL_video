@@ -1,11 +1,12 @@
-import React, { useLayoutEffect } from "react";
+import React, { useLayoutEffect, useMemo } from "react";
 import { useThree } from "@react-three/fiber";
 import * as THREE from "three";
+import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
 import { interpolate, interpolateColors, random } from "remotion";
-import { Dune, PAL, PalmTree } from "../../three/objects";
 import { BigSun, CoalPlant, GasPlant, NuclearPlant, OilPlant, SolarField, WindTurbine } from "../../three/plants";
-import { Part, type V3 } from "../../three/toon";
-import { AcOutdoor, BatteryStack, Panel, ROOF_Y, TILT_RIYADH, Villa, WaterTank } from "../../three/villa";
+import { AcOutdoor, BatteryStack, Dune, Ground, PalmTree, Panel, Villa, WaterTank } from "../../three/studio";
+import { type V3 } from "../../three/toon";
+import { ROOF_Y, TILT_RIYADH } from "../../three/villa";
 import { ROOF_PANELS, X, type WorldState } from "./story";
 
 export const SKY_TOP = ["#3E8FE0", "#D9707A", "#0B1A3A"];
@@ -24,29 +25,56 @@ const CameraRig: React.FC<{ pos: V3; target: V3 }> = ({ pos, target }) => {
 const range = [0, 1, 2];
 const SUN_DIR: V3 = [0.45, 0.8, 0.55];
 
-const Lights: React.FC<{ sky: number; focus: V3 }> = ({ sky, focus }) => {
-  const d = 40;
-  const fogColor = interpolateColors(sky, range, SKY_HORIZON);
+/** Reflections for metal / glass: a soft studio room baked once into an env map (same as episode 2). */
+const StudioEnvironment: React.FC<{ intensity: number }> = ({ intensity }) => {
+  const gl = useThree((st) => st.gl);
+  const scene = useThree((st) => st.scene);
+  const tex = useMemo(() => {
+    const pm = new THREE.PMREMGenerator(gl);
+    const t = pm.fromScene(new RoomEnvironment(), 0.04).texture;
+    pm.dispose();
+    return t;
+  }, [gl]);
+  useLayoutEffect(() => {
+    scene.environment = tex;
+    scene.environmentIntensity = intensity;
+  }, [scene, tex, intensity]);
+  return null;
+};
+
+/** Episode 2's studio lighting: env map + sky/ground fill + a sun whose shadow box follows the shot. */
+const Lights: React.FC<{ sky: number; focus: V3; reach: number }> = ({ sky, focus, reach }) => {
+  const d = 60;
+  const half = Math.min(30, Math.max(6, reach));
   return (
     <>
-      <ambientLight intensity={interpolate(sky, range, [1.3, 1.0, 0.7])} color={interpolateColors(sky, range, ["#ffffff", "#ffd9b8", "#8fa8ff"])} />
+      <StudioEnvironment intensity={interpolate(sky, range, [0.4, 0.32, 0.1])} />
+      <hemisphereLight
+        args={[interpolateColors(sky, range, ["#CFE6FF", "#FFD2B0", "#5C74C8"]), interpolateColors(sky, range, ["#D8B98C", "#B98A66", "#1B2238"])]}
+        intensity={interpolate(sky, range, [1.05, 0.9, 0.55])}
+      />
       <directionalLight
         castShadow
         position={[focus[0] + SUN_DIR[0] * d, focus[1] + SUN_DIR[1] * d, focus[2] + SUN_DIR[2] * d]}
-        intensity={interpolate(sky, range, [2.4, 1.6, 0.4])}
-        color={interpolateColors(sky, range, ["#ffffff", "#ffb070", "#a9c1ff"])}
-        shadow-mapSize={[2048, 2048]}
-        shadow-camera-left={-26}
-        shadow-camera-right={26}
-        shadow-camera-top={26}
-        shadow-camera-bottom={-26}
+        intensity={interpolate(sky, range, [2.5, 1.9, 0.45])}
+        color={interpolateColors(sky, range, ["#FFF6E8", "#FFB070", "#A9C1FF"])}
+        shadow-mapSize={[4096, 4096]}
+        shadow-camera-left={-half}
+        shadow-camera-right={half}
+        shadow-camera-top={half}
+        shadow-camera-bottom={-half}
         shadow-camera-near={1}
-        shadow-camera-far={110}
-        shadow-bias={-0.0005}
+        shadow-camera-far={d * 2.2}
+        shadow-bias={-0.0002}
+        shadow-normalBias={0.012 * (half / 6)}
+        shadow-radius={2.5}
       >
         <object3D attach="target" position={focus} />
       </directionalLight>
-      <fog attach="fog" args={["#CDEBFF", 70, 260]} color={fogColor} />
+      <directionalLight position={[focus[0] - SUN_DIR[0] * d, focus[1] + 20, focus[2] - SUN_DIR[2] * d]} intensity={interpolate(sky, range, [0.35, 0.3, 0.15])} color="#BFD8FF">
+        <object3D attach="target" position={focus} />
+      </directionalLight>
+      <fog attach="fog" args={["#CDEBFF", 70, 260]} color={interpolateColors(sky, range, SKY_HORIZON)} />
     </>
   );
 };
@@ -87,7 +115,7 @@ const RoofVilla: React.FC<{ x: number; panels: boolean; lights: number; battery?
     <AcOutdoor position={[4.9, ROOF_Y, 3.3]} spin={1} scale={1.15} />
     {panels
       ? new Array(ROOF_PANELS).fill(0).map((_, i) => (
-          <Panel key={i} position={[-3.2 + i * 1.05, ROOF_Y, 1.6]} tilt={TILT_RIYADH} rails={1} dust={0} seed={i} />
+          <Panel key={i} position={[-3.2 + i * 1.05, ROOF_Y, 1.6]} tilt={TILT_RIYADH} rails={1} dust={0} />
         ))
       : null}
     {battery ? <BatteryStack position={[5.2, 0.05, 4.65]} count={3} charge={battery.charge} /> : null}
@@ -120,16 +148,10 @@ export const World: React.FC<{ w: WorldState }> = ({ w }) => {
   return (
     <>
       <CameraRig pos={w.cam.pos} target={w.cam.target} />
-      <Lights sky={w.sky} focus={w.focus} />
+      <Lights sky={w.sky} focus={w.focus} reach={Math.hypot(w.cam.pos[0] - w.focus[0], w.cam.pos[1] - w.focus[1], w.cam.pos[2] - w.focus[2]) * 0.6} />
       <SkyBodies sky={w.sky} at={w.cam.pos} />
 
-      {/* ground */}
-      <Part shape="box" args={[520, 0.1, 400]} color={PAL.sand} position={[75, -0.05, -60]} outline={0} />
-      <Part shape="box" args={[520, 0.05, 6]} color={PAL.road} position={[75, 0.03, 15]} outline={0} />
-      {new Array(86).fill(0).map((_, i) => (
-        <Part key={i} shape="box" args={[1.4, 0.05, 0.16]} color={PAL.roadLine} outline={0} shadow={false} position={[-60 + i * 3.2, 0.06, 15]} />
-      ))}
-
+      <Ground />
       <Scenery />
 
       {/* the stations, left to right in the order of the script */}

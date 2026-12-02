@@ -1,6 +1,8 @@
 import React, { useMemo } from "react";
 import { Audio } from "@remotion/media";
 import { ThreeCanvas } from "@remotion/three";
+import * as THREE from "three";
+import { LookContext } from "../../three/toon";
 import {
   AbsoluteFill,
   type CalculateMetadataFunction,
@@ -18,7 +20,8 @@ import { CtaCard } from "../../components/Overlays";
 import { PhraseCaption } from "../../components/PhraseCaption";
 import { makeClock } from "../solar-blackout/cues";
 import { Callout, TermSticker } from "../solar-blackout/Overlays2D";
-import { loadTimings, type SceneTiming, type ScriptScene } from "../timing";
+import { TightAudio, tightenPauses, type TightTiming } from "../pauses";
+import { loadTimings, type ScriptScene } from "../timing";
 import { BarRace, BarrelCounter, DropChart, FuelMeter, InfoCard, PaybackCard, PriceCard } from "./Overlays";
 import script from "./script.json";
 import { eventsOf, kwhPerRiyal, SOURCES, worldAt } from "./story";
@@ -37,10 +40,10 @@ const scenes = script.scenes as ScriptScene[];
 const FPS = 30;
 const BARRELS_PER_DAY = 593_500; // JODI, Jun–Sep 2025 average
 
-export type EnergyCostProps = { timings: SceneTiming[]; voice: string; speed?: number };
+export type EnergyCostProps = { timings: TightTiming[]; voice: string; speed?: number };
 
 const TAIL = 0.12;
-const speedUp = (t: SceneTiming, speed: number): SceneTiming =>
+const speedUp = (t: TightTiming, speed: number): TightTiming =>
   speed === 1
     ? t
     : {
@@ -51,7 +54,7 @@ const speedUp = (t: SceneTiming, speed: number): SceneTiming =>
 
 export const calculateEnergyCostMetadata: CalculateMetadataFunction<EnergyCostProps> = async ({ props }) => {
   const speed = props.speed ?? 1.12;
-  const timings = (await loadTimings(`${script.id}/${props.voice}`, scenes, FPS, TAIL)).map((t) => speedUp(t, t.audio ? speed : 1));
+  const timings = (await loadTimings(`${script.id}/${props.voice}`, scenes, FPS, TAIL)).map((t) => (t.audio ? speedUp(tightenPauses(t, FPS, TAIL), speed) : t));
   const last = timings[timings.length - 1];
   const withTail = [...timings.slice(0, -1), { ...last, durationInFrames: last.durationInFrames + FPS * 2 }];
   return { durationInFrames: withTail.reduce((sum, t) => sum + t.durationInFrames, 0), props: { ...props, timings: withTail } };
@@ -94,10 +97,18 @@ export const EnergyCost: React.FC<EnergyCostProps> = ({ timings, speed = 1.12 })
   return (
     <AbsoluteFill style={{ backgroundColor: "#0B1A3A" }}>
       <AbsoluteFill style={{ background: `linear-gradient(180deg, ${interpolateColors(w.sky, range, SKY_TOP)} 0%, ${interpolateColors(w.sky, range, SKY_HORIZON)} 70%)` }} />
-      <ThreeCanvas width={width} height={height} shadows flat camera={{ fov: 50, near: 0.1, far: 700, position: [0, 6, 20] }} gl={{ antialias: true, alpha: true }}>
-        <World w={w} />
+      <ThreeCanvas
+        width={width}
+        height={height}
+        shadows={{ type: THREE.PCFShadowMap }}
+        camera={{ fov: 50, near: 0.1, far: 700, position: [0, 6, 20] }}
+        gl={{ antialias: true, alpha: true, toneMapping: THREE.NeutralToneMapping, toneMappingExposure: 1.0 }}
+      >
+        <LookContext.Provider value="studio">
+          <World w={w} />
+        </LookContext.Provider>
       </ThreeCanvas>
-      <SpeedLines intensity={streaks * 0.8} />
+      <SpeedLines intensity={streaks * 0.5} />
 
       {/* ---- hook / unit */}
       <BarrelCounter at={E.hookCut + s(0.3)} until={E.hookQ + s(1.2)} value={BARRELS_PER_DAY} />
@@ -142,7 +153,7 @@ export const EnergyCost: React.FC<EnergyCostProps> = ({ timings, speed = 1.12 })
                 <CtaCard {...script.cta} backdrop="linear-gradient(180deg, rgba(11,26,58,0.25) 0%, rgba(11,61,145,0.85) 45%, rgba(11,26,58,0.96) 100%)" />
               ) : null}
               <PhraseCaption words={timing.words} keywords={KEYWORDS} top={scene.kind === "cta" ? 1500 : 250} />
-              {timing.audio ? <Audio name="Voiceover" src={timing.audio} playbackRate={speed} /> : null}
+              <TightAudio timing={timing} speed={speed} fps={fps} />
             </Series.Sequence>
           );
         })}
