@@ -1,5 +1,12 @@
 {
-  "task": "asr-check",
+  "task": "voice-test",
   "video": "solar-blackout",
-  "takes": ["nasser-v3"]
+  "stability": 0.6,
+  "style": 0.15,
+  "voices": [
+    { "name": "nasser-s1", "id": "cFUFIbKkO2iZFwS8cRnY", "model": "eleven_v3", "seed": 20261201 },
+    { "name": "nasser-s2", "id": "cFUFIbKkO2iZFwS8cRnY", "model": "eleven_v3", "seed": 7 },
+    { "name": "nasser-s3", "id": "cFUFIbKkO2iZFwS8cRnY", "model": "eleven_v3", "seed": 1404 },
+    { "name": "nasser-s4", "id": "cFUFIbKkO2iZFwS8cRnY", "model": "eleven_v3", "seed": 91 }
+  ]
 }

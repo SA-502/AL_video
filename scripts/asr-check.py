@@ -36,13 +36,27 @@ def norm(w: str) -> str:
     return w.strip()
 
 
+# Cosmetic vs real (owner 2026-12-02: «نوصل لنسبة أخطاء صفرية»). A difference is COSMETIC only when the
+# letters are the same once we drop spaces, alef and hamza, and spell numbers as words:
+#   «راسل مهندس» = «راس المهندس», «هياكل مايلة» = «هياك المايلة», «جا» = «جاء», «خمس وعشرين» = «25».
+# Anything that changes a consonant («العرض»/«العرف», «يثبت»/«يفبت», «كذا»/«كده») stays a REAL error.
+NUMBERS = {"10": "عشره", "25": "خمسوعشرين", "60": "ستين", "1": "واحد", "2": "اثنين", "3": "ثلاثه"}
+
+
+def skeleton(words: list[str]) -> str:
+    joined = "".join(NUMBERS.get(w, w) for w in words)
+    return re.sub("[اءأإآ]", "", joined)
+
+
 ref_words = [norm(w) for s in script["scenes"] for w in s["text"].split()]
 ref_words = [w for w in ref_words if w]
 
 model = WhisperModel("large-v3", device="cpu", compute_type="int8")
 print(f"# Pronunciation check (Whisper large-v3): {video}\n")
 print("Each row is a place where the recogniser heard something different from the script.")
-print("Diacritics and alef/ya/ta-marbuta spellings are ignored. Few rows = clear, correct pronunciation.\n")
+print("Diacritics and alef/ya/ta-marbuta spellings are ignored. **REAL** = a consonant changed (a word said wrong).")
+print("cosmetic = same letters once spaces, alef, hamza and number spelling are ignored (not a pronunciation error).")
+print("Whisper cannot hear a missing shadda: the owner's ear is the final check for shadda.\n")
 for take in takes:
     audio = pathlib.Path("public/voiceover", video, take, "_full.mp3")
     if not audio.exists():
@@ -62,12 +76,16 @@ for take in takes:
     sm = difflib.SequenceMatcher(a=ref_words, b=hyp_words, autojunk=False)
     rows = []
     errors = 0
+    real = 0
     for op, a0, a1, b0, b1 in sm.get_opcodes():
         if op == "equal":
             continue
         errors += max(a1 - a0, b1 - b0)
         t = hyp[b0][1] if b0 < len(hyp) else (hyp[-1][1] if hyp else 0)
-        rows.append((f"{int(t // 60)}:{t % 60:04.1f}", " ".join(ref_words[a0:a1]) or "—", " ".join(hyp_words[b0:b1]) or "—"))
+        cosmetic = skeleton(ref_words[a0:a1]) == skeleton(hyp_words[b0:b1])
+        if not cosmetic:
+            real += max(a1 - a0, b1 - b0)
+        rows.append((f"{int(t // 60)}:{t % 60:04.1f}", " ".join(ref_words[a0:a1]) or "—", " ".join(hyp_words[b0:b1]) or "—", "cosmetic" if cosmetic else "**REAL**"))
     wer = errors / max(1, len(ref_words))
     # Jeem check (owner 2026-12-02: «الجيم تصير g مثل المصري»): every script word with ج,
     # was it heard with ج? A hard Egyptian g is usually written ق / ك / غ by the recogniser.
@@ -82,10 +100,10 @@ for take in takes:
                 if "ج" not in heard:
                     jeem_bad.append(f"{ref_words[k]} → {heard or '—'}")
     print(f"## {take}\n")
-    print(f"Script words: {len(ref_words)} · heard differently: {errors} · word error rate: **{wer:.1%}**\n")
+    print(f"**REAL errors: {real}** (target 0) · all differences: {errors} · word error rate: {wer:.1%} · script words: {len(ref_words)}\n")
     print(f"Jeem (ج) words heard with ج: **{jeem_total - len(jeem_bad)}/{jeem_total}**" + (f" · lost: {'، '.join(jeem_bad)}" if jeem_bad else "") + "\n")
-    print("| time | script | heard |")
-    print("|---|---|---|")
-    for r in rows:
-        print(f"| {r[0]} | {r[1]} | {r[2]} |")
+    print("| time | script | heard | kind |")
+    print("|---|---|---|---|")
+    for r in sorted(rows, key=lambda r: r[3] != "**REAL**"):
+        print(f"| {r[0]} | {r[1]} | {r[2]} | {r[3]} |")
     print()

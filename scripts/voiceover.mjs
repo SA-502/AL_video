@@ -202,6 +202,36 @@ const tts = async (text, extra = {}) => {
 };
 
 // ---------------------------------------------------------------------------------------------
+// Homograph guard: words with more than one reading (src/videos/homographs.json). The voice picks
+// the wrong one even with a shadda (owner 2026-12-02: «تطلّع» read as «تطلَع», «تصفّ» as «تصِف»/«تُصفّى»).
+// Refuse the script before spending credits. --allow-homographs skips it.
+// ---------------------------------------------------------------------------------------------
+{
+  const strip = (w) => w.replace(/[ً-ْٰـ]/g, "");
+  let homographs = {};
+  try {
+    homographs = JSON.parse(fs.readFileSync(path.join("src", "videos", "homographs.json"), "utf8")).words ?? {};
+  } catch {
+    // no list: nothing to check
+  }
+  const banned = new Map(Object.entries(homographs).map(([w, alt]) => [strip(w), alt]));
+  const hits = [];
+  for (const scene of script.scenes) {
+    for (const tok of scene.text.split(/\s+/)) {
+      const core = strip(tok.match(PUNCT)?.[2] ?? tok);
+      // also with a leading و (and): «وفتركّبها»
+      const hit = [core, core.replace(/^و/, "")].find((w) => banned.has(w));
+      if (hit) hits.push(`  ${scene.id}: «${core}» → ${banned.get(hit)}`);
+    }
+  }
+  if (hits.length && !args.includes("--allow-homographs")) {
+    console.error(`Script has words with more than one reading (src/videos/homographs.json):\n${hits.join("\n")}`);
+    console.error("Rewrite them (lesson 25 in AGENTS.md), or pass --allow-homographs if the default reading is the one you want.");
+    process.exit(1);
+  }
+}
+
+// ---------------------------------------------------------------------------------------------
 // Default mode: the WHOLE script in ONE request, then cut per scene.
 // One generation = one performance: the tone, accent and loudness cannot drift between scenes
 // (the old one-request-per-scene mode made 19 separate "performances").
