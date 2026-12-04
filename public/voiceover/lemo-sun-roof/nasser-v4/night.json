@@ -1,0 +1,55 @@
+{
+  "hash": "eaca5f93cd8ec5c178a76475fd1ae053d92caea4",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261201,
+  "spoken": "وفي الليل؟ يسحب من الشبكة عادي، أو من بطاريته.",
+  "durationMs": 3370,
+  "words": [
+    {
+      "text": "وفي",
+      "startMs": 70,
+      "endMs": 190
+    },
+    {
+      "text": "الليل؟",
+      "startMs": 230,
+      "endMs": 510
+    },
+    {
+      "text": "يسحب",
+      "startMs": 950,
+      "endMs": 1230
+    },
+    {
+      "text": "من",
+      "startMs": 1270,
+      "endMs": 1310
+    },
+    {
+      "text": "الشبكة",
+      "startMs": 1350,
+      "endMs": 1790
+    },
+    {
+      "text": "عادي،",
+      "startMs": 1830,
+      "endMs": 2110
+    },
+    {
+      "text": "أو",
+      "startMs": 2390,
+      "endMs": 2510
+    },
+    {
+      "text": "من",
+      "startMs": 2590,
+      "endMs": 2670
+    },
+    {
+      "text": "بطاريته.",
+      "startMs": 2790,
+      "endMs": 3310
+    }
+  ]
+}

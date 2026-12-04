@@ -1,0 +1,65 @@
+{
+  "hash": "eaca5f93cd8ec5c178a76475fd1ae053d92caea4",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261201,
+  "spoken": "سطحك يقدر يشتغل لك بعد. راسل مهندس طاقات بديلة على الواتساب.",
+  "durationMs": 4490,
+  "words": [
+    {
+      "text": "سطحك",
+      "startMs": 70,
+      "endMs": 430
+    },
+    {
+      "text": "يقدر",
+      "startMs": 470,
+      "endMs": 750
+    },
+    {
+      "text": "يشتغل",
+      "startMs": 830,
+      "endMs": 1150
+    },
+    {
+      "text": "لك",
+      "startMs": 1230,
+      "endMs": 1310
+    },
+    {
+      "text": "بعد.",
+      "startMs": 1390,
+      "endMs": 1710
+    },
+    {
+      "text": "راسل",
+      "startMs": 2030,
+      "endMs": 2350
+    },
+    {
+      "text": "مهندس",
+      "startMs": 2550,
+      "endMs": 2750
+    },
+    {
+      "text": "طاقات",
+      "startMs": 2790,
+      "endMs": 3150
+    },
+    {
+      "text": "بديلة",
+      "startMs": 3230,
+      "endMs": 3630
+    },
+    {
+      "text": "على",
+      "startMs": 3710,
+      "endMs": 3790
+    },
+    {
+      "text": "الواتساب.",
+      "startMs": 3870,
+      "endMs": 4430
+    }
+  ]
+}

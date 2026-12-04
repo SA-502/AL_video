@@ -1,0 +1,50 @@
+{
+  "hash": "eaca5f93cd8ec5c178a76475fd1ae053d92caea4",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261201,
+  "spoken": "وكل ما قويت الشمس، زاد إنتاجه… وفاتورته نزلت.",
+  "durationMs": 3650,
+  "words": [
+    {
+      "text": "وكل",
+      "startMs": 70,
+      "endMs": 310
+    },
+    {
+      "text": "ما",
+      "startMs": 390,
+      "endMs": 470
+    },
+    {
+      "text": "قويت",
+      "startMs": 550,
+      "endMs": 790
+    },
+    {
+      "text": "الشمس،",
+      "startMs": 870,
+      "endMs": 1270
+    },
+    {
+      "text": "زاد",
+      "startMs": 1630,
+      "endMs": 1750
+    },
+    {
+      "text": "إنتاجه…",
+      "startMs": 1990,
+      "endMs": 2310
+    },
+    {
+      "text": "وفاتورته",
+      "startMs": 2630,
+      "endMs": 3190
+    },
+    {
+      "text": "نزلت.",
+      "startMs": 3350,
+      "endMs": 3590
+    }
+  ]
+}

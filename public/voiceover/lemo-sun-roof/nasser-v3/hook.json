@@ -1,0 +1,70 @@
+{
+  "hash": "243e493ebeee36cc8580f441f7fad7eed2848dd2",
+  "mode": "single",
+  "model": "eleven_v3",
+  "seed": 20261201,
+  "spoken": "شوف هالحارة من فوق… كل يوم، الشمس تطلع على كل سطح فيها.",
+  "durationMs": 4700,
+  "words": [
+    {
+      "text": "شوف",
+      "startMs": 0,
+      "endMs": 240
+    },
+    {
+      "text": "هالحارة",
+      "startMs": 280,
+      "endMs": 720
+    },
+    {
+      "text": "من",
+      "startMs": 773,
+      "endMs": 880
+    },
+    {
+      "text": "فوق…",
+      "startMs": 1000,
+      "endMs": 1360
+    },
+    {
+      "text": "كل",
+      "startMs": 2160,
+      "endMs": 2320
+    },
+    {
+      "text": "يوم،",
+      "startMs": 2380,
+      "endMs": 2560
+    },
+    {
+      "text": "الشمس",
+      "startMs": 2780,
+      "endMs": 3120
+    },
+    {
+      "text": "تطلع",
+      "startMs": 3200,
+      "endMs": 3520
+    },
+    {
+      "text": "على",
+      "startMs": 3560,
+      "endMs": 3680
+    },
+    {
+      "text": "كل",
+      "startMs": 3760,
+      "endMs": 3920
+    },
+    {
+      "text": "سطح",
+      "startMs": 4000,
+      "endMs": 4240
+    },
+    {
+      "text": "فيها.",
+      "startMs": 4320,
+      "endMs": 4640
+    }
+  ]
+}
