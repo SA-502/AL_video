@@ -1,22 +1,53 @@
-# مصنع فيديوهات طاقات بديلة (Remotion)
+# مصنع فيديوهات طاقات بديلة
 
-فيديوهات قصيرة عمودية بأسلوب «مشكلة ← حل»، في عالم 3D كرتوني، مع صوت ذكاء اصطناعي من ElevenLabs.
+فيديوهات قصيرة عمودية بأسلوب «مشكلة ← حل»، بالكود 100%، وصوت سعودي من ElevenLabs. فيه طريقتين للرسم جنب بعض:
+**Remotion** (مجلد `src/`) و**مكتبة الليمون** (مجلد [`lemo/`](lemo/README.md)، 99 أسلوب).
 الخطة الكاملة للسلسلة في [SERIES-PLAN.md](SERIES-PLAN.md).
 
 > **لأي وكيل ذكاء اصطناعي:** اقرأ [AGENTS.md](AGENTS.md) أولاً. فيه الهدف والحالة والقرارات والأخطاء وملاحظات صاحب المشروع.
 
-## 🎬 شاهد الفيديوهات
+## 🎬 كل الفيديوهات
 
-### 👉 [اضغط هنا: صفحة الفيديوهات](https://github.com/SA-502/AL_video/releases/tag/videos)
+### 👉 [صفحة الفيديوهات (Releases)](https://github.com/SA-502/AL_video/releases/tag/videos)
+اضغط الرابط ▶️ جنب أي مقطع تحت، يفتح أو ينزل على جوالك كامل.
 
-في الصفحة، انزل تحت لـ **Assets** واضغط على اسم الفيديو: يفتح أو ينزل على جوالك كامل بدون تقطيع.
-كل فيديو يخلص رندره ينضاف هناك تلقائياً.
+> **قاعدة المشروع:** بدون موسيقى في أي مقطع، مؤثرات صوتية بس (قرار المالك 2026-12-04). ولا مقطع هنا فيه موسيقى.
 
-| الحلقة | شاهد |
-|---|---|
-| 🍋 تجربة الليمون: سطحك… محطة كهرباء (Tilt-Shift، صوت ناصر v4) | [▶️ lemo-sun-roof-v1.mp4](https://github.com/SA-502/AL_video/releases/download/videos/lemo-sun-roof-v1.mp4) |
-| 3. وش أرخص مصدر للكهرباء؟ (صوت ناصر) | [▶️ ep03-energy-cost-nasser.mp4](https://github.com/SA-502/AL_video/releases/download/videos/ep03-energy-cost-nasser.mp4) |
-| 2. ليش الألواح الشمسية تطفى وقت انقطاع الكهرباء؟ (صوت ناصر، v5) | [▶️ ep02-v5-nasser.mp4](https://github.com/SA-502/AL_video/releases/download/videos/ep02-v5-nasser.mp4) |
+### ✅ المقاطع الكاملة (آخر نسخة من كل حلقة)
+
+| # | المقطع | وش فيه | الطريقة | الصوت | المدة | الحالة | شاهد |
+|---|---|---|---|---|---|---|---|
+| 🍋 1 | **سطحك… محطة كهرباء** | حارة سعودية كأنها مجسّم، يوم كامل بتصوير متسارع، ووقت الظهر الوقت يوقف على بيت واحد تنركّب عليه الألواح، ثم الليل، والختام سطوح الحارة كلها تتعبى ألواح | مكتبة الليمون (Tilt-Shift) | ناصر v4 | 0:42 | تجربة أولى، ⏳ رأي المالك | [▶️ lemo-sun-roof-v2](https://github.com/SA-502/AL_video/releases/download/videos/lemo-sun-roof-v2.mp4) |
+| 3 | **وش أرخص مصدر للكهرباء؟** | مقارنة تكلفة الكيلوواط ساعة: النووي، والفحم، والغاز، والرياح، والشمس، وليش الشمس الأرخص في السعودية، وعلى سطح بيتك | Remotion، شكل studio | ناصر v3 | 2:42 | «ما فيه شي ملحوظ» عن الـ toon، والصوت يحتاج شغل | [▶️ ep03-energy-cost-nasser](https://github.com/SA-502/AL_video/releases/download/videos/ep03-energy-cost-nasser.mp4) |
+| 2 | **ليش الألواح الشمسية تطفى وقت انقطاع الكهرباء؟** | النظام ينبني قطعة قطعة على سطح فيلا: لوح، توالي، ميلان للجنوب، إنفيرتر، الشبكة، العداد، والحماية وقت الانقطاع | Remotion، شكل studio | ناصر v3 | 3:02 | «رائع»، بس فيه خطأ نطق («تطلّع») | [▶️ ep02-v5-nasser](https://github.com/SA-502/AL_video/releases/download/videos/ep02-v5-nasser.mp4) |
+| 1 | **الحلقة الأولى: نشغّل البيت من الشمس** | ثلاجة ولوح ← إنفيرتر ← بطارية لليل ← البيت كله بإنفيرتر هجين والشبكة، بعالم 3D كرتوني | Remotion، شكل toon | فهد | 1:07 | تجربة جيدة، الصوت «نايم» والإيقاع بطيء | [▶️ ep01-solar-house-3d](https://github.com/SA-502/AL_video/raw/main/renders/ep01-solar-house-3d.mp4) |
+
+### 🧪 النسخ التجريبية (للمقارنة)
+
+| المقطع | وش يختلف | المدة | شاهد |
+|---|---|---|---|
+| الحلقة 3، صوت brian | نفس الحلقة 3 بصوت عالمي (الجيم تطلع g) | 2:43 | [▶️](https://github.com/SA-502/AL_video/raw/main/renders/ep03-energy-cost-brian.mp4) |
+| الحلقة 3، صوت charlie | نفس الحلقة 3 بصوت عالمي ثاني | 2:58 | [▶️](https://github.com/SA-502/AL_video/raw/main/renders/ep03-energy-cost-charlie.mp4) |
+| الحلقة 2 v4، ناصر | أول نسخة بصوت ناصر (قبل تصحيح «تطفى» و«تصفّ» وخطوط الهوا) | 3:02 | [▶️](https://github.com/SA-502/AL_video/raw/main/renders/ep02-v4-nasser.mp4) |
+| الحلقة 2 v3، brian | رسم واقعي (studio) + صوت ثابت بطلب واحد. «المقطع جيد» بس الجيم g | 3:00 | [▶️](https://github.com/SA-502/AL_video/raw/main/renders/ep02-v3-brian.mp4) |
+| الحلقة 2 v3، charlie | نفسها بصوت charlie | 3:15 | [▶️](https://github.com/SA-502/AL_video/raw/main/renders/ep02-v3-charlie.mp4) |
+| الحلقة 2 v2، brian | أول نسخة بالرسم الواقعي | 3:00 | [▶️](https://github.com/SA-502/AL_video/raw/main/renders/ep02-v2-brian.mp4) |
+| الحلقة 2 v2، charlie | نفسها بصوت charlie | 3:15 | [▶️](https://github.com/SA-502/AL_video/raw/main/renders/ep02-v2-charlie.mp4) |
+| الحلقة 2 الأولى، brian | أول نسخة من الحلقة 2 بشكل toon، والصوت يتغير بين المشاهد | 3:00 | [▶️](https://github.com/SA-502/AL_video/raw/main/renders/ep02-solar-blackout-brian.mp4) |
+| الحلقة 2 الأولى، charlie | نفسها بصوت charlie | 3:14 | [▶️](https://github.com/SA-502/AL_video/raw/main/renders/ep02-solar-blackout-charlie.mp4) |
+| اختبار سرعة الرندر (19 جهاز) | قياس سرعة الرندر المتوازي على GitHub | 3:14 | [▶️](https://github.com/SA-502/AL_video/raw/main/renders/ep02-speedtest-19.mp4) |
+| اختبار سرعة الرندر (20 جهاز) | نفس القياس بجهاز زيادة | 3:14 | [▶️](https://github.com/SA-502/AL_video/raw/main/renders/ep02-speedtest-20.mp4) |
+
+### 🎙️ اختبارات الأصوات (مقاطع قصيرة)
+
+| الاختبار | وش فيه | الملفات |
+|---|---|---|
+| أصوات سعودية حماسية (تجربة 2) | نفس 10 ثواني بستة أصوات: أنس، بدر، فهد، نواف، رائد، يوسف. ما فاز ولا صوت | [anas](https://github.com/SA-502/AL_video/raw/main/renders/voice-test/anas.mp4) · [bader](https://github.com/SA-502/AL_video/raw/main/renders/voice-test/bader.mp4) · [fahad](https://github.com/SA-502/AL_video/raw/main/renders/voice-test/fahad.mp4) · [nawaf](https://github.com/SA-502/AL_video/raw/main/renders/voice-test/nawaf.mp4) · [raed](https://github.com/SA-502/AL_video/raw/main/renders/voice-test/raed.mp4) · [yousef](https://github.com/SA-502/AL_video/raw/main/renders/voice-test/yousef.mp4) |
+| أصوات عالمية وأكثر الأصوات استخداماً (تجربة 3) | ناصر، جداوي، مازن، عبدالله، brian، charlie | [nasser](https://github.com/SA-502/AL_video/raw/main/renders/voice-test-3/nasser.mp4) · [jeddawi](https://github.com/SA-502/AL_video/raw/main/renders/voice-test-3/jeddawi.mp4) · [mazen](https://github.com/SA-502/AL_video/raw/main/renders/voice-test-3/mazen.mp4) · [abdullah](https://github.com/SA-502/AL_video/raw/main/renders/voice-test-3/abdullah.mp4) · [brian](https://github.com/SA-502/AL_video/raw/main/renders/voice-test-3/brian.mp4) · [charlie](https://github.com/SA-502/AL_video/raw/main/renders/voice-test-3/charlie.mp4) |
+| حرف الجيم (تجربة 6) | عيّنات صوت بس (بدون صورة). منها اخترنا ناصر | [nasser-v3](https://github.com/SA-502/AL_video/raw/main/renders/jeem-test/nasser-v3.mp3) · [brian-v3](https://github.com/SA-502/AL_video/raw/main/renders/jeem-test/brian-v3.mp3) · [jeddawi-v2](https://github.com/SA-502/AL_video/raw/main/renders/jeem-test/jeddawi-v2.mp3) |
+| ناصر v4 مقابل v3 | نفس نص «سطحك» بالموديلين (صوت بس) | [v4](https://github.com/SA-502/AL_video/releases/download/videos/lemo-sun-roof-nasser-v4.mp3) · [v3](https://github.com/SA-502/AL_video/releases/download/videos/lemo-sun-roof-nasser-v3.mp3) |
+
+تفاصيل كل تجربة ونتيجتها: [docs/experiments.md](docs/experiments.md).
 
 ## التراكيب في الكود
 

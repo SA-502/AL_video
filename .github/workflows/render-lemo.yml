@@ -3,7 +3,7 @@
 #
 #   voice  : AL_video's own voice (ElevenLabs, Make video → voice-test / voice-only) in public/voiceover/<video>/<take>/
 #   picture: the film page, drawn with the Lemo-Opuscar library (github.com/lemomo-ai/lemo-opuscar, pinned below)
-#   sound  : lemo/<film>/mix.py (sampled marimba score + ambience + foley + the voice), mastered by the library's mux.sh (−14 LUFS)
+#   sound  : lemo/<film>/mix.py (ambience + foley + the voice; NO MUSIC, the owner's rule), mastered by the library's mux.sh (−14 LUFS)
 #
 # Run: Actions → "Render Lemo (parallel)" → Run workflow, or push a change to lemo/render.json:
 #   {"film": "sun-roof", "video": "lemo-sun-roof", "take": "nasser-v4", "output": "lemo-sun-roof-v1", "machines": 19, "pieces": 4, "save": "yes"}
@@ -127,11 +127,7 @@ jobs:
           git init -q lemo-lib && git -C lemo-lib fetch -q --depth 1 "$LEMO_REPO" "$LEMO_SHA" && git -C lemo-lib checkout -q FETCH_HEAD
           cd lemo-lib && npm ci --no-audit --no-fund --loglevel=error && node node_modules/playwright-core/cli.js install --with-deps chromium-headless-shell
           python -m venv .venv && .venv/bin/pip install -q -r requirements.txt
-      - uses: actions/cache@v4
-        with: { path: lemo-lib/core/audio/instruments, key: lemo-instruments-vcsl-v1 }
-      - name: Sample library (marimba, vibraphone, glockenspiel…, CC0)
-        run: cd lemo-lib && ( [ -d core/audio/instruments/vcsl ] || sh tools/fetch.sh instruments vcsl )
-      - name: Events, subtitles, score + mix
+      - name: Events, subtitles, sound effects + mix
         run: |
           export LIB="$PWD/lemo-lib"
           command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)

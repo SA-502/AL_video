@@ -27,8 +27,9 @@ Grammar only: tilt-shift time-lapse photography (high vantage, blur band, stutte
 | night | high oblique, windows light up, the battery LED drains | night: grid or battery |
 | cta | vertical rise with logarithmic height to a top-down; neighbours' roofs get panels as the next sun rises; end card | scale reveal, call to action |
 
-## Sound
-Minimalist tuned percussion at 120 BPM (8 Hz stutter = 16th notes): marimba skeleton gated by the story, woodblock ticks while time runs fast, a soft frame drum (Gulf pulse) at noon and payoff, **tape-stop into silence** at the drop, a glockenspiel note per panel climbing D major pentatonic, vibraphone at night, final chord on the end card (its top note is the film's first note). Ambience: sped-up city hiss in time-lapse, real AC hum and hot wind at ×1, crickets at night, wind on the rise. Music ducked ~8 dB under the voice, mastered to −14 LUFS.
+## Sound (no music: the owner's rule since v2)
+Sound effects only, following the speed of time: a sped-up city hiss and soft relay clicks (8 per second, the time-lapse stutter) while time runs fast; at ×1 the world turns real (AC condensers humming, distant street, hot wind); every panel lands with an aluminium clack and a bolt click; crickets at night; wind on the rise; a soft thump under the end card. Effects duck a little under the voice; mastered to −14 LUFS.
+v1 had a marimba score; the owner asked to remove all music (religious reasons) and v1 was withdrawn.
 
 ## Type
 Subtitles on a green Saudi road-sign panel (Cairo 700), inside the lower blur band. Time-lapse clock top-right («تصوير متسارع ×N» / «الوقت الحقيقي ×1»). End card: the same sign language with the Taqat Badeela logo and WhatsApp number.

@@ -5,7 +5,7 @@ Style and engine code: Lemo-Opuscar by Lemomo (LemoLab), https://github.com/lemo
   - Style prompt followed: styles/tilt-shift/STYLE.md (Lemo-Opuscar docs).
 3D library: three.js (MIT).
 Font: Cairo (SIL Open Font License 1.1), fonts/OFL-Cairo.txt.
-Music samples: Versilian Community Sample Library (VCSL), CC0 1.0 — marimba, vibraphone, glockenspiel, woodblock, frame drum.
+Music: none (the owner's rule: sound effects only).
 Voice: ElevenLabs (voice "Nasser", model eleven_v4), under the owner's ElevenLabs plan.
 Logo: Taqat Badeela (owned by the client).
 Sound effects and ambience: generated in code (Lemo-Opuscar core/audio/sfx.py and mix.py), no third-party recordings.

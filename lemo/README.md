@@ -4,6 +4,7 @@
 
 - **الصورة:** من مكتبة الليمون ([lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)): 99 أسلوب، وأدلة إخراج، وأدوات رندر وموسيقى.
 - **الصوت العربي:** من مشروعنا كما هو: صوت ناصر على ElevenLabs (مهمة `voice-test` أو `voice-only` في «Make video»)، وفحص Whisper، وقاموس الشدّة.
+- **بدون موسيقى أبداً:** مؤثرات صوتية بس (قرار المالك 2026-12-04). `mix.py` ما فيه أي آلة موسيقية، ولا تضيف موسيقى من المكتبة حتى لو الأسلوب يطلبها في `STYLE.md`.
 - **الرندر:** workflow اسمه **Render Lemo (parallel)** يوزّع الإطارات على 19 جهاز في GitHub، ويسوي الموسيقى والدمج على جهاز إضافي، ويرفع الفيديو لصفحة الفيديوهات (Releases → `videos`).
 
 ## طريقة الاستخدام (للمالك)
@@ -37,6 +38,18 @@
 4. معاينة لقطات على أي جهاز فيه المكتبة:
    `cd <lemo-opuscar> && LEMO_ANGLE=swiftshader node core/render/still.mjs <AL_video>/lemo/<film> 3 12 25 --size 1080x1920 --q 'ssaa=1&noao'`
 5. الرندر: عدّل `lemo/render.json` (film، video، take، output) وسوِّ push.
+
+## الرندر على اللابتوب (كرت الشاشة)
+
+من مجلد AL_video في PowerShell:
+
+```powershell
+git pull
+powershell -ExecutionPolicy Bypass -File lemo\render-local.ps1 -Film sun-roof -Video lemo-sun-roof -Take nasser-v4 -Output lemo-sun-roof-laptop
+```
+
+أول مرة ينزّل حوالي 300 ميقا (المكتبة، والمتصفح، وبايثون، وffmpeg 7) في `%USERPROFILE%\lemo-opuscar`، وبعدها ما ينزّل شي.
+الناتج `renders\<Output>.mp4` بالجودة الكاملة. ⚠️ ما انجرّب على ويندوز للحين: أول تشغيل هو التجربة.
 
 ## أرقام وقيود
 

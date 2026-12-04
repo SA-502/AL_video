@@ -5,8 +5,11 @@ on:
   workflow_dispatch:
     inputs:
       files:
-        description: "Paths in renders/ separated by spaces"
-        required: true
+        description: "Paths in renders/ separated by spaces (empty = only remove)"
+        required: false
+      remove:
+        description: "File names to take OFF the Videos page, separated by spaces (e.g. a version with music)"
+        required: false
 permissions:
   contents: write
 jobs:
@@ -19,4 +22,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           FILES: ${{ inputs.files }}
-        run: bash scripts/publish-video.sh $FILES
+          REMOVE: ${{ inputs.remove }}
+        run: |
+          for f in $REMOVE; do gh release delete-asset videos "$f" -R "$GITHUB_REPOSITORY" -y && echo "Removed: $f"; done
+          [ -z "$FILES" ] || bash scripts/publish-video.sh $FILES
