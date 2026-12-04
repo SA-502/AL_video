@@ -37,6 +37,7 @@ env:
   LEMO_ANGLE: swiftshader                              # no GPU on GitHub machines: software WebGL that does not drop the context
   SIZE: 1080x1920
   FPS: "24"
+  QUALITY: "noao&ssaa=1.5"   # page options for the final render: GTAO off and 1.5× supersampling (≈ 2× faster on CI; measured 28 s/frame at full settings)
 
 jobs:
   plan:
@@ -81,7 +82,7 @@ jobs:
   chunk:
     needs: plan
     runs-on: ubuntu-latest
-    timeout-minutes: 240
+    timeout-minutes: 300
     strategy:
       fail-fast: false
       matrix:
@@ -104,7 +105,7 @@ jobs:
           # pieces are dealt like cards: this machine gets m, m+N, m+2N, ...  (a heavy shot is shared by several machines)
           spec=""; for (( j=${{ matrix.m }}; j<K; j+=N )); do a=$(( j * TOTAL / K )); b=$(( (j + 1) * TOTAL / K - 1 )); spec="$spec${spec:+,}$a-$b"; done
           echo "pieces: $spec"
-          LIB="$PWD/lemo-lib" node lemo/tools/render-range.mjs "lemo/$FILM" out "$spec" --size "$SIZE" --fps "$FPS"
+          LIB="$PWD/lemo-lib" node lemo/tools/render-range.mjs "lemo/$FILM" out "$spec" --size "$SIZE" --fps "$FPS" --q "$QUALITY"
       - uses: actions/upload-artifact@v4
         with: { name: "part-${{ matrix.m }}", path: out/part-*.mp4, retention-days: 2 }
 

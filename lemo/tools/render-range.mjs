@@ -17,6 +17,7 @@ fs.mkdirSync(outDir, { recursive: true });
 const ranges = spec.split(',').map(s => s.split('-').map(Number));
 
 const { browser, page } = await openDemo(path.resolve(dir), { w: W, h: H, q: Q });
+page.setDefaultTimeout(0);   // software WebGL on CI can take > 30 s for one frame: never give up on a slow frame
 for (const [a, b] of ranges) {
   const t0 = Date.now(), name = `part-${String(a).padStart(6, '0')}.mp4`;
   const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',
@@ -24,7 +25,7 @@ for (const [a, b] of ranges) {
   const closed = new Promise(r => ff.on('close', r));
   for (let f = a; f <= b; f++) {
     await page.evaluate(t => window.render(t), f / FPS);
-    const buf = await page.screenshot({ type: 'jpeg', quality: 95 });
+    const buf = await page.screenshot({ type: 'jpeg', quality: 95, timeout: 0 });
     if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r));
   }
   ff.stdin.end(); const code = await closed;
