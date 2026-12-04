@@ -1,0 +1,65 @@
+{
+  "hash": "243e493ebeee36cc8580f441f7fad7eed2848dd2",
+  "mode": "single",
+  "model": "eleven_v3",
+  "seed": 20261201,
+  "spoken": "وإذا جا الظهر، المكيّفات تشتغل على آخرها، والعداد يركض، والفاتورة تكبر.",
+  "durationMs": 6263,
+  "words": [
+    {
+      "text": "وإذا",
+      "startMs": 70,
+      "endMs": 523
+    },
+    {
+      "text": "جا",
+      "startMs": 576,
+      "endMs": 683
+    },
+    {
+      "text": "الظهر،",
+      "startMs": 723,
+      "endMs": 1083
+    },
+    {
+      "text": "المكيفات",
+      "startMs": 1383,
+      "endMs": 1963
+    },
+    {
+      "text": "تشتغل",
+      "startMs": 2083,
+      "endMs": 2523
+    },
+    {
+      "text": "على",
+      "startMs": 2603,
+      "endMs": 2843
+    },
+    {
+      "text": "آخرها،",
+      "startMs": 2943,
+      "endMs": 3323
+    },
+    {
+      "text": "والعداد",
+      "startMs": 3943,
+      "endMs": 4523
+    },
+    {
+      "text": "يركض،",
+      "startMs": 4563,
+      "endMs": 5003
+    },
+    {
+      "text": "والفاتورة",
+      "startMs": 5283,
+      "endMs": 5803
+    },
+    {
+      "text": "تكبر.",
+      "startMs": 5883,
+      "endMs": 6203
+    }
+  ]
+}

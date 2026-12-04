@@ -1,0 +1,25 @@
+{
+  "hash": "eaca5f93cd8ec5c178a76475fd1ae053d92caea4",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261201,
+  "spoken": "إلا هذا البيت.",
+  "durationMs": 1050,
+  "words": [
+    {
+      "text": "إلا",
+      "startMs": 70,
+      "endMs": 350
+    },
+    {
+      "text": "هذا",
+      "startMs": 390,
+      "endMs": 590
+    },
+    {
+      "text": "البيت.",
+      "startMs": 630,
+      "endMs": 990
+    }
+  ]
+}

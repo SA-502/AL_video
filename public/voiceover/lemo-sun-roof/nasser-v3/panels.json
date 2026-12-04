@@ -1,0 +1,80 @@
+{
+  "hash": "243e493ebeee36cc8580f441f7fad7eed2848dd2",
+  "mode": "single",
+  "model": "eleven_v3",
+  "seed": 20261201,
+  "spoken": "صاحبه حط ألواح شمسيّة على سطحه. ونفس الشمس الحارة، صارت هي اللي تشغّل مكيّفاته.",
+  "durationMs": 6509,
+  "words": [
+    {
+      "text": "صاحبه",
+      "startMs": 70,
+      "endMs": 450
+    },
+    {
+      "text": "حط",
+      "startMs": 570,
+      "endMs": 770
+    },
+    {
+      "text": "ألواح",
+      "startMs": 810,
+      "endMs": 1090
+    },
+    {
+      "text": "شمسية",
+      "startMs": 1170,
+      "endMs": 1570
+    },
+    {
+      "text": "على",
+      "startMs": 1630,
+      "endMs": 1810
+    },
+    {
+      "text": "سطحه.",
+      "startMs": 1890,
+      "endMs": 2210
+    },
+    {
+      "text": "ونفس",
+      "startMs": 2503,
+      "endMs": 3090
+    },
+    {
+      "text": "الشمس",
+      "startMs": 3150,
+      "endMs": 3490
+    },
+    {
+      "text": "الحارة،",
+      "startMs": 3550,
+      "endMs": 3970
+    },
+    {
+      "text": "صارت",
+      "startMs": 4370,
+      "endMs": 4930
+    },
+    {
+      "text": "هي",
+      "startMs": 5010,
+      "endMs": 5170
+    },
+    {
+      "text": "اللي",
+      "startMs": 5183,
+      "endMs": 5250
+    },
+    {
+      "text": "تشغل",
+      "startMs": 5330,
+      "endMs": 5650
+    },
+    {
+      "text": "مكيفاته.",
+      "startMs": 5730,
+      "endMs": 6449
+    }
+  ]
+}

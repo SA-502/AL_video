@@ -1,0 +1,85 @@
+{
+  "hash": "eaca5f93cd8ec5c178a76475fd1ae053d92caea4",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261201,
+  "spoken": "من الصبح لين المغرب، أكثر من عشر ساعات شمس… والسطوح فاضية: خزان ماي، ومكيّفات، وبس.",
+  "durationMs": 7970,
+  "words": [
+    {
+      "text": "من",
+      "startMs": 70,
+      "endMs": 150
+    },
+    {
+      "text": "الصبح",
+      "startMs": 230,
+      "endMs": 710
+    },
+    {
+      "text": "لين",
+      "startMs": 790,
+      "endMs": 1110
+    },
+    {
+      "text": "المغرب،",
+      "startMs": 1190,
+      "endMs": 1590
+    },
+    {
+      "text": "أكثر",
+      "startMs": 2030,
+      "endMs": 2230
+    },
+    {
+      "text": "من",
+      "startMs": 2310,
+      "endMs": 2470
+    },
+    {
+      "text": "عشر",
+      "startMs": 2550,
+      "endMs": 2870
+    },
+    {
+      "text": "ساعات",
+      "startMs": 2950,
+      "endMs": 3350
+    },
+    {
+      "text": "شمس…",
+      "startMs": 3430,
+      "endMs": 3750
+    },
+    {
+      "text": "والسطوح",
+      "startMs": 4150,
+      "endMs": 4630
+    },
+    {
+      "text": "فاضية:",
+      "startMs": 4710,
+      "endMs": 5110
+    },
+    {
+      "text": "خزان",
+      "startMs": 5590,
+      "endMs": 5910
+    },
+    {
+      "text": "ماي،",
+      "startMs": 5990,
+      "endMs": 6230
+    },
+    {
+      "text": "ومكيفات،",
+      "startMs": 6550,
+      "endMs": 7270
+    },
+    {
+      "text": "وبس.",
+      "startMs": 7630,
+      "endMs": 7910
+    }
+  ]
+}
