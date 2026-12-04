@@ -14,6 +14,7 @@
 
 | الحلقة | شاهد |
 |---|---|
+| 🍋 تجربة الليمون: سطحك… محطة كهرباء (Tilt-Shift، صوت ناصر v4) | [▶️ lemo-sun-roof-v1.mp4](https://github.com/SA-502/AL_video/releases/download/videos/lemo-sun-roof-v1.mp4) |
 | 3. وش أرخص مصدر للكهرباء؟ (صوت ناصر) | [▶️ ep03-energy-cost-nasser.mp4](https://github.com/SA-502/AL_video/releases/download/videos/ep03-energy-cost-nasser.mp4) |
 | 2. ليش الألواح الشمسية تطفى وقت انقطاع الكهرباء؟ (صوت ناصر، v5) | [▶️ ep02-v5-nasser.mp4](https://github.com/SA-502/AL_video/releases/download/videos/ep02-v5-nasser.mp4) |
 
