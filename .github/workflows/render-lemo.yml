@@ -1,0 +1,189 @@
+# Render a Lemo-Opuscar film (lemo/<film>/, a web page with window.render(t)) on GitHub, split across machines.
+# Works NEXT TO the Remotion pipeline ("Render (parallel)"); it does not touch it.
+#
+#   voice  : AL_video's own voice (ElevenLabs, Make video → voice-test / voice-only) in public/voiceover/<video>/<take>/
+#   picture: the film page, drawn with the Lemo-Opuscar library (github.com/lemomo-ai/lemo-opuscar, pinned below)
+#   sound  : lemo/<film>/mix.py (sampled marimba score + ambience + foley + the voice), mastered by the library's mux.sh (−14 LUFS)
+#
+# Run: Actions → "Render Lemo (parallel)" → Run workflow, or push a change to lemo/render.json:
+#   {"film": "sun-roof", "video": "lemo-sun-roof", "take": "nasser-v4", "output": "lemo-sun-roof-v1", "machines": 19, "pieces": 4, "save": "yes"}
+# Or: gh api -X POST repos/SA-502/AL_video/actions/workflows/render-lemo.yml/dispatches -f ref=<branch>
+# Result: renders/<output>.mp4 on the same branch + the Videos page (Releases → "videos") + the "video" artifact.
+name: Render Lemo (parallel)
+
+on:
+  workflow_dispatch:
+    inputs:
+      film: { description: "Folder in lemo/", default: sun-roof }
+      video: { description: "Voice folder in public/voiceover/", default: lemo-sun-roof }
+      take: { description: "Voice take (subfolder)", default: nasser-v4 }
+      output: { description: "File name in renders/ (without .mp4)", default: lemo-sun-roof-v1 }
+      machines: { description: "Machines (1-19 on Free; one more makes the sound)", default: "19" }
+      pieces: { description: "Pieces per machine (load balance)", default: "4" }
+      save: { description: "Commit + publish (no = artifact only)", type: choice, default: "yes", options: ["yes", "no"] }
+  push:
+    paths: ["lemo/render.json"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-lemo-${{ github.ref_name }}
+  cancel-in-progress: false
+
+env:
+  LEMO_REPO: https://github.com/lemomo-ai/lemo-opuscar.git
+  LEMO_SHA: 439b98af08b04400f8fd8a8dd19cd773c0c96532   # pinned: a library update cannot change a tested film. Bump on purpose.
+  LEMO_ANGLE: swiftshader                              # no GPU on GitHub machines: software WebGL that does not drop the context
+  SIZE: 1080x1920
+  FPS: "24"
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      film: ${{ steps.req.outputs.film }}
+      output: ${{ steps.req.outputs.output }}
+      save: ${{ steps.req.outputs.save }}
+      n: ${{ steps.split.outputs.n }}
+      k: ${{ steps.split.outputs.k }}
+      total: ${{ steps.split.outputs.total }}
+      machines: ${{ steps.split.outputs.machines }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "lemo\npublic/voiceover\nsrc/videos" }
+      - id: req
+        env: { I_FILM: "${{ inputs.film }}", I_VIDEO: "${{ inputs.video }}", I_TAKE: "${{ inputs.take }}", I_OUT: "${{ inputs.output }}", I_M: "${{ inputs.machines }}", I_P: "${{ inputs.pieces }}", I_SAVE: "${{ inputs.save }}" }
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then f=lemo/render.json
+            I_FILM=$(jq -r '.film // "sun-roof"' $f); I_VIDEO=$(jq -r '.video // "lemo-sun-roof"' $f); I_TAKE=$(jq -r '.take // "nasser-v4"' $f)
+            I_OUT=$(jq -r '.output // "lemo-render"' $f); I_M=$(jq -r '.machines // 19' $f); I_P=$(jq -r '.pieces // 4' $f); I_SAVE=$(jq -r '.save // "yes"' $f); fi
+          { echo "film=$I_FILM"; echo "video=$I_VIDEO"; echo "take=$I_TAKE"; echo "output=$I_OUT"; echo "m=${I_M:-19}"; echo "p=${I_P:-4}"; echo "save=${I_SAVE:-yes}"; } | tee -a "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Narration track and film timing (from the voice take)
+        run: |
+          command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+          pip install -q numpy soundfile
+          python lemo/${{ steps.req.outputs.film }}/prep_voice.py . "${{ steps.req.outputs.video }}" "${{ steps.req.outputs.take }}"
+      - id: split
+        env: { M: "${{ steps.req.outputs.m }}", P: "${{ steps.req.outputs.p }}" }
+        run: |
+          dur=$(jq -r .dur lemo/${{ steps.req.outputs.film }}/timing.json)
+          total=$(python -c "import math;print(math.ceil($dur*$FPS))")
+          n=$(( M < 1 ? 1 : (M > 39 ? 39 : M) )); p=$(( P < 1 ? 1 : (P > 10 ? 10 : P) )); k=$(( n * p )); (( k > total )) && k=$total
+          machines=$(python -c "import json;print(json.dumps(list(range($n))))")
+          echo "$total frames ($dur s) -> $n machines, $k pieces"
+          { echo "total=$total"; echo "n=$n"; echo "k=$k"; echo "machines=$machines"; } >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with: { name: film-data, path: "lemo/${{ steps.req.outputs.film }}/timing.json\nlemo/${{ steps.req.outputs.film }}/voice.wav", retention-days: 2 }
+
+  chunk:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      matrix:
+        m: ${{ fromJson(needs.plan.outputs.machines) }}
+    env: { FILM: "${{ needs.plan.outputs.film }}", N: "${{ needs.plan.outputs.n }}", K: "${{ needs.plan.outputs.k }}", TOTAL: "${{ needs.plan.outputs.total }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: lemo }
+      - uses: actions/download-artifact@v4
+        with: { name: film-data, path: "lemo/${{ needs.plan.outputs.film }}" }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Lemo-Opuscar library (pinned) + headless browser
+        run: |
+          git init -q lemo-lib && git -C lemo-lib fetch -q --depth 1 "$LEMO_REPO" "$LEMO_SHA" && git -C lemo-lib checkout -q FETCH_HEAD
+          cd lemo-lib && npm ci --no-audit --no-fund --loglevel=error && node node_modules/playwright-core/cli.js install --with-deps chromium-headless-shell
+      - name: Render pieces of machine ${{ matrix.m }}
+        run: |
+          command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+          # pieces are dealt like cards: this machine gets m, m+N, m+2N, ...  (a heavy shot is shared by several machines)
+          spec=""; for (( j=${{ matrix.m }}; j<K; j+=N )); do a=$(( j * TOTAL / K )); b=$(( (j + 1) * TOTAL / K - 1 )); spec="$spec${spec:+,}$a-$b"; done
+          echo "pieces: $spec"
+          LIB="$PWD/lemo-lib" node lemo/tools/render-range.mjs "lemo/$FILM" out "$spec" --size "$SIZE" --fps "$FPS"
+      - uses: actions/upload-artifact@v4
+        with: { name: "part-${{ matrix.m }}", path: out/part-*.mp4, retention-days: 2 }
+
+  sound:
+    needs: plan
+    runs-on: ubuntu-latest
+    env: { FILM: "${{ needs.plan.outputs.film }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: lemo }
+      - uses: actions/download-artifact@v4
+        with: { name: film-data, path: "lemo/${{ needs.plan.outputs.film }}" }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Lemo-Opuscar library (pinned) + browser + Python tools
+        run: |
+          git init -q lemo-lib && git -C lemo-lib fetch -q --depth 1 "$LEMO_REPO" "$LEMO_SHA" && git -C lemo-lib checkout -q FETCH_HEAD
+          cd lemo-lib && npm ci --no-audit --no-fund --loglevel=error && node node_modules/playwright-core/cli.js install --with-deps chromium-headless-shell
+          python -m venv .venv && .venv/bin/pip install -q -r requirements.txt
+      - uses: actions/cache@v4
+        with: { path: lemo-lib/core/audio/instruments, key: lemo-instruments-vcsl-v1 }
+      - name: Sample library (marimba, vibraphone, glockenspiel…, CC0)
+        run: cd lemo-lib && ( [ -d core/audio/instruments/vcsl ] || sh tools/fetch.sh instruments vcsl )
+      - name: Events, subtitles, score + mix
+        run: |
+          export LIB="$PWD/lemo-lib"
+          command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+          (cd lemo-lib && node core/render/events.mjs "../lemo/$FILM" --size "$SIZE")
+          mkdir -p "lemo/$FILM/out"; node lemo/tools/dump-subs.mjs "lemo/$FILM" "lemo/$FILM/out/subtitles_ar.srt" --size "$SIZE"
+          command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+          lemo-lib/.venv/bin/python "lemo/$FILM/mix.py" "$LIB"
+      - uses: actions/upload-artifact@v4
+        with: { name: sound, path: "lemo/${{ needs.plan.outputs.film }}/out/mix.wav\nlemo/${{ needs.plan.outputs.film }}/out/subtitles_ar.srt", retention-days: 2 }
+
+  merge:
+    needs: [plan, chunk, sound]
+    runs-on: ubuntu-latest
+    env: { OUTPUT: "${{ needs.plan.outputs.output }}", FILM: "${{ needs.plan.outputs.film }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "lemo\nscripts" }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "part-*", path: parts, merge-multiple: true }
+      - uses: actions/download-artifact@v4
+        with: { name: sound, path: sound }
+      - name: ffmpeg 7+ (static build; Ubuntu's 6.1 under-reports loudnorm lengths) + the library's mux.sh
+        run: |
+          curl -sL https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz | tar xJ
+          echo "$PWD/$(ls -d ffmpeg-master-*)/bin" >> "$GITHUB_PATH"
+          git init -q lemo-lib && git -C lemo-lib fetch -q --depth 1 "$LEMO_REPO" "$LEMO_SHA" && git -C lemo-lib checkout -q FETCH_HEAD
+      - name: Join the pieces, add the sound, master to −14 LUFS
+        run: |
+          ffmpeg -version | head -1
+          ls parts | head; n=$(ls parts/part-*.mp4 | wc -l); echo "$n pieces"
+          for f in $(ls parts/part-*.mp4 | sort); do echo "file '$PWD/$f'" >> list.txt; done
+          ffmpeg -y -loglevel error -f concat -safe 0 -i list.txt -c copy video.mp4
+          mkdir -p renders
+          sh lemo-lib/core/render/mux.sh video.mp4 sound/mix.wav "renders/$OUTPUT.mp4" "$FPS" 1
+          cp sound/subtitles_ar.srt "renders/$OUTPUT.ar.srt" 2>/dev/null || true
+          ls -la renders/
+      - uses: actions/upload-artifact@v4
+        with: { name: video, path: "renders/${{ needs.plan.outputs.output }}*", retention-days: 14 }
+      - name: Save to the repository (same branch)
+        if: needs.plan.outputs.save != 'no'
+        run: |
+          size=$(stat -c %s "renders/$OUTPUT.mp4")
+          for crf in 20 23 26; do
+            [ "$size" -le 95000000 ] && break
+            ffmpeg -y -loglevel error -i "renders/$OUTPUT.mp4" -c:v libx264 -preset slow -crf $crf -pix_fmt yuv420p -c:a copy -movflags +faststart small.mp4 && mv small.mp4 "renders/$OUTPUT.mp4"
+            size=$(stat -c %s "renders/$OUTPUT.mp4")
+          done
+          [ "$size" -gt 95000000 ] && { echo "Still too big ($size): download the artifact"; exit 0; }
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add --sparse "renders/$OUTPUT.mp4"; [ -f "renders/$OUTPUT.ar.srt" ] && git add --sparse "renders/$OUTPUT.ar.srt"
+          git commit -m "Render (Lemo): $OUTPUT [skip ci]"
+          git pull --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME"
+      - name: Publish on the Videos page (Releases → "videos")
+        if: needs.plan.outputs.save != 'no'
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: bash scripts/publish-video.sh "renders/$OUTPUT.mp4"
