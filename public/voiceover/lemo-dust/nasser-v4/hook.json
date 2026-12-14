@@ -1,0 +1,35 @@
+{
+  "hash": "531f3d5e26dbb6e0752365dba4c56a3057683eef",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261214,
+  "spoken": "هذي الحارة… قبل الغبرة بساعة.",
+  "durationMs": 2460,
+  "words": [
+    {
+      "text": "هذي",
+      "startMs": 0,
+      "endMs": 200
+    },
+    {
+      "text": "الحارة…",
+      "startMs": 240,
+      "endMs": 747
+    },
+    {
+      "text": "قبل",
+      "startMs": 1360,
+      "endMs": 1520
+    },
+    {
+      "text": "الغبرة",
+      "startMs": 1560,
+      "endMs": 1920
+    },
+    {
+      "text": "بساعة.",
+      "startMs": 2040,
+      "endMs": 2400
+    }
+  ]
+}

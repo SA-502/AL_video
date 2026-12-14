@@ -1,0 +1,50 @@
+{
+  "hash": "531f3d5e26dbb6e0752365dba4c56a3057683eef",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261214,
+  "spoken": "وترجع الألواح تلمع… ويرجع الإنتاج زي ما كان.",
+  "durationMs": 3330,
+  "words": [
+    {
+      "text": "وترجع",
+      "startMs": 70,
+      "endMs": 390
+    },
+    {
+      "text": "الألواح",
+      "startMs": 430,
+      "endMs": 790
+    },
+    {
+      "text": "تلمع…",
+      "startMs": 870,
+      "endMs": 1270
+    },
+    {
+      "text": "ويرجع",
+      "startMs": 1670,
+      "endMs": 1990
+    },
+    {
+      "text": "الإنتاج",
+      "startMs": 2030,
+      "endMs": 2550
+    },
+    {
+      "text": "زي",
+      "startMs": 2630,
+      "endMs": 2790
+    },
+    {
+      "text": "ما",
+      "startMs": 2870,
+      "endMs": 3030
+    },
+    {
+      "text": "كان.",
+      "startMs": 3150,
+      "endMs": 3270
+    }
+  ]
+}

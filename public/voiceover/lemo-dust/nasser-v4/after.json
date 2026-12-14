@@ -1,0 +1,50 @@
+{
+  "hash": "531f3d5e26dbb6e0752365dba4c56a3057683eef",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261214,
+  "spoken": "وبعد ما تروح؟ الألواح الشمسيّة عليها طبقة غبار.",
+  "durationMs": 3650,
+  "words": [
+    {
+      "text": "وبعد",
+      "startMs": 70,
+      "endMs": 310
+    },
+    {
+      "text": "ما",
+      "startMs": 350,
+      "endMs": 390
+    },
+    {
+      "text": "تروح؟",
+      "startMs": 470,
+      "endMs": 870
+    },
+    {
+      "text": "الألواح",
+      "startMs": 1270,
+      "endMs": 1630
+    },
+    {
+      "text": "الشمسية",
+      "startMs": 1670,
+      "endMs": 2310
+    },
+    {
+      "text": "عليها",
+      "startMs": 2430,
+      "endMs": 2710
+    },
+    {
+      "text": "طبقة",
+      "startMs": 2790,
+      "endMs": 3110
+    },
+    {
+      "text": "غبار.",
+      "startMs": 3190,
+      "endMs": 3590
+    }
+  ]
+}
