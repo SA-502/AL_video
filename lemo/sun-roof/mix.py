@@ -1,8 +1,8 @@
 """Ambience + foley + narration → out/mix.wav   (NO MUSIC: the owner's rule, 2026-12-04 — sound effects only)
 
-Sound follows the speed of time: a faint sped-up city hiss and clock ticks while time runs fast; at real time on the roof
-the world turns real (AC condensers humming, distant street, hot wind); every panel that lands is an aluminium clack;
-night has crickets; the final rise has wind. The voice sits on top; effects duck a little under it.
+Calm, natural sound (owner's note 2026-12-14): soft desert wind under everything, crickets before sunrise and at night,
+a very faint distant street by day, a quiet AC hum on the roof at real time, an aluminium clack for every panel that lands,
+and a soft swell of wind on the final rise. No hiss, no clock ticks. The voice sits on top; effects duck a little under it.
 
 usage: <lemo>/.venv/bin/python mix.py <lemo root>
 """
@@ -26,43 +26,47 @@ seg = lambda t, a, b: np.clip((t - a) / (b - a), 0, 1)
 def envw(a, b, fi=.3, fo=.3): return np.minimum(seg(tt, a, a + fi), 1 - seg(tt, b - fo, b))
 pan_ev = [e for e in EV if e['type'] == 'panel']
 
-# —— Ambience ——
+# —— Ambience: calm and natural (owner, 2026-12-14: no strange hiss; crickets + wind + very light effects) ——
 amb = np.zeros((N, 2))
 def colored(lo, hi, o=2): return bp(rng.standard_normal(N), lo, hi, o)
-far = colored(80, 900) * .5 + colored(900, 3000) * .12
-lvl = np.zeros(N)
-for a, b, v in [(0, DROP, .5), (cut['payoff'], cut['cta'] + 2, .55)]: lvl += v * envw(a, b, .4, .2)
-grain = colored(600, 5000) * (.55 + .45 * np.sin(2 * np.pi * (11 + 3 * np.sin(tt * .7)) * tt) ** 2)
-amb += (grain * lvl * .06)[:, None]
-# time-lapse clock: soft relay clicks, 8 per second while time runs fast (the 8 Hz stutter)
-for k in range(int(DUR * 8)):
-    t = k / 8
-    fast = (1.0 < t < DROP) or (cut['payoff'] <= t < cut['cta'] + 2)
-    if fast and rng.random() < .5: add(amb, click(.7 + rng.random() * .2, 1), t, .035, (rng.random() - .5) * .8)
-amb += (far * .03 * envw(0, cut['day'] + .5, .6, .5))[:, None]
-# real time on the roof: AC condensers humming, distant street, a light hot wind
+far = colored(80, 900) * .5 + colored(900, 3000) * .12            # distant street, very faint
+# desert wind for the whole film: low rumble + airy band, slow gusts, a little wider in stereo
+gust = .55 + .45 * uniform_filter1d(np.abs(rng.standard_normal(int(DUR) + 4)), 3)[np.minimum((tt).astype(int), int(DUR) + 3)]
+gust = uniform_filter1d(gust, int(1.5 * SR))
+w1 = lp(colored(40, 400), 300) * .7 + colored(400, 1600) * .25
+w2 = np.roll(w1, int(.37 * SR))
+wl = .045 + .02 * envw(DROP + .3, cut['payoff'] + .3, .3, .5)     # a touch more wind on the roof at real time
+amb[:, 0] += w1 * gust * wl; amb[:, 1] += w2 * gust * wl
+amb += (far * .012 * envw(cut['day'] - .5, cut['night'] + .5, 1.0, 1.0))[:, None]
+# real time on the roof: AC condensers humming, quietly
 real = envw(DROP + .3, cut['payoff'] + .3, .25, .4)
 hum = lp(sum(np.sin(2 * np.pi * f * tt + rng.random() * 6) for f in (98, 100, 196.5)) / 3 + .6 * colored(60, 500), 700)
-amb += (hum * .05 * real)[:, None] + (far * .05 * real)[:, None]
-wind = hp(lp(np.cumsum(rng.standard_normal(N)) * .01, 500), 40); wind /= np.abs(wind).max()
-amb[:, 0] += wind * .05 * real; amb[:, 1] += np.roll(wind, 4000) * .05 * real
-# night: crickets
-crk = np.zeros(N)
-for k in range(int((cut['cta'] + 3 - cut['night']) * 6)):
-    t0 = cut['night'] + k / 6 + rng.random() * .05
-    d = .05; x = np.sin(2 * np.pi * 4300 * t_(d)) * (np.abs(np.sin(2 * np.pi * 60 * t_(d))) ** 2) * np.sin(np.pi * t_(d) / d)
-    s0 = int(t0 * SR); crk[s0:s0 + len(x)] += x[:max(0, N - s0)]
-amb[:, 0] += crk * .025 * envw(cut['night'], cut['cta'] + 3, .6, 1.2); amb[:, 1] += np.roll(crk, 900) * .02 * envw(cut['night'], cut['cta'] + 3, .6, 1.2)
-# the rise: wind sweeping up
-rise = hp(lp(rng.standard_normal(N), 2500), 200) * envw(cut['cta'], END0 + 1.5, 1.2, 1.5) * np.clip((tt - cut['cta']) / (END0 - cut['cta']), 0, 1)
-amb += (rise * .04)[:, None]
+amb += (hum * .03 * real)[:, None]
+# crickets: before sunrise (they fade as the sun comes up) and at night; two or three insects, each chirping in short trains
+def crickets(t0, t1, n_ins=3):
+    out = np.zeros((N, 2))
+    for i in range(n_ins):
+        f0 = 4150 + 180 * i + rng.random() * 60; pan = (i - (n_ins - 1) / 2) * .6; t = t0 + rng.random() * .4
+        while t < t1:
+            for p in range(3 + int(rng.random() * 2)):                # one chirp = 3–4 quick pulses
+                d = .028; x = np.sin(2 * np.pi * f0 * t_(d)) * np.sin(np.pi * t_(d) / d) ** 2
+                add(out, x, t + p * .045, 1, pan)
+            t += .55 + rng.random() * .35
+    return out
+dawn = envw(0, cut['day'] + 1.2, .6, 1.6)
+night = envw(cut['night'] + .4, cut['cta'] + 4, 1.0, 1.8)
+c1 = crickets(0, cut['day'] + 1.5); c2 = crickets(cut['night'], cut['cta'] + 4.5)
+amb += c1 * (dawn * .022)[:, None] + c2 * (night * .022)[:, None]
+# the rise: a soft swell of wind
+rise = hp(lp(rng.standard_normal(N), 1800), 150) * envw(cut['cta'], END0 + 1.5, 1.2, 1.5) * np.clip((tt - cut['cta']) / (END0 - cut['cta']), 0, 1)
+amb += (rise * .025)[:, None]
 
 # —— Foley: panels land (aluminium clack), small whooshes on cuts, the drop ——
 fx = np.zeros((N, 2))
 for e in EV:
     if e['type'] == 'panel':
-        add(fx, clack(1.3 + rng.random() * .3, .5), e['t'] - .02, .32, (rng.random() - .5) * .6)
-        add(fx, click(1.6, 1), e['t'] + .09, .08, (rng.random() - .5) * .6)
+        add(fx, clack(1.3 + rng.random() * .3, .5), e['t'] - .02, .24, (rng.random() - .5) * .6)
+        add(fx, click(1.6, 1), e['t'] + .09, .05, (rng.random() - .5) * .6)
     if e['type'] == 'roof': add(fx, clack(1.5, .4), e['t'], .12, (rng.random() - .5) * .8)
     if e['type'] == 'cut' and e['id'] in ('day', 'noon', 'night'): add(fx, whoosh(.45, 1), e['t'] - .3, .05, 0)
 d = .6; down = np.sin(2 * np.pi * np.cumsum(np.linspace(220, 60, int(d * SR))) / SR) * np.linspace(1, 0, int(d * SR)) ** 2
