@@ -1,0 +1,50 @@
+{
+  "hash": "531f3d5e26dbb6e0752365dba4c56a3057683eef",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261214,
+  "spoken": "وهذي الغبرة. تغطي كل شي: الشوارع، والسيارات، والسطوح.",
+  "durationMs": 4930,
+  "words": [
+    {
+      "text": "وهذي",
+      "startMs": 70,
+      "endMs": 310
+    },
+    {
+      "text": "الغبرة.",
+      "startMs": 390,
+      "endMs": 790
+    },
+    {
+      "text": "تغطي",
+      "startMs": 1110,
+      "endMs": 1510
+    },
+    {
+      "text": "كل",
+      "startMs": 1590,
+      "endMs": 1830
+    },
+    {
+      "text": "شي:",
+      "startMs": 1950,
+      "endMs": 2070
+    },
+    {
+      "text": "الشوارع،",
+      "startMs": 2470,
+      "endMs": 3190
+    },
+    {
+      "text": "والسيارات،",
+      "startMs": 3350,
+      "endMs": 4150
+    },
+    {
+      "text": "والسطوح.",
+      "startMs": 4310,
+      "endMs": 4870
+    }
+  ]
+}

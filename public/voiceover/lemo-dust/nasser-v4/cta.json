@@ -1,0 +1,75 @@
+{
+  "hash": "531f3d5e26dbb6e0752365dba4c56a3057683eef",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261214,
+  "spoken": "بعد أي غبرة، شيّك على ألواحك. أو راسل مهندس طاقات بديلة على الواتساب.",
+  "durationMs": 4890,
+  "words": [
+    {
+      "text": "بعد",
+      "startMs": 70,
+      "endMs": 190
+    },
+    {
+      "text": "أي",
+      "startMs": 230,
+      "endMs": 350
+    },
+    {
+      "text": "غبرة،",
+      "startMs": 430,
+      "endMs": 750
+    },
+    {
+      "text": "شيّك",
+      "startMs": 1110,
+      "endMs": 1310
+    },
+    {
+      "text": "على",
+      "startMs": 1390,
+      "endMs": 1550
+    },
+    {
+      "text": "ألواحك.",
+      "startMs": 1630,
+      "endMs": 2110
+    },
+    {
+      "text": "أو",
+      "startMs": 2390,
+      "endMs": 2470
+    },
+    {
+      "text": "راسل",
+      "startMs": 2510,
+      "endMs": 2830
+    },
+    {
+      "text": "مهندس",
+      "startMs": 3030,
+      "endMs": 3230
+    },
+    {
+      "text": "طاقات",
+      "startMs": 3270,
+      "endMs": 3630
+    },
+    {
+      "text": "بديلة",
+      "startMs": 3710,
+      "endMs": 4110
+    },
+    {
+      "text": "على",
+      "startMs": 4190,
+      "endMs": 4270
+    },
+    {
+      "text": "الواتساب.",
+      "startMs": 4310,
+      "endMs": 4830
+    }
+  ]
+}

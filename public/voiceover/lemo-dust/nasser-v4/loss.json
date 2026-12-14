@@ -1,0 +1,70 @@
+{
+  "hash": "531f3d5e26dbb6e0752365dba4c56a3057683eef",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261214,
+  "spoken": "والطبقة هذي تحجب الشمس عن الخلايا، فينزل إنتاج الألواح… وأنت ما تدري.",
+  "durationMs": 5570,
+  "words": [
+    {
+      "text": "والطبقة",
+      "startMs": 70,
+      "endMs": 470
+    },
+    {
+      "text": "هذي",
+      "startMs": 550,
+      "endMs": 950
+    },
+    {
+      "text": "تحجب",
+      "startMs": 1030,
+      "endMs": 1350
+    },
+    {
+      "text": "الشمس",
+      "startMs": 1430,
+      "endMs": 1830
+    },
+    {
+      "text": "عن",
+      "startMs": 1910,
+      "endMs": 1990
+    },
+    {
+      "text": "الخلايا،",
+      "startMs": 2070,
+      "endMs": 2550
+    },
+    {
+      "text": "فينزل",
+      "startMs": 2950,
+      "endMs": 3270
+    },
+    {
+      "text": "إنتاج",
+      "startMs": 3470,
+      "endMs": 3670
+    },
+    {
+      "text": "الألواح…",
+      "startMs": 3710,
+      "endMs": 4230
+    },
+    {
+      "text": "وأنت",
+      "startMs": 4630,
+      "endMs": 4950
+    },
+    {
+      "text": "ما",
+      "startMs": 5030,
+      "endMs": 5110
+    },
+    {
+      "text": "تدري.",
+      "startMs": 5230,
+      "endMs": 5510
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "hash": "531f3d5e26dbb6e0752365dba4c56a3057683eef",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261214,
+  "spoken": "الحل بسيط: موية وفرشاة ناعمة، الصبح بدري، والألواح باردة.",
+  "durationMs": 4770,
+  "words": [
+    {
+      "text": "الحل",
+      "startMs": 70,
+      "endMs": 310
+    },
+    {
+      "text": "بسيط:",
+      "startMs": 550,
+      "endMs": 790
+    },
+    {
+      "text": "موية",
+      "startMs": 1230,
+      "endMs": 1590
+    },
+    {
+      "text": "وفرشاة",
+      "startMs": 1750,
+      "endMs": 2150
+    },
+    {
+      "text": "ناعمة،",
+      "startMs": 2190,
+      "endMs": 2470
+    },
+    {
+      "text": "الصبح",
+      "startMs": 2790,
+      "endMs": 3110
+    },
+    {
+      "text": "بدري،",
+      "startMs": 3190,
+      "endMs": 3590
+    },
+    {
+      "text": "والألواح",
+      "startMs": 3830,
+      "endMs": 4310
+    },
+    {
+      "text": "باردة.",
+      "startMs": 4390,
+      "endMs": 4710
+    }
+  ]
+}
