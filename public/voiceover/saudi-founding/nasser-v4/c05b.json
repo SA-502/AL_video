@@ -1,0 +1,90 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وفي يوم من أيام الصيف، هبت ريح قوية على معسكر الجيش، ووصلت شرارة لمخزن البارود… وانفجر.",
+  "durationMs": 7610,
+  "words": [
+    {
+      "text": "وفي",
+      "startMs": 70,
+      "endMs": 190
+    },
+    {
+      "text": "يوم",
+      "startMs": 270,
+      "endMs": 510
+    },
+    {
+      "text": "من",
+      "startMs": 550,
+      "endMs": 590
+    },
+    {
+      "text": "أيام",
+      "startMs": 630,
+      "endMs": 910
+    },
+    {
+      "text": "الصيف،",
+      "startMs": 990,
+      "endMs": 1470
+    },
+    {
+      "text": "هبت",
+      "startMs": 1790,
+      "endMs": 2190
+    },
+    {
+      "text": "ريح",
+      "startMs": 2270,
+      "endMs": 2430
+    },
+    {
+      "text": "قوية",
+      "startMs": 2510,
+      "endMs": 2990
+    },
+    {
+      "text": "على",
+      "startMs": 3070,
+      "endMs": 3150
+    },
+    {
+      "text": "معسكر",
+      "startMs": 3230,
+      "endMs": 3630
+    },
+    {
+      "text": "الجيش،",
+      "startMs": 3710,
+      "endMs": 4110
+    },
+    {
+      "text": "ووصلت",
+      "startMs": 4510,
+      "endMs": 4990
+    },
+    {
+      "text": "شرارة",
+      "startMs": 5070,
+      "endMs": 5470
+    },
+    {
+      "text": "لمخزن",
+      "startMs": 5590,
+      "endMs": 5950
+    },
+    {
+      "text": "البارود…",
+      "startMs": 6030,
+      "endMs": 6590
+    },
+    {
+      "text": "وانفجر.",
+      "startMs": 7030,
+      "endMs": 7550
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وفي وسط نجد، على ضفاف وادي حنيفة، بين النخل… فيه بلدة من الطين اسمها الدِّرعيّة.",
+  "durationMs": 7170,
+  "words": [
+    {
+      "text": "وفي",
+      "startMs": 70,
+      "endMs": 190
+    },
+    {
+      "text": "وسط",
+      "startMs": 270,
+      "endMs": 590
+    },
+    {
+      "text": "نجد،",
+      "startMs": 670,
+      "endMs": 990
+    },
+    {
+      "text": "على",
+      "startMs": 1310,
+      "endMs": 1390
+    },
+    {
+      "text": "ضفاف",
+      "startMs": 1470,
+      "endMs": 1950
+    },
+    {
+      "text": "وادي",
+      "startMs": 1990,
+      "endMs": 2270
+    },
+    {
+      "text": "حنيفة،",
+      "startMs": 2310,
+      "endMs": 2750
+    },
+    {
+      "text": "بين",
+      "startMs": 3110,
+      "endMs": 3230
+    },
+    {
+      "text": "النخل…",
+      "startMs": 3310,
+      "endMs": 3710
+    },
+    {
+      "text": "فيه",
+      "startMs": 4270,
+      "endMs": 4430
+    },
+    {
+      "text": "بلدة",
+      "startMs": 4510,
+      "endMs": 4830
+    },
+    {
+      "text": "من",
+      "startMs": 4910,
+      "endMs": 4990
+    },
+    {
+      "text": "الطين",
+      "startMs": 5110,
+      "endMs": 5470
+    },
+    {
+      "text": "اسمها",
+      "startMs": 5630,
+      "endMs": 6110
+    },
+    {
+      "text": "الدرعية.",
+      "startMs": 6270,
+      "endMs": 7110
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "الإمام محمد بن سعود ما كان يبي يحكم بلدة وبس. كان يشوف أبعد من سور الدِّرعيّة.",
+  "durationMs": 5730,
+  "words": [
+    {
+      "text": "الإمام",
+      "startMs": 70,
+      "endMs": 390
+    },
+    {
+      "text": "محمد",
+      "startMs": 470,
+      "endMs": 870
+    },
+    {
+      "text": "بن",
+      "startMs": 950,
+      "endMs": 1030
+    },
+    {
+      "text": "سعود",
+      "startMs": 1110,
+      "endMs": 1510
+    },
+    {
+      "text": "ما",
+      "startMs": 1590,
+      "endMs": 1750
+    },
+    {
+      "text": "كان",
+      "startMs": 1830,
+      "endMs": 1990
+    },
+    {
+      "text": "يبي",
+      "startMs": 2030,
+      "endMs": 2230
+    },
+    {
+      "text": "يحكم",
+      "startMs": 2310,
+      "endMs": 2550
+    },
+    {
+      "text": "بلدة",
+      "startMs": 2630,
+      "endMs": 2950
+    },
+    {
+      "text": "وبس.",
+      "startMs": 3070,
+      "endMs": 3350
+    },
+    {
+      "text": "كان",
+      "startMs": 3750,
+      "endMs": 3830
+    },
+    {
+      "text": "يشوف",
+      "startMs": 3910,
+      "endMs": 4310
+    },
+    {
+      "text": "أبعد",
+      "startMs": 4350,
+      "endMs": 4710
+    },
+    {
+      "text": "من",
+      "startMs": 4790,
+      "endMs": 4870
+    },
+    {
+      "text": "سور",
+      "startMs": 4950,
+      "endMs": 5110
+    },
+    {
+      "text": "الدرعية.",
+      "startMs": 5190,
+      "endMs": 5670
+    }
+  ]
+}

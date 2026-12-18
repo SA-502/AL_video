@@ -1,0 +1,70 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "ومعه أخوه محمد، وابن عمه عبدالله بن جِلوي، ورجال يعرفهم واحد واحد.",
+  "durationMs": 5010,
+  "words": [
+    {
+      "text": "ومعه",
+      "startMs": 70,
+      "endMs": 310
+    },
+    {
+      "text": "أخوه",
+      "startMs": 430,
+      "endMs": 630
+    },
+    {
+      "text": "محمد،",
+      "startMs": 710,
+      "endMs": 1190
+    },
+    {
+      "text": "وابن",
+      "startMs": 1350,
+      "endMs": 1510
+    },
+    {
+      "text": "عمه",
+      "startMs": 1630,
+      "endMs": 1830
+    },
+    {
+      "text": "عبدالله",
+      "startMs": 1950,
+      "endMs": 2310
+    },
+    {
+      "text": "بن",
+      "startMs": 2390,
+      "endMs": 2470
+    },
+    {
+      "text": "جلوي،",
+      "startMs": 2510,
+      "endMs": 2790
+    },
+    {
+      "text": "ورجال",
+      "startMs": 3150,
+      "endMs": 3510
+    },
+    {
+      "text": "يعرفهم",
+      "startMs": 3550,
+      "endMs": 4070
+    },
+    {
+      "text": "واحد",
+      "startMs": 4150,
+      "endMs": 4470
+    },
+    {
+      "text": "واحد.",
+      "startMs": 4550,
+      "endMs": 4950
+    }
+  ]
+}

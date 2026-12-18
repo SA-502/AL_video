@@ -1,0 +1,75 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "استلم الحكم بعده ابنه، الإمام عبدالعزيز بن محمد، وحكم قرابة تسعة وثلاثين سنة.",
+  "durationMs": 6690,
+  "words": [
+    {
+      "text": "استلم",
+      "startMs": 70,
+      "endMs": 470
+    },
+    {
+      "text": "الحكم",
+      "startMs": 550,
+      "endMs": 870
+    },
+    {
+      "text": "بعده",
+      "startMs": 950,
+      "endMs": 1350
+    },
+    {
+      "text": "ابنه،",
+      "startMs": 1430,
+      "endMs": 1750
+    },
+    {
+      "text": "الإمام",
+      "startMs": 2070,
+      "endMs": 2550
+    },
+    {
+      "text": "عبدالعزيز",
+      "startMs": 2630,
+      "endMs": 3270
+    },
+    {
+      "text": "بن",
+      "startMs": 3350,
+      "endMs": 3430
+    },
+    {
+      "text": "محمد،",
+      "startMs": 3510,
+      "endMs": 3990
+    },
+    {
+      "text": "وحكم",
+      "startMs": 4310,
+      "endMs": 4790
+    },
+    {
+      "text": "قرابة",
+      "startMs": 4870,
+      "endMs": 5350
+    },
+    {
+      "text": "تسعة",
+      "startMs": 5470,
+      "endMs": 5670
+    },
+    {
+      "text": "وثلاثين",
+      "startMs": 5750,
+      "endMs": 6230
+    },
+    {
+      "text": "سنة.",
+      "startMs": 6390,
+      "endMs": 6630
+    }
+  ]
+}

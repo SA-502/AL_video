@@ -1,0 +1,90 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "بلدة صغيرة، لكن موقعها ذكي: على الوادي، وفيها موية ونخل، وعلى طريق القوافل اللي تقطع نجد.",
+  "durationMs": 7930,
+  "words": [
+    {
+      "text": "بلدة",
+      "startMs": 70,
+      "endMs": 270
+    },
+    {
+      "text": "صغيرة،",
+      "startMs": 350,
+      "endMs": 670
+    },
+    {
+      "text": "لكن",
+      "startMs": 1070,
+      "endMs": 1350
+    },
+    {
+      "text": "موقعها",
+      "startMs": 1390,
+      "endMs": 1950
+    },
+    {
+      "text": "ذكي:",
+      "startMs": 2190,
+      "endMs": 2510
+    },
+    {
+      "text": "على",
+      "startMs": 2990,
+      "endMs": 3070
+    },
+    {
+      "text": "الوادي،",
+      "startMs": 3150,
+      "endMs": 3550
+    },
+    {
+      "text": "وفيها",
+      "startMs": 3950,
+      "endMs": 4270
+    },
+    {
+      "text": "موية",
+      "startMs": 4390,
+      "endMs": 4750
+    },
+    {
+      "text": "ونخل،",
+      "startMs": 4830,
+      "endMs": 5310
+    },
+    {
+      "text": "وعلى",
+      "startMs": 5710,
+      "endMs": 5870
+    },
+    {
+      "text": "طريق",
+      "startMs": 5950,
+      "endMs": 6190
+    },
+    {
+      "text": "القوافل",
+      "startMs": 6270,
+      "endMs": 6910
+    },
+    {
+      "text": "اللي",
+      "startMs": 6950,
+      "endMs": 7150
+    },
+    {
+      "text": "تقطع",
+      "startMs": 7190,
+      "endMs": 7470
+    },
+    {
+      "text": "نجد.",
+      "startMs": 7550,
+      "endMs": 7870
+    }
+  ]
+}

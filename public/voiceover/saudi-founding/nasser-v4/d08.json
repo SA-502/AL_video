@@ -1,0 +1,70 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وفي الشمال، في حايل، كانت قوة آل رشيد تكبر سنة بعد سنة.",
+  "durationMs": 4770,
+  "words": [
+    {
+      "text": "وفي",
+      "startMs": 70,
+      "endMs": 150
+    },
+    {
+      "text": "الشمال،",
+      "startMs": 230,
+      "endMs": 790
+    },
+    {
+      "text": "في",
+      "startMs": 1030,
+      "endMs": 1110
+    },
+    {
+      "text": "حايل،",
+      "startMs": 1230,
+      "endMs": 1590
+    },
+    {
+      "text": "كانت",
+      "startMs": 1950,
+      "endMs": 2230
+    },
+    {
+      "text": "قوة",
+      "startMs": 2310,
+      "endMs": 2630
+    },
+    {
+      "text": "آل",
+      "startMs": 2710,
+      "endMs": 2790
+    },
+    {
+      "text": "رشيد",
+      "startMs": 2870,
+      "endMs": 3270
+    },
+    {
+      "text": "تكبر",
+      "startMs": 3350,
+      "endMs": 3750
+    },
+    {
+      "text": "سنة",
+      "startMs": 3830,
+      "endMs": 4150
+    },
+    {
+      "text": "بعد",
+      "startMs": 4270,
+      "endMs": 4390
+    },
+    {
+      "text": "سنة.",
+      "startMs": 4470,
+      "endMs": 4710
+    }
+  ]
+}

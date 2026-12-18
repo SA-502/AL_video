@@ -1,0 +1,70 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وفي عام ألف وتسعمية وثلاثطعش، اتجه شرق، ودخل الأحساء… ووصلت الدولة للخليج.",
+  "durationMs": 6090,
+  "words": [
+    {
+      "text": "وفي",
+      "startMs": 70,
+      "endMs": 190
+    },
+    {
+      "text": "عام",
+      "startMs": 270,
+      "endMs": 350
+    },
+    {
+      "text": "ألف",
+      "startMs": 430,
+      "endMs": 590
+    },
+    {
+      "text": "وتسعمية",
+      "startMs": 670,
+      "endMs": 1110
+    },
+    {
+      "text": "وثلاثطعش،",
+      "startMs": 1150,
+      "endMs": 1870
+    },
+    {
+      "text": "اتجه",
+      "startMs": 2190,
+      "endMs": 2510
+    },
+    {
+      "text": "شرق،",
+      "startMs": 2590,
+      "endMs": 2910
+    },
+    {
+      "text": "ودخل",
+      "startMs": 3270,
+      "endMs": 3550
+    },
+    {
+      "text": "الأحساء…",
+      "startMs": 3670,
+      "endMs": 4110
+    },
+    {
+      "text": "ووصلت",
+      "startMs": 4430,
+      "endMs": 4910
+    },
+    {
+      "text": "الدولة",
+      "startMs": 4990,
+      "endMs": 5390
+    },
+    {
+      "text": "للخليج.",
+      "startMs": 5510,
+      "endMs": 6030
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وفي عام ألف وتسعمية وواحد وعشرين، صار لقبه سلطان نجد وملحقاتها. وبنفس السنة دخل حايل، وانتهى حكم آل رشيد.",
+  "durationMs": 8650,
+  "words": [
+    {
+      "text": "وفي",
+      "startMs": 70,
+      "endMs": 190
+    },
+    {
+      "text": "عام",
+      "startMs": 310,
+      "endMs": 430
+    },
+    {
+      "text": "ألف",
+      "startMs": 470,
+      "endMs": 670
+    },
+    {
+      "text": "وتسعمية",
+      "startMs": 750,
+      "endMs": 1230
+    },
+    {
+      "text": "وواحد",
+      "startMs": 1310,
+      "endMs": 1630
+    },
+    {
+      "text": "وعشرين،",
+      "startMs": 1750,
+      "endMs": 2110
+    },
+    {
+      "text": "صار",
+      "startMs": 2550,
+      "endMs": 2670
+    },
+    {
+      "text": "لقبه",
+      "startMs": 2830,
+      "endMs": 3070
+    },
+    {
+      "text": "سلطان",
+      "startMs": 3150,
+      "endMs": 3630
+    },
+    {
+      "text": "نجد",
+      "startMs": 3710,
+      "endMs": 4030
+    },
+    {
+      "text": "وملحقاتها.",
+      "startMs": 4110,
+      "endMs": 4830
+    },
+    {
+      "text": "وبنفس",
+      "startMs": 5150,
+      "endMs": 5390
+    },
+    {
+      "text": "السنة",
+      "startMs": 5470,
+      "endMs": 5870
+    },
+    {
+      "text": "دخل",
+      "startMs": 6110,
+      "endMs": 6430
+    },
+    {
+      "text": "حايل،",
+      "startMs": 6550,
+      "endMs": 6830
+    },
+    {
+      "text": "وانتهى",
+      "startMs": 7110,
+      "endMs": 7550
+    },
+    {
+      "text": "حكم",
+      "startMs": 7630,
+      "endMs": 7870
+    },
+    {
+      "text": "آل",
+      "startMs": 7950,
+      "endMs": 8110
+    },
+    {
+      "text": "رشيد.",
+      "startMs": 8230,
+      "endMs": 8590
+    }
+  ]
+}

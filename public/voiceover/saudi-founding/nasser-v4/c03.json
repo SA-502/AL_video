@@ -1,0 +1,85 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وفي ربيع عام ألف وثمانمية وثمانية عشر، وصل إبراهيم باشا بجيشه ومدافعه… لين أسوار الدِّرعيّة.",
+  "durationMs": 6770,
+  "words": [
+    {
+      "text": "وفي",
+      "startMs": 70,
+      "endMs": 190
+    },
+    {
+      "text": "ربيع",
+      "startMs": 270,
+      "endMs": 590
+    },
+    {
+      "text": "عام",
+      "startMs": 710,
+      "endMs": 830
+    },
+    {
+      "text": "ألف",
+      "startMs": 870,
+      "endMs": 1070
+    },
+    {
+      "text": "وثمانمية",
+      "startMs": 1150,
+      "endMs": 1630
+    },
+    {
+      "text": "وثمانية",
+      "startMs": 1710,
+      "endMs": 2110
+    },
+    {
+      "text": "عشر،",
+      "startMs": 2190,
+      "endMs": 2350
+    },
+    {
+      "text": "وصل",
+      "startMs": 2830,
+      "endMs": 2990
+    },
+    {
+      "text": "إبراهيم",
+      "startMs": 3190,
+      "endMs": 3390
+    },
+    {
+      "text": "باشا",
+      "startMs": 3470,
+      "endMs": 3790
+    },
+    {
+      "text": "بجيشه",
+      "startMs": 3870,
+      "endMs": 4350
+    },
+    {
+      "text": "ومدافعه…",
+      "startMs": 4470,
+      "endMs": 4990
+    },
+    {
+      "text": "لين",
+      "startMs": 5390,
+      "endMs": 5550
+    },
+    {
+      "text": "أسوار",
+      "startMs": 5670,
+      "endMs": 5950
+    },
+    {
+      "text": "الدرعية.",
+      "startMs": 6030,
+      "endMs": 6710
+    }
+  ]
+}

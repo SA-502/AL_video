@@ -1,0 +1,85 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "ومشى إبراهيم باشا في نجد بلدة بلدة. الرَّس صمدت شهور، وبعدها عُنيزة، وبريدة، وشقرا، وضرما.",
+  "durationMs": 8090,
+  "words": [
+    {
+      "text": "ومشى",
+      "startMs": 70,
+      "endMs": 350
+    },
+    {
+      "text": "إبراهيم",
+      "startMs": 550,
+      "endMs": 750
+    },
+    {
+      "text": "باشا",
+      "startMs": 830,
+      "endMs": 1230
+    },
+    {
+      "text": "في",
+      "startMs": 1310,
+      "endMs": 1390
+    },
+    {
+      "text": "نجد",
+      "startMs": 1470,
+      "endMs": 1790
+    },
+    {
+      "text": "بلدة",
+      "startMs": 1870,
+      "endMs": 2270
+    },
+    {
+      "text": "بلدة.",
+      "startMs": 2390,
+      "endMs": 2670
+    },
+    {
+      "text": "الرس",
+      "startMs": 3070,
+      "endMs": 3470
+    },
+    {
+      "text": "صمدت",
+      "startMs": 3550,
+      "endMs": 3950
+    },
+    {
+      "text": "شهور،",
+      "startMs": 4190,
+      "endMs": 4430
+    },
+    {
+      "text": "وبعدها",
+      "startMs": 4790,
+      "endMs": 5310
+    },
+    {
+      "text": "عنيزة،",
+      "startMs": 5350,
+      "endMs": 5870
+    },
+    {
+      "text": "وبريدة،",
+      "startMs": 6190,
+      "endMs": 6670
+    },
+    {
+      "text": "وشقرا،",
+      "startMs": 6950,
+      "endMs": 7390
+    },
+    {
+      "text": "وضرما.",
+      "startMs": 7630,
+      "endMs": 8030
+    }
+  ]
+}

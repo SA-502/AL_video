@@ -1,0 +1,60 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وفي الجنوب، دخلت عسير بجبالها ومدرجاتها الخضرا تحت حكم الدولة.",
+  "durationMs": 4850,
+  "words": [
+    {
+      "text": "وفي",
+      "startMs": 70,
+      "endMs": 150
+    },
+    {
+      "text": "الجنوب،",
+      "startMs": 230,
+      "endMs": 710
+    },
+    {
+      "text": "دخلت",
+      "startMs": 950,
+      "endMs": 1350
+    },
+    {
+      "text": "عسير",
+      "startMs": 1430,
+      "endMs": 1750
+    },
+    {
+      "text": "بجبالها",
+      "startMs": 1830,
+      "endMs": 2390
+    },
+    {
+      "text": "ومدرجاتها",
+      "startMs": 2470,
+      "endMs": 3190
+    },
+    {
+      "text": "الخضرا",
+      "startMs": 3270,
+      "endMs": 3670
+    },
+    {
+      "text": "تحت",
+      "startMs": 3750,
+      "endMs": 4070
+    },
+    {
+      "text": "حكم",
+      "startMs": 4190,
+      "endMs": 4310
+    },
+    {
+      "text": "الدولة.",
+      "startMs": 4390,
+      "endMs": 4790
+    }
+  ]
+}

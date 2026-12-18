@@ -1,0 +1,90 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وعيّن الإمام في البلدان أمراء وقضاة، وصار للدولة بيت مال، ونظام يمشي من الدِّرعيّة لأبعد بلدة.",
+  "durationMs": 7610,
+  "words": [
+    {
+      "text": "وعيّن",
+      "startMs": 70,
+      "endMs": 430
+    },
+    {
+      "text": "الإمام",
+      "startMs": 510,
+      "endMs": 830
+    },
+    {
+      "text": "في",
+      "startMs": 910,
+      "endMs": 990
+    },
+    {
+      "text": "البلدان",
+      "startMs": 1030,
+      "endMs": 1550
+    },
+    {
+      "text": "أمراء",
+      "startMs": 1630,
+      "endMs": 2190
+    },
+    {
+      "text": "وقضاة،",
+      "startMs": 2270,
+      "endMs": 2830
+    },
+    {
+      "text": "وصار",
+      "startMs": 3190,
+      "endMs": 3470
+    },
+    {
+      "text": "للدولة",
+      "startMs": 3590,
+      "endMs": 4030
+    },
+    {
+      "text": "بيت",
+      "startMs": 4110,
+      "endMs": 4270
+    },
+    {
+      "text": "مال،",
+      "startMs": 4350,
+      "endMs": 4590
+    },
+    {
+      "text": "ونظام",
+      "startMs": 4910,
+      "endMs": 5310
+    },
+    {
+      "text": "يمشي",
+      "startMs": 5390,
+      "endMs": 5710
+    },
+    {
+      "text": "من",
+      "startMs": 5790,
+      "endMs": 5870
+    },
+    {
+      "text": "الدرعية",
+      "startMs": 5950,
+      "endMs": 6510
+    },
+    {
+      "text": "لأبعد",
+      "startMs": 6670,
+      "endMs": 7230
+    },
+    {
+      "text": "بلدة.",
+      "startMs": 7350,
+      "endMs": 7550
+    }
+  ]
+}

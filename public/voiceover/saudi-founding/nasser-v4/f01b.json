@@ -1,0 +1,90 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "ما كان عنده جيش كبير، ولا مال كثير. كان عنده الصبر، ومعرفته بالناس، وثقة رجاله فيه.",
+  "durationMs": 6450,
+  "words": [
+    {
+      "text": "ما",
+      "startMs": 70,
+      "endMs": 150
+    },
+    {
+      "text": "كان",
+      "startMs": 230,
+      "endMs": 390
+    },
+    {
+      "text": "عنده",
+      "startMs": 470,
+      "endMs": 630
+    },
+    {
+      "text": "جيش",
+      "startMs": 710,
+      "endMs": 870
+    },
+    {
+      "text": "كبير،",
+      "startMs": 950,
+      "endMs": 1350
+    },
+    {
+      "text": "ولا",
+      "startMs": 1710,
+      "endMs": 1830
+    },
+    {
+      "text": "مال",
+      "startMs": 1950,
+      "endMs": 2070
+    },
+    {
+      "text": "كثير.",
+      "startMs": 2150,
+      "endMs": 2470
+    },
+    {
+      "text": "كان",
+      "startMs": 2830,
+      "endMs": 2950
+    },
+    {
+      "text": "عنده",
+      "startMs": 3030,
+      "endMs": 3190
+    },
+    {
+      "text": "الصبر،",
+      "startMs": 3270,
+      "endMs": 3670
+    },
+    {
+      "text": "ومعرفته",
+      "startMs": 3990,
+      "endMs": 4470
+    },
+    {
+      "text": "بالناس،",
+      "startMs": 4550,
+      "endMs": 5030
+    },
+    {
+      "text": "وثقة",
+      "startMs": 5270,
+      "endMs": 5670
+    },
+    {
+      "text": "رجاله",
+      "startMs": 5750,
+      "endMs": 6150
+    },
+    {
+      "text": "فيه.",
+      "startMs": 6230,
+      "endMs": 6390
+    }
+  ]
+}

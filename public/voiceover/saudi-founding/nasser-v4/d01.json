@@ -1,0 +1,30 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "بس القصة ما انتهت.",
+  "durationMs": 1850,
+  "words": [
+    {
+      "text": "بس",
+      "startMs": 70,
+      "endMs": 190
+    },
+    {
+      "text": "القصة",
+      "startMs": 270,
+      "endMs": 750
+    },
+    {
+      "text": "ما",
+      "startMs": 1070,
+      "endMs": 1230
+    },
+    {
+      "text": "انتهت.",
+      "startMs": 1350,
+      "endMs": 1790
+    }
+  ]
+}

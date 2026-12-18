@@ -1,0 +1,110 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وبدأت سنين من الحروب. سقط الحجاز، وتوفي الإمام سعود، واستلم الحكم ابنه الإمام عبدالله بن سعود… في أصعب وقت ممكن.",
+  "durationMs": 9890,
+  "words": [
+    {
+      "text": "وبدأت",
+      "startMs": 70,
+      "endMs": 550
+    },
+    {
+      "text": "سنين",
+      "startMs": 630,
+      "endMs": 1110
+    },
+    {
+      "text": "من",
+      "startMs": 1190,
+      "endMs": 1270
+    },
+    {
+      "text": "الحروب.",
+      "startMs": 1350,
+      "endMs": 1830
+    },
+    {
+      "text": "سقط",
+      "startMs": 2310,
+      "endMs": 2470
+    },
+    {
+      "text": "الحجاز،",
+      "startMs": 2550,
+      "endMs": 3110
+    },
+    {
+      "text": "وتوفي",
+      "startMs": 3430,
+      "endMs": 3830
+    },
+    {
+      "text": "الإمام",
+      "startMs": 3910,
+      "endMs": 4230
+    },
+    {
+      "text": "سعود،",
+      "startMs": 4310,
+      "endMs": 4710
+    },
+    {
+      "text": "واستلم",
+      "startMs": 4990,
+      "endMs": 5350
+    },
+    {
+      "text": "الحكم",
+      "startMs": 5430,
+      "endMs": 5830
+    },
+    {
+      "text": "ابنه",
+      "startMs": 5910,
+      "endMs": 6310
+    },
+    {
+      "text": "الإمام",
+      "startMs": 6390,
+      "endMs": 6870
+    },
+    {
+      "text": "عبدالله",
+      "startMs": 6950,
+      "endMs": 7350
+    },
+    {
+      "text": "بن",
+      "startMs": 7430,
+      "endMs": 7510
+    },
+    {
+      "text": "سعود…",
+      "startMs": 7590,
+      "endMs": 7990
+    },
+    {
+      "text": "في",
+      "startMs": 8350,
+      "endMs": 8470
+    },
+    {
+      "text": "أصعب",
+      "startMs": 8550,
+      "endMs": 9030
+    },
+    {
+      "text": "وقت",
+      "startMs": 9110,
+      "endMs": 9350
+    },
+    {
+      "text": "ممكن.",
+      "startMs": 9430,
+      "endMs": 9830
+    }
+  ]
+}

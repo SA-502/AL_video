@@ -1,0 +1,105 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "أول شي، البلدات اللي جنوب الرياض. وبعدها القصيم، ومعارك صعبة، لين انحسمت في روضة مُهنّا، عام ألف وتسعمية وستة.",
+  "durationMs": 8650,
+  "words": [
+    {
+      "text": "أول",
+      "startMs": 70,
+      "endMs": 350
+    },
+    {
+      "text": "شي،",
+      "startMs": 470,
+      "endMs": 590
+    },
+    {
+      "text": "البلدات",
+      "startMs": 910,
+      "endMs": 1390
+    },
+    {
+      "text": "اللي",
+      "startMs": 1430,
+      "endMs": 1550
+    },
+    {
+      "text": "جنوب",
+      "startMs": 1630,
+      "endMs": 1870
+    },
+    {
+      "text": "الرياض.",
+      "startMs": 1910,
+      "endMs": 2350
+    },
+    {
+      "text": "وبعدها",
+      "startMs": 2630,
+      "endMs": 3043
+    },
+    {
+      "text": "القصيم،",
+      "startMs": 3097,
+      "endMs": 3550
+    },
+    {
+      "text": "ومعارك",
+      "startMs": 3910,
+      "endMs": 4430
+    },
+    {
+      "text": "صعبة،",
+      "startMs": 4470,
+      "endMs": 4830
+    },
+    {
+      "text": "لين",
+      "startMs": 5190,
+      "endMs": 5310
+    },
+    {
+      "text": "انحسمت",
+      "startMs": 5390,
+      "endMs": 5870
+    },
+    {
+      "text": "في",
+      "startMs": 5950,
+      "endMs": 6030
+    },
+    {
+      "text": "روضة",
+      "startMs": 6110,
+      "endMs": 6430
+    },
+    {
+      "text": "مهنا،",
+      "startMs": 6470,
+      "endMs": 6870
+    },
+    {
+      "text": "عام",
+      "startMs": 7070,
+      "endMs": 7230
+    },
+    {
+      "text": "ألف",
+      "startMs": 7310,
+      "endMs": 7550
+    },
+    {
+      "text": "وتسعمية",
+      "startMs": 7630,
+      "endMs": 8110
+    },
+    {
+      "text": "وستة.",
+      "startMs": 8190,
+      "endMs": 8590
+    }
+  ]
+}

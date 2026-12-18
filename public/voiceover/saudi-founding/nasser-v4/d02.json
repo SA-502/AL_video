@@ -1,0 +1,85 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "حفيد المؤسس، تركي بن عبدالله بن محمد بن سعود، قدر ينجو، واختفى في جنوب نجد.",
+  "durationMs": 6050,
+  "words": [
+    {
+      "text": "حفيد",
+      "startMs": 70,
+      "endMs": 310
+    },
+    {
+      "text": "المؤسس،",
+      "startMs": 390,
+      "endMs": 1030
+    },
+    {
+      "text": "تركي",
+      "startMs": 1350,
+      "endMs": 1510
+    },
+    {
+      "text": "بن",
+      "startMs": 1590,
+      "endMs": 1670
+    },
+    {
+      "text": "عبدالله",
+      "startMs": 1750,
+      "endMs": 2150
+    },
+    {
+      "text": "بن",
+      "startMs": 2230,
+      "endMs": 2310
+    },
+    {
+      "text": "محمد",
+      "startMs": 2390,
+      "endMs": 2790
+    },
+    {
+      "text": "بن",
+      "startMs": 2870,
+      "endMs": 2950
+    },
+    {
+      "text": "سعود،",
+      "startMs": 3030,
+      "endMs": 3430
+    },
+    {
+      "text": "قدر",
+      "startMs": 3670,
+      "endMs": 3910
+    },
+    {
+      "text": "ينجو،",
+      "startMs": 3990,
+      "endMs": 4310
+    },
+    {
+      "text": "واختفى",
+      "startMs": 4670,
+      "endMs": 5110
+    },
+    {
+      "text": "في",
+      "startMs": 5190,
+      "endMs": 5270
+    },
+    {
+      "text": "جنوب",
+      "startMs": 5350,
+      "endMs": 5590
+    },
+    {
+      "text": "نجد.",
+      "startMs": 5670,
+      "endMs": 5990
+    }
+  ]
+}

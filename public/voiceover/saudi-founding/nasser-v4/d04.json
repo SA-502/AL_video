@@ -1,0 +1,70 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وفي عام ألف وثمانمية وأربعة وعشرين، دخل الرياض، وطلّع منها الحامية الأجنبية.",
+  "durationMs": 5530,
+  "words": [
+    {
+      "text": "وفي",
+      "startMs": 70,
+      "endMs": 190
+    },
+    {
+      "text": "عام",
+      "startMs": 310,
+      "endMs": 430
+    },
+    {
+      "text": "ألف",
+      "startMs": 470,
+      "endMs": 670
+    },
+    {
+      "text": "وثمانمية",
+      "startMs": 750,
+      "endMs": 1230
+    },
+    {
+      "text": "وأربعة",
+      "startMs": 1270,
+      "endMs": 1630
+    },
+    {
+      "text": "وعشرين،",
+      "startMs": 1750,
+      "endMs": 2190
+    },
+    {
+      "text": "دخل",
+      "startMs": 2670,
+      "endMs": 2830
+    },
+    {
+      "text": "الرياض،",
+      "startMs": 2870,
+      "endMs": 3310
+    },
+    {
+      "text": "وطلّع",
+      "startMs": 3630,
+      "endMs": 4030
+    },
+    {
+      "text": "منها",
+      "startMs": 4150,
+      "endMs": 4350
+    },
+    {
+      "text": "الحامية",
+      "startMs": 4430,
+      "endMs": 4830
+    },
+    {
+      "text": "الأجنبية.",
+      "startMs": 4910,
+      "endMs": 5470
+    }
+  ]
+}

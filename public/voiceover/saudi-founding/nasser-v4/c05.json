@@ -1,0 +1,65 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "ست شهور، والمدافع تضرب. والأكل يقل. والرجال يتناقصون. وما أحد سلّم.",
+  "durationMs": 6210,
+  "words": [
+    {
+      "text": "ست",
+      "startMs": 70,
+      "endMs": 310
+    },
+    {
+      "text": "شهور،",
+      "startMs": 470,
+      "endMs": 870
+    },
+    {
+      "text": "والمدافع",
+      "startMs": 1070,
+      "endMs": 1590
+    },
+    {
+      "text": "تضرب.",
+      "startMs": 1670,
+      "endMs": 2070
+    },
+    {
+      "text": "والأكل",
+      "startMs": 2350,
+      "endMs": 2790
+    },
+    {
+      "text": "يقل.",
+      "startMs": 2870,
+      "endMs": 3190
+    },
+    {
+      "text": "والرجال",
+      "startMs": 3590,
+      "endMs": 4070
+    },
+    {
+      "text": "يتناقصون.",
+      "startMs": 4150,
+      "endMs": 4790
+    },
+    {
+      "text": "وما",
+      "startMs": 5230,
+      "endMs": 5377
+    },
+    {
+      "text": "أحد",
+      "startMs": 5403,
+      "endMs": 5590
+    },
+    {
+      "text": "سلّم.",
+      "startMs": 5670,
+      "endMs": 6150
+    }
+  ]
+}

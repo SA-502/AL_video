@@ -1,0 +1,140 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "دخلوا بيت قريب من المصْمَك، وانتظروا الليل كلّه، يصلون، ويراقبون الباب. لأن الأمير عجلان، أمير ابن رشيد على الرياض، كان يبات داخل القصر، ويطلع مع الفجر.",
+  "durationMs": 11610,
+  "words": [
+    {
+      "text": "دخلوا",
+      "startMs": 70,
+      "endMs": 270
+    },
+    {
+      "text": "بيت",
+      "startMs": 350,
+      "endMs": 590
+    },
+    {
+      "text": "قريب",
+      "startMs": 670,
+      "endMs": 910
+    },
+    {
+      "text": "من",
+      "startMs": 990,
+      "endMs": 1070
+    },
+    {
+      "text": "المصمك،",
+      "startMs": 1190,
+      "endMs": 1630
+    },
+    {
+      "text": "وانتظروا",
+      "startMs": 1910,
+      "endMs": 2430
+    },
+    {
+      "text": "الليل",
+      "startMs": 2470,
+      "endMs": 2830
+    },
+    {
+      "text": "كله،",
+      "startMs": 2990,
+      "endMs": 3230
+    },
+    {
+      "text": "يصلون،",
+      "startMs": 3550,
+      "endMs": 4110
+    },
+    {
+      "text": "ويراقبون",
+      "startMs": 4470,
+      "endMs": 4910
+    },
+    {
+      "text": "الباب.",
+      "startMs": 4990,
+      "endMs": 5390
+    },
+    {
+      "text": "لأن",
+      "startMs": 5670,
+      "endMs": 5950
+    },
+    {
+      "text": "الأمير",
+      "startMs": 6030,
+      "endMs": 6270
+    },
+    {
+      "text": "عجلان،",
+      "startMs": 6350,
+      "endMs": 6830
+    },
+    {
+      "text": "أمير",
+      "startMs": 7110,
+      "endMs": 7310
+    },
+    {
+      "text": "ابن",
+      "startMs": 7390,
+      "endMs": 7550
+    },
+    {
+      "text": "رشيد",
+      "startMs": 7630,
+      "endMs": 7950
+    },
+    {
+      "text": "على",
+      "startMs": 8030,
+      "endMs": 8110
+    },
+    {
+      "text": "الرياض،",
+      "startMs": 8150,
+      "endMs": 8590
+    },
+    {
+      "text": "كان",
+      "startMs": 8950,
+      "endMs": 9070
+    },
+    {
+      "text": "يبات",
+      "startMs": 9150,
+      "endMs": 9390
+    },
+    {
+      "text": "داخل",
+      "startMs": 9550,
+      "endMs": 9710
+    },
+    {
+      "text": "القصر،",
+      "startMs": 9790,
+      "endMs": 10190
+    },
+    {
+      "text": "ويطلع",
+      "startMs": 10550,
+      "endMs": 10910
+    },
+    {
+      "text": "مع",
+      "startMs": 10990,
+      "endMs": 11070
+    },
+    {
+      "text": "الفجر.",
+      "startMs": 11190,
+      "endMs": 11550
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وفي سبتمبر ألف وثمانمية وثمانية عشر، قرر الإمام عبدالله يسلم نفسه، مقابل الأمان للدِّرعيّة وأهلها.",
+  "durationMs": 6970,
+  "words": [
+    {
+      "text": "وفي",
+      "startMs": 70,
+      "endMs": 190
+    },
+    {
+      "text": "سبتمبر",
+      "startMs": 270,
+      "endMs": 830
+    },
+    {
+      "text": "ألف",
+      "startMs": 870,
+      "endMs": 990
+    },
+    {
+      "text": "وثمانمية",
+      "startMs": 1070,
+      "endMs": 1550
+    },
+    {
+      "text": "وثمانية",
+      "startMs": 1630,
+      "endMs": 1950
+    },
+    {
+      "text": "عشر،",
+      "startMs": 2030,
+      "endMs": 2270
+    },
+    {
+      "text": "قرر",
+      "startMs": 2750,
+      "endMs": 2910
+    },
+    {
+      "text": "الإمام",
+      "startMs": 2990,
+      "endMs": 3310
+    },
+    {
+      "text": "عبدالله",
+      "startMs": 3390,
+      "endMs": 3870
+    },
+    {
+      "text": "يسلم",
+      "startMs": 3950,
+      "endMs": 4350
+    },
+    {
+      "text": "نفسه،",
+      "startMs": 4510,
+      "endMs": 4750
+    },
+    {
+      "text": "مقابل",
+      "startMs": 4950,
+      "endMs": 5310
+    },
+    {
+      "text": "الأمان",
+      "startMs": 5430,
+      "endMs": 5790
+    },
+    {
+      "text": "للدرعية",
+      "startMs": 5910,
+      "endMs": 6430
+    },
+    {
+      "text": "وأهلها.",
+      "startMs": 6510,
+      "endMs": 6910
+    }
+  ]
+}

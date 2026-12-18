@@ -1,0 +1,45 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "توحيد كل أجزاء الدولة… تحت اسم واحد.",
+  "durationMs": 3210,
+  "words": [
+    {
+      "text": "توحيد",
+      "startMs": 70,
+      "endMs": 430
+    },
+    {
+      "text": "كل",
+      "startMs": 590,
+      "endMs": 830
+    },
+    {
+      "text": "أجزاء",
+      "startMs": 870,
+      "endMs": 1230
+    },
+    {
+      "text": "الدولة…",
+      "startMs": 1310,
+      "endMs": 1710
+    },
+    {
+      "text": "تحت",
+      "startMs": 2030,
+      "endMs": 2270
+    },
+    {
+      "text": "اسم",
+      "startMs": 2350,
+      "endMs": 2670
+    },
+    {
+      "text": "واحد.",
+      "startMs": 2750,
+      "endMs": 3150
+    }
+  ]
+}

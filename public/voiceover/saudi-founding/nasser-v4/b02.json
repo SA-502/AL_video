@@ -1,0 +1,95 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وفي عهده توحدت نجد. حتى الرياض، اللي قاومت قرابة ثلاثين سنة، دخلت في النهاية تحت حكم الدولة.",
+  "durationMs": 7770,
+  "words": [
+    {
+      "text": "وفي",
+      "startMs": 70,
+      "endMs": 190
+    },
+    {
+      "text": "عهده",
+      "startMs": 270,
+      "endMs": 590
+    },
+    {
+      "text": "توحدت",
+      "startMs": 910,
+      "endMs": 1550
+    },
+    {
+      "text": "نجد.",
+      "startMs": 1630,
+      "endMs": 1950
+    },
+    {
+      "text": "حتى",
+      "startMs": 2390,
+      "endMs": 2537
+    },
+    {
+      "text": "الرياض،",
+      "startMs": 2563,
+      "endMs": 2990
+    },
+    {
+      "text": "اللي",
+      "startMs": 3270,
+      "endMs": 3470
+    },
+    {
+      "text": "قاومت",
+      "startMs": 3550,
+      "endMs": 4030
+    },
+    {
+      "text": "قرابة",
+      "startMs": 4110,
+      "endMs": 4510
+    },
+    {
+      "text": "ثلاثين",
+      "startMs": 4670,
+      "endMs": 4990
+    },
+    {
+      "text": "سنة،",
+      "startMs": 5150,
+      "endMs": 5310
+    },
+    {
+      "text": "دخلت",
+      "startMs": 5870,
+      "endMs": 6110
+    },
+    {
+      "text": "في",
+      "startMs": 6190,
+      "endMs": 6230
+    },
+    {
+      "text": "النهاية",
+      "startMs": 6270,
+      "endMs": 6750
+    },
+    {
+      "text": "تحت",
+      "startMs": 6830,
+      "endMs": 7070
+    },
+    {
+      "text": "حكم",
+      "startMs": 7190,
+      "endMs": 7310
+    },
+    {
+      "text": "الدولة.",
+      "startMs": 7390,
+      "endMs": 7710
+    }
+  ]
+}

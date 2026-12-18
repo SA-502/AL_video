@@ -1,0 +1,20 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وانتظروا الفجر.",
+  "durationMs": 1050,
+  "words": [
+    {
+      "text": "وانتظروا",
+      "startMs": 70,
+      "endMs": 510
+    },
+    {
+      "text": "الفجر.",
+      "startMs": 590,
+      "endMs": 990
+    }
+  ]
+}

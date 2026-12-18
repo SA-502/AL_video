@@ -1,0 +1,45 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "ومن هذاك الصباح، بدأت الدولة السعودية الثالثة.",
+  "durationMs": 3530,
+  "words": [
+    {
+      "text": "ومن",
+      "startMs": 70,
+      "endMs": 190
+    },
+    {
+      "text": "هذاك",
+      "startMs": 270,
+      "endMs": 510
+    },
+    {
+      "text": "الصباح،",
+      "startMs": 590,
+      "endMs": 1150
+    },
+    {
+      "text": "بدأت",
+      "startMs": 1510,
+      "endMs": 1790
+    },
+    {
+      "text": "الدولة",
+      "startMs": 1870,
+      "endMs": 2190
+    },
+    {
+      "text": "السعودية",
+      "startMs": 2270,
+      "endMs": 2830
+    },
+    {
+      "text": "الثالثة.",
+      "startMs": 2870,
+      "endMs": 3470
+    }
+  ]
+}

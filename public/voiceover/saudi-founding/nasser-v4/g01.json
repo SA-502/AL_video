@@ -1,0 +1,65 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "الأرض توحدت. بس بقى شي واحد: اسمها لسا أكثر من اسم.",
+  "durationMs": 4730,
+  "words": [
+    {
+      "text": "الأرض",
+      "startMs": 70,
+      "endMs": 430
+    },
+    {
+      "text": "توحدت.",
+      "startMs": 550,
+      "endMs": 1150
+    },
+    {
+      "text": "بس",
+      "startMs": 1470,
+      "endMs": 1630
+    },
+    {
+      "text": "بقى",
+      "startMs": 1750,
+      "endMs": 1870
+    },
+    {
+      "text": "شي",
+      "startMs": 1950,
+      "endMs": 2110
+    },
+    {
+      "text": "واحد:",
+      "startMs": 2190,
+      "endMs": 2590
+    },
+    {
+      "text": "اسمها",
+      "startMs": 2990,
+      "endMs": 3310
+    },
+    {
+      "text": "لسا",
+      "startMs": 3390,
+      "endMs": 3710
+    },
+    {
+      "text": "أكثر",
+      "startMs": 3790,
+      "endMs": 4110
+    },
+    {
+      "text": "من",
+      "startMs": 4190,
+      "endMs": 4350
+    },
+    {
+      "text": "اسم.",
+      "startMs": 4510,
+      "endMs": 4670
+    }
+  ]
+}

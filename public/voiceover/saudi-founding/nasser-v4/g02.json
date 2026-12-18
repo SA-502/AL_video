@@ -1,0 +1,85 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وفي السابع عشر من جمادى الأولى، عام ألف وثلاثمية وواحد وخمسين للهجرة، صدر أمر ملكي.",
+  "durationMs": 6050,
+  "words": [
+    {
+      "text": "وفي",
+      "startMs": 70,
+      "endMs": 150
+    },
+    {
+      "text": "السابع",
+      "startMs": 190,
+      "endMs": 550
+    },
+    {
+      "text": "عشر",
+      "startMs": 630,
+      "endMs": 870
+    },
+    {
+      "text": "من",
+      "startMs": 950,
+      "endMs": 1030
+    },
+    {
+      "text": "جمادى",
+      "startMs": 1110,
+      "endMs": 1430
+    },
+    {
+      "text": "الأولى،",
+      "startMs": 1550,
+      "endMs": 1830
+    },
+    {
+      "text": "عام",
+      "startMs": 2190,
+      "endMs": 2310
+    },
+    {
+      "text": "ألف",
+      "startMs": 2390,
+      "endMs": 2550
+    },
+    {
+      "text": "وثلاثمية",
+      "startMs": 2630,
+      "endMs": 3110
+    },
+    {
+      "text": "وواحد",
+      "startMs": 3270,
+      "endMs": 3510
+    },
+    {
+      "text": "وخمسين",
+      "startMs": 3590,
+      "endMs": 3990
+    },
+    {
+      "text": "للهجرة،",
+      "startMs": 4070,
+      "endMs": 4550
+    },
+    {
+      "text": "صدر",
+      "startMs": 4870,
+      "endMs": 5190
+    },
+    {
+      "text": "أمر",
+      "startMs": 5270,
+      "endMs": 5510
+    },
+    {
+      "text": "ملكي.",
+      "startMs": 5590,
+      "endMs": 5990
+    }
+  ]
+}

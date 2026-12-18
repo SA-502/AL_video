@@ -1,0 +1,65 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "واليوم الوطني، الثالث والعشرين من سبتمبر: يوم صار لهالقصة اسم واحد.",
+  "durationMs": 5530,
+  "words": [
+    {
+      "text": "واليوم",
+      "startMs": 70,
+      "endMs": 350
+    },
+    {
+      "text": "الوطني،",
+      "startMs": 430,
+      "endMs": 910
+    },
+    {
+      "text": "الثالث",
+      "startMs": 1190,
+      "endMs": 1630
+    },
+    {
+      "text": "والعشرين",
+      "startMs": 1710,
+      "endMs": 2030
+    },
+    {
+      "text": "من",
+      "startMs": 2110,
+      "endMs": 2270
+    },
+    {
+      "text": "سبتمبر:",
+      "startMs": 2350,
+      "endMs": 2830
+    },
+    {
+      "text": "يوم",
+      "startMs": 3310,
+      "endMs": 3470
+    },
+    {
+      "text": "صار",
+      "startMs": 3550,
+      "endMs": 3790
+    },
+    {
+      "text": "لهالقصة",
+      "startMs": 3870,
+      "endMs": 4510
+    },
+    {
+      "text": "اسم",
+      "startMs": 4670,
+      "endMs": 4990
+    },
+    {
+      "text": "واحد.",
+      "startMs": 5070,
+      "endMs": 5470
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "بعد سنتين بس، حاول مشاري بن سعود يرجّع الحكم في الدِّرعيّة، وما دامت محاولته إلا شهور.",
+  "durationMs": 6730,
+  "words": [
+    {
+      "text": "بعد",
+      "startMs": 70,
+      "endMs": 190
+    },
+    {
+      "text": "سنتين",
+      "startMs": 230,
+      "endMs": 670
+    },
+    {
+      "text": "بس،",
+      "startMs": 750,
+      "endMs": 1070
+    },
+    {
+      "text": "حاول",
+      "startMs": 1470,
+      "endMs": 1630
+    },
+    {
+      "text": "مشاري",
+      "startMs": 1710,
+      "endMs": 2070
+    },
+    {
+      "text": "بن",
+      "startMs": 2110,
+      "endMs": 2270
+    },
+    {
+      "text": "سعود",
+      "startMs": 2350,
+      "endMs": 2670
+    },
+    {
+      "text": "يرجّع",
+      "startMs": 2790,
+      "endMs": 3150
+    },
+    {
+      "text": "الحكم",
+      "startMs": 3190,
+      "endMs": 3550
+    },
+    {
+      "text": "في",
+      "startMs": 3590,
+      "endMs": 3630
+    },
+    {
+      "text": "الدرعية،",
+      "startMs": 3670,
+      "endMs": 4190
+    },
+    {
+      "text": "وما",
+      "startMs": 4590,
+      "endMs": 4750
+    },
+    {
+      "text": "دامت",
+      "startMs": 4790,
+      "endMs": 5070
+    },
+    {
+      "text": "محاولته",
+      "startMs": 5150,
+      "endMs": 5790
+    },
+    {
+      "text": "إلا",
+      "startMs": 6030,
+      "endMs": 6270
+    },
+    {
+      "text": "شهور.",
+      "startMs": 6470,
+      "endMs": 6670
+    }
+  ]
+}

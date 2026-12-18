@@ -1,0 +1,85 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وانتهت الدولة السعودية الأولى، بعد أكثر من تسعين سنة. وكثير ظنوا إن القصة انتهت هنا.",
+  "durationMs": 6770,
+  "words": [
+    {
+      "text": "وانتهت",
+      "startMs": 70,
+      "endMs": 550
+    },
+    {
+      "text": "الدولة",
+      "startMs": 630,
+      "endMs": 950
+    },
+    {
+      "text": "السعودية",
+      "startMs": 1030,
+      "endMs": 1510
+    },
+    {
+      "text": "الأولى،",
+      "startMs": 1630,
+      "endMs": 1990
+    },
+    {
+      "text": "بعد",
+      "startMs": 2430,
+      "endMs": 2550
+    },
+    {
+      "text": "أكثر",
+      "startMs": 2630,
+      "endMs": 3030
+    },
+    {
+      "text": "من",
+      "startMs": 3110,
+      "endMs": 3190
+    },
+    {
+      "text": "تسعين",
+      "startMs": 3270,
+      "endMs": 3750
+    },
+    {
+      "text": "سنة.",
+      "startMs": 3830,
+      "endMs": 4070
+    },
+    {
+      "text": "وكثير",
+      "startMs": 4590,
+      "endMs": 4870
+    },
+    {
+      "text": "ظنوا",
+      "startMs": 4950,
+      "endMs": 5350
+    },
+    {
+      "text": "إن",
+      "startMs": 5430,
+      "endMs": 5590
+    },
+    {
+      "text": "القصة",
+      "startMs": 5670,
+      "endMs": 6070
+    },
+    {
+      "text": "انتهت",
+      "startMs": 6150,
+      "endMs": 6470
+    },
+    {
+      "text": "هنا.",
+      "startMs": 6510,
+      "endMs": 6710
+    }
+  ]
+}

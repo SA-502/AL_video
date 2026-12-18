@@ -1,0 +1,55 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "بس هذا الاتساع… لفت أنظار قوة كبيرة، برا الجزيرة.",
+  "durationMs": 4690,
+  "words": [
+    {
+      "text": "بس",
+      "startMs": 70,
+      "endMs": 230
+    },
+    {
+      "text": "هذا",
+      "startMs": 310,
+      "endMs": 470
+    },
+    {
+      "text": "الاتساع…",
+      "startMs": 550,
+      "endMs": 1270
+    },
+    {
+      "text": "لفت",
+      "startMs": 1790,
+      "endMs": 2070
+    },
+    {
+      "text": "أنظار",
+      "startMs": 2190,
+      "endMs": 2470
+    },
+    {
+      "text": "قوة",
+      "startMs": 2630,
+      "endMs": 2950
+    },
+    {
+      "text": "كبيرة،",
+      "startMs": 3070,
+      "endMs": 3430
+    },
+    {
+      "text": "برا",
+      "startMs": 3910,
+      "endMs": 4070
+    },
+    {
+      "text": "الجزيرة.",
+      "startMs": 4110,
+      "endMs": 4630
+    }
+  ]
+}

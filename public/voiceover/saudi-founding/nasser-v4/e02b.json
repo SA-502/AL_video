@@ -1,0 +1,80 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وكان شيخ الكويت، مبارك الصباح، يستقبله في مجلسه، ويتعلم منه عبدالعزيز كيف تدار الأمور.",
+  "durationMs": 7010,
+  "words": [
+    {
+      "text": "وكان",
+      "startMs": 70,
+      "endMs": 310
+    },
+    {
+      "text": "شيخ",
+      "startMs": 390,
+      "endMs": 630
+    },
+    {
+      "text": "الكويت،",
+      "startMs": 710,
+      "endMs": 1110
+    },
+    {
+      "text": "مبارك",
+      "startMs": 1270,
+      "endMs": 1670
+    },
+    {
+      "text": "الصباح،",
+      "startMs": 1710,
+      "endMs": 2230
+    },
+    {
+      "text": "يستقبله",
+      "startMs": 2630,
+      "endMs": 3110
+    },
+    {
+      "text": "في",
+      "startMs": 3190,
+      "endMs": 3270
+    },
+    {
+      "text": "مجلسه،",
+      "startMs": 3470,
+      "endMs": 3750
+    },
+    {
+      "text": "ويتعلم",
+      "startMs": 4150,
+      "endMs": 4630
+    },
+    {
+      "text": "منه",
+      "startMs": 4750,
+      "endMs": 4950
+    },
+    {
+      "text": "عبدالعزيز",
+      "startMs": 5070,
+      "endMs": 5750
+    },
+    {
+      "text": "كيف",
+      "startMs": 5830,
+      "endMs": 6070
+    },
+    {
+      "text": "تدار",
+      "startMs": 6150,
+      "endMs": 6470
+    },
+    {
+      "text": "الأمور.",
+      "startMs": 6590,
+      "endMs": 6950
+    }
+  ]
+}

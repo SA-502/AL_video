@@ -1,0 +1,55 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وسنين وهو يجمع الرجال بهدوء. بلدة بلدة، وقبيلة قبيلة.",
+  "durationMs": 5010,
+  "words": [
+    {
+      "text": "وسنين",
+      "startMs": 70,
+      "endMs": 550
+    },
+    {
+      "text": "وهو",
+      "startMs": 630,
+      "endMs": 870
+    },
+    {
+      "text": "يجمع",
+      "startMs": 910,
+      "endMs": 1270
+    },
+    {
+      "text": "الرجال",
+      "startMs": 1310,
+      "endMs": 1750
+    },
+    {
+      "text": "بهدوء.",
+      "startMs": 1830,
+      "endMs": 2310
+    },
+    {
+      "text": "بلدة",
+      "startMs": 2710,
+      "endMs": 3110
+    },
+    {
+      "text": "بلدة،",
+      "startMs": 3190,
+      "endMs": 3510
+    },
+    {
+      "text": "وقبيلة",
+      "startMs": 3990,
+      "endMs": 4470
+    },
+    {
+      "text": "قبيلة.",
+      "startMs": 4550,
+      "endMs": 4950
+    }
+  ]
+}

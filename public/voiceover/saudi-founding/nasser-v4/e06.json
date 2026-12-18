@@ -1,0 +1,50 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وفي يبرين، جاته رسالة من أبوه: ارجع للكويت.",
+  "durationMs": 3370,
+  "words": [
+    {
+      "text": "وفي",
+      "startMs": 70,
+      "endMs": 190
+    },
+    {
+      "text": "يبرين،",
+      "startMs": 270,
+      "endMs": 670
+    },
+    {
+      "text": "جاته",
+      "startMs": 990,
+      "endMs": 1230
+    },
+    {
+      "text": "رسالة",
+      "startMs": 1350,
+      "endMs": 1630
+    },
+    {
+      "text": "من",
+      "startMs": 1710,
+      "endMs": 1790
+    },
+    {
+      "text": "أبوه:",
+      "startMs": 1870,
+      "endMs": 2310
+    },
+    {
+      "text": "ارجع",
+      "startMs": 2590,
+      "endMs": 2790
+    },
+    {
+      "text": "للكويت.",
+      "startMs": 2830,
+      "endMs": 3310
+    }
+  ]
+}

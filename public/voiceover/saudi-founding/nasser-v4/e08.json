@@ -1,0 +1,70 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وبقى معه اللي اختاروا يكملون. وقضوا رمضان في الصحرا، ينتظرون الوقت المناسب.",
+  "durationMs": 5490,
+  "words": [
+    {
+      "text": "وبقى",
+      "startMs": 70,
+      "endMs": 390
+    },
+    {
+      "text": "معه",
+      "startMs": 470,
+      "endMs": 710
+    },
+    {
+      "text": "اللي",
+      "startMs": 790,
+      "endMs": 950
+    },
+    {
+      "text": "اختاروا",
+      "startMs": 1030,
+      "endMs": 1350
+    },
+    {
+      "text": "يكملون.",
+      "startMs": 1470,
+      "endMs": 1910
+    },
+    {
+      "text": "وقضوا",
+      "startMs": 2350,
+      "endMs": 2630
+    },
+    {
+      "text": "رمضان",
+      "startMs": 2710,
+      "endMs": 3030
+    },
+    {
+      "text": "في",
+      "startMs": 3110,
+      "endMs": 3190
+    },
+    {
+      "text": "الصحرا،",
+      "startMs": 3230,
+      "endMs": 3590
+    },
+    {
+      "text": "ينتظرون",
+      "startMs": 3910,
+      "endMs": 4470
+    },
+    {
+      "text": "الوقت",
+      "startMs": 4550,
+      "endMs": 4870
+    },
+    {
+      "text": "المناسب.",
+      "startMs": 4910,
+      "endMs": 5430
+    }
+  ]
+}

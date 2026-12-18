@@ -1,0 +1,120 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وفي عام ألف وثمانمية وواحد وتسعين، بعد معركة المُلَيدا، طلع الإمام عبدالرحمن بن فيصل من الرياض، هو وأهله. وانتهت الدولة السعودية الثانية.",
+  "durationMs": 10250,
+  "words": [
+    {
+      "text": "وفي",
+      "startMs": 70,
+      "endMs": 190
+    },
+    {
+      "text": "عام",
+      "startMs": 270,
+      "endMs": 430
+    },
+    {
+      "text": "ألف",
+      "startMs": 510,
+      "endMs": 670
+    },
+    {
+      "text": "وثمانمية",
+      "startMs": 750,
+      "endMs": 1310
+    },
+    {
+      "text": "وواحد",
+      "startMs": 1390,
+      "endMs": 1630
+    },
+    {
+      "text": "وتسعين،",
+      "startMs": 1710,
+      "endMs": 2270
+    },
+    {
+      "text": "بعد",
+      "startMs": 2630,
+      "endMs": 2750
+    },
+    {
+      "text": "معركة",
+      "startMs": 2790,
+      "endMs": 3230
+    },
+    {
+      "text": "المليدا،",
+      "startMs": 3310,
+      "endMs": 3790
+    },
+    {
+      "text": "طلع",
+      "startMs": 4190,
+      "endMs": 4430
+    },
+    {
+      "text": "الإمام",
+      "startMs": 4510,
+      "endMs": 4830
+    },
+    {
+      "text": "عبدالرحمن",
+      "startMs": 4910,
+      "endMs": 5470
+    },
+    {
+      "text": "بن",
+      "startMs": 5550,
+      "endMs": 5710
+    },
+    {
+      "text": "فيصل",
+      "startMs": 5830,
+      "endMs": 6110
+    },
+    {
+      "text": "من",
+      "startMs": 6190,
+      "endMs": 6270
+    },
+    {
+      "text": "الرياض،",
+      "startMs": 6310,
+      "endMs": 6750
+    },
+    {
+      "text": "هو",
+      "startMs": 7110,
+      "endMs": 7230
+    },
+    {
+      "text": "وأهله.",
+      "startMs": 7390,
+      "endMs": 7710
+    },
+    {
+      "text": "وانتهت",
+      "startMs": 8030,
+      "endMs": 8590
+    },
+    {
+      "text": "الدولة",
+      "startMs": 8670,
+      "endMs": 8990
+    },
+    {
+      "text": "السعودية",
+      "startMs": 9030,
+      "endMs": 9630
+    },
+    {
+      "text": "الثانية.",
+      "startMs": 9710,
+      "endMs": 10190
+    }
+  ]
+}

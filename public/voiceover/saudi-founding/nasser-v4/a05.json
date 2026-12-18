@@ -1,0 +1,95 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "رتب أمور البلد، وأمّن طرقها، واهتم بالزراعة والتجارة. وصارت الدِّرعيّة مكان يقصده الناس، بدل ما يهربون منه.",
+  "durationMs": 8610,
+  "words": [
+    {
+      "text": "رتب",
+      "startMs": 70,
+      "endMs": 390
+    },
+    {
+      "text": "أمور",
+      "startMs": 470,
+      "endMs": 710
+    },
+    {
+      "text": "البلد،",
+      "startMs": 790,
+      "endMs": 1190
+    },
+    {
+      "text": "وأمّن",
+      "startMs": 1510,
+      "endMs": 1910
+    },
+    {
+      "text": "طرقها،",
+      "startMs": 2070,
+      "endMs": 2390
+    },
+    {
+      "text": "واهتم",
+      "startMs": 2790,
+      "endMs": 3190
+    },
+    {
+      "text": "بالزراعة",
+      "startMs": 3270,
+      "endMs": 3830
+    },
+    {
+      "text": "والتجارة.",
+      "startMs": 3910,
+      "endMs": 4470
+    },
+    {
+      "text": "وصارت",
+      "startMs": 4910,
+      "endMs": 5270
+    },
+    {
+      "text": "الدرعية",
+      "startMs": 5310,
+      "endMs": 5910
+    },
+    {
+      "text": "مكان",
+      "startMs": 6150,
+      "endMs": 6390
+    },
+    {
+      "text": "يقصده",
+      "startMs": 6430,
+      "endMs": 6790
+    },
+    {
+      "text": "الناس،",
+      "startMs": 6870,
+      "endMs": 7190
+    },
+    {
+      "text": "بدل",
+      "startMs": 7550,
+      "endMs": 7670
+    },
+    {
+      "text": "ما",
+      "startMs": 7750,
+      "endMs": 7830
+    },
+    {
+      "text": "يهربون",
+      "startMs": 7910,
+      "endMs": 8230
+    },
+    {
+      "text": "منه.",
+      "startMs": 8310,
+      "endMs": 8550
+    }
+  ]
+}

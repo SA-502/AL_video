@@ -1,0 +1,80 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وفي يناير ألف وتسعمية وستة وعشرين، بايعه أهل الحجاز في مكة… ملك على الحجاز.",
+  "durationMs": 5850,
+  "words": [
+    {
+      "text": "وفي",
+      "startMs": 70,
+      "endMs": 190
+    },
+    {
+      "text": "يناير",
+      "startMs": 350,
+      "endMs": 670
+    },
+    {
+      "text": "ألف",
+      "startMs": 750,
+      "endMs": 910
+    },
+    {
+      "text": "وتسعمية",
+      "startMs": 990,
+      "endMs": 1470
+    },
+    {
+      "text": "وستة",
+      "startMs": 1550,
+      "endMs": 1870
+    },
+    {
+      "text": "وعشرين،",
+      "startMs": 1990,
+      "endMs": 2350
+    },
+    {
+      "text": "بايعه",
+      "startMs": 2750,
+      "endMs": 3150
+    },
+    {
+      "text": "أهل",
+      "startMs": 3270,
+      "endMs": 3390
+    },
+    {
+      "text": "الحجاز",
+      "startMs": 3430,
+      "endMs": 3870
+    },
+    {
+      "text": "في",
+      "startMs": 3950,
+      "endMs": 4030
+    },
+    {
+      "text": "مكة…",
+      "startMs": 4230,
+      "endMs": 4430
+    },
+    {
+      "text": "ملك",
+      "startMs": 4870,
+      "endMs": 5070
+    },
+    {
+      "text": "على",
+      "startMs": 5150,
+      "endMs": 5230
+    },
+    {
+      "text": "الحجاز.",
+      "startMs": 5270,
+      "endMs": 5790
+    }
+  ]
+}

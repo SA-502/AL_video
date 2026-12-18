@@ -1,0 +1,65 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "يوم التأسيس، الثاني والعشرين من فبراير: يوم بدأت القصة في الدِّرعيّة.",
+  "durationMs": 5130,
+  "words": [
+    {
+      "text": "يوم",
+      "startMs": 70,
+      "endMs": 190
+    },
+    {
+      "text": "التأسيس،",
+      "startMs": 270,
+      "endMs": 910
+    },
+    {
+      "text": "الثاني",
+      "startMs": 1230,
+      "endMs": 1630
+    },
+    {
+      "text": "والعشرين",
+      "startMs": 1710,
+      "endMs": 2110
+    },
+    {
+      "text": "من",
+      "startMs": 2190,
+      "endMs": 2270
+    },
+    {
+      "text": "فبراير:",
+      "startMs": 2350,
+      "endMs": 2830
+    },
+    {
+      "text": "يوم",
+      "startMs": 3310,
+      "endMs": 3470
+    },
+    {
+      "text": "بدأت",
+      "startMs": 3550,
+      "endMs": 3950
+    },
+    {
+      "text": "القصة",
+      "startMs": 4030,
+      "endMs": 4430
+    },
+    {
+      "text": "في",
+      "startMs": 4470,
+      "endMs": 4510
+    },
+    {
+      "text": "الدرعية.",
+      "startMs": 4550,
+      "endMs": 5070
+    }
+  ]
+}

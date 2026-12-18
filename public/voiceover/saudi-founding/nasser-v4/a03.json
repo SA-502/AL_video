@@ -1,0 +1,45 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "ومن هذي اللحظة… بدأت الدولة السعودية الأولى.",
+  "durationMs": 3370,
+  "words": [
+    {
+      "text": "ومن",
+      "startMs": 70,
+      "endMs": 270
+    },
+    {
+      "text": "هذي",
+      "startMs": 350,
+      "endMs": 510
+    },
+    {
+      "text": "اللحظة…",
+      "startMs": 590,
+      "endMs": 990
+    },
+    {
+      "text": "بدأت",
+      "startMs": 1590,
+      "endMs": 1950
+    },
+    {
+      "text": "الدولة",
+      "startMs": 2030,
+      "endMs": 2350
+    },
+    {
+      "text": "السعودية",
+      "startMs": 2390,
+      "endMs": 2990
+    },
+    {
+      "text": "الأولى.",
+      "startMs": 3070,
+      "endMs": 3310
+    }
+  ]
+}

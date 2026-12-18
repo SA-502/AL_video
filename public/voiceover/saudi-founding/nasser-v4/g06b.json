@@ -1,0 +1,95 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وفي هذاك اليوم، صار للأرض اللي توحدت في ثلاثين سنة… اسم واحد، وعلم واحد، وعاصمة وحدة: الرياض.",
+  "durationMs": 8610,
+  "words": [
+    {
+      "text": "وفي",
+      "startMs": 70,
+      "endMs": 150
+    },
+    {
+      "text": "هذاك",
+      "startMs": 230,
+      "endMs": 550
+    },
+    {
+      "text": "اليوم،",
+      "startMs": 670,
+      "endMs": 950
+    },
+    {
+      "text": "صار",
+      "startMs": 1310,
+      "endMs": 1430
+    },
+    {
+      "text": "للأرض",
+      "startMs": 1510,
+      "endMs": 1910
+    },
+    {
+      "text": "اللي",
+      "startMs": 1950,
+      "endMs": 2070
+    },
+    {
+      "text": "توحدت",
+      "startMs": 2150,
+      "endMs": 2630
+    },
+    {
+      "text": "في",
+      "startMs": 2710,
+      "endMs": 2790
+    },
+    {
+      "text": "ثلاثين",
+      "startMs": 2990,
+      "endMs": 3350
+    },
+    {
+      "text": "سنة…",
+      "startMs": 3430,
+      "endMs": 3750
+    },
+    {
+      "text": "اسم",
+      "startMs": 4230,
+      "endMs": 4390
+    },
+    {
+      "text": "واحد،",
+      "startMs": 4470,
+      "endMs": 4870
+    },
+    {
+      "text": "وعلم",
+      "startMs": 5270,
+      "endMs": 5590
+    },
+    {
+      "text": "واحد،",
+      "startMs": 5670,
+      "endMs": 6070
+    },
+    {
+      "text": "وعاصمة",
+      "startMs": 6510,
+      "endMs": 7030
+    },
+    {
+      "text": "وحدة:",
+      "startMs": 7230,
+      "endMs": 7430
+    },
+    {
+      "text": "الرياض.",
+      "startMs": 7990,
+      "endMs": 8550
+    }
+  ]
+}

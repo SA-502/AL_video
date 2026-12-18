@@ -1,0 +1,110 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "الدِّرعيّة ما كانت بلدة جديدة. أسسها جد الأسرة، مانع المُرَيدي، قبل ذلك بقرون، وتوارث أحفاده الحكم فيها جيل بعد جيل.",
+  "durationMs": 9570,
+  "words": [
+    {
+      "text": "الدرعية",
+      "startMs": 70,
+      "endMs": 630
+    },
+    {
+      "text": "ما",
+      "startMs": 710,
+      "endMs": 790
+    },
+    {
+      "text": "كانت",
+      "startMs": 870,
+      "endMs": 1190
+    },
+    {
+      "text": "بلدة",
+      "startMs": 1270,
+      "endMs": 1510
+    },
+    {
+      "text": "جديدة.",
+      "startMs": 1590,
+      "endMs": 1990
+    },
+    {
+      "text": "أسسها",
+      "startMs": 2510,
+      "endMs": 2950
+    },
+    {
+      "text": "جد",
+      "startMs": 3030,
+      "endMs": 3270
+    },
+    {
+      "text": "الأسرة،",
+      "startMs": 3390,
+      "endMs": 3790
+    },
+    {
+      "text": "مانع",
+      "startMs": 4030,
+      "endMs": 4230
+    },
+    {
+      "text": "المريدي،",
+      "startMs": 4310,
+      "endMs": 4790
+    },
+    {
+      "text": "قبل",
+      "startMs": 5110,
+      "endMs": 5270
+    },
+    {
+      "text": "ذلك",
+      "startMs": 5430,
+      "endMs": 5590
+    },
+    {
+      "text": "بقرون،",
+      "startMs": 5670,
+      "endMs": 6070
+    },
+    {
+      "text": "وتوارث",
+      "startMs": 6550,
+      "endMs": 7110
+    },
+    {
+      "text": "أحفاده",
+      "startMs": 7150,
+      "endMs": 7590
+    },
+    {
+      "text": "الحكم",
+      "startMs": 7630,
+      "endMs": 7990
+    },
+    {
+      "text": "فيها",
+      "startMs": 8070,
+      "endMs": 8390
+    },
+    {
+      "text": "جيل",
+      "startMs": 8550,
+      "endMs": 8870
+    },
+    {
+      "text": "بعد",
+      "startMs": 8950,
+      "endMs": 9190
+    },
+    {
+      "text": "جيل.",
+      "startMs": 9270,
+      "endMs": 9510
+    }
+  ]
+}

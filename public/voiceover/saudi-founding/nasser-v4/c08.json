@@ -1,0 +1,60 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "والدِّرعيّة تهدمت. البيوت انحرقت، والنخل انقطع، والناس تفرقوا في البلدات.",
+  "durationMs": 6330,
+  "words": [
+    {
+      "text": "والدرعية",
+      "startMs": 70,
+      "endMs": 670
+    },
+    {
+      "text": "تهدمت.",
+      "startMs": 790,
+      "endMs": 1390
+    },
+    {
+      "text": "البيوت",
+      "startMs": 1710,
+      "endMs": 2190
+    },
+    {
+      "text": "انحرقت،",
+      "startMs": 2270,
+      "endMs": 2830
+    },
+    {
+      "text": "والنخل",
+      "startMs": 3190,
+      "endMs": 3550
+    },
+    {
+      "text": "انقطع،",
+      "startMs": 3630,
+      "endMs": 4110
+    },
+    {
+      "text": "والناس",
+      "startMs": 4510,
+      "endMs": 4910
+    },
+    {
+      "text": "تفرقوا",
+      "startMs": 4990,
+      "endMs": 5470
+    },
+    {
+      "text": "في",
+      "startMs": 5550,
+      "endMs": 5590
+    },
+    {
+      "text": "البلدات.",
+      "startMs": 5630,
+      "endMs": 6270
+    }
+  ]
+}

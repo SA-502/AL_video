@@ -1,0 +1,40 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "ولهذا، عندنا يومين نتذكرهم كل سنة.",
+  "durationMs": 3050,
+  "words": [
+    {
+      "text": "ولهذا،",
+      "startMs": 70,
+      "endMs": 510
+    },
+    {
+      "text": "عندنا",
+      "startMs": 790,
+      "endMs": 1150
+    },
+    {
+      "text": "يومين",
+      "startMs": 1230,
+      "endMs": 1630
+    },
+    {
+      "text": "نتذكرهم",
+      "startMs": 1750,
+      "endMs": 2430
+    },
+    {
+      "text": "كل",
+      "startMs": 2510,
+      "endMs": 2670
+    },
+    {
+      "text": "سنة.",
+      "startMs": 2750,
+      "endMs": 2990
+    }
+  ]
+}

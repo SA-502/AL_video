@@ -1,0 +1,95 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "الدِّرعيّة كانت خراب، فاختار الرياض عاصمة جديدة، وبنى فيها قصر الحكم. ومن هنا بدأت الدولة السعودية الثانية.",
+  "durationMs": 9010,
+  "words": [
+    {
+      "text": "الدرعية",
+      "startMs": 70,
+      "endMs": 670
+    },
+    {
+      "text": "كانت",
+      "startMs": 710,
+      "endMs": 1030
+    },
+    {
+      "text": "خراب،",
+      "startMs": 1110,
+      "endMs": 1510
+    },
+    {
+      "text": "فاختار",
+      "startMs": 1830,
+      "endMs": 2230
+    },
+    {
+      "text": "الرياض",
+      "startMs": 2310,
+      "endMs": 2790
+    },
+    {
+      "text": "عاصمة",
+      "startMs": 2830,
+      "endMs": 3190
+    },
+    {
+      "text": "جديدة،",
+      "startMs": 3270,
+      "endMs": 3670
+    },
+    {
+      "text": "وبنى",
+      "startMs": 4110,
+      "endMs": 4390
+    },
+    {
+      "text": "فيها",
+      "startMs": 4470,
+      "endMs": 4790
+    },
+    {
+      "text": "قصر",
+      "startMs": 4870,
+      "endMs": 5110
+    },
+    {
+      "text": "الحكم.",
+      "startMs": 5190,
+      "endMs": 5590
+    },
+    {
+      "text": "ومن",
+      "startMs": 5950,
+      "endMs": 6150
+    },
+    {
+      "text": "هنا",
+      "startMs": 6230,
+      "endMs": 6470
+    },
+    {
+      "text": "بدأت",
+      "startMs": 6870,
+      "endMs": 7350
+    },
+    {
+      "text": "الدولة",
+      "startMs": 7430,
+      "endMs": 7750
+    },
+    {
+      "text": "السعودية",
+      "startMs": 7790,
+      "endMs": 8390
+    },
+    {
+      "text": "الثانية.",
+      "startMs": 8470,
+      "endMs": 8950
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وفي منتصف عام ألف ومية وتسعة وثلاثين للهجرة، يعني فبراير ألف وسبعمية وسبعة وعشرين، تولى الحكم فيها رجل اسمه محمد بن سعود.",
+  "durationMs": 9770,
+  "words": [
+    {
+      "text": "وفي",
+      "startMs": 70,
+      "endMs": 190
+    },
+    {
+      "text": "منتصف",
+      "startMs": 270,
+      "endMs": 750
+    },
+    {
+      "text": "عام",
+      "startMs": 870,
+      "endMs": 990
+    },
+    {
+      "text": "ألف",
+      "startMs": 1070,
+      "endMs": 1310
+    },
+    {
+      "text": "ومية",
+      "startMs": 1390,
+      "endMs": 1630
+    },
+    {
+      "text": "وتسعة",
+      "startMs": 1710,
+      "endMs": 2030
+    },
+    {
+      "text": "وثلاثين",
+      "startMs": 2070,
+      "endMs": 2510
+    },
+    {
+      "text": "للهجرة،",
+      "startMs": 2590,
+      "endMs": 3070
+    },
+    {
+      "text": "يعني",
+      "startMs": 3390,
+      "endMs": 3550
+    },
+    {
+      "text": "فبراير",
+      "startMs": 3630,
+      "endMs": 4190
+    },
+    {
+      "text": "ألف",
+      "startMs": 4270,
+      "endMs": 4510
+    },
+    {
+      "text": "وسبعمية",
+      "startMs": 4590,
+      "endMs": 5150
+    },
+    {
+      "text": "وسبعة",
+      "startMs": 5230,
+      "endMs": 5550
+    },
+    {
+      "text": "وعشرين،",
+      "startMs": 5670,
+      "endMs": 6030
+    },
+    {
+      "text": "تولى",
+      "startMs": 6510,
+      "endMs": 6830
+    },
+    {
+      "text": "الحكم",
+      "startMs": 6870,
+      "endMs": 7150
+    },
+    {
+      "text": "فيها",
+      "startMs": 7230,
+      "endMs": 7630
+    },
+    {
+      "text": "رجل",
+      "startMs": 7710,
+      "endMs": 8030
+    },
+    {
+      "text": "اسمه",
+      "startMs": 8110,
+      "endMs": 8430
+    },
+    {
+      "text": "محمد",
+      "startMs": 8510,
+      "endMs": 9070
+    },
+    {
+      "text": "بن",
+      "startMs": 9150,
+      "endMs": 9230
+    },
+    {
+      "text": "سعود.",
+      "startMs": 9310,
+      "endMs": 9710
+    }
+  ]
+}

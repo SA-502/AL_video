@@ -1,0 +1,105 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "حي الطُّرَيف هذا، اليوم مسجل في قائمة التراث العالمي في اليونسكو، ويوصف إنه من أكبر المدن الطينية في العالم.",
+  "durationMs": 8210,
+  "words": [
+    {
+      "text": "حي",
+      "startMs": 70,
+      "endMs": 230
+    },
+    {
+      "text": "الطريف",
+      "startMs": 310,
+      "endMs": 710
+    },
+    {
+      "text": "هذا،",
+      "startMs": 790,
+      "endMs": 1030
+    },
+    {
+      "text": "اليوم",
+      "startMs": 1470,
+      "endMs": 1750
+    },
+    {
+      "text": "مسجل",
+      "startMs": 1870,
+      "endMs": 2310
+    },
+    {
+      "text": "في",
+      "startMs": 2390,
+      "endMs": 2470
+    },
+    {
+      "text": "قائمة",
+      "startMs": 2550,
+      "endMs": 2870
+    },
+    {
+      "text": "التراث",
+      "startMs": 2950,
+      "endMs": 3350
+    },
+    {
+      "text": "العالمي",
+      "startMs": 3430,
+      "endMs": 3910
+    },
+    {
+      "text": "في",
+      "startMs": 3950,
+      "endMs": 3990
+    },
+    {
+      "text": "اليونسكو،",
+      "startMs": 4070,
+      "endMs": 4550
+    },
+    {
+      "text": "ويوصف",
+      "startMs": 4950,
+      "endMs": 5510
+    },
+    {
+      "text": "إنه",
+      "startMs": 5750,
+      "endMs": 5990
+    },
+    {
+      "text": "من",
+      "startMs": 6070,
+      "endMs": 6150
+    },
+    {
+      "text": "أكبر",
+      "startMs": 6230,
+      "endMs": 6630
+    },
+    {
+      "text": "المدن",
+      "startMs": 6710,
+      "endMs": 7030
+    },
+    {
+      "text": "الطينية",
+      "startMs": 7150,
+      "endMs": 7590
+    },
+    {
+      "text": "في",
+      "startMs": 7670,
+      "endMs": 7710
+    },
+    {
+      "text": "العالم.",
+      "startMs": 7750,
+      "endMs": 8150
+    }
+  ]
+}

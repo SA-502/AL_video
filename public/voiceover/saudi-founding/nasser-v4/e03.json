@@ -1,0 +1,50 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "حاول مرة، وما نجحت المحاولة. بس ما استسلم.",
+  "durationMs": 3570,
+  "words": [
+    {
+      "text": "حاول",
+      "startMs": 70,
+      "endMs": 390
+    },
+    {
+      "text": "مرة،",
+      "startMs": 470,
+      "endMs": 790
+    },
+    {
+      "text": "وما",
+      "startMs": 1190,
+      "endMs": 1350
+    },
+    {
+      "text": "نجحت",
+      "startMs": 1470,
+      "endMs": 1750
+    },
+    {
+      "text": "المحاولة.",
+      "startMs": 1790,
+      "endMs": 2390
+    },
+    {
+      "text": "بس",
+      "startMs": 2550,
+      "endMs": 2790
+    },
+    {
+      "text": "ما",
+      "startMs": 2870,
+      "endMs": 2950
+    },
+    {
+      "text": "استسلم.",
+      "startMs": 3070,
+      "endMs": 3510
+    }
+  ]
+}
