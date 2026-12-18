@@ -22,6 +22,8 @@ on:
       pieces: { description: "Pieces per machine (load balance)", default: "4" }
       save: { description: "Commit + publish (no = artifact only)", type: choice, default: "yes", options: ["yes", "no"] }
       quality: { description: "full = best (ssaa 2 + ambient occlusion, ~4x slower), fast = noao&ssaa=1.5", type: choice, default: "full", options: ["full", "fast"] }
+      size: { description: "Frame size WxH (1080x1920 vertical, 1920x1080 horizontal)", default: "1080x1920" }
+      q: { description: "Raw page query (overrides quality), e.g. ssaa=1.25&dof=32", default: "" }
   push:
     paths: ["lemo/render.json"]
 
@@ -47,6 +49,7 @@ jobs:
       output: ${{ steps.req.outputs.output }}
       save: ${{ steps.req.outputs.save }}
       quality: ${{ steps.req.outputs.quality }}
+      size: ${{ steps.req.outputs.size }}
       n: ${{ steps.split.outputs.n }}
       k: ${{ steps.split.outputs.k }}
       total: ${{ steps.split.outputs.total }}
@@ -55,13 +58,14 @@ jobs:
       - uses: actions/checkout@v4
         with: { sparse-checkout: "lemo\npublic/voiceover\nsrc/videos" }
       - id: req
-        env: { I_FILM: "${{ inputs.film }}", I_VIDEO: "${{ inputs.video }}", I_TAKE: "${{ inputs.take }}", I_OUT: "${{ inputs.output }}", I_M: "${{ inputs.machines }}", I_P: "${{ inputs.pieces }}", I_SAVE: "${{ inputs.save }}", I_Q: "${{ inputs.quality }}" }
+        env: { I_FILM: "${{ inputs.film }}", I_VIDEO: "${{ inputs.video }}", I_TAKE: "${{ inputs.take }}", I_OUT: "${{ inputs.output }}", I_M: "${{ inputs.machines }}", I_P: "${{ inputs.pieces }}", I_SAVE: "${{ inputs.save }}", I_Q: "${{ inputs.quality }}", I_SIZE: "${{ inputs.size }}", I_RAWQ: "${{ inputs.q }}" }
         run: |
           if [ "${{ github.event_name }}" = "push" ]; then f=lemo/render.json
             I_FILM=$(jq -r '.film // "sun-roof"' $f); I_VIDEO=$(jq -r '.video // "lemo-sun-roof"' $f); I_TAKE=$(jq -r '.take // "nasser-v4"' $f)
-            I_OUT=$(jq -r '.output // "lemo-render"' $f); I_M=$(jq -r '.machines // 19' $f); I_P=$(jq -r '.pieces // 4' $f); I_SAVE=$(jq -r '.save // "yes"' $f); I_Q=$(jq -r '.quality // "full"' $f); fi
+            I_OUT=$(jq -r '.output // "lemo-render"' $f); I_M=$(jq -r '.machines // 19' $f); I_P=$(jq -r '.pieces // 4' $f); I_SAVE=$(jq -r '.save // "yes"' $f); I_Q=$(jq -r '.quality // "full"' $f); I_SIZE=$(jq -r '.size // "1080x1920"' $f); I_RAWQ=$(jq -r '.q // ""' $f); fi
           case "${I_Q:-full}" in fast) Q="noao&ssaa=1.5";; *) Q="";; esac
-          { echo "film=$I_FILM"; echo "video=$I_VIDEO"; echo "take=$I_TAKE"; echo "output=$I_OUT"; echo "m=${I_M:-19}"; echo "p=${I_P:-4}"; echo "save=${I_SAVE:-yes}"; echo "quality=$Q"; } | tee -a "$GITHUB_OUTPUT"
+          [ -n "$I_RAWQ" ] && Q="$I_RAWQ"   # a film can pass its own query (its own quality knobs)
+          { echo "film=$I_FILM"; echo "video=$I_VIDEO"; echo "take=$I_TAKE"; echo "output=$I_OUT"; echo "m=${I_M:-19}"; echo "p=${I_P:-4}"; echo "save=${I_SAVE:-yes}"; echo "quality=$Q"; echo "size=${I_SIZE:-1080x1920}"; } | tee -a "$GITHUB_OUTPUT"
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - name: Narration track and film timing (from the voice take)
@@ -84,12 +88,12 @@ jobs:
   chunk:
     needs: plan
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 345   # long films (15 min) on software WebGL take hours per machine; GitHub's limit is 360
     strategy:
       fail-fast: false
       matrix:
         m: ${{ fromJson(needs.plan.outputs.machines) }}
-    env: { FILM: "${{ needs.plan.outputs.film }}", N: "${{ needs.plan.outputs.n }}", K: "${{ needs.plan.outputs.k }}", TOTAL: "${{ needs.plan.outputs.total }}", QUALITY: "${{ needs.plan.outputs.quality }}" }
+    env: { FILM: "${{ needs.plan.outputs.film }}", N: "${{ needs.plan.outputs.n }}", K: "${{ needs.plan.outputs.k }}", TOTAL: "${{ needs.plan.outputs.total }}", QUALITY: "${{ needs.plan.outputs.quality }}", SIZE: "${{ needs.plan.outputs.size }}" }
     steps:
       - uses: actions/checkout@v4
         with: { sparse-checkout: lemo }
@@ -114,7 +118,7 @@ jobs:
   sound:
     needs: plan
     runs-on: ubuntu-latest
-    env: { FILM: "${{ needs.plan.outputs.film }}" }
+    env: { FILM: "${{ needs.plan.outputs.film }}", SIZE: "${{ needs.plan.outputs.size }}" }
     steps:
       - uses: actions/checkout@v4
         with: { sparse-checkout: lemo }

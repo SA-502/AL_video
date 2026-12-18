@@ -1,0 +1,11 @@
+قصة تأسيس المملكة العربية السعودية (saudi-founding) — third-party material
+
+Style and engine code: Lemo-Opuscar by Lemomo (LemoLab), https://github.com/lemomo-ai/lemo-opuscar
+  - src/paper.js, src/stage.js, src/post.js, src/lib.js adapted from styles/paper-lantern/demo (MIT); core/ tools (MIT), used unmodified.
+  - Style prompt followed: styles/paper-lantern/STYLE.md (Paper-cut Lightbox).
+3D library: three.js (MIT).
+Fonts: Cairo, Amiri, Reem Kufi (SIL Open Font License 1.1), fonts/OFL-*.txt (from @fontsource).
+Music: none (the owner's rule: sound effects only).
+Voice: ElevenLabs (voice "Nasser", model eleven_v4), under the owner's ElevenLabs plan.
+Sound effects and ambience: generated in code (Lemo-Opuscar core/audio/sfx.py and mix.py), no third-party recordings.
+Facts and sources: FACTS.md. The map outlines are hand-drawn approximations for an illustration, not survey borders.
