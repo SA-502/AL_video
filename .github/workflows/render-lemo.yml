@@ -172,6 +172,10 @@ jobs:
           ls -la renders/
       - uses: actions/upload-artifact@v4
         with: { name: video, path: "renders/${{ needs.plan.outputs.output }}*", retention-days: 14 }
+      - name: Publish on the Videos page (Releases → "videos"), full quality, before any re-encode for git
+        if: needs.plan.outputs.save != 'no'
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: bash scripts/publish-video.sh "renders/$OUTPUT.mp4"
       - name: Save to the repository (same branch)
         if: needs.plan.outputs.save != 'no'
         run: |
@@ -186,7 +190,3 @@ jobs:
           git add --sparse "renders/$OUTPUT.mp4"; [ -f "renders/$OUTPUT.ar.srt" ] && git add --sparse "renders/$OUTPUT.ar.srt"
           git commit -m "Render (Lemo): $OUTPUT [skip ci]"
           git pull --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME"
-      - name: Publish on the Videos page (Releases → "videos")
-        if: needs.plan.outputs.save != 'no'
-        env: { GH_TOKEN: "${{ github.token }}" }
-        run: bash scripts/publish-video.sh "renders/$OUTPUT.mp4"
