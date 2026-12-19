@@ -1,0 +1,110 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "كل طرف يطلب العون من جهة، والبلدان تتقلب بين هذا وهذاك، والدولة اللي انبنت في سنين، تتفكك في سنوات قليلة.",
+  "durationMs": 8610,
+  "words": [
+    {
+      "text": "كل",
+      "startMs": 70,
+      "endMs": 150
+    },
+    {
+      "text": "طرف",
+      "startMs": 230,
+      "endMs": 630
+    },
+    {
+      "text": "يطلب",
+      "startMs": 670,
+      "endMs": 950
+    },
+    {
+      "text": "العون",
+      "startMs": 1030,
+      "endMs": 1350
+    },
+    {
+      "text": "من",
+      "startMs": 1430,
+      "endMs": 1510
+    },
+    {
+      "text": "جهة،",
+      "startMs": 1630,
+      "endMs": 1830
+    },
+    {
+      "text": "والبلدان",
+      "startMs": 2230,
+      "endMs": 2790
+    },
+    {
+      "text": "تتقلب",
+      "startMs": 2870,
+      "endMs": 3430
+    },
+    {
+      "text": "بين",
+      "startMs": 3510,
+      "endMs": 3670
+    },
+    {
+      "text": "هذا",
+      "startMs": 3750,
+      "endMs": 4070
+    },
+    {
+      "text": "وهذاك،",
+      "startMs": 4150,
+      "endMs": 4630
+    },
+    {
+      "text": "والدولة",
+      "startMs": 4950,
+      "endMs": 5430
+    },
+    {
+      "text": "اللي",
+      "startMs": 5483,
+      "endMs": 5590
+    },
+    {
+      "text": "انبنت",
+      "startMs": 5670,
+      "endMs": 5910
+    },
+    {
+      "text": "في",
+      "startMs": 5990,
+      "endMs": 6070
+    },
+    {
+      "text": "سنين،",
+      "startMs": 6150,
+      "endMs": 6470
+    },
+    {
+      "text": "تتفكك",
+      "startMs": 6870,
+      "endMs": 7430
+    },
+    {
+      "text": "في",
+      "startMs": 7510,
+      "endMs": 7590
+    },
+    {
+      "text": "سنوات",
+      "startMs": 7670,
+      "endMs": 8070
+    },
+    {
+      "text": "قليلة.",
+      "startMs": 8150,
+      "endMs": 8550
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "فجمع رجاله، وقرا عليهم الرسالة، وخيّرهم: اللي يبي يرجع، يرجع.",
+  "durationMs": 5170,
+  "words": [
+    {
+      "text": "فجمع",
+      "startMs": 70,
+      "endMs": 390
+    },
+    {
+      "text": "رجاله،",
+      "startMs": 470,
+      "endMs": 870
+    },
+    {
+      "text": "وقرا",
+      "startMs": 1230,
+      "endMs": 1430
+    },
+    {
+      "text": "عليهم",
+      "startMs": 1510,
+      "endMs": 1830
+    },
+    {
+      "text": "الرسالة،",
+      "startMs": 1870,
+      "endMs": 2310
+    },
+    {
+      "text": "وخيّرهم:",
+      "startMs": 2670,
+      "endMs": 3270
+    },
+    {
+      "text": "اللي",
+      "startMs": 3590,
+      "endMs": 3750
+    },
+    {
+      "text": "يبي",
+      "startMs": 3830,
+      "endMs": 3990
+    },
+    {
+      "text": "يرجع،",
+      "startMs": 4070,
+      "endMs": 4390
+    },
+    {
+      "text": "يرجع.",
+      "startMs": 4830,
+      "endMs": 5110
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "ثلاث دول. سقطت مرتين، وقامت ثلاث مرات.",
+  "durationMs": 4050,
+  "words": [
+    {
+      "text": "ثلاث",
+      "startMs": 70,
+      "endMs": 390
+    },
+    {
+      "text": "دول.",
+      "startMs": 470,
+      "endMs": 790
+    },
+    {
+      "text": "سقطت",
+      "startMs": 1190,
+      "endMs": 1590
+    },
+    {
+      "text": "مرتين،",
+      "startMs": 1670,
+      "endMs": 2230
+    },
+    {
+      "text": "وقامت",
+      "startMs": 2590,
+      "endMs": 3030
+    },
+    {
+      "text": "ثلاث",
+      "startMs": 3110,
+      "endMs": 3430
+    },
+    {
+      "text": "مرات.",
+      "startMs": 3510,
+      "endMs": 3990
+    }
+  ]
+}

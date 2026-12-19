@@ -1,0 +1,75 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "يعني الثالث والعشرين من سبتمبر، ألف وتسعمية واثنين وثلاثين. وهذا هو يومنا الوطني.",
+  "durationMs": 7127,
+  "words": [
+    {
+      "text": "يعني",
+      "startMs": 67,
+      "endMs": 627
+    },
+    {
+      "text": "الثالث",
+      "startMs": 687,
+      "endMs": 1227
+    },
+    {
+      "text": "والعشرين",
+      "startMs": 1307,
+      "endMs": 2027
+    },
+    {
+      "text": "من",
+      "startMs": 2107,
+      "endMs": 2187
+    },
+    {
+      "text": "سبتمبر،",
+      "startMs": 2267,
+      "endMs": 2827
+    },
+    {
+      "text": "ألف",
+      "startMs": 3107,
+      "endMs": 3307
+    },
+    {
+      "text": "وتسعمية",
+      "startMs": 3387,
+      "endMs": 3947
+    },
+    {
+      "text": "واثنين",
+      "startMs": 4027,
+      "endMs": 4347
+    },
+    {
+      "text": "وثلاثين.",
+      "startMs": 4427,
+      "endMs": 4907
+    },
+    {
+      "text": "وهذا",
+      "startMs": 5387,
+      "endMs": 5787
+    },
+    {
+      "text": "هو",
+      "startMs": 5867,
+      "endMs": 6107
+    },
+    {
+      "text": "يومنا",
+      "startMs": 6227,
+      "endMs": 6547
+    },
+    {
+      "text": "الوطني.",
+      "startMs": 6587,
+      "endMs": 7067
+    }
+  ]
+}

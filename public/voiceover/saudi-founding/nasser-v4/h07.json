@@ -1,0 +1,25 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "المملكة العربية السعودية.",
+  "durationMs": 2050,
+  "words": [
+    {
+      "text": "المملكة",
+      "startMs": 70,
+      "endMs": 550
+    },
+    {
+      "text": "العربية",
+      "startMs": 630,
+      "endMs": 1270
+    },
+    {
+      "text": "السعودية.",
+      "startMs": 1310,
+      "endMs": 1990
+    }
+  ]
+}

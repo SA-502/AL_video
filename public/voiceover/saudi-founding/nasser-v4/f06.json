@@ -1,0 +1,110 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وفي عام ألف وتسعمية وأربعة وعشرين، اتجه للحجاز. الطايف أول، وبعدها مكة المكرمة. ودخلها عبدالعزيز بلباس الإحرام، مثل أي معتمر.",
+  "durationMs": 10330,
+  "words": [
+    {
+      "text": "وفي",
+      "startMs": 70,
+      "endMs": 190
+    },
+    {
+      "text": "عام",
+      "startMs": 310,
+      "endMs": 430
+    },
+    {
+      "text": "ألف",
+      "startMs": 470,
+      "endMs": 590
+    },
+    {
+      "text": "وتسعمية",
+      "startMs": 750,
+      "endMs": 1230
+    },
+    {
+      "text": "وأربعة",
+      "startMs": 1310,
+      "endMs": 1630
+    },
+    {
+      "text": "وعشرين،",
+      "startMs": 1710,
+      "endMs": 2110
+    },
+    {
+      "text": "اتجه",
+      "startMs": 2510,
+      "endMs": 2830
+    },
+    {
+      "text": "للحجاز.",
+      "startMs": 2870,
+      "endMs": 3470
+    },
+    {
+      "text": "الطايف",
+      "startMs": 3790,
+      "endMs": 4270
+    },
+    {
+      "text": "أول،",
+      "startMs": 4310,
+      "endMs": 4670
+    },
+    {
+      "text": "وبعدها",
+      "startMs": 4910,
+      "endMs": 5470
+    },
+    {
+      "text": "مكة",
+      "startMs": 5550,
+      "endMs": 5870
+    },
+    {
+      "text": "المكرمة.",
+      "startMs": 5990,
+      "endMs": 6510
+    },
+    {
+      "text": "ودخلها",
+      "startMs": 6870,
+      "endMs": 7230
+    },
+    {
+      "text": "عبدالعزيز",
+      "startMs": 7310,
+      "endMs": 8030
+    },
+    {
+      "text": "بلباس",
+      "startMs": 8150,
+      "endMs": 8510
+    },
+    {
+      "text": "الإحرام،",
+      "startMs": 8550,
+      "endMs": 8990
+    },
+    {
+      "text": "مثل",
+      "startMs": 9390,
+      "endMs": 9550
+    },
+    {
+      "text": "أي",
+      "startMs": 9590,
+      "endMs": 9710
+    },
+    {
+      "text": "معتمر.",
+      "startMs": 9790,
+      "endMs": 10270
+    }
+  ]
+}

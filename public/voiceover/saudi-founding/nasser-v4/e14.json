@@ -1,0 +1,115 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "معركة قصيرة، عند الباب، وانتهت بمقتل عجلان. ولين اليوم، فيه رأس رمح مغروس في باب المصْمَك، يقولون إنه من ذاك الصباح.",
+  "durationMs": 9450,
+  "words": [
+    {
+      "text": "معركة",
+      "startMs": 70,
+      "endMs": 430
+    },
+    {
+      "text": "قصيرة،",
+      "startMs": 550,
+      "endMs": 910
+    },
+    {
+      "text": "عند",
+      "startMs": 1190,
+      "endMs": 1390
+    },
+    {
+      "text": "الباب،",
+      "startMs": 1430,
+      "endMs": 1790
+    },
+    {
+      "text": "وانتهت",
+      "startMs": 2070,
+      "endMs": 2630
+    },
+    {
+      "text": "بمقتل",
+      "startMs": 2670,
+      "endMs": 3150
+    },
+    {
+      "text": "عجلان.",
+      "startMs": 3230,
+      "endMs": 3630
+    },
+    {
+      "text": "ولين",
+      "startMs": 3950,
+      "endMs": 4190
+    },
+    {
+      "text": "اليوم،",
+      "startMs": 4310,
+      "endMs": 4590
+    },
+    {
+      "text": "فيه",
+      "startMs": 4910,
+      "endMs": 5030
+    },
+    {
+      "text": "رأس",
+      "startMs": 5070,
+      "endMs": 5310
+    },
+    {
+      "text": "رمح",
+      "startMs": 5390,
+      "endMs": 5630
+    },
+    {
+      "text": "مغروس",
+      "startMs": 5710,
+      "endMs": 6110
+    },
+    {
+      "text": "في",
+      "startMs": 6190,
+      "endMs": 6270
+    },
+    {
+      "text": "باب",
+      "startMs": 6350,
+      "endMs": 6510
+    },
+    {
+      "text": "المصمك،",
+      "startMs": 6630,
+      "endMs": 7070
+    },
+    {
+      "text": "يقولون",
+      "startMs": 7390,
+      "endMs": 7950
+    },
+    {
+      "text": "إنه",
+      "startMs": 8110,
+      "endMs": 8350
+    },
+    {
+      "text": "من",
+      "startMs": 8430,
+      "endMs": 8510
+    },
+    {
+      "text": "ذاك",
+      "startMs": 8630,
+      "endMs": 8790
+    },
+    {
+      "text": "الصباح.",
+      "startMs": 8830,
+      "endMs": 9390
+    }
+  ]
+}

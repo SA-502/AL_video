@@ -1,0 +1,50 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "أخذوه إلى مصر، وبعدها إلى إسطنبول… وهناك أعدموه.",
+  "durationMs": 4290,
+  "words": [
+    {
+      "text": "أخذوه",
+      "startMs": 70,
+      "endMs": 310
+    },
+    {
+      "text": "إلى",
+      "startMs": 390,
+      "endMs": 550
+    },
+    {
+      "text": "مصر،",
+      "startMs": 750,
+      "endMs": 950
+    },
+    {
+      "text": "وبعدها",
+      "startMs": 1310,
+      "endMs": 1750
+    },
+    {
+      "text": "إلى",
+      "startMs": 1830,
+      "endMs": 1910
+    },
+    {
+      "text": "إسطنبول…",
+      "startMs": 1990,
+      "endMs": 2550
+    },
+    {
+      "text": "وهناك",
+      "startMs": 2950,
+      "endMs": 3510
+    },
+    {
+      "text": "أعدموه.",
+      "startMs": 3750,
+      "endMs": 4230
+    }
+  ]
+}

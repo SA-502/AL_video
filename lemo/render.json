@@ -1,1 +1,1 @@
-{ "film": "dust", "video": "lemo-dust", "take": "nasser-v4", "output": "lemo-dust-v1", "machines": 19, "pieces": 6, "quality": "full", "save": "yes" }
+{ "film": "saudi-founding", "video": "saudi-founding", "take": "nasser-v4", "output": "saudi-founding-v1", "machines": 19, "pieces": 6, "size": "1920x1080", "q": "ssaa=1.25&dof=32", "save": "yes" }

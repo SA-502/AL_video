@@ -1,8 +1,8 @@
 {
   "task": "voice-test",
-  "video": "lemo-dust",
+  "video": "saudi-founding",
   "stability": 0.5,
   "voices": [
-    { "name": "nasser-v4", "id": "cFUFIbKkO2iZFwS8cRnY", "model": "eleven_v4", "seed": 20261214 }
+    { "name": "nasser-v4", "id": "cFUFIbKkO2iZFwS8cRnY", "model": "eleven_v4", "seed": 20261219 }
   ]
 }

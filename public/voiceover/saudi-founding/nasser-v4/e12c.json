@@ -1,0 +1,55 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وقبل الفجر بشوي، صلوا، وتجهزوا، وكل واحد عرف مكانه.",
+  "durationMs": 4650,
+  "words": [
+    {
+      "text": "وقبل",
+      "startMs": 70,
+      "endMs": 270
+    },
+    {
+      "text": "الفجر",
+      "startMs": 350,
+      "endMs": 670
+    },
+    {
+      "text": "بشوي،",
+      "startMs": 750,
+      "endMs": 1230
+    },
+    {
+      "text": "صلوا،",
+      "startMs": 1550,
+      "endMs": 1950
+    },
+    {
+      "text": "وتجهزوا،",
+      "startMs": 2190,
+      "endMs": 2910
+    },
+    {
+      "text": "وكل",
+      "startMs": 3150,
+      "endMs": 3470
+    },
+    {
+      "text": "واحد",
+      "startMs": 3590,
+      "endMs": 3870
+    },
+    {
+      "text": "عرف",
+      "startMs": 3990,
+      "endMs": 4110
+    },
+    {
+      "text": "مكانه.",
+      "startMs": 4310,
+      "endMs": 4590
+    }
+  ]
+}

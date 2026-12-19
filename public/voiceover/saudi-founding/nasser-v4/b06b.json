@@ -1,0 +1,95 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وفي بطن الوادي تحت الطُّرَيف، كان سوق الموسم: تجار من نجد والأحساء والحجاز، وخيل، وإبل، وتمر، وقماش.",
+  "durationMs": 8730,
+  "words": [
+    {
+      "text": "وفي",
+      "startMs": 70,
+      "endMs": 190
+    },
+    {
+      "text": "بطن",
+      "startMs": 270,
+      "endMs": 510
+    },
+    {
+      "text": "الوادي",
+      "startMs": 590,
+      "endMs": 990
+    },
+    {
+      "text": "تحت",
+      "startMs": 1070,
+      "endMs": 1310
+    },
+    {
+      "text": "الطريف،",
+      "startMs": 1390,
+      "endMs": 1870
+    },
+    {
+      "text": "كان",
+      "startMs": 2150,
+      "endMs": 2270
+    },
+    {
+      "text": "سوق",
+      "startMs": 2390,
+      "endMs": 2510
+    },
+    {
+      "text": "الموسم:",
+      "startMs": 2590,
+      "endMs": 3070
+    },
+    {
+      "text": "تجار",
+      "startMs": 3630,
+      "endMs": 3870
+    },
+    {
+      "text": "من",
+      "startMs": 3950,
+      "endMs": 4110
+    },
+    {
+      "text": "نجد",
+      "startMs": 4190,
+      "endMs": 4510
+    },
+    {
+      "text": "والأحساء",
+      "startMs": 4590,
+      "endMs": 5310
+    },
+    {
+      "text": "والحجاز،",
+      "startMs": 5430,
+      "endMs": 6030
+    },
+    {
+      "text": "وخيل،",
+      "startMs": 6430,
+      "endMs": 6830
+    },
+    {
+      "text": "وإبل،",
+      "startMs": 6990,
+      "endMs": 7390
+    },
+    {
+      "text": "وتمر،",
+      "startMs": 7550,
+      "endMs": 7950
+    },
+    {
+      "text": "وقماش.",
+      "startMs": 8110,
+      "endMs": 8670
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "والدِّرعيّة اللي تهدمت، رجعت أبراجها تنبني من جديد. والمصمك اللي بدأت عنده المعركة، صار اليوم متحف يزوره الناس.",
+  "durationMs": 8290,
+  "words": [
+    {
+      "text": "والدرعية",
+      "startMs": 70,
+      "endMs": 550
+    },
+    {
+      "text": "اللي",
+      "startMs": 577,
+      "endMs": 630
+    },
+    {
+      "text": "تهدمت،",
+      "startMs": 710,
+      "endMs": 1350
+    },
+    {
+      "text": "رجعت",
+      "startMs": 1590,
+      "endMs": 1910
+    },
+    {
+      "text": "أبراجها",
+      "startMs": 1990,
+      "endMs": 2470
+    },
+    {
+      "text": "تنبني",
+      "startMs": 2550,
+      "endMs": 2950
+    },
+    {
+      "text": "من",
+      "startMs": 3030,
+      "endMs": 3110
+    },
+    {
+      "text": "جديد.",
+      "startMs": 3190,
+      "endMs": 3510
+    },
+    {
+      "text": "والمصمك",
+      "startMs": 3790,
+      "endMs": 4390
+    },
+    {
+      "text": "اللي",
+      "startMs": 4430,
+      "endMs": 4550
+    },
+    {
+      "text": "بدأت",
+      "startMs": 4630,
+      "endMs": 4950
+    },
+    {
+      "text": "عنده",
+      "startMs": 5030,
+      "endMs": 5190
+    },
+    {
+      "text": "المعركة،",
+      "startMs": 5310,
+      "endMs": 5750
+    },
+    {
+      "text": "صار",
+      "startMs": 6150,
+      "endMs": 6390
+    },
+    {
+      "text": "اليوم",
+      "startMs": 6510,
+      "endMs": 6790
+    },
+    {
+      "text": "متحف",
+      "startMs": 6870,
+      "endMs": 7350
+    },
+    {
+      "text": "يزوره",
+      "startMs": 7430,
+      "endMs": 7750
+    },
+    {
+      "text": "الناس.",
+      "startMs": 7790,
+      "endMs": 8230
+    }
+  ]
+}

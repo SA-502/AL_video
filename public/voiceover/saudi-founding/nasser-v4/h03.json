@@ -1,0 +1,90 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وكل مرة كانت ترجع من نفس المكان: من رجال ما تركوا الحلم، حتى وهم بعيد عنه.",
+  "durationMs": 6210,
+  "words": [
+    {
+      "text": "وكل",
+      "startMs": 70,
+      "endMs": 310
+    },
+    {
+      "text": "مرة",
+      "startMs": 390,
+      "endMs": 710
+    },
+    {
+      "text": "كانت",
+      "startMs": 790,
+      "endMs": 1110
+    },
+    {
+      "text": "ترجع",
+      "startMs": 1190,
+      "endMs": 1510
+    },
+    {
+      "text": "من",
+      "startMs": 1590,
+      "endMs": 1670
+    },
+    {
+      "text": "نفس",
+      "startMs": 1790,
+      "endMs": 1910
+    },
+    {
+      "text": "المكان:",
+      "startMs": 1990,
+      "endMs": 2390
+    },
+    {
+      "text": "من",
+      "startMs": 2790,
+      "endMs": 2870
+    },
+    {
+      "text": "رجال",
+      "startMs": 2950,
+      "endMs": 3430
+    },
+    {
+      "text": "ما",
+      "startMs": 3510,
+      "endMs": 3590
+    },
+    {
+      "text": "تركوا",
+      "startMs": 3670,
+      "endMs": 3990
+    },
+    {
+      "text": "الحلم،",
+      "startMs": 4070,
+      "endMs": 4390
+    },
+    {
+      "text": "حتى",
+      "startMs": 4790,
+      "endMs": 5190
+    },
+    {
+      "text": "وهم",
+      "startMs": 5230,
+      "endMs": 5510
+    },
+    {
+      "text": "بعيد",
+      "startMs": 5590,
+      "endMs": 5910
+    },
+    {
+      "text": "عنه.",
+      "startMs": 5950,
+      "endMs": 6150
+    }
+  ]
+}

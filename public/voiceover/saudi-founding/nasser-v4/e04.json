@@ -1,0 +1,80 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وفي عام ألف وثلاثمية وتسعة عشر للهجرة، طلع من الكويت، ومعه قرابة أربعين رجل.",
+  "durationMs": 5850,
+  "words": [
+    {
+      "text": "وفي",
+      "startMs": 70,
+      "endMs": 190
+    },
+    {
+      "text": "عام",
+      "startMs": 310,
+      "endMs": 430
+    },
+    {
+      "text": "ألف",
+      "startMs": 510,
+      "endMs": 670
+    },
+    {
+      "text": "وثلاثمية",
+      "startMs": 750,
+      "endMs": 1230
+    },
+    {
+      "text": "وتسعة",
+      "startMs": 1310,
+      "endMs": 1790
+    },
+    {
+      "text": "عشر",
+      "startMs": 1870,
+      "endMs": 1990
+    },
+    {
+      "text": "للهجرة،",
+      "startMs": 2030,
+      "endMs": 2510
+    },
+    {
+      "text": "طلع",
+      "startMs": 2950,
+      "endMs": 3070
+    },
+    {
+      "text": "من",
+      "startMs": 3150,
+      "endMs": 3230
+    },
+    {
+      "text": "الكويت،",
+      "startMs": 3310,
+      "endMs": 3710
+    },
+    {
+      "text": "ومعه",
+      "startMs": 3990,
+      "endMs": 4270
+    },
+    {
+      "text": "قرابة",
+      "startMs": 4350,
+      "endMs": 4830
+    },
+    {
+      "text": "أربعين",
+      "startMs": 4910,
+      "endMs": 5390
+    },
+    {
+      "text": "رجل.",
+      "startMs": 5470,
+      "endMs": 5790
+    }
+  ]
+}

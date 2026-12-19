@@ -1,0 +1,100 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وهناك كبر عبدالعزيز. يشوف السفن والتجار في الميناء، ويسمع أخبار نجد من القوافل… ويحلم بيوم يرجع فيه للرياض.",
+  "durationMs": 9290,
+  "words": [
+    {
+      "text": "وهناك",
+      "startMs": 70,
+      "endMs": 510
+    },
+    {
+      "text": "كبر",
+      "startMs": 830,
+      "endMs": 1070
+    },
+    {
+      "text": "عبدالعزيز.",
+      "startMs": 1150,
+      "endMs": 1870
+    },
+    {
+      "text": "يشوف",
+      "startMs": 2190,
+      "endMs": 2430
+    },
+    {
+      "text": "السفن",
+      "startMs": 2510,
+      "endMs": 2990
+    },
+    {
+      "text": "والتجار",
+      "startMs": 3070,
+      "endMs": 3630
+    },
+    {
+      "text": "في",
+      "startMs": 3670,
+      "endMs": 3710
+    },
+    {
+      "text": "الميناء،",
+      "startMs": 3830,
+      "endMs": 4190
+    },
+    {
+      "text": "ويسمع",
+      "startMs": 4590,
+      "endMs": 4910
+    },
+    {
+      "text": "أخبار",
+      "startMs": 4990,
+      "endMs": 5390
+    },
+    {
+      "text": "نجد",
+      "startMs": 5470,
+      "endMs": 5710
+    },
+    {
+      "text": "من",
+      "startMs": 5790,
+      "endMs": 5870
+    },
+    {
+      "text": "القوافل…",
+      "startMs": 5950,
+      "endMs": 6510
+    },
+    {
+      "text": "ويحلم",
+      "startMs": 6990,
+      "endMs": 7470
+    },
+    {
+      "text": "بيوم",
+      "startMs": 7550,
+      "endMs": 7950
+    },
+    {
+      "text": "يرجع",
+      "startMs": 8030,
+      "endMs": 8430
+    },
+    {
+      "text": "فيه",
+      "startMs": 8510,
+      "endMs": 8670
+    },
+    {
+      "text": "للرياض.",
+      "startMs": 8750,
+      "endMs": 9230
+    }
+  ]
+}

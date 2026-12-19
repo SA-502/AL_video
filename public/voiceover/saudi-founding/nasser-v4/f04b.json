@@ -1,0 +1,100 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وفي هالسنين، بدأ يوطّن البادية في هِجَر، قرى جديدة فيها زراعة وآبار ومساجد، وصار أهلها من أهم رجاله.",
+  "durationMs": 8290,
+  "words": [
+    {
+      "text": "وفي",
+      "startMs": 70,
+      "endMs": 150
+    },
+    {
+      "text": "هالسنين،",
+      "startMs": 190,
+      "endMs": 710
+    },
+    {
+      "text": "بدأ",
+      "startMs": 1070,
+      "endMs": 1190
+    },
+    {
+      "text": "يوطّن",
+      "startMs": 1310,
+      "endMs": 1630
+    },
+    {
+      "text": "البادية",
+      "startMs": 1670,
+      "endMs": 2070
+    },
+    {
+      "text": "في",
+      "startMs": 2150,
+      "endMs": 2230
+    },
+    {
+      "text": "هجر،",
+      "startMs": 2310,
+      "endMs": 2630
+    },
+    {
+      "text": "قرى",
+      "startMs": 2950,
+      "endMs": 3110
+    },
+    {
+      "text": "جديدة",
+      "startMs": 3190,
+      "endMs": 3670
+    },
+    {
+      "text": "فيها",
+      "startMs": 3830,
+      "endMs": 4070
+    },
+    {
+      "text": "زراعة",
+      "startMs": 4150,
+      "endMs": 4710
+    },
+    {
+      "text": "وآبار",
+      "startMs": 4790,
+      "endMs": 5430
+    },
+    {
+      "text": "ومساجد،",
+      "startMs": 5550,
+      "endMs": 6150
+    },
+    {
+      "text": "وصار",
+      "startMs": 6430,
+      "endMs": 6710
+    },
+    {
+      "text": "أهلها",
+      "startMs": 6870,
+      "endMs": 7190
+    },
+    {
+      "text": "من",
+      "startMs": 7270,
+      "endMs": 7350
+    },
+    {
+      "text": "أهم",
+      "startMs": 7430,
+      "endMs": 7750
+    },
+    {
+      "text": "رجاله.",
+      "startMs": 7830,
+      "endMs": 8230
+    }
+  ]
+}

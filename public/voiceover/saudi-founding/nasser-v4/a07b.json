@@ -1,0 +1,65 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وأطول هالمواجهات كانت مع الرياض، القريبة منها، وأميرها دهام بن دوّاس.",
+  "durationMs": 6130,
+  "words": [
+    {
+      "text": "وأطول",
+      "startMs": 70,
+      "endMs": 550
+    },
+    {
+      "text": "هالمواجهات",
+      "startMs": 590,
+      "endMs": 1430
+    },
+    {
+      "text": "كانت",
+      "startMs": 1670,
+      "endMs": 1990
+    },
+    {
+      "text": "مع",
+      "startMs": 2070,
+      "endMs": 2150
+    },
+    {
+      "text": "الرياض،",
+      "startMs": 2190,
+      "endMs": 2630
+    },
+    {
+      "text": "القريبة",
+      "startMs": 2870,
+      "endMs": 3270
+    },
+    {
+      "text": "منها،",
+      "startMs": 3390,
+      "endMs": 3590
+    },
+    {
+      "text": "وأميرها",
+      "startMs": 3990,
+      "endMs": 4550
+    },
+    {
+      "text": "دهام",
+      "startMs": 4870,
+      "endMs": 5350
+    },
+    {
+      "text": "بن",
+      "startMs": 5430,
+      "endMs": 5510
+    },
+    {
+      "text": "دواس.",
+      "startMs": 5590,
+      "endMs": 6070
+    }
+  ]
+}

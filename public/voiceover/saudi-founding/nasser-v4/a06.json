@@ -1,0 +1,105 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وفي عام ألف وسبعمية وأربعة وأربعين، وصل الدِّرعيّة الشيخ محمد بن عبدالوهاب، والتقى بالإمام، واتفقوا على نشر العلم والدعوة.",
+  "durationMs": 9290,
+  "words": [
+    {
+      "text": "وفي",
+      "startMs": 70,
+      "endMs": 190
+    },
+    {
+      "text": "عام",
+      "startMs": 310,
+      "endMs": 430
+    },
+    {
+      "text": "ألف",
+      "startMs": 510,
+      "endMs": 750
+    },
+    {
+      "text": "وسبعمية",
+      "startMs": 830,
+      "endMs": 1390
+    },
+    {
+      "text": "وأربعة",
+      "startMs": 1470,
+      "endMs": 1870
+    },
+    {
+      "text": "وأربعين،",
+      "startMs": 1950,
+      "endMs": 2430
+    },
+    {
+      "text": "وصل",
+      "startMs": 2910,
+      "endMs": 3070
+    },
+    {
+      "text": "الدرعية",
+      "startMs": 3150,
+      "endMs": 3630
+    },
+    {
+      "text": "الشيخ",
+      "startMs": 3710,
+      "endMs": 4030
+    },
+    {
+      "text": "محمد",
+      "startMs": 4110,
+      "endMs": 4590
+    },
+    {
+      "text": "بن",
+      "startMs": 4670,
+      "endMs": 4750
+    },
+    {
+      "text": "عبدالوهاب،",
+      "startMs": 4830,
+      "endMs": 5470
+    },
+    {
+      "text": "والتقى",
+      "startMs": 5750,
+      "endMs": 6150
+    },
+    {
+      "text": "بالإمام،",
+      "startMs": 6190,
+      "endMs": 6590
+    },
+    {
+      "text": "واتفقوا",
+      "startMs": 7150,
+      "endMs": 7630
+    },
+    {
+      "text": "على",
+      "startMs": 7710,
+      "endMs": 7870
+    },
+    {
+      "text": "نشر",
+      "startMs": 7950,
+      "endMs": 8190
+    },
+    {
+      "text": "العلم",
+      "startMs": 8270,
+      "endMs": 8670
+    },
+    {
+      "text": "والدعوة.",
+      "startMs": 8790,
+      "endMs": 9230
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "أسرة كاملة تركت بيتها وبلدها ورا ظهرها. وبين الأطفال، ولد اسمه عبدالعزيز.",
+  "durationMs": 6450,
+  "words": [
+    {
+      "text": "أسرة",
+      "startMs": 70,
+      "endMs": 310
+    },
+    {
+      "text": "كاملة",
+      "startMs": 390,
+      "endMs": 790
+    },
+    {
+      "text": "تركت",
+      "startMs": 1030,
+      "endMs": 1430
+    },
+    {
+      "text": "بيتها",
+      "startMs": 1510,
+      "endMs": 1990
+    },
+    {
+      "text": "وبلدها",
+      "startMs": 2070,
+      "endMs": 2710
+    },
+    {
+      "text": "ورا",
+      "startMs": 2790,
+      "endMs": 3030
+    },
+    {
+      "text": "ظهرها.",
+      "startMs": 3190,
+      "endMs": 3510
+    },
+    {
+      "text": "وبين",
+      "startMs": 3830,
+      "endMs": 4070
+    },
+    {
+      "text": "الأطفال،",
+      "startMs": 4150,
+      "endMs": 4710
+    },
+    {
+      "text": "ولد",
+      "startMs": 5070,
+      "endMs": 5190
+    },
+    {
+      "text": "اسمه",
+      "startMs": 5270,
+      "endMs": 5590
+    },
+    {
+      "text": "عبدالعزيز.",
+      "startMs": 5670,
+      "endMs": 6390
+    }
+  ]
+}

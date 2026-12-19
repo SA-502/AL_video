@@ -1,0 +1,65 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "كانت فرصة. بس الإمدادات وصلت للجيش من جديد، والحصار رجع أقوى.",
+  "durationMs": 5450,
+  "words": [
+    {
+      "text": "كانت",
+      "startMs": 70,
+      "endMs": 350
+    },
+    {
+      "text": "فرصة.",
+      "startMs": 430,
+      "endMs": 750
+    },
+    {
+      "text": "بس",
+      "startMs": 1230,
+      "endMs": 1310
+    },
+    {
+      "text": "الإمدادات",
+      "startMs": 1390,
+      "endMs": 2030
+    },
+    {
+      "text": "وصلت",
+      "startMs": 2150,
+      "endMs": 2430
+    },
+    {
+      "text": "للجيش",
+      "startMs": 2470,
+      "endMs": 2910
+    },
+    {
+      "text": "من",
+      "startMs": 2990,
+      "endMs": 3070
+    },
+    {
+      "text": "جديد،",
+      "startMs": 3150,
+      "endMs": 3550
+    },
+    {
+      "text": "والحصار",
+      "startMs": 3870,
+      "endMs": 4430
+    },
+    {
+      "text": "رجع",
+      "startMs": 4670,
+      "endMs": 4990
+    },
+    {
+      "text": "أقوى.",
+      "startMs": 5070,
+      "endMs": 5390
+    }
+  ]
+}

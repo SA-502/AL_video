@@ -1,0 +1,105 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وصار اسم الدولة: مملكة الحجاز ونجد وملحقاتها. وفي عام ألف وتسعمية وسبعة وعشرين، اعترفت بريطانيا باستقلالها في معاهدة جدة.",
+  "durationMs": 9210,
+  "words": [
+    {
+      "text": "وصار",
+      "startMs": 70,
+      "endMs": 350
+    },
+    {
+      "text": "اسم",
+      "startMs": 470,
+      "endMs": 590
+    },
+    {
+      "text": "الدولة:",
+      "startMs": 630,
+      "endMs": 1070
+    },
+    {
+      "text": "مملكة",
+      "startMs": 1350,
+      "endMs": 1790
+    },
+    {
+      "text": "الحجاز",
+      "startMs": 1870,
+      "endMs": 2350
+    },
+    {
+      "text": "ونجد",
+      "startMs": 2430,
+      "endMs": 2830
+    },
+    {
+      "text": "وملحقاتها.",
+      "startMs": 2910,
+      "endMs": 3630
+    },
+    {
+      "text": "وفي",
+      "startMs": 3990,
+      "endMs": 4110
+    },
+    {
+      "text": "عام",
+      "startMs": 4230,
+      "endMs": 4350
+    },
+    {
+      "text": "ألف",
+      "startMs": 4390,
+      "endMs": 4510
+    },
+    {
+      "text": "وتسعمية",
+      "startMs": 4670,
+      "endMs": 5150
+    },
+    {
+      "text": "وسبعة",
+      "startMs": 5230,
+      "endMs": 5470
+    },
+    {
+      "text": "وعشرين،",
+      "startMs": 5550,
+      "endMs": 5950
+    },
+    {
+      "text": "اعترفت",
+      "startMs": 6270,
+      "endMs": 6750
+    },
+    {
+      "text": "بريطانيا",
+      "startMs": 7030,
+      "endMs": 7310
+    },
+    {
+      "text": "باستقلالها",
+      "startMs": 7350,
+      "endMs": 8030
+    },
+    {
+      "text": "في",
+      "startMs": 8110,
+      "endMs": 8190
+    },
+    {
+      "text": "معاهدة",
+      "startMs": 8270,
+      "endMs": 8750
+    },
+    {
+      "text": "جدة.",
+      "startMs": 8830,
+      "endMs": 9150
+    }
+  ]
+}

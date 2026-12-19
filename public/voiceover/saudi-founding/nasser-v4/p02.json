@@ -1,0 +1,75 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "كل بلدة لها أمير، وكل أمير له سور. وبين البلدة والثانية مسافة… وخوف.",
+  "durationMs": 7170,
+  "words": [
+    {
+      "text": "كل",
+      "startMs": 70,
+      "endMs": 310
+    },
+    {
+      "text": "بلدة",
+      "startMs": 430,
+      "endMs": 710
+    },
+    {
+      "text": "لها",
+      "startMs": 870,
+      "endMs": 1110
+    },
+    {
+      "text": "أمير،",
+      "startMs": 1190,
+      "endMs": 1510
+    },
+    {
+      "text": "وكل",
+      "startMs": 1910,
+      "endMs": 2150
+    },
+    {
+      "text": "أمير",
+      "startMs": 2190,
+      "endMs": 2550
+    },
+    {
+      "text": "له",
+      "startMs": 2790,
+      "endMs": 2950
+    },
+    {
+      "text": "سور.",
+      "startMs": 3030,
+      "endMs": 3350
+    },
+    {
+      "text": "وبين",
+      "startMs": 3830,
+      "endMs": 4150
+    },
+    {
+      "text": "البلدة",
+      "startMs": 4190,
+      "endMs": 4550
+    },
+    {
+      "text": "والثانية",
+      "startMs": 4670,
+      "endMs": 5190
+    },
+    {
+      "text": "مسافة…",
+      "startMs": 5430,
+      "endMs": 6070
+    },
+    {
+      "text": "وخوف.",
+      "startMs": 6670,
+      "endMs": 7110
+    }
+  ]
+}

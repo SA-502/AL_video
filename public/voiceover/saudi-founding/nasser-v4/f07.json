@@ -1,0 +1,65 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وفي نهاية ألف وتسعمية وخمسة وعشرين، سلّمت المدينة المنورة، وسلّمت جدة.",
+  "durationMs": 5210,
+  "words": [
+    {
+      "text": "وفي",
+      "startMs": 70,
+      "endMs": 190
+    },
+    {
+      "text": "نهاية",
+      "startMs": 230,
+      "endMs": 670
+    },
+    {
+      "text": "ألف",
+      "startMs": 710,
+      "endMs": 830
+    },
+    {
+      "text": "وتسعمية",
+      "startMs": 910,
+      "endMs": 1390
+    },
+    {
+      "text": "وخمسة",
+      "startMs": 1510,
+      "endMs": 1750
+    },
+    {
+      "text": "وعشرين،",
+      "startMs": 1790,
+      "endMs": 2190
+    },
+    {
+      "text": "سلّمت",
+      "startMs": 2590,
+      "endMs": 2990
+    },
+    {
+      "text": "المدينة",
+      "startMs": 3110,
+      "endMs": 3390
+    },
+    {
+      "text": "المنورة،",
+      "startMs": 3470,
+      "endMs": 3950
+    },
+    {
+      "text": "وسلّمت",
+      "startMs": 4270,
+      "endMs": 4830
+    },
+    {
+      "text": "جدة.",
+      "startMs": 4870,
+      "endMs": 5150
+    }
+  ]
+}

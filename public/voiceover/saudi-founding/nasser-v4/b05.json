@@ -1,0 +1,90 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وفي عام ألف وثمانمية وثلاثة، جا بعده ابنه، الإمام سعود بن عبدالعزيز. والناس لقبوه: سعود الكبير.",
+  "durationMs": 7770,
+  "words": [
+    {
+      "text": "وفي",
+      "startMs": 70,
+      "endMs": 190
+    },
+    {
+      "text": "عام",
+      "startMs": 270,
+      "endMs": 430
+    },
+    {
+      "text": "ألف",
+      "startMs": 510,
+      "endMs": 750
+    },
+    {
+      "text": "وثمانمية",
+      "startMs": 830,
+      "endMs": 1310
+    },
+    {
+      "text": "وثلاثة،",
+      "startMs": 1390,
+      "endMs": 1870
+    },
+    {
+      "text": "جا",
+      "startMs": 2270,
+      "endMs": 2350
+    },
+    {
+      "text": "بعده",
+      "startMs": 2430,
+      "endMs": 2830
+    },
+    {
+      "text": "ابنه،",
+      "startMs": 2910,
+      "endMs": 3230
+    },
+    {
+      "text": "الإمام",
+      "startMs": 3470,
+      "endMs": 3950
+    },
+    {
+      "text": "سعود",
+      "startMs": 4030,
+      "endMs": 4430
+    },
+    {
+      "text": "بن",
+      "startMs": 4510,
+      "endMs": 4590
+    },
+    {
+      "text": "عبدالعزيز.",
+      "startMs": 4710,
+      "endMs": 5310
+    },
+    {
+      "text": "والناس",
+      "startMs": 5710,
+      "endMs": 6030
+    },
+    {
+      "text": "لقبوه:",
+      "startMs": 6230,
+      "endMs": 6590
+    },
+    {
+      "text": "سعود",
+      "startMs": 6910,
+      "endMs": 7230
+    },
+    {
+      "text": "الكبير.",
+      "startMs": 7310,
+      "endMs": 7710
+    }
+  ]
+}

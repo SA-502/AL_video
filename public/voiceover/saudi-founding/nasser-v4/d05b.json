@@ -1,0 +1,80 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "حكم الإمام تركي عشر سنين تقريباً، ورجّع الأمن للطرق، وانضمت له البلدان من جديد.",
+  "durationMs": 6290,
+  "words": [
+    {
+      "text": "حكم",
+      "startMs": 70,
+      "endMs": 310
+    },
+    {
+      "text": "الإمام",
+      "startMs": 390,
+      "endMs": 710
+    },
+    {
+      "text": "تركي",
+      "startMs": 790,
+      "endMs": 1190
+    },
+    {
+      "text": "عشر",
+      "startMs": 1270,
+      "endMs": 1590
+    },
+    {
+      "text": "سنين",
+      "startMs": 1670,
+      "endMs": 1910
+    },
+    {
+      "text": "تقريباً،",
+      "startMs": 1990,
+      "endMs": 2470
+    },
+    {
+      "text": "ورجّع",
+      "startMs": 2910,
+      "endMs": 3270
+    },
+    {
+      "text": "الأمن",
+      "startMs": 3350,
+      "endMs": 3590
+    },
+    {
+      "text": "للطرق،",
+      "startMs": 3710,
+      "endMs": 4150
+    },
+    {
+      "text": "وانضمت",
+      "startMs": 4470,
+      "endMs": 4950
+    },
+    {
+      "text": "له",
+      "startMs": 5030,
+      "endMs": 5110
+    },
+    {
+      "text": "البلدان",
+      "startMs": 5190,
+      "endMs": 5670
+    },
+    {
+      "text": "من",
+      "startMs": 5750,
+      "endMs": 5830
+    },
+    {
+      "text": "جديد.",
+      "startMs": 5870,
+      "endMs": 6230
+    }
+  ]
+}

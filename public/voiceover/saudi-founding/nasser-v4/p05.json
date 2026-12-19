@@ -1,0 +1,115 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وهذي قصة كيف طلعت من هالبلدة الصغيرة دولة. وكيف سقطت، ورجعت، وسقطت، ورجعت من جديد… لين صار اسمها: المملكة العربية السعودية.",
+  "durationMs": 11890,
+  "words": [
+    {
+      "text": "وهذي",
+      "startMs": 70,
+      "endMs": 470
+    },
+    {
+      "text": "قصة",
+      "startMs": 630,
+      "endMs": 950
+    },
+    {
+      "text": "كيف",
+      "startMs": 1030,
+      "endMs": 1270
+    },
+    {
+      "text": "طلعت",
+      "startMs": 1350,
+      "endMs": 1670
+    },
+    {
+      "text": "من",
+      "startMs": 1750,
+      "endMs": 1830
+    },
+    {
+      "text": "هالبلدة",
+      "startMs": 1870,
+      "endMs": 2310
+    },
+    {
+      "text": "الصغيرة",
+      "startMs": 2350,
+      "endMs": 2870
+    },
+    {
+      "text": "دولة.",
+      "startMs": 3110,
+      "endMs": 3430
+    },
+    {
+      "text": "وكيف",
+      "startMs": 3950,
+      "endMs": 4150
+    },
+    {
+      "text": "سقطت،",
+      "startMs": 4230,
+      "endMs": 4710
+    },
+    {
+      "text": "ورجعت،",
+      "startMs": 5150,
+      "endMs": 5670
+    },
+    {
+      "text": "وسقطت،",
+      "startMs": 5990,
+      "endMs": 6630
+    },
+    {
+      "text": "ورجعت",
+      "startMs": 6990,
+      "endMs": 7430
+    },
+    {
+      "text": "من",
+      "startMs": 7510,
+      "endMs": 7590
+    },
+    {
+      "text": "جديد…",
+      "startMs": 7670,
+      "endMs": 7990
+    },
+    {
+      "text": "لين",
+      "startMs": 8430,
+      "endMs": 8550
+    },
+    {
+      "text": "صار",
+      "startMs": 8670,
+      "endMs": 8790
+    },
+    {
+      "text": "اسمها:",
+      "startMs": 8950,
+      "endMs": 9270
+    },
+    {
+      "text": "المملكة",
+      "startMs": 9830,
+      "endMs": 10310
+    },
+    {
+      "text": "العربية",
+      "startMs": 10390,
+      "endMs": 10950
+    },
+    {
+      "text": "السعودية.",
+      "startMs": 11190,
+      "endMs": 11830
+    }
+  ]
+}

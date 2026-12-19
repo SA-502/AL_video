@@ -1,0 +1,45 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "ثلاثين سنة. من السفر، والمعارك، والمفاوضات، والصبر.",
+  "durationMs": 4810,
+  "words": [
+    {
+      "text": "ثلاثين",
+      "startMs": 70,
+      "endMs": 430
+    },
+    {
+      "text": "سنة.",
+      "startMs": 590,
+      "endMs": 830
+    },
+    {
+      "text": "من",
+      "startMs": 1190,
+      "endMs": 1230
+    },
+    {
+      "text": "السفر،",
+      "startMs": 1310,
+      "endMs": 1870
+    },
+    {
+      "text": "والمعارك،",
+      "startMs": 2150,
+      "endMs": 2910
+    },
+    {
+      "text": "والمفاوضات،",
+      "startMs": 3030,
+      "endMs": 4030
+    },
+    {
+      "text": "والصبر.",
+      "startMs": 4310,
+      "endMs": 4750
+    }
+  ]
+}

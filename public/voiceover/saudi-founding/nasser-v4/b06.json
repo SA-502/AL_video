@@ -1,0 +1,125 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "لأن الدولة في عهده وصلت أوج اتساعها. صارت تحكم معظم شبه الجزيرة العربية، من الخليج إلى البحر الأحمر، ودخلت مكة والمدينة تحت حكمها.",
+  "durationMs": 10770,
+  "words": [
+    {
+      "text": "لأن",
+      "startMs": 70,
+      "endMs": 310
+    },
+    {
+      "text": "الدولة",
+      "startMs": 350,
+      "endMs": 710
+    },
+    {
+      "text": "في",
+      "startMs": 790,
+      "endMs": 870
+    },
+    {
+      "text": "عهده",
+      "startMs": 950,
+      "endMs": 1270
+    },
+    {
+      "text": "وصلت",
+      "startMs": 1350,
+      "endMs": 1830
+    },
+    {
+      "text": "أوج",
+      "startMs": 1910,
+      "endMs": 2150
+    },
+    {
+      "text": "اتساعها.",
+      "startMs": 2270,
+      "endMs": 2790
+    },
+    {
+      "text": "صارت",
+      "startMs": 3390,
+      "endMs": 3670
+    },
+    {
+      "text": "تحكم",
+      "startMs": 3870,
+      "endMs": 4070
+    },
+    {
+      "text": "معظم",
+      "startMs": 4150,
+      "endMs": 4550
+    },
+    {
+      "text": "شبه",
+      "startMs": 4670,
+      "endMs": 4790
+    },
+    {
+      "text": "الجزيرة",
+      "startMs": 4870,
+      "endMs": 5270
+    },
+    {
+      "text": "العربية،",
+      "startMs": 5310,
+      "endMs": 5750
+    },
+    {
+      "text": "من",
+      "startMs": 6150,
+      "endMs": 6230
+    },
+    {
+      "text": "الخليج",
+      "startMs": 6310,
+      "endMs": 6790
+    },
+    {
+      "text": "إلى",
+      "startMs": 7030,
+      "endMs": 7190
+    },
+    {
+      "text": "البحر",
+      "startMs": 7270,
+      "endMs": 7510
+    },
+    {
+      "text": "الأحمر،",
+      "startMs": 7590,
+      "endMs": 7990
+    },
+    {
+      "text": "ودخلت",
+      "startMs": 8390,
+      "endMs": 8950
+    },
+    {
+      "text": "مكة",
+      "startMs": 9150,
+      "endMs": 9350
+    },
+    {
+      "text": "والمدينة",
+      "startMs": 9390,
+      "endMs": 9990
+    },
+    {
+      "text": "تحت",
+      "startMs": 10070,
+      "endMs": 10310
+    },
+    {
+      "text": "حكمها.",
+      "startMs": 10470,
+      "endMs": 10710
+    }
+  ]
+}

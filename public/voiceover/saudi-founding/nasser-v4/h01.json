@@ -1,0 +1,85 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "من بلدة طين على ضفاف وادي حنيفة، لين دولة تمتد من الخليج إلى البحر الأحمر.",
+  "durationMs": 5970,
+  "words": [
+    {
+      "text": "من",
+      "startMs": 70,
+      "endMs": 230
+    },
+    {
+      "text": "بلدة",
+      "startMs": 350,
+      "endMs": 630
+    },
+    {
+      "text": "طين",
+      "startMs": 710,
+      "endMs": 1030
+    },
+    {
+      "text": "على",
+      "startMs": 1150,
+      "endMs": 1270
+    },
+    {
+      "text": "ضفاف",
+      "startMs": 1350,
+      "endMs": 1750
+    },
+    {
+      "text": "وادي",
+      "startMs": 1790,
+      "endMs": 2070
+    },
+    {
+      "text": "حنيفة،",
+      "startMs": 2110,
+      "endMs": 2550
+    },
+    {
+      "text": "لين",
+      "startMs": 3030,
+      "endMs": 3190
+    },
+    {
+      "text": "دولة",
+      "startMs": 3270,
+      "endMs": 3590
+    },
+    {
+      "text": "تمتد",
+      "startMs": 3710,
+      "endMs": 4070
+    },
+    {
+      "text": "من",
+      "startMs": 4150,
+      "endMs": 4230
+    },
+    {
+      "text": "الخليج",
+      "startMs": 4310,
+      "endMs": 4870
+    },
+    {
+      "text": "إلى",
+      "startMs": 4950,
+      "endMs": 5110
+    },
+    {
+      "text": "البحر",
+      "startMs": 5150,
+      "endMs": 5430
+    },
+    {
+      "text": "الأحمر.",
+      "startMs": 5550,
+      "endMs": 5910
+    }
+  ]
+}

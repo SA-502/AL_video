@@ -1,0 +1,125 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "حكم الإمام محمد بن سعود قرابة أربعين سنة. ولما توفي عام ألف وسبعمية وخمسة وستين، كانت الدِّرعيّة قد صارت عاصمة دولة… مو بلدة.",
+  "durationMs": 10210,
+  "words": [
+    {
+      "text": "حكم",
+      "startMs": 70,
+      "endMs": 390
+    },
+    {
+      "text": "الإمام",
+      "startMs": 470,
+      "endMs": 790
+    },
+    {
+      "text": "محمد",
+      "startMs": 870,
+      "endMs": 1270
+    },
+    {
+      "text": "بن",
+      "startMs": 1350,
+      "endMs": 1430
+    },
+    {
+      "text": "سعود",
+      "startMs": 1510,
+      "endMs": 1830
+    },
+    {
+      "text": "قرابة",
+      "startMs": 1910,
+      "endMs": 2390
+    },
+    {
+      "text": "أربعين",
+      "startMs": 2470,
+      "endMs": 2950
+    },
+    {
+      "text": "سنة.",
+      "startMs": 3030,
+      "endMs": 3270
+    },
+    {
+      "text": "ولما",
+      "startMs": 3670,
+      "endMs": 3910
+    },
+    {
+      "text": "توفي",
+      "startMs": 3950,
+      "endMs": 4390
+    },
+    {
+      "text": "عام",
+      "startMs": 4510,
+      "endMs": 4630
+    },
+    {
+      "text": "ألف",
+      "startMs": 4710,
+      "endMs": 4950
+    },
+    {
+      "text": "وسبعمية",
+      "startMs": 4990,
+      "endMs": 5510
+    },
+    {
+      "text": "وخمسة",
+      "startMs": 5590,
+      "endMs": 5910
+    },
+    {
+      "text": "وستين،",
+      "startMs": 5950,
+      "endMs": 6390
+    },
+    {
+      "text": "كانت",
+      "startMs": 6830,
+      "endMs": 7110
+    },
+    {
+      "text": "الدرعية",
+      "startMs": 7190,
+      "endMs": 7710
+    },
+    {
+      "text": "قد",
+      "startMs": 7750,
+      "endMs": 7910
+    },
+    {
+      "text": "صارت",
+      "startMs": 7990,
+      "endMs": 8390
+    },
+    {
+      "text": "عاصمة",
+      "startMs": 8430,
+      "endMs": 8950
+    },
+    {
+      "text": "دولة…",
+      "startMs": 9150,
+      "endMs": 9350
+    },
+    {
+      "text": "مو",
+      "startMs": 9670,
+      "endMs": 9750
+    },
+    {
+      "text": "بلدة.",
+      "startMs": 9870,
+      "endMs": 10150
+    }
+  ]
+}

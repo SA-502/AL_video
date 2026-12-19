@@ -1,0 +1,60 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "والدِّرعيّة صمدت. بأسوارها وأبراجها ونخلها ورجالها… صمدت قرابة ست شهور.",
+  "durationMs": 7010,
+  "words": [
+    {
+      "text": "والدرعية",
+      "startMs": 70,
+      "endMs": 710
+    },
+    {
+      "text": "صمدت.",
+      "startMs": 790,
+      "endMs": 1270
+    },
+    {
+      "text": "بأسوارها",
+      "startMs": 1670,
+      "endMs": 2470
+    },
+    {
+      "text": "وأبراجها",
+      "startMs": 2550,
+      "endMs": 3350
+    },
+    {
+      "text": "ونخلها",
+      "startMs": 3430,
+      "endMs": 4070
+    },
+    {
+      "text": "ورجالها…",
+      "startMs": 4150,
+      "endMs": 4790
+    },
+    {
+      "text": "صمدت",
+      "startMs": 5230,
+      "endMs": 5670
+    },
+    {
+      "text": "قرابة",
+      "startMs": 5750,
+      "endMs": 6230
+    },
+    {
+      "text": "ست",
+      "startMs": 6350,
+      "endMs": 6470
+    },
+    {
+      "text": "شهور.",
+      "startMs": 6630,
+      "endMs": 6950
+    }
+  ]
+}

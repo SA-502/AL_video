@@ -1,0 +1,80 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وبدأت البلدات المجاورة تنضم للدِّرعيّة، وحدة ورا الثانية. مرة بالاتفاق، ومرة بعد مواجهات طويلة.",
+  "durationMs": 8090,
+  "words": [
+    {
+      "text": "وبدأت",
+      "startMs": 70,
+      "endMs": 510
+    },
+    {
+      "text": "البلدات",
+      "startMs": 590,
+      "endMs": 1070
+    },
+    {
+      "text": "المجاورة",
+      "startMs": 1190,
+      "endMs": 1710
+    },
+    {
+      "text": "تنضم",
+      "startMs": 1870,
+      "endMs": 2270
+    },
+    {
+      "text": "للدرعية،",
+      "startMs": 2390,
+      "endMs": 2910
+    },
+    {
+      "text": "وحدة",
+      "startMs": 3470,
+      "endMs": 3710
+    },
+    {
+      "text": "ورا",
+      "startMs": 3870,
+      "endMs": 4030
+    },
+    {
+      "text": "الثانية.",
+      "startMs": 4070,
+      "endMs": 4510
+    },
+    {
+      "text": "مرة",
+      "startMs": 5030,
+      "endMs": 5150
+    },
+    {
+      "text": "بالاتفاق،",
+      "startMs": 5230,
+      "endMs": 5870
+    },
+    {
+      "text": "ومرة",
+      "startMs": 6230,
+      "endMs": 6590
+    },
+    {
+      "text": "بعد",
+      "startMs": 6670,
+      "endMs": 6910
+    },
+    {
+      "text": "مواجهات",
+      "startMs": 7150,
+      "endMs": 7550
+    },
+    {
+      "text": "طويلة.",
+      "startMs": 7630,
+      "endMs": 8030
+    }
+  ]
+}

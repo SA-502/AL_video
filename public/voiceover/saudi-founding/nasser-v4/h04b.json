@@ -1,0 +1,125 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وفي عام ألفين واثنين وعشرين، صدر أمر ملكي إن الثاني والعشرين من فبراير يكون يوم للتأسيس، نتذكر فيه البداية الأولى، قبل ثلاث قرون.",
+  "durationMs": 10170,
+  "words": [
+    {
+      "text": "وفي",
+      "startMs": 70,
+      "endMs": 190
+    },
+    {
+      "text": "عام",
+      "startMs": 310,
+      "endMs": 430
+    },
+    {
+      "text": "ألفين",
+      "startMs": 470,
+      "endMs": 750
+    },
+    {
+      "text": "واثنين",
+      "startMs": 830,
+      "endMs": 1070
+    },
+    {
+      "text": "وعشرين،",
+      "startMs": 1150,
+      "endMs": 1630
+    },
+    {
+      "text": "صدر",
+      "startMs": 2030,
+      "endMs": 2190
+    },
+    {
+      "text": "أمر",
+      "startMs": 2270,
+      "endMs": 2510
+    },
+    {
+      "text": "ملكي",
+      "startMs": 2630,
+      "endMs": 2990
+    },
+    {
+      "text": "إن",
+      "startMs": 3150,
+      "endMs": 3310
+    },
+    {
+      "text": "الثاني",
+      "startMs": 3390,
+      "endMs": 3710
+    },
+    {
+      "text": "والعشرين",
+      "startMs": 3790,
+      "endMs": 4190
+    },
+    {
+      "text": "من",
+      "startMs": 4270,
+      "endMs": 4350
+    },
+    {
+      "text": "فبراير",
+      "startMs": 4430,
+      "endMs": 4910
+    },
+    {
+      "text": "يكون",
+      "startMs": 5230,
+      "endMs": 5630
+    },
+    {
+      "text": "يوم",
+      "startMs": 5710,
+      "endMs": 5950
+    },
+    {
+      "text": "للتأسيس،",
+      "startMs": 6070,
+      "endMs": 6670
+    },
+    {
+      "text": "نتذكر",
+      "startMs": 7070,
+      "endMs": 7470
+    },
+    {
+      "text": "فيه",
+      "startMs": 7550,
+      "endMs": 7790
+    },
+    {
+      "text": "البداية",
+      "startMs": 7870,
+      "endMs": 8270
+    },
+    {
+      "text": "الأولى،",
+      "startMs": 8350,
+      "endMs": 8670
+    },
+    {
+      "text": "قبل",
+      "startMs": 9070,
+      "endMs": 9310
+    },
+    {
+      "text": "ثلاث",
+      "startMs": 9390,
+      "endMs": 9710
+    },
+    {
+      "text": "قرون.",
+      "startMs": 9790,
+      "endMs": 10110
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "الآبار تُحرس، والمزارع تُحرس، والسنة الطيبة ممكن تروح بغزوة وحدة.",
+  "durationMs": 5650,
+  "words": [
+    {
+      "text": "الآبار",
+      "startMs": 70,
+      "endMs": 550
+    },
+    {
+      "text": "تُحرس،",
+      "startMs": 630,
+      "endMs": 1110
+    },
+    {
+      "text": "والمزارع",
+      "startMs": 1390,
+      "endMs": 1990
+    },
+    {
+      "text": "تُحرس،",
+      "startMs": 2070,
+      "endMs": 2470
+    },
+    {
+      "text": "والسنة",
+      "startMs": 2870,
+      "endMs": 3190
+    },
+    {
+      "text": "الطيبة",
+      "startMs": 3310,
+      "endMs": 3750
+    },
+    {
+      "text": "ممكن",
+      "startMs": 3910,
+      "endMs": 4230
+    },
+    {
+      "text": "تروح",
+      "startMs": 4310,
+      "endMs": 4630
+    },
+    {
+      "text": "بغزوة",
+      "startMs": 4710,
+      "endMs": 5190
+    },
+    {
+      "text": "وحدة.",
+      "startMs": 5270,
+      "endMs": 5590
+    }
+  ]
+}

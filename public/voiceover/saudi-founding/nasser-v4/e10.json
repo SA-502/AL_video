@@ -1,0 +1,85 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "ليلة الخامس من شوال، ألف وثلاثمية وتسعة عشر. ليلة باردة من ليالي يناير. والرياض نايمة.",
+  "durationMs": 6890,
+  "words": [
+    {
+      "text": "ليلة",
+      "startMs": 70,
+      "endMs": 270
+    },
+    {
+      "text": "الخامس",
+      "startMs": 350,
+      "endMs": 750
+    },
+    {
+      "text": "من",
+      "startMs": 830,
+      "endMs": 910
+    },
+    {
+      "text": "شوال،",
+      "startMs": 990,
+      "endMs": 1470
+    },
+    {
+      "text": "ألف",
+      "startMs": 1590,
+      "endMs": 1790
+    },
+    {
+      "text": "وثلاثمية",
+      "startMs": 1870,
+      "endMs": 2350
+    },
+    {
+      "text": "وتسعة",
+      "startMs": 2430,
+      "endMs": 2830
+    },
+    {
+      "text": "عشر.",
+      "startMs": 2910,
+      "endMs": 3230
+    },
+    {
+      "text": "ليلة",
+      "startMs": 3710,
+      "endMs": 3950
+    },
+    {
+      "text": "باردة",
+      "startMs": 4110,
+      "endMs": 4430
+    },
+    {
+      "text": "من",
+      "startMs": 4510,
+      "endMs": 4590
+    },
+    {
+      "text": "ليالي",
+      "startMs": 4670,
+      "endMs": 4990
+    },
+    {
+      "text": "يناير.",
+      "startMs": 5150,
+      "endMs": 5550
+    },
+    {
+      "text": "والرياض",
+      "startMs": 5870,
+      "endMs": 6350
+    },
+    {
+      "text": "نايمة.",
+      "startMs": 6430,
+      "endMs": 6830
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "بس الرياض كانت البداية بس. وقدام عبدالعزيز أرض واسعة، وقبايل كثيرة، وخصوم أقوياء.",
+  "durationMs": 7090,
+  "words": [
+    {
+      "text": "بس",
+      "startMs": 70,
+      "endMs": 150
+    },
+    {
+      "text": "الرياض",
+      "startMs": 190,
+      "endMs": 710
+    },
+    {
+      "text": "كانت",
+      "startMs": 870,
+      "endMs": 1190
+    },
+    {
+      "text": "البداية",
+      "startMs": 1230,
+      "endMs": 1670
+    },
+    {
+      "text": "بس.",
+      "startMs": 1830,
+      "endMs": 1990
+    },
+    {
+      "text": "وقدام",
+      "startMs": 2270,
+      "endMs": 2710
+    },
+    {
+      "text": "عبدالعزيز",
+      "startMs": 2830,
+      "endMs": 3510
+    },
+    {
+      "text": "أرض",
+      "startMs": 3550,
+      "endMs": 3830
+    },
+    {
+      "text": "واسعة،",
+      "startMs": 3910,
+      "endMs": 4390
+    },
+    {
+      "text": "وقبايل",
+      "startMs": 4630,
+      "endMs": 5190
+    },
+    {
+      "text": "كثيرة،",
+      "startMs": 5270,
+      "endMs": 5750
+    },
+    {
+      "text": "وخصوم",
+      "startMs": 5990,
+      "endMs": 6470
+    },
+    {
+      "text": "أقوياء.",
+      "startMs": 6550,
+      "endMs": 7030
+    }
+  ]
+}

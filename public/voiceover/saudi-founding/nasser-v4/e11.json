@@ -1,0 +1,95 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "ترك بعض رجاله برا البلد مع الركايب، ودخل بالباقين في الظلام، لين وصلوا قريب من قصر المصْمَك.",
+  "durationMs": 6570,
+  "words": [
+    {
+      "text": "ترك",
+      "startMs": 70,
+      "endMs": 190
+    },
+    {
+      "text": "بعض",
+      "startMs": 270,
+      "endMs": 510
+    },
+    {
+      "text": "رجاله",
+      "startMs": 550,
+      "endMs": 910
+    },
+    {
+      "text": "برا",
+      "startMs": 1030,
+      "endMs": 1150
+    },
+    {
+      "text": "البلد",
+      "startMs": 1190,
+      "endMs": 1470
+    },
+    {
+      "text": "مع",
+      "startMs": 1550,
+      "endMs": 1630
+    },
+    {
+      "text": "الركايب،",
+      "startMs": 1670,
+      "endMs": 2270
+    },
+    {
+      "text": "ودخل",
+      "startMs": 2630,
+      "endMs": 2910
+    },
+    {
+      "text": "بالباقين",
+      "startMs": 2990,
+      "endMs": 3470
+    },
+    {
+      "text": "في",
+      "startMs": 3550,
+      "endMs": 3630
+    },
+    {
+      "text": "الظلام،",
+      "startMs": 3670,
+      "endMs": 4030
+    },
+    {
+      "text": "لين",
+      "startMs": 4350,
+      "endMs": 4590
+    },
+    {
+      "text": "وصلوا",
+      "startMs": 4750,
+      "endMs": 4990
+    },
+    {
+      "text": "قريب",
+      "startMs": 5070,
+      "endMs": 5470
+    },
+    {
+      "text": "من",
+      "startMs": 5550,
+      "endMs": 5630
+    },
+    {
+      "text": "قصر",
+      "startMs": 5790,
+      "endMs": 5950
+    },
+    {
+      "text": "المصمك.",
+      "startMs": 6070,
+      "endMs": 6510
+    }
+  ]
+}

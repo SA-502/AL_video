@@ -1,0 +1,34 @@
+# Publish a finished video from a workflow run's artifact on the Videos page (Releases → "videos"), full quality.
+# For videos too big for git (> 95 MB), whose repository copy was re-encoded smaller.
+# Run: edit requests/publish-artifact.json ({"run_id": 123, "artifact": "video", "name": "x.mp4"}) and push (any branch),
+# or Actions → Publish artifact → Run workflow.
+name: Publish artifact
+on:
+  push:
+    paths: [requests/publish-artifact.json]
+  workflow_dispatch:
+    inputs:
+      run_id: { description: "Run id that made the artifact", required: true }
+      artifact: { description: "Artifact name", default: "video" }
+      name: { description: "File name on the Videos page (e.g. saudi-founding-v1.mp4)", required: true }
+permissions:
+  contents: write
+  actions: read
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "requests\nscripts" }
+      - id: req
+        env: { I_RUN: "${{ inputs.run_id }}", I_ART: "${{ inputs.artifact }}", I_NAME: "${{ inputs.name }}" }
+        run: |
+          if [ -z "$I_RUN" ]; then f=requests/publish-artifact.json; I_RUN=$(jq -r .run_id $f); I_ART=$(jq -r '.artifact // "video"' $f); I_NAME=$(jq -r .name $f); fi
+          { echo "run=$I_RUN"; echo "art=${I_ART:-video}"; echo "name=$I_NAME"; } | tee -a "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with: { name: "${{ steps.req.outputs.art }}", run-id: "${{ steps.req.outputs.run }}", github-token: "${{ github.token }}", path: dl }
+      - env: { GH_TOKEN: "${{ github.token }}", NAME: "${{ steps.req.outputs.name }}" }
+        run: |
+          f=$(find dl -name '*.mp4' | head -1); [ -n "$f" ] || { echo "no mp4 in the artifact"; exit 1; }
+          mkdir -p out; mv "$f" "out/$NAME"; ls -la out
+          bash scripts/publish-video.sh "out/$NAME"

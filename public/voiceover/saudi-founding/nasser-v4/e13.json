@@ -1,0 +1,50 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "ومع طلوع الشمس، انفتح باب المصْمَك… وبدأت المعركة.",
+  "durationMs": 4450,
+  "words": [
+    {
+      "text": "ومع",
+      "startMs": 70,
+      "endMs": 230
+    },
+    {
+      "text": "طلوع",
+      "startMs": 310,
+      "endMs": 550
+    },
+    {
+      "text": "الشمس،",
+      "startMs": 630,
+      "endMs": 1110
+    },
+    {
+      "text": "انفتح",
+      "startMs": 1550,
+      "endMs": 1990
+    },
+    {
+      "text": "باب",
+      "startMs": 2070,
+      "endMs": 2230
+    },
+    {
+      "text": "المصمك…",
+      "startMs": 2310,
+      "endMs": 2870
+    },
+    {
+      "text": "وبدأت",
+      "startMs": 3350,
+      "endMs": 3830
+    },
+    {
+      "text": "المعركة.",
+      "startMs": 3950,
+      "endMs": 4390
+    }
+  ]
+}

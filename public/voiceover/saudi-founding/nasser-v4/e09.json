@@ -1,0 +1,40 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "ومع بداية شوال… تحركوا باتجاه الرياض.",
+  "durationMs": 3170,
+  "words": [
+    {
+      "text": "ومع",
+      "startMs": 70,
+      "endMs": 230
+    },
+    {
+      "text": "بداية",
+      "startMs": 350,
+      "endMs": 630
+    },
+    {
+      "text": "شوال…",
+      "startMs": 710,
+      "endMs": 1190
+    },
+    {
+      "text": "تحركوا",
+      "startMs": 1510,
+      "endMs": 2070
+    },
+    {
+      "text": "باتجاه",
+      "startMs": 2150,
+      "endMs": 2630
+    },
+    {
+      "text": "الرياض.",
+      "startMs": 2670,
+      "endMs": 3110
+    }
+  ]
+}

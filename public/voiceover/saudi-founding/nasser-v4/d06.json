@@ -1,0 +1,135 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وبعده حكم ابنه، الإمام فيصل بن تركي. أُخذ أسير إلى مصر مرة، بس قدر يرجع، وحكم بعدها أكثر من عشرين سنة، واستقرت الدولة في عهده.",
+  "durationMs": 10730,
+  "words": [
+    {
+      "text": "وبعده",
+      "startMs": 70,
+      "endMs": 510
+    },
+    {
+      "text": "حكم",
+      "startMs": 670,
+      "endMs": 990
+    },
+    {
+      "text": "ابنه،",
+      "startMs": 1070,
+      "endMs": 1390
+    },
+    {
+      "text": "الإمام",
+      "startMs": 1630,
+      "endMs": 2030
+    },
+    {
+      "text": "فيصل",
+      "startMs": 2110,
+      "endMs": 2510
+    },
+    {
+      "text": "بن",
+      "startMs": 2590,
+      "endMs": 2670
+    },
+    {
+      "text": "تركي.",
+      "startMs": 2750,
+      "endMs": 3070
+    },
+    {
+      "text": "أُخذ",
+      "startMs": 3350,
+      "endMs": 3630
+    },
+    {
+      "text": "أسير",
+      "startMs": 3750,
+      "endMs": 4030
+    },
+    {
+      "text": "إلى",
+      "startMs": 4070,
+      "endMs": 4270
+    },
+    {
+      "text": "مصر",
+      "startMs": 4430,
+      "endMs": 4590
+    },
+    {
+      "text": "مرة،",
+      "startMs": 4670,
+      "endMs": 4990
+    },
+    {
+      "text": "بس",
+      "startMs": 5310,
+      "endMs": 5390
+    },
+    {
+      "text": "قدر",
+      "startMs": 5470,
+      "endMs": 5710
+    },
+    {
+      "text": "يرجع،",
+      "startMs": 5830,
+      "endMs": 6110
+    },
+    {
+      "text": "وحكم",
+      "startMs": 6550,
+      "endMs": 6910
+    },
+    {
+      "text": "بعدها",
+      "startMs": 6990,
+      "endMs": 7310
+    },
+    {
+      "text": "أكثر",
+      "startMs": 7390,
+      "endMs": 7790
+    },
+    {
+      "text": "من",
+      "startMs": 7870,
+      "endMs": 7950
+    },
+    {
+      "text": "عشرين",
+      "startMs": 8070,
+      "endMs": 8350
+    },
+    {
+      "text": "سنة،",
+      "startMs": 8510,
+      "endMs": 8750
+    },
+    {
+      "text": "واستقرت",
+      "startMs": 9110,
+      "endMs": 9710
+    },
+    {
+      "text": "الدولة",
+      "startMs": 9790,
+      "endMs": 10190
+    },
+    {
+      "text": "في",
+      "startMs": 10270,
+      "endMs": 10350
+    },
+    {
+      "text": "عهده.",
+      "startMs": 10390,
+      "endMs": 10670
+    }
+  ]
+}

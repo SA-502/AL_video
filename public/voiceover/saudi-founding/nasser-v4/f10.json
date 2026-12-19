@@ -1,0 +1,100 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وحتى بعد هذا كلّه، واجه تمرد من داخل صفوفه، وانتهى في معركة السَّبَلة، عام ألف وتسعمية وتسعة وعشرين.",
+  "durationMs": 7610,
+  "words": [
+    {
+      "text": "وحتى",
+      "startMs": 70,
+      "endMs": 430
+    },
+    {
+      "text": "بعد",
+      "startMs": 550,
+      "endMs": 670
+    },
+    {
+      "text": "هذا",
+      "startMs": 710,
+      "endMs": 910
+    },
+    {
+      "text": "كله،",
+      "startMs": 990,
+      "endMs": 1310
+    },
+    {
+      "text": "واجه",
+      "startMs": 1750,
+      "endMs": 1950
+    },
+    {
+      "text": "تمرد",
+      "startMs": 2110,
+      "endMs": 2430
+    },
+    {
+      "text": "من",
+      "startMs": 2510,
+      "endMs": 2590
+    },
+    {
+      "text": "داخل",
+      "startMs": 2750,
+      "endMs": 2910
+    },
+    {
+      "text": "صفوفه،",
+      "startMs": 3030,
+      "endMs": 3390
+    },
+    {
+      "text": "وانتهى",
+      "startMs": 3670,
+      "endMs": 4190
+    },
+    {
+      "text": "في",
+      "startMs": 4270,
+      "endMs": 4350
+    },
+    {
+      "text": "معركة",
+      "startMs": 4390,
+      "endMs": 4830
+    },
+    {
+      "text": "السبلة،",
+      "startMs": 4910,
+      "endMs": 5310
+    },
+    {
+      "text": "عام",
+      "startMs": 5670,
+      "endMs": 5790
+    },
+    {
+      "text": "ألف",
+      "startMs": 5870,
+      "endMs": 6030
+    },
+    {
+      "text": "وتسعمية",
+      "startMs": 6190,
+      "endMs": 6670
+    },
+    {
+      "text": "وتسعة",
+      "startMs": 6750,
+      "endMs": 7070
+    },
+    {
+      "text": "وعشرين.",
+      "startMs": 7150,
+      "endMs": 7550
+    }
+  ]
+}

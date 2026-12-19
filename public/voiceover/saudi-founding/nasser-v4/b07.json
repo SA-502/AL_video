@@ -1,0 +1,110 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وصارت الدِّرعيّة مدينة كبيرة. فيها أسواق، وقوافل تجي من كل مكان، وعلماء وطلاب علم، وأمن ما عرفته هالأرض من قرون.",
+  "durationMs": 9850,
+  "words": [
+    {
+      "text": "وصارت",
+      "startMs": 70,
+      "endMs": 430
+    },
+    {
+      "text": "الدرعية",
+      "startMs": 510,
+      "endMs": 1070
+    },
+    {
+      "text": "مدينة",
+      "startMs": 1230,
+      "endMs": 1710
+    },
+    {
+      "text": "كبيرة.",
+      "startMs": 1830,
+      "endMs": 2190
+    },
+    {
+      "text": "فيها",
+      "startMs": 2430,
+      "endMs": 2750
+    },
+    {
+      "text": "أسواق،",
+      "startMs": 3070,
+      "endMs": 3390
+    },
+    {
+      "text": "وقوافل",
+      "startMs": 3670,
+      "endMs": 4230
+    },
+    {
+      "text": "تجي",
+      "startMs": 4270,
+      "endMs": 4550
+    },
+    {
+      "text": "من",
+      "startMs": 4590,
+      "endMs": 4750
+    },
+    {
+      "text": "كل",
+      "startMs": 4830,
+      "endMs": 4990
+    },
+    {
+      "text": "مكان،",
+      "startMs": 5230,
+      "endMs": 5470
+    },
+    {
+      "text": "وعلماء",
+      "startMs": 5750,
+      "endMs": 6430
+    },
+    {
+      "text": "وطلاب",
+      "startMs": 6510,
+      "endMs": 6990
+    },
+    {
+      "text": "علم،",
+      "startMs": 7150,
+      "endMs": 7310
+    },
+    {
+      "text": "وأمن",
+      "startMs": 7710,
+      "endMs": 8110
+    },
+    {
+      "text": "ما",
+      "startMs": 8190,
+      "endMs": 8350
+    },
+    {
+      "text": "عرفته",
+      "startMs": 8510,
+      "endMs": 8750
+    },
+    {
+      "text": "هالأرض",
+      "startMs": 8790,
+      "endMs": 9230
+    },
+    {
+      "text": "من",
+      "startMs": 9310,
+      "endMs": 9390
+    },
+    {
+      "text": "قرون.",
+      "startMs": 9470,
+      "endMs": 9790
+    }
+  ]
+}

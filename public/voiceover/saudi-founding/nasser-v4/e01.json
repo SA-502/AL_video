@@ -1,0 +1,55 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "تنقلت الأسرة بين البادية والبلدان، لين استقرت في الكويت.",
+  "durationMs": 4250,
+  "words": [
+    {
+      "text": "تنقلت",
+      "startMs": 70,
+      "endMs": 510
+    },
+    {
+      "text": "الأسرة",
+      "startMs": 590,
+      "endMs": 910
+    },
+    {
+      "text": "بين",
+      "startMs": 990,
+      "endMs": 1150
+    },
+    {
+      "text": "البادية",
+      "startMs": 1230,
+      "endMs": 1710
+    },
+    {
+      "text": "والبلدان،",
+      "startMs": 1830,
+      "endMs": 2430
+    },
+    {
+      "text": "لين",
+      "startMs": 2790,
+      "endMs": 2910
+    },
+    {
+      "text": "استقرت",
+      "startMs": 2990,
+      "endMs": 3550
+    },
+    {
+      "text": "في",
+      "startMs": 3590,
+      "endMs": 3630
+    },
+    {
+      "text": "الكويت.",
+      "startMs": 3710,
+      "endMs": 4190
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "مشوا في الصحرا بعيد عن العيون، عشان ما يسبقهم الخبر. وانضم لهم رجال من البادية في الطريق.",
+  "durationMs": 6050,
+  "words": [
+    {
+      "text": "مشوا",
+      "startMs": 70,
+      "endMs": 230
+    },
+    {
+      "text": "في",
+      "startMs": 310,
+      "endMs": 350
+    },
+    {
+      "text": "الصحرا",
+      "startMs": 390,
+      "endMs": 870
+    },
+    {
+      "text": "بعيد",
+      "startMs": 990,
+      "endMs": 1350
+    },
+    {
+      "text": "عن",
+      "startMs": 1430,
+      "endMs": 1510
+    },
+    {
+      "text": "العيون،",
+      "startMs": 1590,
+      "endMs": 1910
+    },
+    {
+      "text": "عشان",
+      "startMs": 2230,
+      "endMs": 2390
+    },
+    {
+      "text": "ما",
+      "startMs": 2470,
+      "endMs": 2550
+    },
+    {
+      "text": "يسبقهم",
+      "startMs": 2590,
+      "endMs": 3030
+    },
+    {
+      "text": "الخبر.",
+      "startMs": 3110,
+      "endMs": 3430
+    },
+    {
+      "text": "وانضم",
+      "startMs": 3830,
+      "endMs": 4150
+    },
+    {
+      "text": "لهم",
+      "startMs": 4190,
+      "endMs": 4390
+    },
+    {
+      "text": "رجال",
+      "startMs": 4470,
+      "endMs": 4790
+    },
+    {
+      "text": "من",
+      "startMs": 4870,
+      "endMs": 4950
+    },
+    {
+      "text": "البادية",
+      "startMs": 5030,
+      "endMs": 5430
+    },
+    {
+      "text": "في",
+      "startMs": 5470,
+      "endMs": 5510
+    },
+    {
+      "text": "الطريق.",
+      "startMs": 5630,
+      "endMs": 5990
+    }
+  ]
+}

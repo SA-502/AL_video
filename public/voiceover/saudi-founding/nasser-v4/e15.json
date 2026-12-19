@@ -1,0 +1,65 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وانتهت المعركة… والرياض رجعت. الخامس عشر من يناير، ألف وتسعمية واثنين.",
+  "durationMs": 6090,
+  "words": [
+    {
+      "text": "وانتهت",
+      "startMs": 70,
+      "endMs": 550
+    },
+    {
+      "text": "المعركة…",
+      "startMs": 590,
+      "endMs": 1150
+    },
+    {
+      "text": "والرياض",
+      "startMs": 1630,
+      "endMs": 2110
+    },
+    {
+      "text": "رجعت.",
+      "startMs": 2230,
+      "endMs": 2670
+    },
+    {
+      "text": "الخامس",
+      "startMs": 2990,
+      "endMs": 3470
+    },
+    {
+      "text": "عشر",
+      "startMs": 3550,
+      "endMs": 3710
+    },
+    {
+      "text": "من",
+      "startMs": 3790,
+      "endMs": 3950
+    },
+    {
+      "text": "يناير،",
+      "startMs": 4110,
+      "endMs": 4430
+    },
+    {
+      "text": "ألف",
+      "startMs": 4710,
+      "endMs": 4910
+    },
+    {
+      "text": "وتسعمية",
+      "startMs": 4990,
+      "endMs": 5550
+    },
+    {
+      "text": "واثنين.",
+      "startMs": 5630,
+      "endMs": 6030
+    }
+  ]
+}

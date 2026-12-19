@@ -1,0 +1,115 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "الدولة العثمانية ما رضيت إن دولة عربية مستقلة تحكم الحرمين. فطلبت من واليها في مصر، محمد علي باشا، إنه يرسل الجيوش.",
+  "durationMs": 9490,
+  "words": [
+    {
+      "text": "الدولة",
+      "startMs": 70,
+      "endMs": 390
+    },
+    {
+      "text": "العثمانية",
+      "startMs": 430,
+      "endMs": 1190
+    },
+    {
+      "text": "ما",
+      "startMs": 1430,
+      "endMs": 1590
+    },
+    {
+      "text": "رضيت",
+      "startMs": 1710,
+      "endMs": 1990
+    },
+    {
+      "text": "إن",
+      "startMs": 2110,
+      "endMs": 2230
+    },
+    {
+      "text": "دولة",
+      "startMs": 2390,
+      "endMs": 2550
+    },
+    {
+      "text": "عربية",
+      "startMs": 2590,
+      "endMs": 3030
+    },
+    {
+      "text": "مستقلة",
+      "startMs": 3190,
+      "endMs": 3750
+    },
+    {
+      "text": "تحكم",
+      "startMs": 3830,
+      "endMs": 4230
+    },
+    {
+      "text": "الحرمين.",
+      "startMs": 4270,
+      "endMs": 4790
+    },
+    {
+      "text": "فطلبت",
+      "startMs": 5070,
+      "endMs": 5510
+    },
+    {
+      "text": "من",
+      "startMs": 5590,
+      "endMs": 5670
+    },
+    {
+      "text": "واليها",
+      "startMs": 5710,
+      "endMs": 6070
+    },
+    {
+      "text": "في",
+      "startMs": 6150,
+      "endMs": 6230
+    },
+    {
+      "text": "مصر،",
+      "startMs": 6310,
+      "endMs": 6630
+    },
+    {
+      "text": "محمد",
+      "startMs": 6990,
+      "endMs": 7190
+    },
+    {
+      "text": "علي",
+      "startMs": 7270,
+      "endMs": 7430
+    },
+    {
+      "text": "باشا،",
+      "startMs": 7510,
+      "endMs": 7910
+    },
+    {
+      "text": "إنه",
+      "startMs": 8310,
+      "endMs": 8470
+    },
+    {
+      "text": "يرسل",
+      "startMs": 8590,
+      "endMs": 8870
+    },
+    {
+      "text": "الجيوش.",
+      "startMs": 8950,
+      "endMs": 9430
+    }
+  ]
+}

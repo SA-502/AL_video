@@ -1,0 +1,65 @@
+{
+  "hash": "51b202719f9c5d44483d5d8179cedea504c22643",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "بعد وفاته، اختلف أبناؤه على الحكم. والخلاف أضعف الدولة… من داخلها.",
+  "durationMs": 5610,
+  "words": [
+    {
+      "text": "بعد",
+      "startMs": 70,
+      "endMs": 190
+    },
+    {
+      "text": "وفاته،",
+      "startMs": 270,
+      "endMs": 750
+    },
+    {
+      "text": "اختلف",
+      "startMs": 1030,
+      "endMs": 1470
+    },
+    {
+      "text": "أبناؤه",
+      "startMs": 1510,
+      "endMs": 1950
+    },
+    {
+      "text": "على",
+      "startMs": 2030,
+      "endMs": 2110
+    },
+    {
+      "text": "الحكم.",
+      "startMs": 2150,
+      "endMs": 2590
+    },
+    {
+      "text": "والخلاف",
+      "startMs": 2990,
+      "endMs": 3550
+    },
+    {
+      "text": "أضعف",
+      "startMs": 3630,
+      "endMs": 4030
+    },
+    {
+      "text": "الدولة…",
+      "startMs": 4110,
+      "endMs": 4510
+    },
+    {
+      "text": "من",
+      "startMs": 4910,
+      "endMs": 4990
+    },
+    {
+      "text": "داخلها.",
+      "startMs": 5070,
+      "endMs": 5550
+    }
+  ]
+}
