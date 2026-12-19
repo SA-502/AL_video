@@ -107,3 +107,50 @@ export const splitScenes = ({ alignment, spoken, captions }) => {
     };
   });
 };
+
+/**
+ * Moves the cut points to where the audio is really quiet.
+ * The aligner's word end times are often EARLY (the last word still sounds for 100-400 ms after them), so
+ * cutting at "end + 160 ms" clipped the last word of 31 of 101 scenes in saudi-founding (heard as dropouts).
+ * db: loudness of the full take per 10 ms frame (dBFS). Mutates and returns parts.
+ */
+export const refineCuts = ({ db, parts }) => {
+  const n = db.length;
+  let peak = -120;
+  for (const v of db) peak = Math.max(peak, v);
+  const quiet = peak - 42; // dB under the loudest frame
+  const fr = (ms) => Math.max(0, Math.min(n - 1, Math.round(ms / 10)));
+  for (let i = 0; i < parts.length; i++) {
+    const p = parts[i];
+    const speechEnd = p.cutStartMs + p.words.at(-1).endMs;
+    const limit = i < parts.length - 1 ? parts[i + 1].cutStartMs + parts[i + 1].words[0].startMs - 40 : n * 10;
+    // First run of 8 quiet frames (80 ms) after the aligner's end; cut 40 ms into it.
+    // (The aligner can be late too: then the speech is already over and the loud part after it is the NEXT scene.)
+    let end = null;
+    for (let f = fr(speechEnd); f < fr(limit) - 8; f++) {
+      let ok = true;
+      for (let k = 0; k < 8; k++) if (db[f + k] > quiet) { ok = false; break; }
+      if (ok) { end = f * 10 + 40; break; }
+    }
+    if (end == null) {
+      // No silence before the next scene: cut at the quietest frame in between.
+      let best = fr(speechEnd);
+      for (let f = fr(speechEnd); f < fr(limit); f++) if (db[f] < db[best]) best = f;
+      end = best * 10;
+    }
+    p.cutEndMs = Math.min(end, limit);
+    p.durationMs = Math.round(p.cutEndMs - p.cutStartMs);
+    // Start: back up from the first word to the last quiet frame (keeps the attack and the breath-in).
+    const prevEnd = i > 0 ? parts[i - 1].cutEndMs : 0;
+    let s = fr(p.cutStartMs + p.words[0].startMs);
+    while (s > fr(prevEnd) && db[s - 1] > quiet) s--;
+    const newStart = Math.max(prevEnd, Math.min(p.cutStartMs, s * 10 - 30));
+    const shift = p.cutStartMs - newStart;
+    if (shift > 0) {
+      for (const w of p.words) { w.startMs += shift; w.endMs += shift; }
+      p.cutStartMs = newStart;
+      p.durationMs += shift;
+    }
+  }
+  return parts;
+};

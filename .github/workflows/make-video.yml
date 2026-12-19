@@ -129,10 +129,13 @@ jobs:
                 extra=""; [ "$(echo "$v" | jq -r '.mode // ""')" = "per-scene" ] && extra="--per-scene"
                 echo "=== $name ($id, $model)"
                 seed=$(echo "$v" | jq -r '.seed // 20261201')
-                ELEVENLABS_SEED="$seed" ELEVENLABS_MODEL_ID="$model" node scripts/voiceover.mjs "$VIDEO" --voice "$id" --out "$name" --force $extra || echo "FAILED: $name"
+                # Optional per voice: "video" (a film with several characters: one script per voice) and "stability".
+                vid=$(echo "$v" | jq -r ".video // \"$VIDEO\"")
+                stab=$(echo "$v" | jq -r ".stability // \"${ELEVENLABS_STABILITY:-0.5}\"")
+                ELEVENLABS_STABILITY="$stab" ELEVENLABS_SEED="$seed" ELEVENLABS_MODEL_ID="$model" node scripts/voiceover.mjs "$vid" --voice "$id" --out "$name" --force $extra || echo "FAILED: $name"
                 # Each take goes on the Videos page (Releases) so the owner can listen from the phone.
-                f="public/voiceover/$VIDEO/$name/_full.mp3"
-                [ -f "$f" ] && cp "$f" "/tmp/$VIDEO-$name.mp3" && GH_TOKEN="${{ github.token }}" bash scripts/publish-video.sh "/tmp/$VIDEO-$name.mp3" || true
+                f="public/voiceover/$vid/$name/_full.mp3"
+                [ -f "$f" ] && cp "$f" "/tmp/$vid-$name.mp3" && GH_TOKEN="${{ github.token }}" bash scripts/publish-video.sh "/tmp/$vid-$name.mp3" || true
               done ;;
             render-only) echo "No voice step." ;;
             voice-from-recording)
@@ -172,7 +175,7 @@ jobs:
         continue-on-error: true
         run: |
           pip install --quiet faster-whisper
-          python3 scripts/asr-check.py "$VIDEO" $(jq -r '.voices[].name' requests/run.json) | tee reports/asr-check.md
+          python3 scripts/asr-check.py "$VIDEO" $(jq -r --arg v "$VIDEO" '.voices[] | select((.video // $v) == $v) | .name' requests/run.json) | tee reports/asr-check.md
 
       - name: Measure voice consistency (scene to scene)
         if: env.TASK == 'voice-test' || env.TASK == 'voice-only' || env.TASK == 'voice-and-render'
