@@ -1,0 +1,12 @@
+# Credits & Licences — معركة اليرموك (3D Map Explainer)
+
+- **Elevation & Bathymetry**: AWS Terrain Tiles (Mapzen / Tilezen "terrarium" PNG tiles, SRTM / GMTED / ETOPO1). Free for use with attribution.
+- **Satellite Imagery**: Sentinel-2 cloudless 2016 by EOX IT Services GmbH (https://s2maps.eu), Contains modified Copernicus Sentinel data 2016 & 2017. Licence: CC BY 4.0 (2016 release only).
+- **Fonts**:
+  - Cairo (SIL Open Font License 1.1) — `fonts/OFL-Cairo.txt`
+  - Amiri (SIL Open Font License 1.1) — `fonts/OFL-Amiri.txt`
+  - Reem Kufi (SIL Open Font License 1.1) — `fonts/OFL-ReemKufi.txt`
+- **3D & Post-processing Engine**: Three.js (MIT Licence) & Lemo-Opuscar library `core/three/post.js` patterns.
+- **Narration**: ElevenLabs `eleven_v4` (voice: Nasser AlJubaily, Saudi white Arabic dialect), single uninterrupted take.
+- **Sound Effects & Ambience**: Synthesized procedurally in `lemo/yarmouk/mix.py` (wind, dust storm, river gorge rush, hooves, armor/steel foley, bowstrings, campfire crackle). **No music** (owner's strict rule, 2026-12-04).
+- **Historical Routes & Unit Formations**: Schematic reconstructions overlaid on real topography (`FACTS.md`).

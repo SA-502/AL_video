@@ -1,1 +1,1 @@
-{ "film": "saudi-founding", "video": "saudi-founding", "take": "nasser-v4", "output": "saudi-founding-v1", "machines": 19, "pieces": 6, "size": "1920x1080", "q": "ssaa=1.25&dof=32", "save": "yes" }
+{ "film": "yarmouk", "video": "yarmouk", "take": "nasser-v4", "output": "yarmouk-v1", "machines": 19, "pieces": 6, "size": "1920x1080", "q": "ssaa=1.25", "save": "yes" }

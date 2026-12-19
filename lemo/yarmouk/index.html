@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>معركة اليرموك — 3D Map Explainer</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<script type="importmap">
+{
+  "imports": {
+    "three": "/node_modules/three/build/three.module.js",
+    "three/addons/": "/node_modules/three/examples/jsm/"
+  }
+}
+</script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 1920px;
+    height: 1080px;
+    overflow: hidden;
+    background: #07090d;
+    font-family: "Cairo", system-ui, sans-serif;
+    color: #f6efe3;
+    -webkit-font-smoothing: antialiased;
+  }
+  canvas {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 1920px;
+    height: 1080px;
+    display: block;
+  }
+  #hud {
+    position: absolute;
+    inset: 0;
+    width: 1920px;
+    height: 1080px;
+    pointer-events: none;
+  }
+</style>
+</head>
+<body>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
