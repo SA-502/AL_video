@@ -1,0 +1,92 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "كانت أول معركة كبيرة بين الطرفين على أرض الشام. وانتهت بانتصار المسلمين، وانسحاب الروم لدمشق وفِحل.",
+  "cutStartMs": 248500,
+  "cutEndMs": 256360,
+  "durationMs": 7860,
+  "words": [
+    {
+      "text": "كانت",
+      "startMs": 180,
+      "endMs": 540
+    },
+    {
+      "text": "أول",
+      "startMs": 580,
+      "endMs": 860
+    },
+    {
+      "text": "معركة",
+      "startMs": 900,
+      "endMs": 1340
+    },
+    {
+      "text": "كبيرة",
+      "startMs": 1420,
+      "endMs": 1740
+    },
+    {
+      "text": "بين",
+      "startMs": 1820,
+      "endMs": 1900
+    },
+    {
+      "text": "الطرفين",
+      "startMs": 1980,
+      "endMs": 2540
+    },
+    {
+      "text": "على",
+      "startMs": 2620,
+      "endMs": 2780
+    },
+    {
+      "text": "أرض",
+      "startMs": 2820,
+      "endMs": 3020
+    },
+    {
+      "text": "الشام.",
+      "startMs": 3100,
+      "endMs": 3420
+    },
+    {
+      "text": "وانتهت",
+      "startMs": 3700,
+      "endMs": 4220
+    },
+    {
+      "text": "بانتصار",
+      "startMs": 4260,
+      "endMs": 4700
+    },
+    {
+      "text": "المسلمين،",
+      "startMs": 4780,
+      "endMs": 5340
+    },
+    {
+      "text": "وانسحاب",
+      "startMs": 5780,
+      "endMs": 6300
+    },
+    {
+      "text": "الروم",
+      "startMs": 6340,
+      "endMs": 6700
+    },
+    {
+      "text": "لدمشق",
+      "startMs": 6780,
+      "endMs": 7340
+    },
+    {
+      "text": "وفحل.",
+      "startMs": 7420,
+      "endMs": 7820
+    }
+  ]
+}

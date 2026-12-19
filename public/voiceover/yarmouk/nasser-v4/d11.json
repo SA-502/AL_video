@@ -1,0 +1,122 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وخطة هرقل كانت ذكية: جيوش تنزل من أكثر من طريق، تضرب جيوش المسلمين وهي متفرقة في المدن، وتقطعها عن بعض… وحدة وحدة.",
+  "cutStartMs": 351950,
+  "cutEndMs": 361240,
+  "durationMs": 9290,
+  "words": [
+    {
+      "text": "وخطة",
+      "startMs": 250,
+      "endMs": 610
+    },
+    {
+      "text": "هرقل",
+      "startMs": 730,
+      "endMs": 1010
+    },
+    {
+      "text": "كانت",
+      "startMs": 1090,
+      "endMs": 1330
+    },
+    {
+      "text": "ذكية:",
+      "startMs": 1410,
+      "endMs": 1810
+    },
+    {
+      "text": "جيوش",
+      "startMs": 2090,
+      "endMs": 2530
+    },
+    {
+      "text": "تنزل",
+      "startMs": 2610,
+      "endMs": 2850
+    },
+    {
+      "text": "من",
+      "startMs": 2930,
+      "endMs": 3090
+    },
+    {
+      "text": "أكثر",
+      "startMs": 3250,
+      "endMs": 3410
+    },
+    {
+      "text": "من",
+      "startMs": 3490,
+      "endMs": 3570
+    },
+    {
+      "text": "طريق،",
+      "startMs": 3650,
+      "endMs": 3970
+    },
+    {
+      "text": "تضرب",
+      "startMs": 4170,
+      "endMs": 4450
+    },
+    {
+      "text": "جيوش",
+      "startMs": 4530,
+      "endMs": 4810
+    },
+    {
+      "text": "المسلمين",
+      "startMs": 4850,
+      "endMs": 5410
+    },
+    {
+      "text": "وهي",
+      "startMs": 5490,
+      "endMs": 5650
+    },
+    {
+      "text": "متفرقة",
+      "startMs": 5770,
+      "endMs": 6290
+    },
+    {
+      "text": "في",
+      "startMs": 6330,
+      "endMs": 6370
+    },
+    {
+      "text": "المدن،",
+      "startMs": 6490,
+      "endMs": 6770
+    },
+    {
+      "text": "وتقطعها",
+      "startMs": 7090,
+      "endMs": 7650
+    },
+    {
+      "text": "عن",
+      "startMs": 7730,
+      "endMs": 7810
+    },
+    {
+      "text": "بعض…",
+      "startMs": 7890,
+      "endMs": 8210
+    },
+    {
+      "text": "وحدة",
+      "startMs": 8650,
+      "endMs": 8850
+    },
+    {
+      "text": "وحدة.",
+      "startMs": 9050,
+      "endMs": 9250
+    }
+  ]
+}

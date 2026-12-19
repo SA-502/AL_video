@@ -1,0 +1,102 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "قبل اليرموك بسنين، كان العالم المعروف بين إمبراطوريتين: الروم في الغرب، وعاصمتهم القسطنطينية. والفرس في الشرق، وعاصمتهم المدائن.",
+  "cutStartMs": 47150,
+  "cutEndMs": 56680,
+  "durationMs": 9530,
+  "words": [
+    {
+      "text": "قبل",
+      "startMs": 170,
+      "endMs": 290
+    },
+    {
+      "text": "اليرموك",
+      "startMs": 330,
+      "endMs": 770
+    },
+    {
+      "text": "بسنين،",
+      "startMs": 890,
+      "endMs": 1250
+    },
+    {
+      "text": "كان",
+      "startMs": 1610,
+      "endMs": 1730
+    },
+    {
+      "text": "العالم",
+      "startMs": 1810,
+      "endMs": 2130
+    },
+    {
+      "text": "المعروف",
+      "startMs": 2370,
+      "endMs": 2610
+    },
+    {
+      "text": "بين",
+      "startMs": 2690,
+      "endMs": 2850
+    },
+    {
+      "text": "إمبراطوريتين:",
+      "startMs": 2890,
+      "endMs": 3810
+    },
+    {
+      "text": "الروم",
+      "startMs": 4130,
+      "endMs": 4450
+    },
+    {
+      "text": "في",
+      "startMs": 4530,
+      "endMs": 4570
+    },
+    {
+      "text": "الغرب،",
+      "startMs": 4610,
+      "endMs": 4930
+    },
+    {
+      "text": "وعاصمتهم",
+      "startMs": 5170,
+      "endMs": 5730
+    },
+    {
+      "text": "القسطنطينية.",
+      "startMs": 5810,
+      "endMs": 6610
+    },
+    {
+      "text": "والفرس",
+      "startMs": 7050,
+      "endMs": 7410
+    },
+    {
+      "text": "في",
+      "startMs": 7450,
+      "endMs": 7490
+    },
+    {
+      "text": "الشرق،",
+      "startMs": 7570,
+      "endMs": 7970
+    },
+    {
+      "text": "وعاصمتهم",
+      "startMs": 8210,
+      "endMs": 8850
+    },
+    {
+      "text": "المدائن.",
+      "startMs": 8970,
+      "endMs": 9410
+    }
+  ]
+}

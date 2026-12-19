@@ -1,0 +1,142 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "قال خالد: لا. قال جَرَجة: فبم سمّيت سيف الله؟ فحكى له خالد قصته، وكيف أسلم، وإن النبي صلى الله عليه وسلم سمّاه: سيف من سيوف الله.",
+  "cutStartMs": 532380,
+  "cutEndMs": 543800,
+  "durationMs": 11420,
+  "words": [
+    {
+      "text": "قال",
+      "startMs": 300,
+      "endMs": 420
+    },
+    {
+      "text": "خالد:",
+      "startMs": 500,
+      "endMs": 980
+    },
+    {
+      "text": "لا.",
+      "startMs": 1260,
+      "endMs": 1380
+    },
+    {
+      "text": "قال",
+      "startMs": 1820,
+      "endMs": 1940
+    },
+    {
+      "text": "جرجة:",
+      "startMs": 2020,
+      "endMs": 2420
+    },
+    {
+      "text": "فبم",
+      "startMs": 2740,
+      "endMs": 2980
+    },
+    {
+      "text": "سمّيت",
+      "startMs": 3060,
+      "endMs": 3540
+    },
+    {
+      "text": "سيف",
+      "startMs": 3660,
+      "endMs": 3860
+    },
+    {
+      "text": "الله؟",
+      "startMs": 3900,
+      "endMs": 4180
+    },
+    {
+      "text": "فحكى",
+      "startMs": 4620,
+      "endMs": 4900
+    },
+    {
+      "text": "له",
+      "startMs": 4980,
+      "endMs": 5060
+    },
+    {
+      "text": "خالد",
+      "startMs": 5140,
+      "endMs": 5460
+    },
+    {
+      "text": "قصته،",
+      "startMs": 5620,
+      "endMs": 5940
+    },
+    {
+      "text": "وكيف",
+      "startMs": 6260,
+      "endMs": 6580
+    },
+    {
+      "text": "أسلم،",
+      "startMs": 6620,
+      "endMs": 6980
+    },
+    {
+      "text": "وإن",
+      "startMs": 7260,
+      "endMs": 7460
+    },
+    {
+      "text": "النبي",
+      "startMs": 7500,
+      "endMs": 7860
+    },
+    {
+      "text": "صلى",
+      "startMs": 7900,
+      "endMs": 8100
+    },
+    {
+      "text": "الله",
+      "startMs": 8140,
+      "endMs": 8420
+    },
+    {
+      "text": "عليه",
+      "startMs": 8540,
+      "endMs": 8740
+    },
+    {
+      "text": "وسلم",
+      "startMs": 8820,
+      "endMs": 9220
+    },
+    {
+      "text": "سمّاه:",
+      "startMs": 9300,
+      "endMs": 9780
+    },
+    {
+      "text": "سيف",
+      "startMs": 10140,
+      "endMs": 10420
+    },
+    {
+      "text": "من",
+      "startMs": 10500,
+      "endMs": 10580
+    },
+    {
+      "text": "سيوف",
+      "startMs": 10660,
+      "endMs": 10980
+    },
+    {
+      "text": "الله.",
+      "startMs": 11060,
+      "endMs": 11380
+    }
+  ]
+}

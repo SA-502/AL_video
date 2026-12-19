@@ -1,0 +1,102 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "اليوم الثالث. باهان غيّر خطته. ركّز الهجوم على ميمنة المسلمين، وعلى المنطقة بينها وبين القلب. يبي يفتح ثغرة.",
+  "cutStartMs": 600770,
+  "cutEndMs": 609320,
+  "durationMs": 8550,
+  "words": [
+    {
+      "text": "اليوم",
+      "startMs": 310,
+      "endMs": 510
+    },
+    {
+      "text": "الثالث.",
+      "startMs": 590,
+      "endMs": 1150
+    },
+    {
+      "text": "باهان",
+      "startMs": 1430,
+      "endMs": 1870
+    },
+    {
+      "text": "غيّر",
+      "startMs": 1990,
+      "endMs": 2190
+    },
+    {
+      "text": "خطته.",
+      "startMs": 2270,
+      "endMs": 2670
+    },
+    {
+      "text": "ركّز",
+      "startMs": 2990,
+      "endMs": 3310
+    },
+    {
+      "text": "الهجوم",
+      "startMs": 3390,
+      "endMs": 3790
+    },
+    {
+      "text": "على",
+      "startMs": 3870,
+      "endMs": 4030
+    },
+    {
+      "text": "ميمنة",
+      "startMs": 4110,
+      "endMs": 4510
+    },
+    {
+      "text": "المسلمين،",
+      "startMs": 4590,
+      "endMs": 5070
+    },
+    {
+      "text": "وعلى",
+      "startMs": 5310,
+      "endMs": 5470
+    },
+    {
+      "text": "المنطقة",
+      "startMs": 5550,
+      "endMs": 6030
+    },
+    {
+      "text": "بينها",
+      "startMs": 6110,
+      "endMs": 6510
+    },
+    {
+      "text": "وبين",
+      "startMs": 6590,
+      "endMs": 6830
+    },
+    {
+      "text": "القلب.",
+      "startMs": 6910,
+      "endMs": 7230
+    },
+    {
+      "text": "يبي",
+      "startMs": 7510,
+      "endMs": 7790
+    },
+    {
+      "text": "يفتح",
+      "startMs": 7870,
+      "endMs": 8110
+    },
+    {
+      "text": "ثغرة.",
+      "startMs": 8190,
+      "endMs": 8510
+    }
+  ]
+}

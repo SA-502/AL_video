@@ -1,0 +1,147 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وهنا سوّى خالد شي جديد على العرب. قسم الجيش لكراديس، كتايب صغيرة، كل كُردوس بين خمس مية وألف مقاتل، وله قائد. عشان يتحرك بسرعة، ويسد أي ثغرة.",
+  "cutStartMs": 462220,
+  "cutEndMs": 474440,
+  "durationMs": 12220,
+  "words": [
+    {
+      "text": "وهنا",
+      "startMs": 300,
+      "endMs": 660
+    },
+    {
+      "text": "سوّى",
+      "startMs": 900,
+      "endMs": 1220
+    },
+    {
+      "text": "خالد",
+      "startMs": 1260,
+      "endMs": 1620
+    },
+    {
+      "text": "شي",
+      "startMs": 1740,
+      "endMs": 1860
+    },
+    {
+      "text": "جديد",
+      "startMs": 1940,
+      "endMs": 2260
+    },
+    {
+      "text": "على",
+      "startMs": 2340,
+      "endMs": 2420
+    },
+    {
+      "text": "العرب.",
+      "startMs": 2500,
+      "endMs": 2820
+    },
+    {
+      "text": "قسم",
+      "startMs": 3220,
+      "endMs": 3380
+    },
+    {
+      "text": "الجيش",
+      "startMs": 3460,
+      "endMs": 3860
+    },
+    {
+      "text": "لكراديس،",
+      "startMs": 3940,
+      "endMs": 4660
+    },
+    {
+      "text": "كتايب",
+      "startMs": 4940,
+      "endMs": 5300
+    },
+    {
+      "text": "صغيرة،",
+      "startMs": 5380,
+      "endMs": 5700
+    },
+    {
+      "text": "كل",
+      "startMs": 6060,
+      "endMs": 6180
+    },
+    {
+      "text": "كردوس",
+      "startMs": 6220,
+      "endMs": 6740
+    },
+    {
+      "text": "بين",
+      "startMs": 6820,
+      "endMs": 6980
+    },
+    {
+      "text": "خمس",
+      "startMs": 7100,
+      "endMs": 7220
+    },
+    {
+      "text": "مية",
+      "startMs": 7300,
+      "endMs": 7540
+    },
+    {
+      "text": "وألف",
+      "startMs": 7620,
+      "endMs": 7940
+    },
+    {
+      "text": "مقاتل،",
+      "startMs": 8020,
+      "endMs": 8500
+    },
+    {
+      "text": "وله",
+      "startMs": 8820,
+      "endMs": 9060
+    },
+    {
+      "text": "قائد.",
+      "startMs": 9100,
+      "endMs": 9460
+    },
+    {
+      "text": "عشان",
+      "startMs": 9780,
+      "endMs": 9940
+    },
+    {
+      "text": "يتحرك",
+      "startMs": 10020,
+      "endMs": 10500
+    },
+    {
+      "text": "بسرعة،",
+      "startMs": 10540,
+      "endMs": 10980
+    },
+    {
+      "text": "ويسد",
+      "startMs": 11100,
+      "endMs": 11620
+    },
+    {
+      "text": "أي",
+      "startMs": 11660,
+      "endMs": 11860
+    },
+    {
+      "text": "ثغرة.",
+      "startMs": 11940,
+      "endMs": 12180
+    }
+  ]
+}

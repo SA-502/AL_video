@@ -1,0 +1,97 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "ودخل الجيش الصحراء. الروايات تختلف في عددهم، وأشهرها حوالي تسعة آلاف. والخيل معهم، والخيل تعطش قبل الرجال.",
+  "cutStartMs": 165760,
+  "cutEndMs": 174280,
+  "durationMs": 8520,
+  "words": [
+    {
+      "text": "ودخل",
+      "startMs": 120,
+      "endMs": 480
+    },
+    {
+      "text": "الجيش",
+      "startMs": 560,
+      "endMs": 880
+    },
+    {
+      "text": "الصحراء.",
+      "startMs": 920,
+      "endMs": 1360
+    },
+    {
+      "text": "الروايات",
+      "startMs": 1720,
+      "endMs": 2160
+    },
+    {
+      "text": "تختلف",
+      "startMs": 2240,
+      "endMs": 2640
+    },
+    {
+      "text": "في",
+      "startMs": 2720,
+      "endMs": 2800
+    },
+    {
+      "text": "عددهم،",
+      "startMs": 2880,
+      "endMs": 3280
+    },
+    {
+      "text": "وأشهرها",
+      "startMs": 3520,
+      "endMs": 4080
+    },
+    {
+      "text": "حوالي",
+      "startMs": 4240,
+      "endMs": 4640
+    },
+    {
+      "text": "تسعة",
+      "startMs": 4720,
+      "endMs": 4960
+    },
+    {
+      "text": "آلاف.",
+      "startMs": 5040,
+      "endMs": 5360
+    },
+    {
+      "text": "والخيل",
+      "startMs": 5720,
+      "endMs": 6080
+    },
+    {
+      "text": "معهم،",
+      "startMs": 6200,
+      "endMs": 6480
+    },
+    {
+      "text": "والخيل",
+      "startMs": 6840,
+      "endMs": 7200
+    },
+    {
+      "text": "تعطش",
+      "startMs": 7280,
+      "endMs": 7680
+    },
+    {
+      "text": "قبل",
+      "startMs": 7760,
+      "endMs": 7920
+    },
+    {
+      "text": "الرجال.",
+      "startMs": 8000,
+      "endMs": 8480
+    }
+  ]
+}

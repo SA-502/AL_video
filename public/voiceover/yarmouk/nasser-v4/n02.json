@@ -1,0 +1,82 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وطلع من أنطاكية متجه للقسطنطينية. وتقول الروايات إنه وقف على تل، والتفت للشام، وقال:",
+  "cutStartMs": 772000,
+  "cutEndMs": 779200,
+  "durationMs": 7200,
+  "words": [
+    {
+      "text": "وطلع",
+      "startMs": 320,
+      "endMs": 640
+    },
+    {
+      "text": "من",
+      "startMs": 720,
+      "endMs": 800
+    },
+    {
+      "text": "أنطاكية",
+      "startMs": 880,
+      "endMs": 1440
+    },
+    {
+      "text": "متجه",
+      "startMs": 1480,
+      "endMs": 1920
+    },
+    {
+      "text": "للقسطنطينية.",
+      "startMs": 1960,
+      "endMs": 2880
+    },
+    {
+      "text": "وتقول",
+      "startMs": 3240,
+      "endMs": 3520
+    },
+    {
+      "text": "الروايات",
+      "startMs": 3560,
+      "endMs": 4240
+    },
+    {
+      "text": "إنه",
+      "startMs": 4320,
+      "endMs": 4560
+    },
+    {
+      "text": "وقف",
+      "startMs": 4760,
+      "endMs": 4960
+    },
+    {
+      "text": "على",
+      "startMs": 5040,
+      "endMs": 5120
+    },
+    {
+      "text": "تل،",
+      "startMs": 5200,
+      "endMs": 5440
+    },
+    {
+      "text": "والتفت",
+      "startMs": 5680,
+      "endMs": 6160
+    },
+    {
+      "text": "للشام،",
+      "startMs": 6280,
+      "endMs": 6720
+    },
+    {
+      "text": "وقال:",
+      "startMs": 6880,
+      "endMs": 7200
+    }
+  ]
+}

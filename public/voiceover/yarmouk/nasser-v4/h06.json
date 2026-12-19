@@ -1,0 +1,122 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وقُتل في ذاك اليوم أحد كبار قادة الروم، دَيرَجان. ورجع الروم لمواقعهم، والمسلمين لمواقعهم. لكن الكل عرف إن المعركة ما بتنتهي بسرعة.",
+  "cutStartMs": 590040,
+  "cutEndMs": 600680,
+  "durationMs": 10640,
+  "words": [
+    {
+      "text": "وقُتل",
+      "startMs": 280,
+      "endMs": 600
+    },
+    {
+      "text": "في",
+      "startMs": 680,
+      "endMs": 760
+    },
+    {
+      "text": "ذاك",
+      "startMs": 840,
+      "endMs": 1080
+    },
+    {
+      "text": "اليوم",
+      "startMs": 1160,
+      "endMs": 1480
+    },
+    {
+      "text": "أحد",
+      "startMs": 1560,
+      "endMs": 1800
+    },
+    {
+      "text": "كبار",
+      "startMs": 1880,
+      "endMs": 2280
+    },
+    {
+      "text": "قادة",
+      "startMs": 2360,
+      "endMs": 2680
+    },
+    {
+      "text": "الروم،",
+      "startMs": 2760,
+      "endMs": 3080
+    },
+    {
+      "text": "دَيرجان.",
+      "startMs": 3347,
+      "endMs": 3880
+    },
+    {
+      "text": "ورجع",
+      "startMs": 4280,
+      "endMs": 4600
+    },
+    {
+      "text": "الروم",
+      "startMs": 4640,
+      "endMs": 4840
+    },
+    {
+      "text": "لمواقعهم،",
+      "startMs": 4920,
+      "endMs": 5720
+    },
+    {
+      "text": "والمسلمين",
+      "startMs": 5920,
+      "endMs": 6520
+    },
+    {
+      "text": "لمواقعهم.",
+      "startMs": 6640,
+      "endMs": 7240
+    },
+    {
+      "text": "لكن",
+      "startMs": 7600,
+      "endMs": 7800
+    },
+    {
+      "text": "الكل",
+      "startMs": 7880,
+      "endMs": 8200
+    },
+    {
+      "text": "عرف",
+      "startMs": 8400,
+      "endMs": 8600
+    },
+    {
+      "text": "إن",
+      "startMs": 8680,
+      "endMs": 8840
+    },
+    {
+      "text": "المعركة",
+      "startMs": 8960,
+      "endMs": 9480
+    },
+    {
+      "text": "ما",
+      "startMs": 9560,
+      "endMs": 9720
+    },
+    {
+      "text": "بتنتهي",
+      "startMs": 9800,
+      "endMs": 10200
+    },
+    {
+      "text": "بسرعة.",
+      "startMs": 10240,
+      "endMs": 10600
+    }
+  ]
+}

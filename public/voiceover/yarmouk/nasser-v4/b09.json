@@ -1,0 +1,132 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وفي اليوم الخامس، الماي خلص. ورافع، الدليل، كان في عينه رمد ما يشوف زين. وقف وقال: دوروا لي شجرة عَوسَج… على هيئة رجل قاعد.",
+  "cutStartMs": 189010,
+  "cutEndMs": 199090,
+  "durationMs": 10080,
+  "words": [
+    {
+      "text": "وفي",
+      "startMs": 110,
+      "endMs": 190
+    },
+    {
+      "text": "اليوم",
+      "startMs": 270,
+      "endMs": 430
+    },
+    {
+      "text": "الخامس،",
+      "startMs": 510,
+      "endMs": 1070
+    },
+    {
+      "text": "الماي",
+      "startMs": 1390,
+      "endMs": 1710
+    },
+    {
+      "text": "خلص.",
+      "startMs": 1790,
+      "endMs": 2190
+    },
+    {
+      "text": "ورافع،",
+      "startMs": 2510,
+      "endMs": 2990
+    },
+    {
+      "text": "الدليل،",
+      "startMs": 3230,
+      "endMs": 3710
+    },
+    {
+      "text": "كان",
+      "startMs": 3990,
+      "endMs": 4110
+    },
+    {
+      "text": "في",
+      "startMs": 4190,
+      "endMs": 4270
+    },
+    {
+      "text": "عينه",
+      "startMs": 4390,
+      "endMs": 4590
+    },
+    {
+      "text": "رمد",
+      "startMs": 4710,
+      "endMs": 4910
+    },
+    {
+      "text": "ما",
+      "startMs": 4990,
+      "endMs": 5070
+    },
+    {
+      "text": "يشوف",
+      "startMs": 5150,
+      "endMs": 5390
+    },
+    {
+      "text": "زين.",
+      "startMs": 5510,
+      "endMs": 5630
+    },
+    {
+      "text": "وقف",
+      "startMs": 6070,
+      "endMs": 6270
+    },
+    {
+      "text": "وقال:",
+      "startMs": 6390,
+      "endMs": 6670
+    },
+    {
+      "text": "دوروا",
+      "startMs": 7070,
+      "endMs": 7310
+    },
+    {
+      "text": "لي",
+      "startMs": 7390,
+      "endMs": 7470
+    },
+    {
+      "text": "شجرة",
+      "startMs": 7550,
+      "endMs": 7950
+    },
+    {
+      "text": "عوسج…",
+      "startMs": 7990,
+      "endMs": 8430
+    },
+    {
+      "text": "على",
+      "startMs": 8710,
+      "endMs": 8830
+    },
+    {
+      "text": "هيئة",
+      "startMs": 8870,
+      "endMs": 9230
+    },
+    {
+      "text": "رجل",
+      "startMs": 9270,
+      "endMs": 9550
+    },
+    {
+      "text": "قاعد.",
+      "startMs": 9630,
+      "endMs": 10030
+    }
+  ]
+}

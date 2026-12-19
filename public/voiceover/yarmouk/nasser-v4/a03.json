@@ -1,0 +1,107 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "بس النصر كان متعب. الإمبراطوريتين طلعوا من الحرب منهكين، وهم ما يدرون إن فيه قوة جديدة تتجمع في الجنوب.",
+  "cutStartMs": 67900,
+  "cutEndMs": 75810,
+  "durationMs": 7910,
+  "words": [
+    {
+      "text": "بس",
+      "startMs": 100,
+      "endMs": 180
+    },
+    {
+      "text": "النصر",
+      "startMs": 260,
+      "endMs": 580
+    },
+    {
+      "text": "كان",
+      "startMs": 660,
+      "endMs": 900
+    },
+    {
+      "text": "متعب.",
+      "startMs": 1020,
+      "endMs": 1300
+    },
+    {
+      "text": "الإمبراطوريتين",
+      "startMs": 1580,
+      "endMs": 2580
+    },
+    {
+      "text": "طلعوا",
+      "startMs": 2660,
+      "endMs": 2900
+    },
+    {
+      "text": "من",
+      "startMs": 2980,
+      "endMs": 3060
+    },
+    {
+      "text": "الحرب",
+      "startMs": 3140,
+      "endMs": 3460
+    },
+    {
+      "text": "منهكين،",
+      "startMs": 3540,
+      "endMs": 4100
+    },
+    {
+      "text": "وهم",
+      "startMs": 4380,
+      "endMs": 4660
+    },
+    {
+      "text": "ما",
+      "startMs": 4700,
+      "endMs": 4740
+    },
+    {
+      "text": "يدرون",
+      "startMs": 4820,
+      "endMs": 5300
+    },
+    {
+      "text": "إن",
+      "startMs": 5420,
+      "endMs": 5540
+    },
+    {
+      "text": "فيه",
+      "startMs": 5620,
+      "endMs": 5780
+    },
+    {
+      "text": "قوة",
+      "startMs": 5860,
+      "endMs": 6180
+    },
+    {
+      "text": "جديدة",
+      "startMs": 6260,
+      "endMs": 6660
+    },
+    {
+      "text": "تتجمع",
+      "startMs": 6740,
+      "endMs": 7220
+    },
+    {
+      "text": "في",
+      "startMs": 7300,
+      "endMs": 7380
+    },
+    {
+      "text": "الجنوب.",
+      "startMs": 7420,
+      "endMs": 7860
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "لكن هرقل ما كان نايم. جمع جيوش كبيرة ونزّلها جنوب، والأخبار وصلت المدينة: الروم جايين بأعداد ما يقدر لها قادة الشام.",
+  "cutStartMs": 96390,
+  "cutEndMs": 105920,
+  "durationMs": 9530,
+  "words": [
+    {
+      "text": "لكن",
+      "startMs": 130,
+      "endMs": 290
+    },
+    {
+      "text": "هرقل",
+      "startMs": 330,
+      "endMs": 810
+    },
+    {
+      "text": "ما",
+      "startMs": 970,
+      "endMs": 1050
+    },
+    {
+      "text": "كان",
+      "startMs": 1130,
+      "endMs": 1370
+    },
+    {
+      "text": "نايم.",
+      "startMs": 1450,
+      "endMs": 1690
+    },
+    {
+      "text": "جمع",
+      "startMs": 2170,
+      "endMs": 2330
+    },
+    {
+      "text": "جيوش",
+      "startMs": 2410,
+      "endMs": 2730
+    },
+    {
+      "text": "كبيرة",
+      "startMs": 2810,
+      "endMs": 3210
+    },
+    {
+      "text": "ونزّلها",
+      "startMs": 3330,
+      "endMs": 3770
+    },
+    {
+      "text": "جنوب،",
+      "startMs": 3850,
+      "endMs": 4170
+    },
+    {
+      "text": "والأخبار",
+      "startMs": 4490,
+      "endMs": 4970
+    },
+    {
+      "text": "وصلت",
+      "startMs": 5130,
+      "endMs": 5370
+    },
+    {
+      "text": "المدينة:",
+      "startMs": 5450,
+      "endMs": 5850
+    },
+    {
+      "text": "الروم",
+      "startMs": 6170,
+      "endMs": 6570
+    },
+    {
+      "text": "جايين",
+      "startMs": 6690,
+      "endMs": 7050
+    },
+    {
+      "text": "بأعداد",
+      "startMs": 7130,
+      "endMs": 7690
+    },
+    {
+      "text": "ما",
+      "startMs": 7770,
+      "endMs": 7930
+    },
+    {
+      "text": "يقدر",
+      "startMs": 7970,
+      "endMs": 8330
+    },
+    {
+      "text": "لها",
+      "startMs": 8410,
+      "endMs": 8650
+    },
+    {
+      "text": "قادة",
+      "startMs": 8730,
+      "endMs": 9050
+    },
+    {
+      "text": "الشام.",
+      "startMs": 9130,
+      "endMs": 9450
+    }
+  ]
+}

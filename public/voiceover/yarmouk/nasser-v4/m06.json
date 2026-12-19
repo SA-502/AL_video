@@ -1,0 +1,92 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وقُتل في ذاك اليوم ثيودور، واحد من كبار قادة الروم. وأما باهان، فاختلفت الروايات في مصيره.",
+  "cutStartMs": 756150,
+  "cutEndMs": 763200,
+  "durationMs": 7050,
+  "words": [
+    {
+      "text": "وقُتل",
+      "startMs": 170,
+      "endMs": 490
+    },
+    {
+      "text": "في",
+      "startMs": 570,
+      "endMs": 650
+    },
+    {
+      "text": "ذاك",
+      "startMs": 730,
+      "endMs": 890
+    },
+    {
+      "text": "اليوم",
+      "startMs": 970,
+      "endMs": 1290
+    },
+    {
+      "text": "ثيودور،",
+      "startMs": 1370,
+      "endMs": 1850
+    },
+    {
+      "text": "واحد",
+      "startMs": 2210,
+      "endMs": 2490
+    },
+    {
+      "text": "من",
+      "startMs": 2570,
+      "endMs": 2650
+    },
+    {
+      "text": "كبار",
+      "startMs": 2730,
+      "endMs": 3130
+    },
+    {
+      "text": "قادة",
+      "startMs": 3210,
+      "endMs": 3530
+    },
+    {
+      "text": "الروم.",
+      "startMs": 3610,
+      "endMs": 3930
+    },
+    {
+      "text": "وأما",
+      "startMs": 4250,
+      "endMs": 4570
+    },
+    {
+      "text": "باهان،",
+      "startMs": 4610,
+      "endMs": 5130
+    },
+    {
+      "text": "فاختلفت",
+      "startMs": 5330,
+      "endMs": 5850
+    },
+    {
+      "text": "الروايات",
+      "startMs": 5890,
+      "endMs": 6490
+    },
+    {
+      "text": "في",
+      "startMs": 6530,
+      "endMs": 6570
+    },
+    {
+      "text": "مصيره.",
+      "startMs": 6650,
+      "endMs": 7050
+    }
+  ]
+}

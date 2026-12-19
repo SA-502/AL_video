@@ -1,0 +1,122 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "المسافة طويلة. والطريق المعروف يمشي مع الفرات شمال، ثم ينزل للشام. أسابيع، وحصون للروم في كل مكان. وجيوش الشام ما عندها أسابيع.",
+  "cutStartMs": 123290,
+  "cutEndMs": 133620,
+  "durationMs": 10330,
+  "words": [
+    {
+      "text": "المسافة",
+      "startMs": 70,
+      "endMs": 550
+    },
+    {
+      "text": "طويلة.",
+      "startMs": 630,
+      "endMs": 1030
+    },
+    {
+      "text": "والطريق",
+      "startMs": 1350,
+      "endMs": 1750
+    },
+    {
+      "text": "المعروف",
+      "startMs": 2030,
+      "endMs": 2310
+    },
+    {
+      "text": "يمشي",
+      "startMs": 2470,
+      "endMs": 2790
+    },
+    {
+      "text": "مع",
+      "startMs": 2870,
+      "endMs": 2950
+    },
+    {
+      "text": "الفرات",
+      "startMs": 2990,
+      "endMs": 3350
+    },
+    {
+      "text": "شمال،",
+      "startMs": 3430,
+      "endMs": 3830
+    },
+    {
+      "text": "ثم",
+      "startMs": 4110,
+      "endMs": 4230
+    },
+    {
+      "text": "ينزل",
+      "startMs": 4310,
+      "endMs": 4550
+    },
+    {
+      "text": "للشام.",
+      "startMs": 4670,
+      "endMs": 5030
+    },
+    {
+      "text": "أسابيع،",
+      "startMs": 5390,
+      "endMs": 5990
+    },
+    {
+      "text": "وحصون",
+      "startMs": 6350,
+      "endMs": 6710
+    },
+    {
+      "text": "للروم",
+      "startMs": 6830,
+      "endMs": 7190
+    },
+    {
+      "text": "في",
+      "startMs": 7270,
+      "endMs": 7350
+    },
+    {
+      "text": "كل",
+      "startMs": 7430,
+      "endMs": 7590
+    },
+    {
+      "text": "مكان.",
+      "startMs": 7790,
+      "endMs": 7990
+    },
+    {
+      "text": "وجيوش",
+      "startMs": 8310,
+      "endMs": 8630
+    },
+    {
+      "text": "الشام",
+      "startMs": 8710,
+      "endMs": 9110
+    },
+    {
+      "text": "ما",
+      "startMs": 9270,
+      "endMs": 9350
+    },
+    {
+      "text": "عندها",
+      "startMs": 9430,
+      "endMs": 9710
+    },
+    {
+      "text": "أسابيع.",
+      "startMs": 9750,
+      "endMs": 10230
+    }
+  ]
+}

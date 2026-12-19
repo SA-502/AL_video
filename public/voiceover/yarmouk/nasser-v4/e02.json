@@ -1,0 +1,132 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وقبل لا يطلعون من حمص، صار شي ما نساه أهلها. رد المسلمين لهم الجزية اللي أخذوها. وقالوا: أخذناها مقابل حمايتكم، والحين ما نقدر نحميكم.",
+  "cutStartMs": 372180,
+  "cutEndMs": 382920,
+  "durationMs": 10740,
+  "words": [
+    {
+      "text": "وقبل",
+      "startMs": 260,
+      "endMs": 540
+    },
+    {
+      "text": "لا",
+      "startMs": 580,
+      "endMs": 620
+    },
+    {
+      "text": "يطلعون",
+      "startMs": 660,
+      "endMs": 1020
+    },
+    {
+      "text": "من",
+      "startMs": 1100,
+      "endMs": 1180
+    },
+    {
+      "text": "حمص،",
+      "startMs": 1260,
+      "endMs": 1660
+    },
+    {
+      "text": "صار",
+      "startMs": 1900,
+      "endMs": 2140
+    },
+    {
+      "text": "شي",
+      "startMs": 2220,
+      "endMs": 2460
+    },
+    {
+      "text": "ما",
+      "startMs": 2540,
+      "endMs": 2620
+    },
+    {
+      "text": "نساه",
+      "startMs": 2740,
+      "endMs": 3020
+    },
+    {
+      "text": "أهلها.",
+      "startMs": 3180,
+      "endMs": 3420
+    },
+    {
+      "text": "رد",
+      "startMs": 3780,
+      "endMs": 3900
+    },
+    {
+      "text": "المسلمين",
+      "startMs": 3980,
+      "endMs": 4540
+    },
+    {
+      "text": "لهم",
+      "startMs": 4580,
+      "endMs": 4780
+    },
+    {
+      "text": "الجزية",
+      "startMs": 4980,
+      "endMs": 5260
+    },
+    {
+      "text": "اللي",
+      "startMs": 5300,
+      "endMs": 5420
+    },
+    {
+      "text": "أخذوها.",
+      "startMs": 5580,
+      "endMs": 5980
+    },
+    {
+      "text": "وقالوا:",
+      "startMs": 6340,
+      "endMs": 6780
+    },
+    {
+      "text": "أخذناها",
+      "startMs": 7100,
+      "endMs": 7580
+    },
+    {
+      "text": "مقابل",
+      "startMs": 7700,
+      "endMs": 8060
+    },
+    {
+      "text": "حمايتكم،",
+      "startMs": 8180,
+      "endMs": 8700
+    },
+    {
+      "text": "والحين",
+      "startMs": 9020,
+      "endMs": 9420
+    },
+    {
+      "text": "ما",
+      "startMs": 9660,
+      "endMs": 9820
+    },
+    {
+      "text": "نقدر",
+      "startMs": 9860,
+      "endMs": 10060
+    },
+    {
+      "text": "نحميكم.",
+      "startMs": 10140,
+      "endMs": 10700
+    }
+  ]
+}

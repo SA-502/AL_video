@@ -1,0 +1,92 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وقبالهم جيش أصغر بكثير. جاي من الجزيرة العربية، من أرض ما كانت روما تحسب لها حساب.",
+  "cutStartMs": 16850,
+  "cutEndMs": 23730,
+  "durationMs": 6880,
+  "words": [
+    {
+      "text": "وقبالهم",
+      "startMs": 70,
+      "endMs": 670
+    },
+    {
+      "text": "جيش",
+      "startMs": 910,
+      "endMs": 1230
+    },
+    {
+      "text": "أصغر",
+      "startMs": 1310,
+      "endMs": 1630
+    },
+    {
+      "text": "بكثير.",
+      "startMs": 1710,
+      "endMs": 2190
+    },
+    {
+      "text": "جاي",
+      "startMs": 2550,
+      "endMs": 2750
+    },
+    {
+      "text": "من",
+      "startMs": 2830,
+      "endMs": 2910
+    },
+    {
+      "text": "الجزيرة",
+      "startMs": 2990,
+      "endMs": 3390
+    },
+    {
+      "text": "العربية،",
+      "startMs": 3430,
+      "endMs": 3950
+    },
+    {
+      "text": "من",
+      "startMs": 4390,
+      "endMs": 4510
+    },
+    {
+      "text": "أرض",
+      "startMs": 4550,
+      "endMs": 4830
+    },
+    {
+      "text": "ما",
+      "startMs": 4910,
+      "endMs": 5070
+    },
+    {
+      "text": "كانت",
+      "startMs": 5150,
+      "endMs": 5470
+    },
+    {
+      "text": "روما",
+      "startMs": 5550,
+      "endMs": 5790
+    },
+    {
+      "text": "تحسب",
+      "startMs": 5910,
+      "endMs": 6190
+    },
+    {
+      "text": "لها",
+      "startMs": 6230,
+      "endMs": 6350
+    },
+    {
+      "text": "حساب.",
+      "startMs": 6430,
+      "endMs": 6830
+    }
+  ]
+}

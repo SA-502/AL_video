@@ -1,0 +1,127 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وهنا صار المشهد اللي خلّد اليرموك. النساء في المعسكر طلعوا بأعمدة الخيام والحجارة، يردّون الرجال المنسحبين. ومنهم هند بنت عُتبة، وخولة بنت الأزور.",
+  "cutStartMs": 568640,
+  "cutEndMs": 580100,
+  "durationMs": 11460,
+  "words": [
+    {
+      "text": "وهنا",
+      "startMs": 240,
+      "endMs": 640
+    },
+    {
+      "text": "صار",
+      "startMs": 880,
+      "endMs": 1120
+    },
+    {
+      "text": "المشهد",
+      "startMs": 1200,
+      "endMs": 1680
+    },
+    {
+      "text": "اللي",
+      "startMs": 1720,
+      "endMs": 1920
+    },
+    {
+      "text": "خلّد",
+      "startMs": 2040,
+      "endMs": 2320
+    },
+    {
+      "text": "اليرموك.",
+      "startMs": 2400,
+      "endMs": 2960
+    },
+    {
+      "text": "النساء",
+      "startMs": 3240,
+      "endMs": 3600
+    },
+    {
+      "text": "في",
+      "startMs": 3680,
+      "endMs": 3720
+    },
+    {
+      "text": "المعسكر",
+      "startMs": 3760,
+      "endMs": 4320
+    },
+    {
+      "text": "طلعوا",
+      "startMs": 4480,
+      "endMs": 4800
+    },
+    {
+      "text": "بأعمدة",
+      "startMs": 4880,
+      "endMs": 5360
+    },
+    {
+      "text": "الخيام",
+      "startMs": 5440,
+      "endMs": 5840
+    },
+    {
+      "text": "والحجارة،",
+      "startMs": 5920,
+      "endMs": 6480
+    },
+    {
+      "text": "يردّون",
+      "startMs": 6720,
+      "endMs": 7200
+    },
+    {
+      "text": "الرجال",
+      "startMs": 7240,
+      "endMs": 7600
+    },
+    {
+      "text": "المنسحبين.",
+      "startMs": 7680,
+      "endMs": 8320
+    },
+    {
+      "text": "ومنهم",
+      "startMs": 8600,
+      "endMs": 9040
+    },
+    {
+      "text": "هند",
+      "startMs": 9200,
+      "endMs": 9440
+    },
+    {
+      "text": "بنت",
+      "startMs": 9480,
+      "endMs": 9680
+    },
+    {
+      "text": "عتبة،",
+      "startMs": 9720,
+      "endMs": 10080
+    },
+    {
+      "text": "وخولة",
+      "startMs": 10360,
+      "endMs": 10720
+    },
+    {
+      "text": "بنت",
+      "startMs": 10760,
+      "endMs": 10960
+    },
+    {
+      "text": "الأزور.",
+      "startMs": 11080,
+      "endMs": 11440
+    }
+  ]
+}

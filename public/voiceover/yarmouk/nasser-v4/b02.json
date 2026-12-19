@@ -1,0 +1,102 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "جمع خالد رجاله وسأل: مين يعرف طريق يطلعنا خلف الروم؟ فتقدم رجل من طي، اسمه رافع بن عُمَيرة.",
+  "cutStartMs": 133800,
+  "cutEndMs": 141100,
+  "durationMs": 7300,
+  "words": [
+    {
+      "text": "جمع",
+      "startMs": 200,
+      "endMs": 360
+    },
+    {
+      "text": "خالد",
+      "startMs": 440,
+      "endMs": 680
+    },
+    {
+      "text": "رجاله",
+      "startMs": 760,
+      "endMs": 1160
+    },
+    {
+      "text": "وسأل:",
+      "startMs": 1280,
+      "endMs": 1640
+    },
+    {
+      "text": "مين",
+      "startMs": 1960,
+      "endMs": 2040
+    },
+    {
+      "text": "يعرف",
+      "startMs": 2120,
+      "endMs": 2360
+    },
+    {
+      "text": "طريق",
+      "startMs": 2440,
+      "endMs": 2760
+    },
+    {
+      "text": "يطلعنا",
+      "startMs": 2800,
+      "endMs": 3240
+    },
+    {
+      "text": "خلف",
+      "startMs": 3320,
+      "endMs": 3560
+    },
+    {
+      "text": "الروم؟",
+      "startMs": 3600,
+      "endMs": 3880
+    },
+    {
+      "text": "فتقدم",
+      "startMs": 4240,
+      "endMs": 4760
+    },
+    {
+      "text": "رجل",
+      "startMs": 4800,
+      "endMs": 5080
+    },
+    {
+      "text": "من",
+      "startMs": 5160,
+      "endMs": 5240
+    },
+    {
+      "text": "طي،",
+      "startMs": 5360,
+      "endMs": 5480
+    },
+    {
+      "text": "اسمه",
+      "startMs": 5840,
+      "endMs": 6120
+    },
+    {
+      "text": "رافع",
+      "startMs": 6200,
+      "endMs": 6600
+    },
+    {
+      "text": "بن",
+      "startMs": 6680,
+      "endMs": 6760
+    },
+    {
+      "text": "عميرة.",
+      "startMs": 6840,
+      "endMs": 7240
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "لكن عشان نفهم وش صار في اليرموك… لازم نرجع للبداية. لما كان العالم يحكمه عملاقين.",
+  "cutStartMs": 40710,
+  "cutEndMs": 46790,
+  "durationMs": 6080,
+  "words": [
+    {
+      "text": "لكن",
+      "startMs": 90,
+      "endMs": 250
+    },
+    {
+      "text": "عشان",
+      "startMs": 330,
+      "endMs": 570
+    },
+    {
+      "text": "نفهم",
+      "startMs": 610,
+      "endMs": 890
+    },
+    {
+      "text": "وش",
+      "startMs": 970,
+      "endMs": 1050
+    },
+    {
+      "text": "صار",
+      "startMs": 1170,
+      "endMs": 1290
+    },
+    {
+      "text": "في",
+      "startMs": 1330,
+      "endMs": 1370
+    },
+    {
+      "text": "اليرموك…",
+      "startMs": 1410,
+      "endMs": 1930
+    },
+    {
+      "text": "لازم",
+      "startMs": 2330,
+      "endMs": 2490
+    },
+    {
+      "text": "نرجع",
+      "startMs": 2570,
+      "endMs": 2890
+    },
+    {
+      "text": "للبداية.",
+      "startMs": 2970,
+      "endMs": 3450
+    },
+    {
+      "text": "لما",
+      "startMs": 3770,
+      "endMs": 3930
+    },
+    {
+      "text": "كان",
+      "startMs": 4010,
+      "endMs": 4250
+    },
+    {
+      "text": "العالم",
+      "startMs": 4330,
+      "endMs": 4730
+    },
+    {
+      "text": "يحكمه",
+      "startMs": 4810,
+      "endMs": 5210
+    },
+    {
+      "text": "عملاقين.",
+      "startMs": 5370,
+      "endMs": 6010
+    }
+  ]
+}

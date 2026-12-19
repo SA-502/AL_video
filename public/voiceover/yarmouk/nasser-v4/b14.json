@@ -1,0 +1,92 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "ووصل بُصرى، أول مدينة كبيرة في الشام تفتح أبوابها للمسلمين بالصلح. والجيوش المتفرقة… صار لها رأس.",
+  "cutStartMs": 231250,
+  "cutEndMs": 239320,
+  "durationMs": 8070,
+  "words": [
+    {
+      "text": "ووصل",
+      "startMs": 190,
+      "endMs": 590
+    },
+    {
+      "text": "بصرى،",
+      "startMs": 750,
+      "endMs": 990
+    },
+    {
+      "text": "أول",
+      "startMs": 1270,
+      "endMs": 1550
+    },
+    {
+      "text": "مدينة",
+      "startMs": 1630,
+      "endMs": 2030
+    },
+    {
+      "text": "كبيرة",
+      "startMs": 2110,
+      "endMs": 2430
+    },
+    {
+      "text": "في",
+      "startMs": 2470,
+      "endMs": 2510
+    },
+    {
+      "text": "الشام",
+      "startMs": 2590,
+      "endMs": 2990
+    },
+    {
+      "text": "تفتح",
+      "startMs": 3070,
+      "endMs": 3390
+    },
+    {
+      "text": "أبوابها",
+      "startMs": 3470,
+      "endMs": 3950
+    },
+    {
+      "text": "للمسلمين",
+      "startMs": 3990,
+      "endMs": 4590
+    },
+    {
+      "text": "بالصلح.",
+      "startMs": 4710,
+      "endMs": 5150
+    },
+    {
+      "text": "والجيوش",
+      "startMs": 5470,
+      "endMs": 5870
+    },
+    {
+      "text": "المتفرقة…",
+      "startMs": 5990,
+      "endMs": 6750
+    },
+    {
+      "text": "صار",
+      "startMs": 7190,
+      "endMs": 7310
+    },
+    {
+      "text": "لها",
+      "startMs": 7390,
+      "endMs": 7550
+    },
+    {
+      "text": "رأس.",
+      "startMs": 7630,
+      "endMs": 8030
+    }
+  ]
+}

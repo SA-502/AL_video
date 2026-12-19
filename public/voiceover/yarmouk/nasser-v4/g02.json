@@ -1,0 +1,92 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وبدأ اليوم بالمبارزات. فارس من الروم يطلع ويطلب خصم، ويطلع له فارس من المسلمين. والجيشين يتفرجون.",
+  "cutStartMs": 504830,
+  "cutEndMs": 512760,
+  "durationMs": 7930,
+  "words": [
+    {
+      "text": "وبدأ",
+      "startMs": 250,
+      "endMs": 610
+    },
+    {
+      "text": "اليوم",
+      "startMs": 730,
+      "endMs": 1010
+    },
+    {
+      "text": "بالمبارزات.",
+      "startMs": 1090,
+      "endMs": 1970
+    },
+    {
+      "text": "فارس",
+      "startMs": 2330,
+      "endMs": 2610
+    },
+    {
+      "text": "من",
+      "startMs": 2650,
+      "endMs": 2690
+    },
+    {
+      "text": "الروم",
+      "startMs": 2770,
+      "endMs": 3170
+    },
+    {
+      "text": "يطلع",
+      "startMs": 3250,
+      "endMs": 3570
+    },
+    {
+      "text": "ويطلب",
+      "startMs": 3650,
+      "endMs": 4050
+    },
+    {
+      "text": "خصم،",
+      "startMs": 4170,
+      "endMs": 4370
+    },
+    {
+      "text": "ويطلع",
+      "startMs": 4690,
+      "endMs": 5010
+    },
+    {
+      "text": "له",
+      "startMs": 5090,
+      "endMs": 5170
+    },
+    {
+      "text": "فارس",
+      "startMs": 5290,
+      "endMs": 5490
+    },
+    {
+      "text": "من",
+      "startMs": 5570,
+      "endMs": 5650
+    },
+    {
+      "text": "المسلمين.",
+      "startMs": 5770,
+      "endMs": 6290
+    },
+    {
+      "text": "والجيشين",
+      "startMs": 6570,
+      "endMs": 7170
+    },
+    {
+      "text": "يتفرجون.",
+      "startMs": 7250,
+      "endMs": 7890
+    }
+  ]
+}

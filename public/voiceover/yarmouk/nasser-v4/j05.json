@@ -1,0 +1,92 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "صمدوا لين وقف الهجوم. وسقط أكثرهم بين قتيل وجريح، ومنهم عِكرِمة نفسه. لكن الصف ما انكسر.",
+  "cutStartMs": 663270,
+  "cutEndMs": 671290,
+  "durationMs": 8020,
+  "words": [
+    {
+      "text": "صمدوا",
+      "startMs": 250,
+      "endMs": 730
+    },
+    {
+      "text": "لين",
+      "startMs": 810,
+      "endMs": 1130
+    },
+    {
+      "text": "وقف",
+      "startMs": 1290,
+      "endMs": 1450
+    },
+    {
+      "text": "الهجوم.",
+      "startMs": 1490,
+      "endMs": 1930
+    },
+    {
+      "text": "وسقط",
+      "startMs": 2290,
+      "endMs": 2650
+    },
+    {
+      "text": "أكثرهم",
+      "startMs": 2850,
+      "endMs": 3210
+    },
+    {
+      "text": "بين",
+      "startMs": 3290,
+      "endMs": 3450
+    },
+    {
+      "text": "قتيل",
+      "startMs": 3530,
+      "endMs": 4010
+    },
+    {
+      "text": "وجريح،",
+      "startMs": 4130,
+      "endMs": 4490
+    },
+    {
+      "text": "ومنهم",
+      "startMs": 4770,
+      "endMs": 5210
+    },
+    {
+      "text": "عكرمة",
+      "startMs": 5290,
+      "endMs": 5690
+    },
+    {
+      "text": "نفسه.",
+      "startMs": 5850,
+      "endMs": 6090
+    },
+    {
+      "text": "لكن",
+      "startMs": 6410,
+      "endMs": 6650
+    },
+    {
+      "text": "الصف",
+      "startMs": 6730,
+      "endMs": 7210
+    },
+    {
+      "text": "ما",
+      "startMs": 7450,
+      "endMs": 7530
+    },
+    {
+      "text": "انكسر.",
+      "startMs": 7610,
+      "endMs": 8010
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وحاصر المسلمون دمشق. أسوارها عالية، وأبوابها سبعة، وأهلها ينتظرون مدد هرقل.",
+  "cutStartMs": 264270,
+  "cutEndMs": 270600,
+  "durationMs": 6330,
+  "words": [
+    {
+      "text": "وحاصر",
+      "startMs": 170,
+      "endMs": 610
+    },
+    {
+      "text": "المسلمون",
+      "startMs": 730,
+      "endMs": 1170
+    },
+    {
+      "text": "دمشق.",
+      "startMs": 1250,
+      "endMs": 1730
+    },
+    {
+      "text": "أسوارها",
+      "startMs": 1970,
+      "endMs": 2450
+    },
+    {
+      "text": "عالية،",
+      "startMs": 2490,
+      "endMs": 2850
+    },
+    {
+      "text": "وأبوابها",
+      "startMs": 3130,
+      "endMs": 3730
+    },
+    {
+      "text": "سبعة،",
+      "startMs": 3810,
+      "endMs": 4130
+    },
+    {
+      "text": "وأهلها",
+      "startMs": 4410,
+      "endMs": 4930
+    },
+    {
+      "text": "ينتظرون",
+      "startMs": 5050,
+      "endMs": 5570
+    },
+    {
+      "text": "مدد",
+      "startMs": 5650,
+      "endMs": 5890
+    },
+    {
+      "text": "هرقل.",
+      "startMs": 6010,
+      "endMs": 6290
+    }
+  ]
+}

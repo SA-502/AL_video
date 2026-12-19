@@ -1,0 +1,117 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وانتهى اليوم الثالث والصفوف في مكانها. بس التعب صار واضح في الجيشين. والروم يعرفون إن عندهم رجال أكثر… يقدرون يخسرون أكثر.",
+  "cutStartMs": 621450,
+  "cutEndMs": 631480,
+  "durationMs": 10030,
+  "words": [
+    {
+      "text": "وانتهى",
+      "startMs": 270,
+      "endMs": 630
+    },
+    {
+      "text": "اليوم",
+      "startMs": 710,
+      "endMs": 870
+    },
+    {
+      "text": "الثالث",
+      "startMs": 950,
+      "endMs": 1430
+    },
+    {
+      "text": "والصفوف",
+      "startMs": 1590,
+      "endMs": 2230
+    },
+    {
+      "text": "في",
+      "startMs": 2270,
+      "endMs": 2310
+    },
+    {
+      "text": "مكانها.",
+      "startMs": 2390,
+      "endMs": 2950
+    },
+    {
+      "text": "بس",
+      "startMs": 3350,
+      "endMs": 3430
+    },
+    {
+      "text": "التعب",
+      "startMs": 3550,
+      "endMs": 3990
+    },
+    {
+      "text": "صار",
+      "startMs": 4150,
+      "endMs": 4310
+    },
+    {
+      "text": "واضح",
+      "startMs": 4390,
+      "endMs": 4790
+    },
+    {
+      "text": "في",
+      "startMs": 4830,
+      "endMs": 4870
+    },
+    {
+      "text": "الجيشين.",
+      "startMs": 4950,
+      "endMs": 5430
+    },
+    {
+      "text": "والروم",
+      "startMs": 5750,
+      "endMs": 6150
+    },
+    {
+      "text": "يعرفون",
+      "startMs": 6310,
+      "endMs": 6790
+    },
+    {
+      "text": "إن",
+      "startMs": 6910,
+      "endMs": 7030
+    },
+    {
+      "text": "عندهم",
+      "startMs": 7110,
+      "endMs": 7430
+    },
+    {
+      "text": "رجال",
+      "startMs": 7510,
+      "endMs": 7830
+    },
+    {
+      "text": "أكثر…",
+      "startMs": 8030,
+      "endMs": 8230
+    },
+    {
+      "text": "يقدرون",
+      "startMs": 8510,
+      "endMs": 9030
+    },
+    {
+      "text": "يخسرون",
+      "startMs": 9150,
+      "endMs": 9590
+    },
+    {
+      "text": "أكثر.",
+      "startMs": 9670,
+      "endMs": 9990
+    }
+  ]
+}

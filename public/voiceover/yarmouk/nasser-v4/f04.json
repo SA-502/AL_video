@@ -1,0 +1,107 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "والمسلمين بين خمسة عشر وأربعين ألف، حسب المصادر. ومعهم في المعسكر نساؤهم وعيالهم. يعني ما فيه مكان يرجعون له.",
+  "cutStartMs": 432800,
+  "cutEndMs": 441400,
+  "durationMs": 8600,
+  "words": [
+    {
+      "text": "والمسلمين",
+      "startMs": 200,
+      "endMs": 880
+    },
+    {
+      "text": "بين",
+      "startMs": 1040,
+      "endMs": 1200
+    },
+    {
+      "text": "خمسة",
+      "startMs": 1280,
+      "endMs": 1600
+    },
+    {
+      "text": "عشر",
+      "startMs": 1680,
+      "endMs": 1840
+    },
+    {
+      "text": "وأربعين",
+      "startMs": 1920,
+      "endMs": 2400
+    },
+    {
+      "text": "ألف،",
+      "startMs": 2560,
+      "endMs": 2800
+    },
+    {
+      "text": "حسب",
+      "startMs": 3080,
+      "endMs": 3200
+    },
+    {
+      "text": "المصادر.",
+      "startMs": 3280,
+      "endMs": 3760
+    },
+    {
+      "text": "ومعهم",
+      "startMs": 4120,
+      "endMs": 4480
+    },
+    {
+      "text": "في",
+      "startMs": 4520,
+      "endMs": 4560
+    },
+    {
+      "text": "المعسكر",
+      "startMs": 4720,
+      "endMs": 5200
+    },
+    {
+      "text": "نساؤهم",
+      "startMs": 5280,
+      "endMs": 5920
+    },
+    {
+      "text": "وعيالهم.",
+      "startMs": 6000,
+      "endMs": 6560
+    },
+    {
+      "text": "يعني",
+      "startMs": 6880,
+      "endMs": 7120
+    },
+    {
+      "text": "ما",
+      "startMs": 7200,
+      "endMs": 7360
+    },
+    {
+      "text": "فيه",
+      "startMs": 7440,
+      "endMs": 7560
+    },
+    {
+      "text": "مكان",
+      "startMs": 7600,
+      "endMs": 7920
+    },
+    {
+      "text": "يرجعون",
+      "startMs": 8000,
+      "endMs": 8400
+    },
+    {
+      "text": "له.",
+      "startMs": 8480,
+      "endMs": 8560
+    }
+  ]
+}

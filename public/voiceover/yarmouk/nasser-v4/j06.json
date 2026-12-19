@@ -1,0 +1,62 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وفي الوقت اللي كسبوه، ضرب خالد وفرسانه، ورجّعوا الروم لمواقعهم.",
+  "cutStartMs": 671290,
+  "cutEndMs": 676120,
+  "durationMs": 4830,
+  "words": [
+    {
+      "text": "وفي",
+      "startMs": 310,
+      "endMs": 390
+    },
+    {
+      "text": "الوقت",
+      "startMs": 430,
+      "endMs": 710
+    },
+    {
+      "text": "اللي",
+      "startMs": 750,
+      "endMs": 870
+    },
+    {
+      "text": "كسبوه،",
+      "startMs": 950,
+      "endMs": 1430
+    },
+    {
+      "text": "ضرب",
+      "startMs": 1830,
+      "endMs": 1990
+    },
+    {
+      "text": "خالد",
+      "startMs": 2070,
+      "endMs": 2390
+    },
+    {
+      "text": "وفرسانه،",
+      "startMs": 2550,
+      "endMs": 3030
+    },
+    {
+      "text": "ورجّعوا",
+      "startMs": 3310,
+      "endMs": 3750
+    },
+    {
+      "text": "الروم",
+      "startMs": 3790,
+      "endMs": 4070
+    },
+    {
+      "text": "لمواقعهم.",
+      "startMs": 4190,
+      "endMs": 4790
+    }
+  ]
+}

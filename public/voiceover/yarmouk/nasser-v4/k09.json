@@ -1,0 +1,97 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "مال أبو عُبَيدة للهدنة. لكن خالد قال: نحن مستعجلين ننهي اللي بيننا وبينهم. ورجع الرسول بلا هدنة.",
+  "cutStartMs": 689440,
+  "cutEndMs": 697000,
+  "durationMs": 7560,
+  "words": [
+    {
+      "text": "مال",
+      "startMs": 360,
+      "endMs": 480
+    },
+    {
+      "text": "أبو",
+      "startMs": 520,
+      "endMs": 720
+    },
+    {
+      "text": "عبيدة",
+      "startMs": 760,
+      "endMs": 1120
+    },
+    {
+      "text": "للهدنة.",
+      "startMs": 1240,
+      "endMs": 1680
+    },
+    {
+      "text": "لكن",
+      "startMs": 2000,
+      "endMs": 2160
+    },
+    {
+      "text": "خالد",
+      "startMs": 2240,
+      "endMs": 2560
+    },
+    {
+      "text": "قال:",
+      "startMs": 2640,
+      "endMs": 2960
+    },
+    {
+      "text": "نحن",
+      "startMs": 3240,
+      "endMs": 3360
+    },
+    {
+      "text": "مستعجلين",
+      "startMs": 3440,
+      "endMs": 4080
+    },
+    {
+      "text": "ننهي",
+      "startMs": 4160,
+      "endMs": 4480
+    },
+    {
+      "text": "اللي",
+      "startMs": 4520,
+      "endMs": 4640
+    },
+    {
+      "text": "بيننا",
+      "startMs": 4760,
+      "endMs": 4960
+    },
+    {
+      "text": "وبينهم.",
+      "startMs": 5040,
+      "endMs": 5440
+    },
+    {
+      "text": "ورجع",
+      "startMs": 5800,
+      "endMs": 6080
+    },
+    {
+      "text": "الرسول",
+      "startMs": 6120,
+      "endMs": 6640
+    },
+    {
+      "text": "بلا",
+      "startMs": 6880,
+      "endMs": 7120
+    },
+    {
+      "text": "هدنة.",
+      "startMs": 7200,
+      "endMs": 7520
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "خمسة عشر أغسطس، سنة ست مية وستة وثلاثين. الشمس تطلع على صفين… بينهم كم مية متر من التراب.",
+  "cutStartMs": 497360,
+  "cutEndMs": 504810,
+  "durationMs": 7450,
+  "words": [
+    {
+      "text": "خمسة",
+      "startMs": 360,
+      "endMs": 560
+    },
+    {
+      "text": "عشر",
+      "startMs": 600,
+      "endMs": 800
+    },
+    {
+      "text": "أغسطس،",
+      "startMs": 880,
+      "endMs": 1440
+    },
+    {
+      "text": "سنة",
+      "startMs": 1680,
+      "endMs": 1920
+    },
+    {
+      "text": "ست",
+      "startMs": 2040,
+      "endMs": 2160
+    },
+    {
+      "text": "مية",
+      "startMs": 2240,
+      "endMs": 2400
+    },
+    {
+      "text": "وستة",
+      "startMs": 2480,
+      "endMs": 2840
+    },
+    {
+      "text": "وثلاثين.",
+      "startMs": 2880,
+      "endMs": 3360
+    },
+    {
+      "text": "الشمس",
+      "startMs": 3760,
+      "endMs": 4160
+    },
+    {
+      "text": "تطلع",
+      "startMs": 4240,
+      "endMs": 4560
+    },
+    {
+      "text": "على",
+      "startMs": 4640,
+      "endMs": 4800
+    },
+    {
+      "text": "صفين…",
+      "startMs": 4920,
+      "endMs": 5280
+    },
+    {
+      "text": "بينهم",
+      "startMs": 5640,
+      "endMs": 5840
+    },
+    {
+      "text": "كم",
+      "startMs": 5920,
+      "endMs": 6160
+    },
+    {
+      "text": "مية",
+      "startMs": 6280,
+      "endMs": 6400
+    },
+    {
+      "text": "متر",
+      "startMs": 6560,
+      "endMs": 6720
+    },
+    {
+      "text": "من",
+      "startMs": 6800,
+      "endMs": 6960
+    },
+    {
+      "text": "التراب.",
+      "startMs": 7000,
+      "endMs": 7440
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وانسحبت الجيوش كلها جنوب: من حمص، ودمشق، والأردن. إلى الجابية، ثم إلى سهل قريب من نهر اليرموك.",
+  "cutStartMs": 392950,
+  "cutEndMs": 400860,
+  "durationMs": 7910,
+  "words": [
+    {
+      "text": "وانسحبت",
+      "startMs": 250,
+      "endMs": 730
+    },
+    {
+      "text": "الجيوش",
+      "startMs": 810,
+      "endMs": 1210
+    },
+    {
+      "text": "كلها",
+      "startMs": 1290,
+      "endMs": 1690
+    },
+    {
+      "text": "جنوب:",
+      "startMs": 1770,
+      "endMs": 2090
+    },
+    {
+      "text": "من",
+      "startMs": 2330,
+      "endMs": 2410
+    },
+    {
+      "text": "حمص،",
+      "startMs": 2490,
+      "endMs": 2890
+    },
+    {
+      "text": "ودمشق،",
+      "startMs": 3170,
+      "endMs": 3690
+    },
+    {
+      "text": "والأردن.",
+      "startMs": 3810,
+      "endMs": 4330
+    },
+    {
+      "text": "إلى",
+      "startMs": 4610,
+      "endMs": 4730
+    },
+    {
+      "text": "الجابية،",
+      "startMs": 4810,
+      "endMs": 5290
+    },
+    {
+      "text": "ثم",
+      "startMs": 5650,
+      "endMs": 5770
+    },
+    {
+      "text": "إلى",
+      "startMs": 5810,
+      "endMs": 6010
+    },
+    {
+      "text": "سهل",
+      "startMs": 6090,
+      "endMs": 6410
+    },
+    {
+      "text": "قريب",
+      "startMs": 6490,
+      "endMs": 6810
+    },
+    {
+      "text": "من",
+      "startMs": 6890,
+      "endMs": 6970
+    },
+    {
+      "text": "نهر",
+      "startMs": 7050,
+      "endMs": 7210
+    },
+    {
+      "text": "اليرموك.",
+      "startMs": 7290,
+      "endMs": 7850
+    }
+  ]
+}

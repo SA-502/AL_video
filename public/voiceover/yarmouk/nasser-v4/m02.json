@@ -1,0 +1,67 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وخالد ضرب بخيله الثمانية آلاف على ميسرة الروم. على فرسانهم بالذات.",
+  "cutStartMs": 728840,
+  "cutEndMs": 733880,
+  "durationMs": 5040,
+  "words": [
+    {
+      "text": "وخالد",
+      "startMs": 160,
+      "endMs": 680
+    },
+    {
+      "text": "ضرب",
+      "startMs": 760,
+      "endMs": 1080
+    },
+    {
+      "text": "بخيله",
+      "startMs": 1200,
+      "endMs": 1480
+    },
+    {
+      "text": "الثمانية",
+      "startMs": 1520,
+      "endMs": 2040
+    },
+    {
+      "text": "آلاف",
+      "startMs": 2120,
+      "endMs": 2520
+    },
+    {
+      "text": "على",
+      "startMs": 2600,
+      "endMs": 2680
+    },
+    {
+      "text": "ميسرة",
+      "startMs": 2720,
+      "endMs": 3160
+    },
+    {
+      "text": "الروم.",
+      "startMs": 3240,
+      "endMs": 3560
+    },
+    {
+      "text": "على",
+      "startMs": 3800,
+      "endMs": 3880
+    },
+    {
+      "text": "فرسانهم",
+      "startMs": 4000,
+      "endMs": 4520
+    },
+    {
+      "text": "بالذات.",
+      "startMs": 4600,
+      "endMs": 5000
+    }
+  ]
+}

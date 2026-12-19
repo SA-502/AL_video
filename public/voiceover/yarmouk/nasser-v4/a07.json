@@ -1,0 +1,82 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وقتها قال أبو بكر كلمته المشهورة: «والله لأُنسيَن الروم وساوس الشيطان بخالد بن الوليد».",
+  "cutStartMs": 106090,
+  "cutEndMs": 113290,
+  "durationMs": 7200,
+  "words": [
+    {
+      "text": "وقتها",
+      "startMs": 70,
+      "endMs": 550
+    },
+    {
+      "text": "قال",
+      "startMs": 710,
+      "endMs": 950
+    },
+    {
+      "text": "أبو",
+      "startMs": 990,
+      "endMs": 1190
+    },
+    {
+      "text": "بكر",
+      "startMs": 1270,
+      "endMs": 1510
+    },
+    {
+      "text": "كلمته",
+      "startMs": 1590,
+      "endMs": 1910
+    },
+    {
+      "text": "المشهورة:",
+      "startMs": 1990,
+      "endMs": 2470
+    },
+    {
+      "text": "«والله",
+      "startMs": 2950,
+      "endMs": 3350
+    },
+    {
+      "text": "لأُنسيَنّ",
+      "startMs": 3430,
+      "endMs": 4070
+    },
+    {
+      "text": "الروم",
+      "startMs": 4150,
+      "endMs": 4630
+    },
+    {
+      "text": "وساوس",
+      "startMs": 4750,
+      "endMs": 5270
+    },
+    {
+      "text": "الشيطان",
+      "startMs": 5310,
+      "endMs": 5910
+    },
+    {
+      "text": "بخالد",
+      "startMs": 5990,
+      "endMs": 6470
+    },
+    {
+      "text": "بن",
+      "startMs": 6550,
+      "endMs": 6630
+    },
+    {
+      "text": "الوليد».",
+      "startMs": 6710,
+      "endMs": 7110
+    }
+  ]
+}

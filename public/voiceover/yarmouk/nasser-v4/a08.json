@@ -1,0 +1,132 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وكان خالد في العراق. بعد سلسلة انتصارات على الفرس، وصلته الرسالة في الحيرة: اترك نص جيشك مع المُثنّى بن حارثة، وامشِ بالنص الثاني للشام.",
+  "cutStartMs": 113520,
+  "cutEndMs": 123060,
+  "durationMs": 9540,
+  "words": [
+    {
+      "text": "وكان",
+      "startMs": 80,
+      "endMs": 320
+    },
+    {
+      "text": "خالد",
+      "startMs": 400,
+      "endMs": 800
+    },
+    {
+      "text": "في",
+      "startMs": 840,
+      "endMs": 880
+    },
+    {
+      "text": "العراق.",
+      "startMs": 920,
+      "endMs": 1360
+    },
+    {
+      "text": "بعد",
+      "startMs": 1720,
+      "endMs": 1840
+    },
+    {
+      "text": "سلسلة",
+      "startMs": 1920,
+      "endMs": 2240
+    },
+    {
+      "text": "انتصارات",
+      "startMs": 2320,
+      "endMs": 2880
+    },
+    {
+      "text": "على",
+      "startMs": 2960,
+      "endMs": 3040
+    },
+    {
+      "text": "الفرس،",
+      "startMs": 3120,
+      "endMs": 3520
+    },
+    {
+      "text": "وصلته",
+      "startMs": 3840,
+      "endMs": 4080
+    },
+    {
+      "text": "الرسالة",
+      "startMs": 4120,
+      "endMs": 4560
+    },
+    {
+      "text": "في",
+      "startMs": 4640,
+      "endMs": 4680
+    },
+    {
+      "text": "الحيرة:",
+      "startMs": 4720,
+      "endMs": 5040
+    },
+    {
+      "text": "اترك",
+      "startMs": 5440,
+      "endMs": 5680
+    },
+    {
+      "text": "نص",
+      "startMs": 5760,
+      "endMs": 5920
+    },
+    {
+      "text": "جيشك",
+      "startMs": 6000,
+      "endMs": 6400
+    },
+    {
+      "text": "مع",
+      "startMs": 6480,
+      "endMs": 6560
+    },
+    {
+      "text": "المثنى",
+      "startMs": 6640,
+      "endMs": 7040
+    },
+    {
+      "text": "بن",
+      "startMs": 7120,
+      "endMs": 7200
+    },
+    {
+      "text": "حارثة،",
+      "startMs": 7360,
+      "endMs": 7600
+    },
+    {
+      "text": "وامشِ",
+      "startMs": 7880,
+      "endMs": 8120
+    },
+    {
+      "text": "بالنص",
+      "startMs": 8240,
+      "endMs": 8560
+    },
+    {
+      "text": "الثاني",
+      "startMs": 8640,
+      "endMs": 9040
+    },
+    {
+      "text": "للشام.",
+      "startMs": 9120,
+      "endMs": 9440
+    }
+  ]
+}

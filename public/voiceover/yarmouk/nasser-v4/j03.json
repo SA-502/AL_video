@@ -1,0 +1,77 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وفي وسط الانكسار، وقف عِكرِمة بن أبي جهل ونادى: من يبايع على الموت؟",
+  "cutStartMs": 648880,
+  "cutEndMs": 654440,
+  "durationMs": 5560,
+  "words": [
+    {
+      "text": "وفي",
+      "startMs": 360,
+      "endMs": 480
+    },
+    {
+      "text": "وسط",
+      "startMs": 640,
+      "endMs": 800
+    },
+    {
+      "text": "الانكسار،",
+      "startMs": 840,
+      "endMs": 1440
+    },
+    {
+      "text": "وقف",
+      "startMs": 1880,
+      "endMs": 2080
+    },
+    {
+      "text": "عكرمة",
+      "startMs": 2133,
+      "endMs": 2480
+    },
+    {
+      "text": "بن",
+      "startMs": 2560,
+      "endMs": 2640
+    },
+    {
+      "text": "أبي",
+      "startMs": 2720,
+      "endMs": 2880
+    },
+    {
+      "text": "جهل",
+      "startMs": 2960,
+      "endMs": 3280
+    },
+    {
+      "text": "ونادى:",
+      "startMs": 3360,
+      "endMs": 3760
+    },
+    {
+      "text": "من",
+      "startMs": 4080,
+      "endMs": 4160
+    },
+    {
+      "text": "يبايع",
+      "startMs": 4240,
+      "endMs": 4720
+    },
+    {
+      "text": "على",
+      "startMs": 4800,
+      "endMs": 4960
+    },
+    {
+      "text": "الموت؟",
+      "startMs": 5040,
+      "endMs": 5520
+    }
+  ]
+}

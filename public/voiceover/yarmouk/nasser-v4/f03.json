@@ -1,0 +1,67 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "ونزل الروم غرب الهضبة. صفوفهم تمتد كيلومترات. وكانت الليالي تنور بنيرانهم.",
+  "cutStartMs": 426100,
+  "cutEndMs": 432760,
+  "durationMs": 6660,
+  "words": [
+    {
+      "text": "ونزل",
+      "startMs": 260,
+      "endMs": 540
+    },
+    {
+      "text": "الروم",
+      "startMs": 620,
+      "endMs": 940
+    },
+    {
+      "text": "غرب",
+      "startMs": 1020,
+      "endMs": 1260
+    },
+    {
+      "text": "الهضبة.",
+      "startMs": 1300,
+      "endMs": 1740
+    },
+    {
+      "text": "صفوفهم",
+      "startMs": 2140,
+      "endMs": 2700
+    },
+    {
+      "text": "تمتد",
+      "startMs": 2780,
+      "endMs": 3340
+    },
+    {
+      "text": "كيلومترات.",
+      "startMs": 3380,
+      "endMs": 4220
+    },
+    {
+      "text": "وكانت",
+      "startMs": 4540,
+      "endMs": 4860
+    },
+    {
+      "text": "الليالي",
+      "startMs": 4940,
+      "endMs": 5420
+    },
+    {
+      "text": "تنور",
+      "startMs": 5540,
+      "endMs": 5900
+    },
+    {
+      "text": "بنيرانهم.",
+      "startMs": 5980,
+      "endMs": 6620
+    }
+  ]
+}

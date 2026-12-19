@@ -1,0 +1,92 @@
+{
+  "hash": "6afa9d049f15e8d9b17da6398cd9b088b29f0790",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "من أجل أنهم يقومون الليل، ويصومون النهار، ويوفون بالعهد، ويأمرون بالمعروف وينهون عن المنكر، ويتناصفون بينهم.",
+  "cutStartMs": 0,
+  "cutEndMs": 10230,
+  "durationMs": 10230,
+  "words": [
+    {
+      "text": "من",
+      "startMs": 0,
+      "endMs": 160
+    },
+    {
+      "text": "أجل",
+      "startMs": 200,
+      "endMs": 480
+    },
+    {
+      "text": "أنهم",
+      "startMs": 600,
+      "endMs": 960
+    },
+    {
+      "text": "يقومون",
+      "startMs": 1040,
+      "endMs": 1600
+    },
+    {
+      "text": "الليل،",
+      "startMs": 1680,
+      "endMs": 2080
+    },
+    {
+      "text": "ويصومون",
+      "startMs": 2400,
+      "endMs": 3040
+    },
+    {
+      "text": "النهار،",
+      "startMs": 3080,
+      "endMs": 3600
+    },
+    {
+      "text": "ويوفون",
+      "startMs": 4040,
+      "endMs": 4560
+    },
+    {
+      "text": "بالعهد،",
+      "startMs": 4640,
+      "endMs": 5120
+    },
+    {
+      "text": "ويأمرون",
+      "startMs": 5520,
+      "endMs": 6080
+    },
+    {
+      "text": "بالمعروف",
+      "startMs": 6200,
+      "endMs": 6880
+    },
+    {
+      "text": "وينهون",
+      "startMs": 6920,
+      "endMs": 7520
+    },
+    {
+      "text": "عن",
+      "startMs": 7600,
+      "endMs": 7680
+    },
+    {
+      "text": "المنكر،",
+      "startMs": 7760,
+      "endMs": 8240
+    },
+    {
+      "text": "ويتناصفون",
+      "startMs": 8640,
+      "endMs": 9600
+    },
+    {
+      "text": "بينهم.",
+      "startMs": 9760,
+      "endMs": 10160
+    }
+  ]
+}

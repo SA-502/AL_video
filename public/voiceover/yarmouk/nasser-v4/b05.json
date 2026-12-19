@@ -1,0 +1,117 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وهنا بدأت واحدة من أغرب خطط التاريخ العسكري. عطّشوا الإبل أيام، وبعدين سقوها لين ارتوت. وشدّوا على أفواهها عشان ما تجتر.",
+  "cutStartMs": 156090,
+  "cutEndMs": 165590,
+  "durationMs": 9500,
+  "words": [
+    {
+      "text": "وهنا",
+      "startMs": 110,
+      "endMs": 470
+    },
+    {
+      "text": "بدأت",
+      "startMs": 630,
+      "endMs": 1030
+    },
+    {
+      "text": "واحدة",
+      "startMs": 1110,
+      "endMs": 1350
+    },
+    {
+      "text": "من",
+      "startMs": 1430,
+      "endMs": 1670
+    },
+    {
+      "text": "أغرب",
+      "startMs": 1710,
+      "endMs": 2070
+    },
+    {
+      "text": "خطط",
+      "startMs": 2150,
+      "endMs": 2390
+    },
+    {
+      "text": "التاريخ",
+      "startMs": 2470,
+      "endMs": 2870
+    },
+    {
+      "text": "العسكري.",
+      "startMs": 2950,
+      "endMs": 3430
+    },
+    {
+      "text": "عطّشوا",
+      "startMs": 3790,
+      "endMs": 4150
+    },
+    {
+      "text": "الإبل",
+      "startMs": 4230,
+      "endMs": 4550
+    },
+    {
+      "text": "أيام،",
+      "startMs": 4590,
+      "endMs": 4950
+    },
+    {
+      "text": "وبعدين",
+      "startMs": 5270,
+      "endMs": 5670
+    },
+    {
+      "text": "سقوها",
+      "startMs": 5750,
+      "endMs": 6230
+    },
+    {
+      "text": "لين",
+      "startMs": 6350,
+      "endMs": 6470
+    },
+    {
+      "text": "ارتوت.",
+      "startMs": 6550,
+      "endMs": 7030
+    },
+    {
+      "text": "وشدّوا",
+      "startMs": 7310,
+      "endMs": 7670
+    },
+    {
+      "text": "على",
+      "startMs": 7750,
+      "endMs": 7830
+    },
+    {
+      "text": "أفواهها",
+      "startMs": 7910,
+      "endMs": 8470
+    },
+    {
+      "text": "عشان",
+      "startMs": 8590,
+      "endMs": 8790
+    },
+    {
+      "text": "ما",
+      "startMs": 8870,
+      "endMs": 8950
+    },
+    {
+      "text": "تجتر.",
+      "startMs": 9030,
+      "endMs": 9430
+    }
+  ]
+}

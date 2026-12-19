@@ -1,0 +1,82 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "حفروا… ونبع الماي. شرب الجيش، وارتوت الخيل. وقطعوا الصحراء اللي قالوا عنها ما تنقطع.",
+  "cutStartMs": 213260,
+  "cutEndMs": 220520,
+  "durationMs": 7260,
+  "words": [
+    {
+      "text": "حفروا…",
+      "startMs": 180,
+      "endMs": 660
+    },
+    {
+      "text": "ونبع",
+      "startMs": 1100,
+      "endMs": 1380
+    },
+    {
+      "text": "الماي.",
+      "startMs": 1460,
+      "endMs": 1780
+    },
+    {
+      "text": "شرب",
+      "startMs": 2220,
+      "endMs": 2420
+    },
+    {
+      "text": "الجيش،",
+      "startMs": 2500,
+      "endMs": 2980
+    },
+    {
+      "text": "وارتوت",
+      "startMs": 3260,
+      "endMs": 3620
+    },
+    {
+      "text": "الخيل.",
+      "startMs": 3700,
+      "endMs": 4100
+    },
+    {
+      "text": "وقطعوا",
+      "startMs": 4460,
+      "endMs": 4820
+    },
+    {
+      "text": "الصحراء",
+      "startMs": 4860,
+      "endMs": 5380
+    },
+    {
+      "text": "اللي",
+      "startMs": 5460,
+      "endMs": 5700
+    },
+    {
+      "text": "قالوا",
+      "startMs": 5820,
+      "endMs": 6020
+    },
+    {
+      "text": "عنها",
+      "startMs": 6100,
+      "endMs": 6500
+    },
+    {
+      "text": "ما",
+      "startMs": 6580,
+      "endMs": 6660
+    },
+    {
+      "text": "تنقطع.",
+      "startMs": 6740,
+      "endMs": 7220
+    }
+  ]
+}

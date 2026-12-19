@@ -1,0 +1,52 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "سكت هرقل، ثم قال: أنت صدقتني. وأمر بالحشد.",
+  "cutStartMs": 321800,
+  "cutEndMs": 326280,
+  "durationMs": 4480,
+  "words": [
+    {
+      "text": "سكت",
+      "startMs": 280,
+      "endMs": 600
+    },
+    {
+      "text": "هرقل،",
+      "startMs": 720,
+      "endMs": 1000
+    },
+    {
+      "text": "ثم",
+      "startMs": 1360,
+      "endMs": 1480
+    },
+    {
+      "text": "قال:",
+      "startMs": 1560,
+      "endMs": 1880
+    },
+    {
+      "text": "أنت",
+      "startMs": 2240,
+      "endMs": 2520
+    },
+    {
+      "text": "صدقتني.",
+      "startMs": 2640,
+      "endMs": 3160
+    },
+    {
+      "text": "وأمر",
+      "startMs": 3480,
+      "endMs": 3800
+    },
+    {
+      "text": "بالحشد.",
+      "startMs": 3880,
+      "endMs": 4440
+    }
+  ]
+}

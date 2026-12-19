@@ -1,0 +1,37 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "فقام شيخ من عظمائهم وقال:",
+  "cutStartMs": 319640,
+  "cutEndMs": 321760,
+  "durationMs": 2120,
+  "words": [
+    {
+      "text": "فقام",
+      "startMs": 240,
+      "endMs": 520
+    },
+    {
+      "text": "شيخ",
+      "startMs": 680,
+      "endMs": 840
+    },
+    {
+      "text": "من",
+      "startMs": 880,
+      "endMs": 920
+    },
+    {
+      "text": "عظمائهم",
+      "startMs": 1000,
+      "endMs": 1640
+    },
+    {
+      "text": "وقال:",
+      "startMs": 1760,
+      "endMs": 2040
+    }
+  ]
+}

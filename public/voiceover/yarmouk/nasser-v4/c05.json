@@ -1,0 +1,117 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وفي ليلة، عرف خالد إن أهل البلد مشغولين بمناسبة. فتسلّق مع رجاله السور عند الباب الشرقي بالحبال، وفتحوا الباب من الداخل.",
+  "cutStartMs": 270660,
+  "cutEndMs": 279480,
+  "durationMs": 8820,
+  "words": [
+    {
+      "text": "وفي",
+      "startMs": 260,
+      "endMs": 380
+    },
+    {
+      "text": "ليلة،",
+      "startMs": 540,
+      "endMs": 780
+    },
+    {
+      "text": "عرف",
+      "startMs": 1100,
+      "endMs": 1260
+    },
+    {
+      "text": "خالد",
+      "startMs": 1340,
+      "endMs": 1660
+    },
+    {
+      "text": "إن",
+      "startMs": 1740,
+      "endMs": 1900
+    },
+    {
+      "text": "أهل",
+      "startMs": 2020,
+      "endMs": 2140
+    },
+    {
+      "text": "البلد",
+      "startMs": 2220,
+      "endMs": 2540
+    },
+    {
+      "text": "مشغولين",
+      "startMs": 2620,
+      "endMs": 3100
+    },
+    {
+      "text": "بمناسبة.",
+      "startMs": 3180,
+      "endMs": 3820
+    },
+    {
+      "text": "فتسلّق",
+      "startMs": 4100,
+      "endMs": 4540
+    },
+    {
+      "text": "مع",
+      "startMs": 4620,
+      "endMs": 4700
+    },
+    {
+      "text": "رجاله",
+      "startMs": 4780,
+      "endMs": 5153
+    },
+    {
+      "text": "السور",
+      "startMs": 5207,
+      "endMs": 5500
+    },
+    {
+      "text": "عند",
+      "startMs": 5580,
+      "endMs": 5740
+    },
+    {
+      "text": "الباب",
+      "startMs": 5820,
+      "endMs": 6060
+    },
+    {
+      "text": "الشرقي",
+      "startMs": 6140,
+      "endMs": 6540
+    },
+    {
+      "text": "بالحبال،",
+      "startMs": 6620,
+      "endMs": 7100
+    },
+    {
+      "text": "وفتحوا",
+      "startMs": 7380,
+      "endMs": 7740
+    },
+    {
+      "text": "الباب",
+      "startMs": 7820,
+      "endMs": 8060
+    },
+    {
+      "text": "من",
+      "startMs": 8140,
+      "endMs": 8220
+    },
+    {
+      "text": "الداخل.",
+      "startMs": 8300,
+      "endMs": 8780
+    }
+  ]
+}

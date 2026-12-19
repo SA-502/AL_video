@@ -1,0 +1,72 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "رجل ما هزمه أحد في ميدان. ومعركة… ما زالت تُدرس إلى اليوم.",
+  "cutStartMs": 817810,
+  "cutEndMs": 823110,
+  "durationMs": 5300,
+  "words": [
+    {
+      "text": "رجل",
+      "startMs": 350,
+      "endMs": 750
+    },
+    {
+      "text": "ما",
+      "startMs": 830,
+      "endMs": 990
+    },
+    {
+      "text": "هزمه",
+      "startMs": 1110,
+      "endMs": 1470
+    },
+    {
+      "text": "أحد",
+      "startMs": 1550,
+      "endMs": 1790
+    },
+    {
+      "text": "في",
+      "startMs": 1870,
+      "endMs": 1950
+    },
+    {
+      "text": "ميدان.",
+      "startMs": 2070,
+      "endMs": 2430
+    },
+    {
+      "text": "ومعركة…",
+      "startMs": 2750,
+      "endMs": 3230
+    },
+    {
+      "text": "ما",
+      "startMs": 3550,
+      "endMs": 3710
+    },
+    {
+      "text": "زالت",
+      "startMs": 3790,
+      "endMs": 4110
+    },
+    {
+      "text": "تُدرس",
+      "startMs": 4150,
+      "endMs": 4670
+    },
+    {
+      "text": "إلى",
+      "startMs": 4830,
+      "endMs": 4990
+    },
+    {
+      "text": "اليوم.",
+      "startMs": 5070,
+      "endMs": 5390
+    }
+  ]
+}

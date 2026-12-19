@@ -1,0 +1,57 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وصل الخبر لهرقل في أنطاكية. وعرف إن الشام راحت.",
+  "cutStartMs": 767880,
+  "cutEndMs": 772000,
+  "durationMs": 4120,
+  "words": [
+    {
+      "text": "وصل",
+      "startMs": 440,
+      "endMs": 600
+    },
+    {
+      "text": "الخبر",
+      "startMs": 680,
+      "endMs": 1000
+    },
+    {
+      "text": "لهرقل",
+      "startMs": 1080,
+      "endMs": 1560
+    },
+    {
+      "text": "في",
+      "startMs": 1640,
+      "endMs": 1720
+    },
+    {
+      "text": "أنطاكية.",
+      "startMs": 1800,
+      "endMs": 2280
+    },
+    {
+      "text": "وعرف",
+      "startMs": 2600,
+      "endMs": 3000
+    },
+    {
+      "text": "إن",
+      "startMs": 3120,
+      "endMs": 3240
+    },
+    {
+      "text": "الشام",
+      "startMs": 3280,
+      "endMs": 3640
+    },
+    {
+      "text": "راحت.",
+      "startMs": 3720,
+      "endMs": 4120
+    }
+  ]
+}

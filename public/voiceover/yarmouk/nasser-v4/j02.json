@@ -1,0 +1,92 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "ورماة الروم غطوا السماء بالسهام. وأصيبت عيون كثير من المسلمين، لين سمّوا ذاك اليوم: يوم التَّعوير.",
+  "cutStartMs": 640960,
+  "cutEndMs": 648840,
+  "durationMs": 7880,
+  "words": [
+    {
+      "text": "ورماة",
+      "startMs": 320,
+      "endMs": 720
+    },
+    {
+      "text": "الروم",
+      "startMs": 760,
+      "endMs": 1120
+    },
+    {
+      "text": "غطوا",
+      "startMs": 1200,
+      "endMs": 1520
+    },
+    {
+      "text": "السماء",
+      "startMs": 1600,
+      "endMs": 2080
+    },
+    {
+      "text": "بالسهام.",
+      "startMs": 2160,
+      "endMs": 2640
+    },
+    {
+      "text": "وأصيبت",
+      "startMs": 2920,
+      "endMs": 3520
+    },
+    {
+      "text": "عيون",
+      "startMs": 3600,
+      "endMs": 3840
+    },
+    {
+      "text": "كثير",
+      "startMs": 3920,
+      "endMs": 4320
+    },
+    {
+      "text": "من",
+      "startMs": 4400,
+      "endMs": 4480
+    },
+    {
+      "text": "المسلمين،",
+      "startMs": 4600,
+      "endMs": 5120
+    },
+    {
+      "text": "لين",
+      "startMs": 5480,
+      "endMs": 5600
+    },
+    {
+      "text": "سمّوا",
+      "startMs": 5680,
+      "endMs": 6000
+    },
+    {
+      "text": "ذاك",
+      "startMs": 6080,
+      "endMs": 6240
+    },
+    {
+      "text": "اليوم:",
+      "startMs": 6360,
+      "endMs": 6640
+    },
+    {
+      "text": "يوم",
+      "startMs": 7080,
+      "endMs": 7200
+    },
+    {
+      "text": "التعوير.",
+      "startMs": 7280,
+      "endMs": 7840
+    }
+  ]
+}
