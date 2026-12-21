@@ -64,11 +64,11 @@ const grain = mk(512, 512); { const g = grain.getContext('2d'), id = g.createIma
 const vig = mk(1920, 1080); { const g = vig.getContext('2d'), r = g.createRadialGradient(960, 540, 380, 960, 540, 1180); r.addColorStop(0, 'rgba(0,0,0,0)'); r.addColorStop(1, 'rgba(8,4,0,.62)'); g.fillStyle = r; g.fillRect(0, 0, 1920, 1080); }
 
 // ───────── shot plan ─────────
-const FR = [      // camera moves: zoom0→zoom1, centre (x,y in image space) 0→1
-  { z0: 1.00, z1: 1.14, x0: .5, y0: .52, x1: .5, y1: .5 }, { z0: 1.16, z1: 1.03, x0: .5, y0: .5, x1: .5, y1: .52 },
-  { z0: 1.12, z1: 1.12, x0: .62, y0: .5, x1: .38, y1: .5 }, { z0: 1.12, z1: 1.12, x0: .38, y0: .5, x1: .62, y1: .5 },
-  { z0: 1.10, z1: 1.12, x0: .5, y0: .66, x1: .5, y1: .40 }, { z0: 1.30, z1: 1.44, x0: .30, y0: .56, x1: .35, y1: .52 },
-  { z0: 1.30, z1: 1.44, x0: .70, y0: .56, x1: .65, y1: .52 }, { z0: 1.50, z1: 1.64, x0: .5, y0: .46, x1: .5, y1: .44 },
+const FR = [      // gentle camera moves (the paintings are ~1460 px wide: no deep zoom, no cuts inside one picture)
+  { z0: 1.00, z1: 1.10, x0: .5, y0: .52, x1: .5, y1: .50 }, { z0: 1.10, z1: 1.00, x0: .5, y0: .50, x1: .5, y1: .52 },
+  { z0: 1.08, z1: 1.08, x0: .56, y0: .5, x1: .44, y1: .5 }, { z0: 1.08, z1: 1.08, x0: .44, y0: .5, x1: .56, y1: .5 },
+  { z0: 1.07, z1: 1.09, x0: .5, y0: .58, x1: .5, y1: .44 }, { z0: 1.02, z1: 1.11, x0: .42, y0: .52, x1: .48, y1: .50 },
+  { z0: 1.02, z1: 1.11, x0: .58, y0: .52, x1: .52, y1: .50 },
 ];
 const segs = [];
 const scenes = TM.scenes;
@@ -78,17 +78,12 @@ scenes.forEach((s, i) => {
   const a = i === 0 ? 0 : (firstOfCh ? CH[s.ch].t0 : s.t0 - .35);
   const b = next ? (next.ch !== s.ch ? CH[next.ch].t0 : next.t0 - .35) : DUR;
   const mood = moodOf(ln, key || ''), battle = mood === 'battle' || /^d/.test(s.ch);
-  const tr = i === 0 ? 0 : firstOfCh ? 1.0 : (ln.map || LINE[prevS.id].map) ? .7 : .55;
+  const tr = i === 0 ? 0 : firstOfCh ? 1.0 : (ln.map || LINE[prevS.id].map) ? .8 : .7;
   if (ln.map) { const aEff = firstOfCh && CH[s.ch].title ? Math.min(b - 3, CH[s.ch].tEnd - .4) : a; segs.push({ a, aEff, b, kind: 'map', map: ln.map, mood, tr, scene: s.id, ln }); return; }
-  const n = Math.max(1, Math.round((b - a) / (battle ? 5.0 : 6.4)));
-  for (let j = 0; j < n; j++) {
-    const sa = a + (b - a) * j / n, sb = a + (b - a) * (j + 1) / n, h = strHash(s.id) + j * 13;
-    let f = j === 0 ? FR[Math.floor(hash(h) * 4)] : FR[2 + Math.floor(hash(h) * 6)];
-    if (j === n - 1 && n > 1 && hash(h + 5) > .5) f = FR[1];
-    const boost = battle ? 1.7 : 1;
-    segs.push({ a: sa, b: sb, kind: 'img', key, mood, battle, tr: j === 0 ? tr : (battle ? 0 : .3), scene: s.id, seed: h,
-      f: { ...f, z1: f.z0 + (f.z1 - f.z0) * boost }, ln, j, n, first: j === 0 });
-  }
+  const last = segs[segs.length - 1];
+  if (last && last.kind === 'img' && last.key === key && !firstOfCh) { last.b = b; return; }   // same painting: one continuous move, no cut, no ghosting
+  const h = strHash(s.id), f = FR[Math.floor(hash(h) * FR.length)];
+  segs.push({ a, b, kind: 'img', key, mood, battle, tr, scene: s.id, seed: h, f, ln, j: 0, n: 1, first: true });
 });
 
 // ───────── subtitles + sound events ─────────
@@ -128,17 +123,10 @@ function layer(g, im, z, cx, cy, shx, shy) {
 }
 function drawImgSeg(sg, t) {
   const im = IMG[sg.key] || IMG.gorge_dawn, u = clamp((t - sg.a) / (sg.b - sg.a)), f = sg.f;
-  const z = f.z0 + (f.z1 - f.z0) * u, cx = f.x0 + (f.x1 - f.x0) * u + Math.sin(t * .8 + sg.seed) * .004, cy = f.y0 + (f.y1 - f.y0) * u + Math.sin(t * 1.15 + sg.seed * 2) * .003;
+  const z = f.z0 + (f.z1 - f.z0) * u, cx = f.x0 + (f.x1 - f.x0) * u + Math.sin(t * .5 + sg.seed) * .003, cy = f.y0 + (f.y1 - f.y0) * u + Math.sin(t * .7 + sg.seed * 2) * .002;
   let shx = 0, shy = 0;
   if (sg.battle) { const d = Math.exp(-(t - sg.a) * 3.2), amp = 14 * d + 2.2; shx = Math.sin(t * 31 + sg.seed) * amp; shy = Math.cos(t * 27 + sg.seed) * amp * .7; }
-  ctx.save(); const L = layer(ctx, im, z, cx, cy, shx, shy);
-  // 2.5D: the lower part of the picture (foreground) grows a little faster than the far part
-  const zf = z * (1.03 + .03 * u), hor = L.dy + L.sh * .50;
-  fgX.clearRect(0, 0, 1920, 1080); fgX.globalCompositeOperation = 'source-over'; layer(fgX, im, zf, cx, cy + .012, shx * 1.6, shy * 1.6);
-  const gr = fgX.createLinearGradient(0, hor - 70, 0, hor + 190); gr.addColorStop(0, 'rgba(0,0,0,0)'); gr.addColorStop(1, 'rgba(0,0,0,1)');
-  fgX.globalCompositeOperation = 'destination-in'; fgX.fillStyle = gr; fgX.fillRect(0, 0, 1920, 1080);
-  ctx.drawImage(fgC, 0, 0);
-  ctx.restore();
+  ctx.save(); ctx.imageSmoothingEnabled = true; ctx.imageSmoothingQuality = 'high'; layer(ctx, im, z, cx, cy, shx, shy); ctx.restore();
 }
 function drawMapSeg(sg, t, alpha) {
   const p = clamp((t - sg.aEff) / (sg.b - sg.aEff));
@@ -237,8 +225,10 @@ function render(tt) {
   const sg = segs[i], pv = segs[i - 1];
   ctx.save(); ctx.beginPath(); ctx.rect(0, BAR, 1920, WINH); ctx.clip();
   const tin = sg.tr > 0 ? clamp((t - sg.a) / sg.tr) : 1;
-  if (pv && tin < 1) { drawSeg(pv, Math.min(t, pv.b)); ctx.globalAlpha = ss(tin); }
-  drawSeg(sg, t); ctx.globalAlpha = 1;
+  // a short dip through darkness instead of a see-through dissolve: no two pictures overlap, so nothing looks doubled or smeared
+  if (pv && tin < 1) { if (tin < .5) drawSeg(pv, Math.min(t, pv.b)); else drawSeg(sg, t); const d = 1 - Math.abs(tin * 2 - 1); ctx.fillStyle = `rgba(0,0,0,${ss(d)})`; ctx.fillRect(0, BAR, 1920, WINH); }
+  else drawSeg(sg, t);
+  ctx.globalAlpha = 1;
   if (sg.kind === 'img') { grade(sg.mood); particles(sg.mood, t); } else grade('map');
   ctx.drawImage(vig, 0, 0);
   // film grain
