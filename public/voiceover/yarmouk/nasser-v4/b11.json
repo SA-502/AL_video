@@ -1,0 +1,72 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "ولقوها. ما بقى منها إلا جذع مقطوع. فكبّر رافع وقال: احفروا تحتها.",
+  "cutStartMs": 207250,
+  "cutEndMs": 213160,
+  "durationMs": 5910,
+  "words": [
+    {
+      "text": "ولقوها.",
+      "startMs": 190,
+      "endMs": 670
+    },
+    {
+      "text": "ما",
+      "startMs": 1070,
+      "endMs": 1150
+    },
+    {
+      "text": "بقى",
+      "startMs": 1270,
+      "endMs": 1390
+    },
+    {
+      "text": "منها",
+      "startMs": 1470,
+      "endMs": 1790
+    },
+    {
+      "text": "إلا",
+      "startMs": 1870,
+      "endMs": 2190
+    },
+    {
+      "text": "جذع",
+      "startMs": 2270,
+      "endMs": 2510
+    },
+    {
+      "text": "مقطوع.",
+      "startMs": 2590,
+      "endMs": 3070
+    },
+    {
+      "text": "فكبّر",
+      "startMs": 3470,
+      "endMs": 3870
+    },
+    {
+      "text": "رافع",
+      "startMs": 4030,
+      "endMs": 4270
+    },
+    {
+      "text": "وقال:",
+      "startMs": 4350,
+      "endMs": 4750
+    },
+    {
+      "text": "احفروا",
+      "startMs": 4990,
+      "endMs": 5390
+    },
+    {
+      "text": "تحتها.",
+      "startMs": 5470,
+      "endMs": 5870
+    }
+  ]
+}

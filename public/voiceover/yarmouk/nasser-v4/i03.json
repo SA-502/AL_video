@@ -1,0 +1,87 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "ومرة ثانية، يجي خالد من الجنب. وفرسانه ما ناموا من يومين، ينتقلون من جناح لجناح.",
+  "cutStartMs": 614650,
+  "cutEndMs": 621400,
+  "durationMs": 6750,
+  "words": [
+    {
+      "text": "ومرة",
+      "startMs": 270,
+      "endMs": 550
+    },
+    {
+      "text": "ثانية،",
+      "startMs": 630,
+      "endMs": 1030
+    },
+    {
+      "text": "يجي",
+      "startMs": 1270,
+      "endMs": 1510
+    },
+    {
+      "text": "خالد",
+      "startMs": 1590,
+      "endMs": 1910
+    },
+    {
+      "text": "من",
+      "startMs": 1990,
+      "endMs": 2070
+    },
+    {
+      "text": "الجنب.",
+      "startMs": 2150,
+      "endMs": 2550
+    },
+    {
+      "text": "وفرسانه",
+      "startMs": 2710,
+      "endMs": 3350
+    },
+    {
+      "text": "ما",
+      "startMs": 3430,
+      "endMs": 3590
+    },
+    {
+      "text": "ناموا",
+      "startMs": 3630,
+      "endMs": 3910
+    },
+    {
+      "text": "من",
+      "startMs": 3990,
+      "endMs": 4070
+    },
+    {
+      "text": "يومين،",
+      "startMs": 4190,
+      "endMs": 4550
+    },
+    {
+      "text": "ينتقلون",
+      "startMs": 4870,
+      "endMs": 5430
+    },
+    {
+      "text": "من",
+      "startMs": 5510,
+      "endMs": 5590
+    },
+    {
+      "text": "جناح",
+      "startMs": 5670,
+      "endMs": 6150
+    },
+    {
+      "text": "لجناح.",
+      "startMs": 6270,
+      "endMs": 6710
+    }
+  ]
+}

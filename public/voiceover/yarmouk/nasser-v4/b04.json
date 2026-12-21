@@ -1,0 +1,42 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "خالد سمع، وقرر. هذا هو الطريق.",
+  "cutStartMs": 153120,
+  "cutEndMs": 155890,
+  "durationMs": 2770,
+  "words": [
+    {
+      "text": "خالد",
+      "startMs": 80,
+      "endMs": 480
+    },
+    {
+      "text": "سمع،",
+      "startMs": 680,
+      "endMs": 880
+    },
+    {
+      "text": "وقرر.",
+      "startMs": 1160,
+      "endMs": 1600
+    },
+    {
+      "text": "هذا",
+      "startMs": 1920,
+      "endMs": 2160
+    },
+    {
+      "text": "هو",
+      "startMs": 2200,
+      "endMs": 2240
+    },
+    {
+      "text": "الطريق.",
+      "startMs": 2360,
+      "endMs": 2720
+    }
+  ]
+}

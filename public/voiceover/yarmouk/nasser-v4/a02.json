@@ -1,0 +1,112 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "ستة وعشرين سنة وهم يتحاربون. مدن احترقت، وجيوش انهلكت، وخزاين فضيت. وفي النهاية انتصر هرقل، إمبراطور الروم، ورجع الشام لحكمه.",
+  "cutStartMs": 56830,
+  "cutEndMs": 67670,
+  "durationMs": 10840,
+  "words": [
+    {
+      "text": "ستة",
+      "startMs": 210,
+      "endMs": 450
+    },
+    {
+      "text": "وعشرين",
+      "startMs": 570,
+      "endMs": 930
+    },
+    {
+      "text": "سنة",
+      "startMs": 1090,
+      "endMs": 1330
+    },
+    {
+      "text": "وهم",
+      "startMs": 1370,
+      "endMs": 1570
+    },
+    {
+      "text": "يتحاربون.",
+      "startMs": 1610,
+      "endMs": 2210
+    },
+    {
+      "text": "مدن",
+      "startMs": 2530,
+      "endMs": 2770
+    },
+    {
+      "text": "احترقت،",
+      "startMs": 2850,
+      "endMs": 3490
+    },
+    {
+      "text": "وجيوش",
+      "startMs": 3770,
+      "endMs": 4130
+    },
+    {
+      "text": "انهلكت،",
+      "startMs": 4210,
+      "endMs": 4770
+    },
+    {
+      "text": "وخزاين",
+      "startMs": 5090,
+      "endMs": 5570
+    },
+    {
+      "text": "فضيت.",
+      "startMs": 5650,
+      "endMs": 6130
+    },
+    {
+      "text": "وفي",
+      "startMs": 6450,
+      "endMs": 6530
+    },
+    {
+      "text": "النهاية",
+      "startMs": 6570,
+      "endMs": 7090
+    },
+    {
+      "text": "انتصر",
+      "startMs": 7330,
+      "endMs": 7730
+    },
+    {
+      "text": "هرقل،",
+      "startMs": 7810,
+      "endMs": 8210
+    },
+    {
+      "text": "إمبراطور",
+      "startMs": 8410,
+      "endMs": 8850
+    },
+    {
+      "text": "الروم،",
+      "startMs": 8930,
+      "endMs": 9250
+    },
+    {
+      "text": "ورجع",
+      "startMs": 9610,
+      "endMs": 9890
+    },
+    {
+      "text": "الشام",
+      "startMs": 9970,
+      "endMs": 10290
+    },
+    {
+      "text": "لحكمه.",
+      "startMs": 10410,
+      "endMs": 10770
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "اليوم الرابع. أخطر أيام اليرموك. الأرمن والعرب الغساسنة هجموا على الميمنة والقلب بكل قوتهم. والصف بدأ ينكسر.",
+  "cutStartMs": 631700,
+  "cutEndMs": 640960,
+  "durationMs": 9260,
+  "words": [
+    {
+      "text": "اليوم",
+      "startMs": 340,
+      "endMs": 620
+    },
+    {
+      "text": "الرابع.",
+      "startMs": 660,
+      "endMs": 1100
+    },
+    {
+      "text": "أخطر",
+      "startMs": 1540,
+      "endMs": 1900
+    },
+    {
+      "text": "أيام",
+      "startMs": 1980,
+      "endMs": 2300
+    },
+    {
+      "text": "اليرموك.",
+      "startMs": 2380,
+      "endMs": 2940
+    },
+    {
+      "text": "الأرمن",
+      "startMs": 3460,
+      "endMs": 3820
+    },
+    {
+      "text": "والعرب",
+      "startMs": 3900,
+      "endMs": 4220
+    },
+    {
+      "text": "الغساسنة",
+      "startMs": 4260,
+      "endMs": 4940
+    },
+    {
+      "text": "هجموا",
+      "startMs": 5020,
+      "endMs": 5420
+    },
+    {
+      "text": "على",
+      "startMs": 5500,
+      "endMs": 5660
+    },
+    {
+      "text": "الميمنة",
+      "startMs": 5740,
+      "endMs": 6140
+    },
+    {
+      "text": "والقلب",
+      "startMs": 6260,
+      "endMs": 6700
+    },
+    {
+      "text": "بكل",
+      "startMs": 6820,
+      "endMs": 7100
+    },
+    {
+      "text": "قوتهم.",
+      "startMs": 7180,
+      "endMs": 7660
+    },
+    {
+      "text": "والصف",
+      "startMs": 8020,
+      "endMs": 8460
+    },
+    {
+      "text": "بدأ",
+      "startMs": 8540,
+      "endMs": 8780
+    },
+    {
+      "text": "ينكسر.",
+      "startMs": 8860,
+      "endMs": 9260
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وتروي كتب التاريخ إنه جمع المنهزمين من جيشه، وسألهم:",
+  "cutStartMs": 312040,
+  "cutEndMs": 316200,
+  "durationMs": 4160,
+  "words": [
+    {
+      "text": "وتروي",
+      "startMs": 200,
+      "endMs": 600
+    },
+    {
+      "text": "كتب",
+      "startMs": 720,
+      "endMs": 840
+    },
+    {
+      "text": "التاريخ",
+      "startMs": 960,
+      "endMs": 1480
+    },
+    {
+      "text": "إنه",
+      "startMs": 1520,
+      "endMs": 1800
+    },
+    {
+      "text": "جمع",
+      "startMs": 1920,
+      "endMs": 2040
+    },
+    {
+      "text": "المنهزمين",
+      "startMs": 2120,
+      "endMs": 2680
+    },
+    {
+      "text": "من",
+      "startMs": 2760,
+      "endMs": 2920
+    },
+    {
+      "text": "جيشه،",
+      "startMs": 3040,
+      "endMs": 3320
+    },
+    {
+      "text": "وسألهم:",
+      "startMs": 3560,
+      "endMs": 4120
+    }
+  ]
+}

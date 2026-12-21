@@ -1,0 +1,77 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "انتشر الرجال يدورون. ساعة. ساعتين. ورافع يقول: إن ما لقيتوها… هلكتوا وهلكت معكم.",
+  "cutStartMs": 199280,
+  "cutEndMs": 207080,
+  "durationMs": 7800,
+  "words": [
+    {
+      "text": "انتشر",
+      "startMs": 120,
+      "endMs": 400
+    },
+    {
+      "text": "الرجال",
+      "startMs": 480,
+      "endMs": 880
+    },
+    {
+      "text": "يدورون.",
+      "startMs": 960,
+      "endMs": 1360
+    },
+    {
+      "text": "ساعة.",
+      "startMs": 1720,
+      "endMs": 2160
+    },
+    {
+      "text": "ساعتين.",
+      "startMs": 2440,
+      "endMs": 3040
+    },
+    {
+      "text": "ورافع",
+      "startMs": 3280,
+      "endMs": 3680
+    },
+    {
+      "text": "يقول:",
+      "startMs": 3760,
+      "endMs": 4133
+    },
+    {
+      "text": "إن",
+      "startMs": 4320,
+      "endMs": 4640
+    },
+    {
+      "text": "ما",
+      "startMs": 4720,
+      "endMs": 4880
+    },
+    {
+      "text": "لقيتوها…",
+      "startMs": 4960,
+      "endMs": 5640
+    },
+    {
+      "text": "هلكتوا",
+      "startMs": 6160,
+      "endMs": 6720
+    },
+    {
+      "text": "وهلكت",
+      "startMs": 6800,
+      "endMs": 7320
+    },
+    {
+      "text": "معكم.",
+      "startMs": 7360,
+      "endMs": 7760
+    }
+  ]
+}

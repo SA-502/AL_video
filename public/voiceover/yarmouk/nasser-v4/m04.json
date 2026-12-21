@@ -1,0 +1,82 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "والمشاة صاروا محصورين: المسلمين من الشرق، ومن الجنوب. ووراهم وادي الرُّقّاد. والجسر الوحيد مسكّر.",
+  "cutStartMs": 741210,
+  "cutEndMs": 748920,
+  "durationMs": 7710,
+  "words": [
+    {
+      "text": "والمشاة",
+      "startMs": 270,
+      "endMs": 870
+    },
+    {
+      "text": "صاروا",
+      "startMs": 1030,
+      "endMs": 1350
+    },
+    {
+      "text": "محصورين:",
+      "startMs": 1430,
+      "endMs": 1910
+    },
+    {
+      "text": "المسلمين",
+      "startMs": 2270,
+      "endMs": 2710
+    },
+    {
+      "text": "من",
+      "startMs": 2790,
+      "endMs": 2870
+    },
+    {
+      "text": "الشرق،",
+      "startMs": 2950,
+      "endMs": 3350
+    },
+    {
+      "text": "ومن",
+      "startMs": 3550,
+      "endMs": 3750
+    },
+    {
+      "text": "الجنوب.",
+      "startMs": 3830,
+      "endMs": 4230
+    },
+    {
+      "text": "ووراهم",
+      "startMs": 4510,
+      "endMs": 5110
+    },
+    {
+      "text": "وادي",
+      "startMs": 5150,
+      "endMs": 5350
+    },
+    {
+      "text": "الرقاد.",
+      "startMs": 5430,
+      "endMs": 5910
+    },
+    {
+      "text": "والجسر",
+      "startMs": 6230,
+      "endMs": 6550
+    },
+    {
+      "text": "الوحيد",
+      "startMs": 6630,
+      "endMs": 7110
+    },
+    {
+      "text": "مسكّر.",
+      "startMs": 7190,
+      "endMs": 7670
+    }
+  ]
+}

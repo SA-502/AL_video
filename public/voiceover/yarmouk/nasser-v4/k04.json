@@ -1,0 +1,92 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وفي مقدمته قائد، ما انهزم في معركة قادها. اسمه خالد بن الوليد. والمسلمين يسمونه… سيف الله.",
+  "cutStartMs": 23960,
+  "cutEndMs": 32230,
+  "durationMs": 8270,
+  "words": [
+    {
+      "text": "وفي",
+      "startMs": 80,
+      "endMs": 200
+    },
+    {
+      "text": "مقدمته",
+      "startMs": 240,
+      "endMs": 920
+    },
+    {
+      "text": "قائد،",
+      "startMs": 1160,
+      "endMs": 1640
+    },
+    {
+      "text": "ما",
+      "startMs": 2040,
+      "endMs": 2120
+    },
+    {
+      "text": "انهزم",
+      "startMs": 2200,
+      "endMs": 2520
+    },
+    {
+      "text": "في",
+      "startMs": 2600,
+      "endMs": 2680
+    },
+    {
+      "text": "معركة",
+      "startMs": 2760,
+      "endMs": 3160
+    },
+    {
+      "text": "قادها.",
+      "startMs": 3320,
+      "endMs": 3560
+    },
+    {
+      "text": "اسمه",
+      "startMs": 3960,
+      "endMs": 4360
+    },
+    {
+      "text": "خالد",
+      "startMs": 4600,
+      "endMs": 4920
+    },
+    {
+      "text": "بن",
+      "startMs": 5000,
+      "endMs": 5080
+    },
+    {
+      "text": "الوليد.",
+      "startMs": 5160,
+      "endMs": 5560
+    },
+    {
+      "text": "والمسلمين",
+      "startMs": 5840,
+      "endMs": 6440
+    },
+    {
+      "text": "يسمونه…",
+      "startMs": 6480,
+      "endMs": 7000
+    },
+    {
+      "text": "سيف",
+      "startMs": 7480,
+      "endMs": 7720
+    },
+    {
+      "text": "الله.",
+      "startMs": 7800,
+      "endMs": 8120
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "فرد عليه خالد: ما أخرجنا الجوع. نحن قوم جايين برسالة. وعرض عليه الثلاث: الإسلام، أو الجزية، أو القتال.",
+  "cutStartMs": 449360,
+  "cutEndMs": 458200,
+  "durationMs": 8840,
+  "words": [
+    {
+      "text": "فرد",
+      "startMs": 320,
+      "endMs": 480
+    },
+    {
+      "text": "عليه",
+      "startMs": 560,
+      "endMs": 800
+    },
+    {
+      "text": "خالد:",
+      "startMs": 840,
+      "endMs": 1200
+    },
+    {
+      "text": "ما",
+      "startMs": 1520,
+      "endMs": 1600
+    },
+    {
+      "text": "أخرجنا",
+      "startMs": 1680,
+      "endMs": 2080
+    },
+    {
+      "text": "الجوع.",
+      "startMs": 2160,
+      "endMs": 2480
+    },
+    {
+      "text": "نحن",
+      "startMs": 2960,
+      "endMs": 3120
+    },
+    {
+      "text": "قوم",
+      "startMs": 3200,
+      "endMs": 3520
+    },
+    {
+      "text": "جايين",
+      "startMs": 3600,
+      "endMs": 4000
+    },
+    {
+      "text": "برسالة.",
+      "startMs": 4080,
+      "endMs": 4560
+    },
+    {
+      "text": "وعرض",
+      "startMs": 4880,
+      "endMs": 5200
+    },
+    {
+      "text": "عليه",
+      "startMs": 5320,
+      "endMs": 5493
+    },
+    {
+      "text": "الثلاث:",
+      "startMs": 5547,
+      "endMs": 6000
+    },
+    {
+      "text": "الإسلام،",
+      "startMs": 6320,
+      "endMs": 6880
+    },
+    {
+      "text": "أو",
+      "startMs": 7160,
+      "endMs": 7280
+    },
+    {
+      "text": "الجزية،",
+      "startMs": 7480,
+      "endMs": 7840
+    },
+    {
+      "text": "أو",
+      "startMs": 8187,
+      "endMs": 8240
+    },
+    {
+      "text": "القتال.",
+      "startMs": 8320,
+      "endMs": 8800
+    }
+  ]
+}

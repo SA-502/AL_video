@@ -1,0 +1,132 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "في المدينة المنورة، كان الخليفة أبو بكر الصِّدّيق قد جمع كلمة العرب بعد حروب الرِّدّة. وفي سنة ثلاث عشرة للهجرة، قرر يرسل الجيوش للشام.",
+  "cutStartMs": 76050,
+  "cutEndMs": 85580,
+  "durationMs": 9530,
+  "words": [
+    {
+      "text": "في",
+      "startMs": 70,
+      "endMs": 110
+    },
+    {
+      "text": "المدينة",
+      "startMs": 190,
+      "endMs": 510
+    },
+    {
+      "text": "المنورة،",
+      "startMs": 550,
+      "endMs": 1070
+    },
+    {
+      "text": "كان",
+      "startMs": 1310,
+      "endMs": 1470
+    },
+    {
+      "text": "الخليفة",
+      "startMs": 1550,
+      "endMs": 2030
+    },
+    {
+      "text": "أبو",
+      "startMs": 2070,
+      "endMs": 2190
+    },
+    {
+      "text": "بكر",
+      "startMs": 2270,
+      "endMs": 2510
+    },
+    {
+      "text": "الصديق",
+      "startMs": 2550,
+      "endMs": 3150
+    },
+    {
+      "text": "قد",
+      "startMs": 3230,
+      "endMs": 3310
+    },
+    {
+      "text": "جمع",
+      "startMs": 3390,
+      "endMs": 3710
+    },
+    {
+      "text": "كلمة",
+      "startMs": 3790,
+      "endMs": 4110
+    },
+    {
+      "text": "العرب",
+      "startMs": 4190,
+      "endMs": 4590
+    },
+    {
+      "text": "بعد",
+      "startMs": 4710,
+      "endMs": 4830
+    },
+    {
+      "text": "حروب",
+      "startMs": 4870,
+      "endMs": 5150
+    },
+    {
+      "text": "الردة.",
+      "startMs": 5190,
+      "endMs": 5670
+    },
+    {
+      "text": "وفي",
+      "startMs": 5910,
+      "endMs": 6030
+    },
+    {
+      "text": "سنة",
+      "startMs": 6110,
+      "endMs": 6350
+    },
+    {
+      "text": "ثلاث",
+      "startMs": 6510,
+      "endMs": 6670
+    },
+    {
+      "text": "عشرة",
+      "startMs": 6750,
+      "endMs": 7030
+    },
+    {
+      "text": "للهجرة،",
+      "startMs": 7070,
+      "endMs": 7550
+    },
+    {
+      "text": "قرر",
+      "startMs": 7950,
+      "endMs": 8110
+    },
+    {
+      "text": "يرسل",
+      "startMs": 8190,
+      "endMs": 8510
+    },
+    {
+      "text": "الجيوش",
+      "startMs": 8590,
+      "endMs": 8990
+    },
+    {
+      "text": "للشام.",
+      "startMs": 9070,
+      "endMs": 9390
+    }
+  ]
+}

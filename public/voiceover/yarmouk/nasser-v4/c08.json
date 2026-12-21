@@ -1,0 +1,112 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وفي فِحل، في غور الأردن، غمر الروم الأرض بالماي عشان يوقفون المسلمين. بس الوحل ما وقفهم. وتوالت المدن: بعلبك، وحمص.",
+  "cutStartMs": 294810,
+  "cutEndMs": 304840,
+  "durationMs": 10030,
+  "words": [
+    {
+      "text": "وفي",
+      "startMs": 270,
+      "endMs": 390
+    },
+    {
+      "text": "فحل،",
+      "startMs": 470,
+      "endMs": 790
+    },
+    {
+      "text": "في",
+      "startMs": 1030,
+      "endMs": 1110
+    },
+    {
+      "text": "غور",
+      "startMs": 1150,
+      "endMs": 1350
+    },
+    {
+      "text": "الأردن،",
+      "startMs": 1630,
+      "endMs": 1910
+    },
+    {
+      "text": "غمر",
+      "startMs": 2230,
+      "endMs": 2470
+    },
+    {
+      "text": "الروم",
+      "startMs": 2550,
+      "endMs": 2870
+    },
+    {
+      "text": "الأرض",
+      "startMs": 2990,
+      "endMs": 3270
+    },
+    {
+      "text": "بالماي",
+      "startMs": 3350,
+      "endMs": 3750
+    },
+    {
+      "text": "عشان",
+      "startMs": 3830,
+      "endMs": 4070
+    },
+    {
+      "text": "يوقفون",
+      "startMs": 4110,
+      "endMs": 4550
+    },
+    {
+      "text": "المسلمين.",
+      "startMs": 4630,
+      "endMs": 5110
+    },
+    {
+      "text": "بس",
+      "startMs": 5470,
+      "endMs": 5590
+    },
+    {
+      "text": "الوحل",
+      "startMs": 5670,
+      "endMs": 6150
+    },
+    {
+      "text": "ما",
+      "startMs": 6310,
+      "endMs": 6470
+    },
+    {
+      "text": "وقفهم.",
+      "startMs": 6670,
+      "endMs": 7030
+    },
+    {
+      "text": "وتوالت",
+      "startMs": 7310,
+      "endMs": 7830
+    },
+    {
+      "text": "المدن:",
+      "startMs": 7910,
+      "endMs": 8310
+    },
+    {
+      "text": "بعلبك،",
+      "startMs": 8630,
+      "endMs": 9190
+    },
+    {
+      "text": "وحمص.",
+      "startMs": 9510,
+      "endMs": 9990
+    }
+  ]
+}

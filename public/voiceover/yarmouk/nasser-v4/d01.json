@@ -1,0 +1,97 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "في أنطاكية، كان هرقل يراقب الشام وهي تطلع من يده، مدينة ورا مدينة. فقرر يرمي بكل ثقله.",
+  "cutStartMs": 304930,
+  "cutEndMs": 311960,
+  "durationMs": 7030,
+  "words": [
+    {
+      "text": "في",
+      "startMs": 190,
+      "endMs": 270
+    },
+    {
+      "text": "أنطاكية،",
+      "startMs": 350,
+      "endMs": 910
+    },
+    {
+      "text": "كان",
+      "startMs": 1070,
+      "endMs": 1230
+    },
+    {
+      "text": "هرقل",
+      "startMs": 1310,
+      "endMs": 1630
+    },
+    {
+      "text": "يراقب",
+      "startMs": 1710,
+      "endMs": 2110
+    },
+    {
+      "text": "الشام",
+      "startMs": 2190,
+      "endMs": 2510
+    },
+    {
+      "text": "وهي",
+      "startMs": 2590,
+      "endMs": 2750
+    },
+    {
+      "text": "تطلع",
+      "startMs": 2790,
+      "endMs": 3070
+    },
+    {
+      "text": "من",
+      "startMs": 3150,
+      "endMs": 3230
+    },
+    {
+      "text": "يده،",
+      "startMs": 3310,
+      "endMs": 3550
+    },
+    {
+      "text": "مدينة",
+      "startMs": 4070,
+      "endMs": 4350
+    },
+    {
+      "text": "ورا",
+      "startMs": 4430,
+      "endMs": 4590
+    },
+    {
+      "text": "مدينة.",
+      "startMs": 4670,
+      "endMs": 5070
+    },
+    {
+      "text": "فقرر",
+      "startMs": 5390,
+      "endMs": 5870
+    },
+    {
+      "text": "يرمي",
+      "startMs": 5990,
+      "endMs": 6270
+    },
+    {
+      "text": "بكل",
+      "startMs": 6350,
+      "endMs": 6590
+    },
+    {
+      "text": "ثقله.",
+      "startMs": 6670,
+      "endMs": 6990
+    }
+  ]
+}

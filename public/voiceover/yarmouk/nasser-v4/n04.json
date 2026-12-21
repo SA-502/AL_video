@@ -1,0 +1,107 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وبعد اليرموك، رجعت دمشق، وفتحت بقية الشام. وبعدها بسنة وشوي، سلّم أهل بيت المقدس مدينتهم لعمر بن الخطاب بنفسه.",
+  "cutStartMs": 779200,
+  "cutEndMs": 789120,
+  "durationMs": 9920,
+  "words": [
+    {
+      "text": "وبعد",
+      "startMs": 360,
+      "endMs": 640
+    },
+    {
+      "text": "اليرموك،",
+      "startMs": 720,
+      "endMs": 1360
+    },
+    {
+      "text": "رجعت",
+      "startMs": 1720,
+      "endMs": 2080
+    },
+    {
+      "text": "دمشق،",
+      "startMs": 2200,
+      "endMs": 2560
+    },
+    {
+      "text": "وفتحت",
+      "startMs": 2920,
+      "endMs": 3440
+    },
+    {
+      "text": "بقية",
+      "startMs": 3520,
+      "endMs": 4000
+    },
+    {
+      "text": "الشام.",
+      "startMs": 4080,
+      "endMs": 4480
+    },
+    {
+      "text": "وبعدها",
+      "startMs": 4880,
+      "endMs": 5240
+    },
+    {
+      "text": "بسنة",
+      "startMs": 5280,
+      "endMs": 5600
+    },
+    {
+      "text": "وشوي،",
+      "startMs": 5720,
+      "endMs": 6080
+    },
+    {
+      "text": "سلّم",
+      "startMs": 6360,
+      "endMs": 6640
+    },
+    {
+      "text": "أهل",
+      "startMs": 6760,
+      "endMs": 6880
+    },
+    {
+      "text": "بيت",
+      "startMs": 6960,
+      "endMs": 7120
+    },
+    {
+      "text": "المقدس",
+      "startMs": 7240,
+      "endMs": 7600
+    },
+    {
+      "text": "مدينتهم",
+      "startMs": 7680,
+      "endMs": 8240
+    },
+    {
+      "text": "لعمر",
+      "startMs": 8360,
+      "endMs": 8560
+    },
+    {
+      "text": "بن",
+      "startMs": 8640,
+      "endMs": 8800
+    },
+    {
+      "text": "الخطاب",
+      "startMs": 8840,
+      "endMs": 9360
+    },
+    {
+      "text": "بنفسه.",
+      "startMs": 9440,
+      "endMs": 9920
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "قالوا: بل نحن أكثر منهم أضعاف. قال:",
+  "cutStartMs": 316250,
+  "cutEndMs": 319610,
+  "durationMs": 3360,
+  "words": [
+    {
+      "text": "قالوا:",
+      "startMs": 310,
+      "endMs": 630
+    },
+    {
+      "text": "بل",
+      "startMs": 950,
+      "endMs": 1030
+    },
+    {
+      "text": "نحن",
+      "startMs": 1190,
+      "endMs": 1350
+    },
+    {
+      "text": "أكثر",
+      "startMs": 1550,
+      "endMs": 1750
+    },
+    {
+      "text": "منهم",
+      "startMs": 1830,
+      "endMs": 2070
+    },
+    {
+      "text": "أضعاف.",
+      "startMs": 2110,
+      "endMs": 2630
+    },
+    {
+      "text": "قال:",
+      "startMs": 2950,
+      "endMs": 3270
+    }
+  ]
+}

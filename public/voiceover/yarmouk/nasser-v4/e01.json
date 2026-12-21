@@ -1,0 +1,142 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وصلت الأخبار لأبي عُبَيدة في حمص. جمع القادة، وكل واحد له رأي. وكان رأي خالد: اتركوا المدن، واجمعوا الجيوش في مكان واحد، قريب من الجزيرة العربية.",
+  "cutStartMs": 361290,
+  "cutEndMs": 372120,
+  "durationMs": 10830,
+  "words": [
+    {
+      "text": "وصلت",
+      "startMs": 310,
+      "endMs": 550
+    },
+    {
+      "text": "الأخبار",
+      "startMs": 630,
+      "endMs": 1030
+    },
+    {
+      "text": "لأبي",
+      "startMs": 1110,
+      "endMs": 1430
+    },
+    {
+      "text": "عبيدة",
+      "startMs": 1470,
+      "endMs": 1830
+    },
+    {
+      "text": "في",
+      "startMs": 1910,
+      "endMs": 1990
+    },
+    {
+      "text": "حمص.",
+      "startMs": 2070,
+      "endMs": 2390
+    },
+    {
+      "text": "جمع",
+      "startMs": 2790,
+      "endMs": 2950
+    },
+    {
+      "text": "القادة،",
+      "startMs": 3030,
+      "endMs": 3430
+    },
+    {
+      "text": "وكل",
+      "startMs": 3710,
+      "endMs": 3990
+    },
+    {
+      "text": "واحد",
+      "startMs": 4070,
+      "endMs": 4390
+    },
+    {
+      "text": "له",
+      "startMs": 4470,
+      "endMs": 4550
+    },
+    {
+      "text": "رأي.",
+      "startMs": 4630,
+      "endMs": 4790
+    },
+    {
+      "text": "وكان",
+      "startMs": 5110,
+      "endMs": 5350
+    },
+    {
+      "text": "رأي",
+      "startMs": 5430,
+      "endMs": 5590
+    },
+    {
+      "text": "خالد:",
+      "startMs": 5670,
+      "endMs": 6070
+    },
+    {
+      "text": "اتركوا",
+      "startMs": 6390,
+      "endMs": 6710
+    },
+    {
+      "text": "المدن،",
+      "startMs": 6830,
+      "endMs": 7110
+    },
+    {
+      "text": "واجمعوا",
+      "startMs": 7350,
+      "endMs": 7723
+    },
+    {
+      "text": "الجيوش",
+      "startMs": 7777,
+      "endMs": 8150
+    },
+    {
+      "text": "في",
+      "startMs": 8230,
+      "endMs": 8310
+    },
+    {
+      "text": "مكان",
+      "startMs": 8470,
+      "endMs": 8630
+    },
+    {
+      "text": "واحد،",
+      "startMs": 8710,
+      "endMs": 9110
+    },
+    {
+      "text": "قريب",
+      "startMs": 9310,
+      "endMs": 9590
+    },
+    {
+      "text": "من",
+      "startMs": 9670,
+      "endMs": 9750
+    },
+    {
+      "text": "الجزيرة",
+      "startMs": 9830,
+      "endMs": 10230
+    },
+    {
+      "text": "العربية.",
+      "startMs": 10270,
+      "endMs": 10790
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وطول ذاك اليوم، جمع خالد خيل الجيش كلّه في قوة واحدة. حوالي ثمانية آلاف فارس، يضربون في مكان واحد.",
+  "cutStartMs": 697180,
+  "cutEndMs": 705530,
+  "durationMs": 8350,
+  "words": [
+    {
+      "text": "وطول",
+      "startMs": 220,
+      "endMs": 500
+    },
+    {
+      "text": "ذاك",
+      "startMs": 580,
+      "endMs": 740
+    },
+    {
+      "text": "اليوم،",
+      "startMs": 820,
+      "endMs": 1140
+    },
+    {
+      "text": "جمع",
+      "startMs": 1460,
+      "endMs": 1620
+    },
+    {
+      "text": "خالد",
+      "startMs": 1700,
+      "endMs": 2100
+    },
+    {
+      "text": "خيل",
+      "startMs": 2220,
+      "endMs": 2340
+    },
+    {
+      "text": "الجيش",
+      "startMs": 2420,
+      "endMs": 2820
+    },
+    {
+      "text": "كله",
+      "startMs": 2900,
+      "endMs": 3220
+    },
+    {
+      "text": "في",
+      "startMs": 3300,
+      "endMs": 3460
+    },
+    {
+      "text": "قوة",
+      "startMs": 3620,
+      "endMs": 3780
+    },
+    {
+      "text": "واحدة.",
+      "startMs": 3820,
+      "endMs": 4100
+    },
+    {
+      "text": "حوالي",
+      "startMs": 4420,
+      "endMs": 4820
+    },
+    {
+      "text": "ثمانية",
+      "startMs": 4900,
+      "endMs": 5460
+    },
+    {
+      "text": "آلاف",
+      "startMs": 5540,
+      "endMs": 5780
+    },
+    {
+      "text": "فارس،",
+      "startMs": 5940,
+      "endMs": 6340
+    },
+    {
+      "text": "يضربون",
+      "startMs": 6620,
+      "endMs": 7140
+    },
+    {
+      "text": "في",
+      "startMs": 7220,
+      "endMs": 7300
+    },
+    {
+      "text": "مكان",
+      "startMs": 7380,
+      "endMs": 7780
+    },
+    {
+      "text": "واحد.",
+      "startMs": 7860,
+      "endMs": 8260
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "كم كان عددهم؟ المصادر العربية تذكر مية ألف وأكثر. والمؤرخين المعاصرين يقدرونه بين خمسة عشر ألف ومية وخمسين ألف. لكن الكل متفق على شي واحد: كانوا أكثر من المسلمين بكثير.",
+  "cutStartMs": 338160,
+  "cutEndMs": 351880,
+  "durationMs": 13720,
+  "words": [
+    {
+      "text": "كم",
+      "startMs": 240,
+      "endMs": 320
+    },
+    {
+      "text": "كان",
+      "startMs": 440,
+      "endMs": 560
+    },
+    {
+      "text": "عددهم؟",
+      "startMs": 680,
+      "endMs": 1040
+    },
+    {
+      "text": "المصادر",
+      "startMs": 1400,
+      "endMs": 1840
+    },
+    {
+      "text": "العربية",
+      "startMs": 1920,
+      "endMs": 2480
+    },
+    {
+      "text": "تذكر",
+      "startMs": 2560,
+      "endMs": 2960
+    },
+    {
+      "text": "مية",
+      "startMs": 3120,
+      "endMs": 3280
+    },
+    {
+      "text": "ألف",
+      "startMs": 3360,
+      "endMs": 3600
+    },
+    {
+      "text": "وأكثر.",
+      "startMs": 3680,
+      "endMs": 4080
+    },
+    {
+      "text": "والمؤرخين",
+      "startMs": 4320,
+      "endMs": 4960
+    },
+    {
+      "text": "المعاصرين",
+      "startMs": 5080,
+      "endMs": 5680
+    },
+    {
+      "text": "يقدرونه",
+      "startMs": 5760,
+      "endMs": 6400
+    },
+    {
+      "text": "بين",
+      "startMs": 6480,
+      "endMs": 6640
+    },
+    {
+      "text": "خمسة",
+      "startMs": 6760,
+      "endMs": 6960
+    },
+    {
+      "text": "عشر",
+      "startMs": 7040,
+      "endMs": 7200
+    },
+    {
+      "text": "ألف",
+      "startMs": 7360,
+      "endMs": 7680
+    },
+    {
+      "text": "ومية",
+      "startMs": 7760,
+      "endMs": 8080
+    },
+    {
+      "text": "وخمسين",
+      "startMs": 8200,
+      "endMs": 8560
+    },
+    {
+      "text": "ألف.",
+      "startMs": 8640,
+      "endMs": 8960
+    },
+    {
+      "text": "لكن",
+      "startMs": 9320,
+      "endMs": 9520
+    },
+    {
+      "text": "الكل",
+      "startMs": 9600,
+      "endMs": 9840
+    },
+    {
+      "text": "متفق",
+      "startMs": 9920,
+      "endMs": 10400
+    },
+    {
+      "text": "على",
+      "startMs": 10480,
+      "endMs": 10560
+    },
+    {
+      "text": "شي",
+      "startMs": 10640,
+      "endMs": 10800
+    },
+    {
+      "text": "واحد:",
+      "startMs": 10920,
+      "endMs": 11280
+    },
+    {
+      "text": "كانوا",
+      "startMs": 11640,
+      "endMs": 11920
+    },
+    {
+      "text": "أكثر",
+      "startMs": 12000,
+      "endMs": 12320
+    },
+    {
+      "text": "من",
+      "startMs": 12400,
+      "endMs": 12480
+    },
+    {
+      "text": "المسلمين",
+      "startMs": 12560,
+      "endMs": 13120
+    },
+    {
+      "text": "بكثير.",
+      "startMs": 13200,
+      "endMs": 13680
+    }
+  ]
+}

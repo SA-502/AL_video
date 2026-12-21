@@ -1,0 +1,92 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وبعدها بأسابيع، جا خبر حزين من المدينة: توفي أبو بكر الصِّدّيق. وصار الخليفة عمر بن الخطاب.",
+  "cutStartMs": 256430,
+  "cutEndMs": 264200,
+  "durationMs": 7770,
+  "words": [
+    {
+      "text": "وبعدها",
+      "startMs": 210,
+      "endMs": 610
+    },
+    {
+      "text": "بأسابيع،",
+      "startMs": 650,
+      "endMs": 1330
+    },
+    {
+      "text": "جا",
+      "startMs": 1650,
+      "endMs": 1730
+    },
+    {
+      "text": "خبر",
+      "startMs": 1810,
+      "endMs": 2050
+    },
+    {
+      "text": "حزين",
+      "startMs": 2130,
+      "endMs": 2450
+    },
+    {
+      "text": "من",
+      "startMs": 2530,
+      "endMs": 2610
+    },
+    {
+      "text": "المدينة:",
+      "startMs": 2690,
+      "endMs": 3090
+    },
+    {
+      "text": "توفي",
+      "startMs": 3450,
+      "endMs": 3970
+    },
+    {
+      "text": "أبو",
+      "startMs": 4010,
+      "endMs": 4210
+    },
+    {
+      "text": "بكر",
+      "startMs": 4290,
+      "endMs": 4530
+    },
+    {
+      "text": "الصديق.",
+      "startMs": 4570,
+      "endMs": 5170
+    },
+    {
+      "text": "وصار",
+      "startMs": 5490,
+      "endMs": 5730
+    },
+    {
+      "text": "الخليفة",
+      "startMs": 5810,
+      "endMs": 6450
+    },
+    {
+      "text": "عمر",
+      "startMs": 6690,
+      "endMs": 6930
+    },
+    {
+      "text": "بن",
+      "startMs": 7010,
+      "endMs": 7090
+    },
+    {
+      "text": "الخطاب.",
+      "startMs": 7170,
+      "endMs": 7730
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "أربع جيوش. على كل جيش قائد: عمرو بن العاص لفلسطين، ويزيد بن أبي سفيان لدمشق، وشُرَحبيل بن حَسَنة للأردن، وأبو عُبَيدة بن الجرّاح لحمص.",
+  "cutStartMs": 85760,
+  "cutEndMs": 96220,
+  "durationMs": 10460,
+  "words": [
+    {
+      "text": "أربع",
+      "startMs": 200,
+      "endMs": 400
+    },
+    {
+      "text": "جيوش.",
+      "startMs": 480,
+      "endMs": 880
+    },
+    {
+      "text": "على",
+      "startMs": 1200,
+      "endMs": 1280
+    },
+    {
+      "text": "كل",
+      "startMs": 1360,
+      "endMs": 1600
+    },
+    {
+      "text": "جيش",
+      "startMs": 1640,
+      "endMs": 1920
+    },
+    {
+      "text": "قائد:",
+      "startMs": 2000,
+      "endMs": 2400
+    },
+    {
+      "text": "عمرو",
+      "startMs": 2720,
+      "endMs": 2960
+    },
+    {
+      "text": "بن",
+      "startMs": 3040,
+      "endMs": 3120
+    },
+    {
+      "text": "العاص",
+      "startMs": 3200,
+      "endMs": 3520
+    },
+    {
+      "text": "لفلسطين،",
+      "startMs": 3600,
+      "endMs": 4160
+    },
+    {
+      "text": "ويزيد",
+      "startMs": 4520,
+      "endMs": 4800
+    },
+    {
+      "text": "بن",
+      "startMs": 4880,
+      "endMs": 5040
+    },
+    {
+      "text": "أبي",
+      "startMs": 5080,
+      "endMs": 5200
+    },
+    {
+      "text": "سفيان",
+      "startMs": 5280,
+      "endMs": 5680
+    },
+    {
+      "text": "لدمشق،",
+      "startMs": 5720,
+      "endMs": 6240
+    },
+    {
+      "text": "وشرحبيل",
+      "startMs": 6520,
+      "endMs": 7040
+    },
+    {
+      "text": "بن",
+      "startMs": 7120,
+      "endMs": 7200
+    },
+    {
+      "text": "حسنة",
+      "startMs": 7280,
+      "endMs": 7600
+    },
+    {
+      "text": "للأردن،",
+      "startMs": 7720,
+      "endMs": 8160
+    },
+    {
+      "text": "وأبو",
+      "startMs": 8480,
+      "endMs": 8720
+    },
+    {
+      "text": "عبيدة",
+      "startMs": 8800,
+      "endMs": 9120
+    },
+    {
+      "text": "بن",
+      "startMs": 9200,
+      "endMs": 9280
+    },
+    {
+      "text": "الجراح",
+      "startMs": 9360,
+      "endMs": 9840
+    },
+    {
+      "text": "لحمص.",
+      "startMs": 9920,
+      "endMs": 10320
+    }
+  ]
+}

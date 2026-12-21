@@ -1,0 +1,92 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وعلى وادي الرُّقّاد جسر قديم، عند مكان اسمه عين الذَّكَر. تذكّروا هالجسر… لأنه بيقرر كل شي.",
+  "cutStartMs": 418320,
+  "cutEndMs": 425960,
+  "durationMs": 7640,
+  "words": [
+    {
+      "text": "وعلى",
+      "startMs": 240,
+      "endMs": 480
+    },
+    {
+      "text": "وادي",
+      "startMs": 520,
+      "endMs": 720
+    },
+    {
+      "text": "الرقاد",
+      "startMs": 760,
+      "endMs": 1360
+    },
+    {
+      "text": "جسر",
+      "startMs": 1520,
+      "endMs": 1920
+    },
+    {
+      "text": "قديم،",
+      "startMs": 2000,
+      "endMs": 2400
+    },
+    {
+      "text": "عند",
+      "startMs": 2680,
+      "endMs": 2800
+    },
+    {
+      "text": "مكان",
+      "startMs": 2880,
+      "endMs": 3280
+    },
+    {
+      "text": "اسمه",
+      "startMs": 3400,
+      "endMs": 3680
+    },
+    {
+      "text": "عين",
+      "startMs": 3760,
+      "endMs": 4000
+    },
+    {
+      "text": "الذكر.",
+      "startMs": 4080,
+      "endMs": 4480
+    },
+    {
+      "text": "تذكّروا",
+      "startMs": 4800,
+      "endMs": 5200
+    },
+    {
+      "text": "هالجسر…",
+      "startMs": 5240,
+      "endMs": 5680
+    },
+    {
+      "text": "لأنه",
+      "startMs": 6000,
+      "endMs": 6400
+    },
+    {
+      "text": "بيقرر",
+      "startMs": 6520,
+      "endMs": 7040
+    },
+    {
+      "text": "كل",
+      "startMs": 7120,
+      "endMs": 7280
+    },
+    {
+      "text": "شي.",
+      "startMs": 7360,
+      "endMs": 7600
+    }
+  ]
+}

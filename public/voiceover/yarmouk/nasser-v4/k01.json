@@ -1,0 +1,92 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "صيف سنة ست مية وستة وثلاثين للميلاد. هضبة في جنوب الشام، يحدها وادي عميق اسمه اليرموك.",
+  "cutStartMs": 0,
+  "cutEndMs": 7120,
+  "durationMs": 7120,
+  "words": [
+    {
+      "text": "صيف",
+      "startMs": 0,
+      "endMs": 320
+    },
+    {
+      "text": "سنة",
+      "startMs": 400,
+      "endMs": 640
+    },
+    {
+      "text": "ست",
+      "startMs": 760,
+      "endMs": 880
+    },
+    {
+      "text": "مية",
+      "startMs": 960,
+      "endMs": 1120
+    },
+    {
+      "text": "وستة",
+      "startMs": 1200,
+      "endMs": 1480
+    },
+    {
+      "text": "وثلاثين",
+      "startMs": 1520,
+      "endMs": 2000
+    },
+    {
+      "text": "للميلاد.",
+      "startMs": 2080,
+      "endMs": 2720
+    },
+    {
+      "text": "هضبة",
+      "startMs": 3120,
+      "endMs": 3520
+    },
+    {
+      "text": "في",
+      "startMs": 3600,
+      "endMs": 3680
+    },
+    {
+      "text": "جنوب",
+      "startMs": 3760,
+      "endMs": 4000
+    },
+    {
+      "text": "الشام،",
+      "startMs": 4080,
+      "endMs": 4400
+    },
+    {
+      "text": "يحدها",
+      "startMs": 4840,
+      "endMs": 5200
+    },
+    {
+      "text": "وادي",
+      "startMs": 5280,
+      "endMs": 5600
+    },
+    {
+      "text": "عميق",
+      "startMs": 5680,
+      "endMs": 6080
+    },
+    {
+      "text": "اسمه",
+      "startMs": 6160,
+      "endMs": 6400
+    },
+    {
+      "text": "اليرموك.",
+      "startMs": 6480,
+      "endMs": 7040
+    }
+  ]
+}

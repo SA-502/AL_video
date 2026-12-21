@@ -1,0 +1,112 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وبعد حوار طويل… قلب جَرَجة ترسه، ومشى مع خالد إلى معسكر المسلمين. وأسلم. وقاتل معهم في نفس المعركة، وقُتل شهيد.",
+  "cutStartMs": 543810,
+  "cutEndMs": 553320,
+  "durationMs": 9510,
+  "words": [
+    {
+      "text": "وبعد",
+      "startMs": 270,
+      "endMs": 510
+    },
+    {
+      "text": "حوار",
+      "startMs": 590,
+      "endMs": 910
+    },
+    {
+      "text": "طويل…",
+      "startMs": 990,
+      "endMs": 1470
+    },
+    {
+      "text": "قلب",
+      "startMs": 1870,
+      "endMs": 2030
+    },
+    {
+      "text": "جرجة",
+      "startMs": 2070,
+      "endMs": 2430
+    },
+    {
+      "text": "ترسه،",
+      "startMs": 2550,
+      "endMs": 2830
+    },
+    {
+      "text": "ومشى",
+      "startMs": 3190,
+      "endMs": 3390
+    },
+    {
+      "text": "مع",
+      "startMs": 3470,
+      "endMs": 3630
+    },
+    {
+      "text": "خالد",
+      "startMs": 3710,
+      "endMs": 4110
+    },
+    {
+      "text": "إلى",
+      "startMs": 4150,
+      "endMs": 4270
+    },
+    {
+      "text": "معسكر",
+      "startMs": 4350,
+      "endMs": 4750
+    },
+    {
+      "text": "المسلمين.",
+      "startMs": 4870,
+      "endMs": 5390
+    },
+    {
+      "text": "وأسلم.",
+      "startMs": 5670,
+      "endMs": 6190
+    },
+    {
+      "text": "وقاتل",
+      "startMs": 6430,
+      "endMs": 6830
+    },
+    {
+      "text": "معهم",
+      "startMs": 6950,
+      "endMs": 7230
+    },
+    {
+      "text": "في",
+      "startMs": 7310,
+      "endMs": 7390
+    },
+    {
+      "text": "نفس",
+      "startMs": 7510,
+      "endMs": 7630
+    },
+    {
+      "text": "المعركة،",
+      "startMs": 7750,
+      "endMs": 8190
+    },
+    {
+      "text": "وقُتل",
+      "startMs": 8630,
+      "endMs": 8990
+    },
+    {
+      "text": "شهيد.",
+      "startMs": 9070,
+      "endMs": 9470
+    }
+  ]
+}

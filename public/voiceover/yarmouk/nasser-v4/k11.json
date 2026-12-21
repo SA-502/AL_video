@@ -1,0 +1,107 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وفي الليل، أرسل ضِرار بن الأزور بخمس مية فارس. المهمة: الجسر. عين الذَّكَر. الطريق الوحيد للروم غرب وادي الرُّقّاد.",
+  "cutStartMs": 705530,
+  "cutEndMs": 714780,
+  "durationMs": 9250,
+  "words": [
+    {
+      "text": "وفي",
+      "startMs": 230,
+      "endMs": 310
+    },
+    {
+      "text": "الليل،",
+      "startMs": 350,
+      "endMs": 710
+    },
+    {
+      "text": "أرسل",
+      "startMs": 910,
+      "endMs": 1270
+    },
+    {
+      "text": "ضرار",
+      "startMs": 1390,
+      "endMs": 1590
+    },
+    {
+      "text": "بن",
+      "startMs": 1670,
+      "endMs": 1750
+    },
+    {
+      "text": "الأزور",
+      "startMs": 1830,
+      "endMs": 2310
+    },
+    {
+      "text": "بخمس",
+      "startMs": 2390,
+      "endMs": 2790
+    },
+    {
+      "text": "مية",
+      "startMs": 2910,
+      "endMs": 3030
+    },
+    {
+      "text": "فارس.",
+      "startMs": 3110,
+      "endMs": 3510
+    },
+    {
+      "text": "المهمة:",
+      "startMs": 3870,
+      "endMs": 4310
+    },
+    {
+      "text": "الجسر.",
+      "startMs": 4710,
+      "endMs": 5110
+    },
+    {
+      "text": "عين",
+      "startMs": 5510,
+      "endMs": 5670
+    },
+    {
+      "text": "الذكر.",
+      "startMs": 5710,
+      "endMs": 6150
+    },
+    {
+      "text": "الطريق",
+      "startMs": 6510,
+      "endMs": 6790
+    },
+    {
+      "text": "الوحيد",
+      "startMs": 6870,
+      "endMs": 7270
+    },
+    {
+      "text": "للروم",
+      "startMs": 7350,
+      "endMs": 7830
+    },
+    {
+      "text": "غرب",
+      "startMs": 7910,
+      "endMs": 8230
+    },
+    {
+      "text": "وادي",
+      "startMs": 8270,
+      "endMs": 8470
+    },
+    {
+      "text": "الرقاد.",
+      "startMs": 8510,
+      "endMs": 9030
+    }
+  ]
+}

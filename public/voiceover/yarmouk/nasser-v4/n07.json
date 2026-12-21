@@ -1,0 +1,147 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "«لقد شهدت مئة زحف أو زُهاءها، وما في بدني موضع شبر إلا وفيه ضربة أو طعنة أو رمية. وها أنا أموت على فراشي… فلا نامت أعين الجبناء».",
+  "cutStartMs": 805110,
+  "cutEndMs": 817720,
+  "durationMs": 12610,
+  "words": [
+    {
+      "text": "«لقد",
+      "startMs": 197,
+      "endMs": 410
+    },
+    {
+      "text": "شهدت",
+      "startMs": 610,
+      "endMs": 970
+    },
+    {
+      "text": "مئة",
+      "startMs": 1010,
+      "endMs": 1370
+    },
+    {
+      "text": "زحف",
+      "startMs": 1450,
+      "endMs": 1930
+    },
+    {
+      "text": "أو",
+      "startMs": 2010,
+      "endMs": 2090
+    },
+    {
+      "text": "زهاءها،",
+      "startMs": 2170,
+      "endMs": 2810
+    },
+    {
+      "text": "وما",
+      "startMs": 3170,
+      "endMs": 3330
+    },
+    {
+      "text": "في",
+      "startMs": 3370,
+      "endMs": 3530
+    },
+    {
+      "text": "بدني",
+      "startMs": 3610,
+      "endMs": 4010
+    },
+    {
+      "text": "موضع",
+      "startMs": 4090,
+      "endMs": 4490
+    },
+    {
+      "text": "شبر",
+      "startMs": 4570,
+      "endMs": 5050
+    },
+    {
+      "text": "إلا",
+      "startMs": 5210,
+      "endMs": 5530
+    },
+    {
+      "text": "وفيه",
+      "startMs": 5610,
+      "endMs": 6010
+    },
+    {
+      "text": "ضربة",
+      "startMs": 6090,
+      "endMs": 6650
+    },
+    {
+      "text": "أو",
+      "startMs": 6730,
+      "endMs": 6890
+    },
+    {
+      "text": "طعنة",
+      "startMs": 6970,
+      "endMs": 7610
+    },
+    {
+      "text": "أو",
+      "startMs": 7650,
+      "endMs": 7770
+    },
+    {
+      "text": "رمية.",
+      "startMs": 7890,
+      "endMs": 8170
+    },
+    {
+      "text": "وها",
+      "startMs": 8570,
+      "endMs": 8730
+    },
+    {
+      "text": "أنا",
+      "startMs": 8810,
+      "endMs": 9050
+    },
+    {
+      "text": "أموت",
+      "startMs": 9130,
+      "endMs": 9530
+    },
+    {
+      "text": "على",
+      "startMs": 9610,
+      "endMs": 9770
+    },
+    {
+      "text": "فراشي…",
+      "startMs": 9850,
+      "endMs": 10410
+    },
+    {
+      "text": "فلا",
+      "startMs": 10730,
+      "endMs": 10970
+    },
+    {
+      "text": "نامت",
+      "startMs": 11050,
+      "endMs": 11530
+    },
+    {
+      "text": "أعين",
+      "startMs": 11610,
+      "endMs": 11930
+    },
+    {
+      "text": "الجبناء».",
+      "startMs": 12010,
+      "endMs": 12570
+    }
+  ]
+}

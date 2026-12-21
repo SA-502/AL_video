@@ -1,0 +1,102 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "فبايعه أربع مية فارس، منهم عمه الحارث بن هشام، وضِرار بن الأزور. ووقفوا قدام خيمة خالد… وما تحركوا.",
+  "cutStartMs": 654480,
+  "cutEndMs": 663270,
+  "durationMs": 8790,
+  "words": [
+    {
+      "text": "فبايعه",
+      "startMs": 320,
+      "endMs": 880
+    },
+    {
+      "text": "أربع",
+      "startMs": 960,
+      "endMs": 1280
+    },
+    {
+      "text": "مية",
+      "startMs": 1360,
+      "endMs": 1600
+    },
+    {
+      "text": "فارس،",
+      "startMs": 1680,
+      "endMs": 2080
+    },
+    {
+      "text": "منهم",
+      "startMs": 2360,
+      "endMs": 2640
+    },
+    {
+      "text": "عمه",
+      "startMs": 2720,
+      "endMs": 3120
+    },
+    {
+      "text": "الحارث",
+      "startMs": 3200,
+      "endMs": 3600
+    },
+    {
+      "text": "بن",
+      "startMs": 3680,
+      "endMs": 3760
+    },
+    {
+      "text": "هشام،",
+      "startMs": 3840,
+      "endMs": 4240
+    },
+    {
+      "text": "وضرار",
+      "startMs": 4480,
+      "endMs": 4880
+    },
+    {
+      "text": "بن",
+      "startMs": 4960,
+      "endMs": 5040
+    },
+    {
+      "text": "الأزور.",
+      "startMs": 5160,
+      "endMs": 5520
+    },
+    {
+      "text": "ووقفوا",
+      "startMs": 5840,
+      "endMs": 6240
+    },
+    {
+      "text": "قدام",
+      "startMs": 6320,
+      "endMs": 6720
+    },
+    {
+      "text": "خيمة",
+      "startMs": 6800,
+      "endMs": 7120
+    },
+    {
+      "text": "خالد…",
+      "startMs": 7200,
+      "endMs": 7600
+    },
+    {
+      "text": "وما",
+      "startMs": 7920,
+      "endMs": 8080
+    },
+    {
+      "text": "تحركوا.",
+      "startMs": 8320,
+      "endMs": 8720
+    }
+  ]
+}

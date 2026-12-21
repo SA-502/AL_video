@@ -1,0 +1,102 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "على طرف الهضبة، يقف جيش إمبراطورية حكمت البحر والبر قرون طويلة. دروع، ورايات، وعدد ما شافت المنطقة مثله.",
+  "cutStartMs": 7350,
+  "cutEndMs": 16600,
+  "durationMs": 9250,
+  "words": [
+    {
+      "text": "على",
+      "startMs": 90,
+      "endMs": 170
+    },
+    {
+      "text": "طرف",
+      "startMs": 250,
+      "endMs": 490
+    },
+    {
+      "text": "الهضبة،",
+      "startMs": 570,
+      "endMs": 970
+    },
+    {
+      "text": "يقف",
+      "startMs": 1330,
+      "endMs": 1530
+    },
+    {
+      "text": "جيش",
+      "startMs": 1610,
+      "endMs": 1930
+    },
+    {
+      "text": "إمبراطورية",
+      "startMs": 1970,
+      "endMs": 2730
+    },
+    {
+      "text": "حكمت",
+      "startMs": 2810,
+      "endMs": 3210
+    },
+    {
+      "text": "البحر",
+      "startMs": 3290,
+      "endMs": 3770
+    },
+    {
+      "text": "والبر",
+      "startMs": 3890,
+      "endMs": 4330
+    },
+    {
+      "text": "قرون",
+      "startMs": 4410,
+      "endMs": 4730
+    },
+    {
+      "text": "طويلة.",
+      "startMs": 4810,
+      "endMs": 5210
+    },
+    {
+      "text": "دروع،",
+      "startMs": 5570,
+      "endMs": 6010
+    },
+    {
+      "text": "ورايات،",
+      "startMs": 6330,
+      "endMs": 6970
+    },
+    {
+      "text": "وعدد",
+      "startMs": 7290,
+      "endMs": 7690
+    },
+    {
+      "text": "ما",
+      "startMs": 7770,
+      "endMs": 7930
+    },
+    {
+      "text": "شافت",
+      "startMs": 7970,
+      "endMs": 8330
+    },
+    {
+      "text": "المنطقة",
+      "startMs": 8370,
+      "endMs": 8810
+    },
+    {
+      "text": "مثله.",
+      "startMs": 8930,
+      "endMs": 9130
+    }
+  ]
+}

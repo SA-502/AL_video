@@ -1,0 +1,102 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وجت الليلة الرابعة. معسكر المسلمين كلّه جرحى. لكن خالد كان يشوف شي ثاني في صفوف الروم… كانوا أتعب.",
+  "cutStartMs": 676160,
+  "cutEndMs": 684360,
+  "durationMs": 8200,
+  "words": [
+    {
+      "text": "وجت",
+      "startMs": 360,
+      "endMs": 640
+    },
+    {
+      "text": "الليلة",
+      "startMs": 720,
+      "endMs": 1067
+    },
+    {
+      "text": "الرابعة.",
+      "startMs": 1093,
+      "endMs": 1520
+    },
+    {
+      "text": "معسكر",
+      "startMs": 1840,
+      "endMs": 2160
+    },
+    {
+      "text": "المسلمين",
+      "startMs": 2240,
+      "endMs": 2880
+    },
+    {
+      "text": "كله",
+      "startMs": 3040,
+      "endMs": 3360
+    },
+    {
+      "text": "جرحى.",
+      "startMs": 3440,
+      "endMs": 3840
+    },
+    {
+      "text": "لكن",
+      "startMs": 4200,
+      "endMs": 4400
+    },
+    {
+      "text": "خالد",
+      "startMs": 4480,
+      "endMs": 4880
+    },
+    {
+      "text": "كان",
+      "startMs": 5040,
+      "endMs": 5200
+    },
+    {
+      "text": "يشوف",
+      "startMs": 5280,
+      "endMs": 5520
+    },
+    {
+      "text": "شي",
+      "startMs": 5600,
+      "endMs": 5840
+    },
+    {
+      "text": "ثاني",
+      "startMs": 5880,
+      "endMs": 6160
+    },
+    {
+      "text": "في",
+      "startMs": 6240,
+      "endMs": 6320
+    },
+    {
+      "text": "صفوف",
+      "startMs": 6440,
+      "endMs": 6720
+    },
+    {
+      "text": "الروم…",
+      "startMs": 6760,
+      "endMs": 7040
+    },
+    {
+      "text": "كانوا",
+      "startMs": 7480,
+      "endMs": 7680
+    },
+    {
+      "text": "أتعب.",
+      "startMs": 7760,
+      "endMs": 8160
+    }
+  ]
+}

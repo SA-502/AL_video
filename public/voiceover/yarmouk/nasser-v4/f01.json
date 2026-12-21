@@ -1,0 +1,107 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وهذي هي الأرض. هضبة مفتوحة. من الغرب يحدها وادي الرُّقّاد، وادي عميق بحواف صخرية. ومن الجنوب نهر اليرموك ووديانه.",
+  "cutStartMs": 407520,
+  "cutEndMs": 418200,
+  "durationMs": 10680,
+  "words": [
+    {
+      "text": "وهذي",
+      "startMs": 160,
+      "endMs": 720
+    },
+    {
+      "text": "هي",
+      "startMs": 800,
+      "endMs": 960
+    },
+    {
+      "text": "الأرض.",
+      "startMs": 1080,
+      "endMs": 1440
+    },
+    {
+      "text": "هضبة",
+      "startMs": 1840,
+      "endMs": 2240
+    },
+    {
+      "text": "مفتوحة.",
+      "startMs": 2320,
+      "endMs": 2880
+    },
+    {
+      "text": "من",
+      "startMs": 3200,
+      "endMs": 3360
+    },
+    {
+      "text": "الغرب",
+      "startMs": 3440,
+      "endMs": 3840
+    },
+    {
+      "text": "يحدها",
+      "startMs": 3960,
+      "endMs": 4400
+    },
+    {
+      "text": "وادي",
+      "startMs": 4480,
+      "endMs": 4720
+    },
+    {
+      "text": "الرقاد،",
+      "startMs": 4760,
+      "endMs": 5360
+    },
+    {
+      "text": "وادي",
+      "startMs": 5680,
+      "endMs": 6000
+    },
+    {
+      "text": "عميق",
+      "startMs": 6080,
+      "endMs": 6640
+    },
+    {
+      "text": "بحواف",
+      "startMs": 6760,
+      "endMs": 7120
+    },
+    {
+      "text": "صخرية.",
+      "startMs": 7200,
+      "endMs": 7680
+    },
+    {
+      "text": "ومن",
+      "startMs": 8000,
+      "endMs": 8240
+    },
+    {
+      "text": "الجنوب",
+      "startMs": 8320,
+      "endMs": 8800
+    },
+    {
+      "text": "نهر",
+      "startMs": 9040,
+      "endMs": 9280
+    },
+    {
+      "text": "اليرموك",
+      "startMs": 9360,
+      "endMs": 9920
+    },
+    {
+      "text": "ووديانه.",
+      "startMs": 10000,
+      "endMs": 10640
+    }
+  ]
+}

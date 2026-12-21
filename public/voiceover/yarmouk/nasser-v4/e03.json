@@ -1,0 +1,117 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "ويذكر البَلاذُري إن أهل حمص قالوا: ولايتكم وعدلكم أحب إلينا مما كنا فيه من الظلم. وسكّروا أبواب مدينتهم بوجه جيش هرقل.",
+  "cutStartMs": 382930,
+  "cutEndMs": 392920,
+  "durationMs": 9990,
+  "words": [
+    {
+      "text": "ويذكر",
+      "startMs": 230,
+      "endMs": 590
+    },
+    {
+      "text": "البلاذري",
+      "startMs": 630,
+      "endMs": 1310
+    },
+    {
+      "text": "إن",
+      "startMs": 1430,
+      "endMs": 1550
+    },
+    {
+      "text": "أهل",
+      "startMs": 1670,
+      "endMs": 1790
+    },
+    {
+      "text": "حمص",
+      "startMs": 1870,
+      "endMs": 2190
+    },
+    {
+      "text": "قالوا:",
+      "startMs": 2350,
+      "endMs": 2590
+    },
+    {
+      "text": "ولايتكم",
+      "startMs": 2990,
+      "endMs": 3630
+    },
+    {
+      "text": "وعدلكم",
+      "startMs": 3790,
+      "endMs": 4350
+    },
+    {
+      "text": "أحب",
+      "startMs": 4430,
+      "endMs": 4830
+    },
+    {
+      "text": "إلينا",
+      "startMs": 4910,
+      "endMs": 5310
+    },
+    {
+      "text": "مما",
+      "startMs": 5390,
+      "endMs": 5710
+    },
+    {
+      "text": "كنا",
+      "startMs": 5790,
+      "endMs": 6110
+    },
+    {
+      "text": "فيه",
+      "startMs": 6190,
+      "endMs": 6430
+    },
+    {
+      "text": "من",
+      "startMs": 6510,
+      "endMs": 6590
+    },
+    {
+      "text": "الظلم.",
+      "startMs": 6670,
+      "endMs": 6990
+    },
+    {
+      "text": "وسكّروا",
+      "startMs": 7350,
+      "endMs": 7790
+    },
+    {
+      "text": "أبواب",
+      "startMs": 7830,
+      "endMs": 8110
+    },
+    {
+      "text": "مدينتهم",
+      "startMs": 8190,
+      "endMs": 8830
+    },
+    {
+      "text": "بوجه",
+      "startMs": 8910,
+      "endMs": 9230
+    },
+    {
+      "text": "جيش",
+      "startMs": 9310,
+      "endMs": 9550
+    },
+    {
+      "text": "هرقل.",
+      "startMs": 9670,
+      "endMs": 9950
+    }
+  ]
+}

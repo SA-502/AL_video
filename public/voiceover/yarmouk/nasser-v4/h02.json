@@ -1,0 +1,97 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "الضغط الأكبر على الجناحين. ميمنة عمرو بن العاص انكسرت ورجعت، وميسرة يزيد انكسرت ورجعت… لين وصلوا المعسكر.",
+  "cutStartMs": 559670,
+  "cutEndMs": 568600,
+  "durationMs": 8930,
+  "words": [
+    {
+      "text": "الضغط",
+      "startMs": 250,
+      "endMs": 570
+    },
+    {
+      "text": "الأكبر",
+      "startMs": 650,
+      "endMs": 1130
+    },
+    {
+      "text": "على",
+      "startMs": 1210,
+      "endMs": 1290
+    },
+    {
+      "text": "الجناحين.",
+      "startMs": 1370,
+      "endMs": 1930
+    },
+    {
+      "text": "ميمنة",
+      "startMs": 2250,
+      "endMs": 2650
+    },
+    {
+      "text": "عمرو",
+      "startMs": 2730,
+      "endMs": 2890
+    },
+    {
+      "text": "بن",
+      "startMs": 2970,
+      "endMs": 3050
+    },
+    {
+      "text": "العاص",
+      "startMs": 3130,
+      "endMs": 3530
+    },
+    {
+      "text": "انكسرت",
+      "startMs": 3610,
+      "endMs": 4170
+    },
+    {
+      "text": "ورجعت،",
+      "startMs": 4290,
+      "endMs": 4730
+    },
+    {
+      "text": "وميسرة",
+      "startMs": 4970,
+      "endMs": 5450
+    },
+    {
+      "text": "يزيد",
+      "startMs": 5530,
+      "endMs": 6010
+    },
+    {
+      "text": "انكسرت",
+      "startMs": 6090,
+      "endMs": 6730
+    },
+    {
+      "text": "ورجعت…",
+      "startMs": 6810,
+      "endMs": 7370
+    },
+    {
+      "text": "لين",
+      "startMs": 7730,
+      "endMs": 7930
+    },
+    {
+      "text": "وصلوا",
+      "startMs": 8090,
+      "endMs": 8330
+    },
+    {
+      "text": "المعسكر.",
+      "startMs": 8450,
+      "endMs": 8890
+    }
+  ]
+}

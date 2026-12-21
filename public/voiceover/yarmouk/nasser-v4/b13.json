@@ -1,0 +1,137 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وطلع خالد على الروم من مكان ما يخطر في بالهم. من الصحراء، من خلف خطوطهم. وفي طريقه أخضع تدمر والقَريَتين، وباغت الغساسنة في مرج راهط.",
+  "cutStartMs": 220600,
+  "cutEndMs": 231160,
+  "durationMs": 10560,
+  "words": [
+    {
+      "text": "وطلع",
+      "startMs": 160,
+      "endMs": 520
+    },
+    {
+      "text": "خالد",
+      "startMs": 560,
+      "endMs": 920
+    },
+    {
+      "text": "على",
+      "startMs": 1000,
+      "endMs": 1080
+    },
+    {
+      "text": "الروم",
+      "startMs": 1120,
+      "endMs": 1480
+    },
+    {
+      "text": "من",
+      "startMs": 1560,
+      "endMs": 1640
+    },
+    {
+      "text": "مكان",
+      "startMs": 1840,
+      "endMs": 2040
+    },
+    {
+      "text": "ما",
+      "startMs": 2120,
+      "endMs": 2280
+    },
+    {
+      "text": "يخطر",
+      "startMs": 2360,
+      "endMs": 2600
+    },
+    {
+      "text": "في",
+      "startMs": 2680,
+      "endMs": 2760
+    },
+    {
+      "text": "بالهم.",
+      "startMs": 2880,
+      "endMs": 3160
+    },
+    {
+      "text": "من",
+      "startMs": 3440,
+      "endMs": 3480
+    },
+    {
+      "text": "الصحراء،",
+      "startMs": 3560,
+      "endMs": 4120
+    },
+    {
+      "text": "من",
+      "startMs": 4400,
+      "endMs": 4440
+    },
+    {
+      "text": "خلف",
+      "startMs": 4520,
+      "endMs": 4760
+    },
+    {
+      "text": "خطوطهم.",
+      "startMs": 4960,
+      "endMs": 5320
+    },
+    {
+      "text": "وفي",
+      "startMs": 5680,
+      "endMs": 5800
+    },
+    {
+      "text": "طريقه",
+      "startMs": 5840,
+      "endMs": 6360
+    },
+    {
+      "text": "أخضع",
+      "startMs": 6440,
+      "endMs": 6840
+    },
+    {
+      "text": "تدمر",
+      "startMs": 6920,
+      "endMs": 7320
+    },
+    {
+      "text": "والقريتين،",
+      "startMs": 7440,
+      "endMs": 8120
+    },
+    {
+      "text": "وباغت",
+      "startMs": 8440,
+      "endMs": 8840
+    },
+    {
+      "text": "الغساسنة",
+      "startMs": 8880,
+      "endMs": 9640
+    },
+    {
+      "text": "في",
+      "startMs": 9720,
+      "endMs": 9800
+    },
+    {
+      "text": "مرج",
+      "startMs": 9920,
+      "endMs": 10120
+    },
+    {
+      "text": "راهط.",
+      "startMs": 10280,
+      "endMs": 10520
+    }
+  ]
+}

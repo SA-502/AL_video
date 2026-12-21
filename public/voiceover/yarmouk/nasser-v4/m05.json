@@ -1,0 +1,92 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "اندفعوا للغرب، لحواف الوادي العميقة. ومنهم من سقط في الوادي، ومنهم من قُتل، ومنهم من أسر.",
+  "cutStartMs": 748930,
+  "cutEndMs": 756150,
+  "durationMs": 7220,
+  "words": [
+    {
+      "text": "اندفعوا",
+      "startMs": 350,
+      "endMs": 750
+    },
+    {
+      "text": "للغرب،",
+      "startMs": 830,
+      "endMs": 1230
+    },
+    {
+      "text": "لحواف",
+      "startMs": 1470,
+      "endMs": 1950
+    },
+    {
+      "text": "الوادي",
+      "startMs": 1990,
+      "endMs": 2270
+    },
+    {
+      "text": "العميقة.",
+      "startMs": 2350,
+      "endMs": 2830
+    },
+    {
+      "text": "ومنهم",
+      "startMs": 3110,
+      "endMs": 3470
+    },
+    {
+      "text": "من",
+      "startMs": 3550,
+      "endMs": 3630
+    },
+    {
+      "text": "سقط",
+      "startMs": 3710,
+      "endMs": 4030
+    },
+    {
+      "text": "في",
+      "startMs": 4070,
+      "endMs": 4110
+    },
+    {
+      "text": "الوادي،",
+      "startMs": 4150,
+      "endMs": 4590
+    },
+    {
+      "text": "ومنهم",
+      "startMs": 4830,
+      "endMs": 5230
+    },
+    {
+      "text": "من",
+      "startMs": 5310,
+      "endMs": 5390
+    },
+    {
+      "text": "قُتل،",
+      "startMs": 5470,
+      "endMs": 5870
+    },
+    {
+      "text": "ومنهم",
+      "startMs": 6070,
+      "endMs": 6510
+    },
+    {
+      "text": "من",
+      "startMs": 6590,
+      "endMs": 6670
+    },
+    {
+      "text": "أسر.",
+      "startMs": 6870,
+      "endMs": 7070
+    }
+  ]
+}

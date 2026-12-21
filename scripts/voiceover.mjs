@@ -236,7 +236,7 @@ const tts = async (text, extra = {}) => {
 // ---------------------------------------------------------------------------------------------
 if (!args.includes("--per-scene")) {
   const { execFileSync } = await import("node:child_process");
-  const { splitScenes } = await import("./voice-split.mjs");
+  const { splitScenes, refineCuts } = await import("./voice-split.mjs");
   const spoken = script.scenes.map(toSpoken);
   // A blank line between scenes gives a natural breath; we trim it when cutting.
   const full = spoken.join("\n\n");
@@ -260,6 +260,23 @@ if (!args.includes("--per-scene")) {
   const fullMp3 = path.join(outDir, "_full.mp3");
   fs.writeFileSync(fullMp3, Buffer.from(data.audio_base64, "base64"));
   const parts = splitScenes({ alignment, spoken, captions: script.scenes.map((s) => s.text) });
+  // The aligner's word end times are often EARLY (the last word still sounds for 100-400 ms after them).
+  // Cutting at "end + 160 ms" clipped the last word of 31 of 101 scenes in saudi-founding (heard as dropouts).
+  // So the cut points are moved to where the audio is really quiet, searched in the gap between the two scenes.
+  {
+    const SRR = 16000, HOP = 160; // 10 ms frames
+    const pcm = execFileSync("ffmpeg", ["-v", "error", "-i", fullMp3, "-f", "f32le", "-ac", "1", "-ar", String(SRR), "-"], { maxBuffer: 1 << 30 });
+    const x = new Float32Array(pcm.buffer, pcm.byteOffset, Math.floor(pcm.length / 4));
+    const n = Math.floor(x.length / HOP);
+    const db = new Float32Array(n);
+    for (let f = 0; f < n; f++) {
+      let e = 0;
+      for (let k = f * HOP; k < (f + 1) * HOP; k++) e += x[k] * x[k];
+      db[f] = 10 * Math.log10(e / HOP + 1e-12);
+    }
+    refineCuts({ db, parts });
+  }
+
   for (const [i, scene] of script.scenes.entries()) {
     const p = parts[i];
     if (p.warning) console.warn(`! ${scene.id}: ${p.warning}`);
@@ -272,7 +289,7 @@ if (!args.includes("--per-scene")) {
     ]);
     fs.writeFileSync(
       path.join(outDir, `${scene.id}.json`),
-      JSON.stringify({ hash, mode: "single", model: modelId, seed: SEED, spoken: spoken[i], durationMs: p.durationMs, words: p.words }, null, 2),
+      JSON.stringify({ hash, mode: "single", model: modelId, seed: SEED, spoken: spoken[i], cutStartMs: Math.round(p.cutStartMs), cutEndMs: Math.round(p.cutEndMs), durationMs: p.durationMs, words: p.words }, null, 2),
     );
     console.log(`✓ ${scene.id} ${(p.durationMs / 1000).toFixed(1)}s, ${p.words.length} words`);
   }

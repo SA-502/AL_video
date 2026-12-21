@@ -1,0 +1,47 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وكانوا يقولون: ارجعوا… ما لكم عندنا مكان.",
+  "cutStartMs": 580110,
+  "cutEndMs": 583480,
+  "durationMs": 3370,
+  "words": [
+    {
+      "text": "وكانوا",
+      "startMs": 250,
+      "endMs": 610
+    },
+    {
+      "text": "يقولون:",
+      "startMs": 650,
+      "endMs": 1170
+    },
+    {
+      "text": "ارجعوا…",
+      "startMs": 1530,
+      "endMs": 1890
+    },
+    {
+      "text": "ما",
+      "startMs": 2210,
+      "endMs": 2290
+    },
+    {
+      "text": "لكم",
+      "startMs": 2410,
+      "endMs": 2610
+    },
+    {
+      "text": "عندنا",
+      "startMs": 2650,
+      "endMs": 2930
+    },
+    {
+      "text": "مكان.",
+      "startMs": 3130,
+      "endMs": 3330
+    }
+  ]
+}

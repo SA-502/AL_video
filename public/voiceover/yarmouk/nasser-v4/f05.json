@@ -1,0 +1,97 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وتروي كتب التاريخ إن باهان، قائد الروم، أرسل قبل القتال يطلب خالد. فراح له خالد. وقال باهان:",
+  "cutStartMs": 441530,
+  "cutEndMs": 449320,
+  "durationMs": 7790,
+  "words": [
+    {
+      "text": "وتروي",
+      "startMs": 230,
+      "endMs": 550
+    },
+    {
+      "text": "كتب",
+      "startMs": 630,
+      "endMs": 790
+    },
+    {
+      "text": "التاريخ",
+      "startMs": 870,
+      "endMs": 1510
+    },
+    {
+      "text": "إن",
+      "startMs": 1590,
+      "endMs": 1830
+    },
+    {
+      "text": "باهان،",
+      "startMs": 1870,
+      "endMs": 2390
+    },
+    {
+      "text": "قائد",
+      "startMs": 2590,
+      "endMs": 2870
+    },
+    {
+      "text": "الروم،",
+      "startMs": 2950,
+      "endMs": 3270
+    },
+    {
+      "text": "أرسل",
+      "startMs": 3550,
+      "endMs": 3910
+    },
+    {
+      "text": "قبل",
+      "startMs": 4030,
+      "endMs": 4150
+    },
+    {
+      "text": "القتال",
+      "startMs": 4230,
+      "endMs": 4710
+    },
+    {
+      "text": "يطلب",
+      "startMs": 4790,
+      "endMs": 5110
+    },
+    {
+      "text": "خالد.",
+      "startMs": 5190,
+      "endMs": 5590
+    },
+    {
+      "text": "فراح",
+      "startMs": 5870,
+      "endMs": 6150
+    },
+    {
+      "text": "له",
+      "startMs": 6230,
+      "endMs": 6310
+    },
+    {
+      "text": "خالد.",
+      "startMs": 6350,
+      "endMs": 6710
+    },
+    {
+      "text": "وقال",
+      "startMs": 7070,
+      "endMs": 7270
+    },
+    {
+      "text": "باهان:",
+      "startMs": 7350,
+      "endMs": 7750
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "يمشون الليل ويرتاحون وقت الحر. كل يوم ينحر عدد من الإبل، ويُسقى الخيل من الماي اللي في بطونها، والرجال يشربون من القرب.",
+  "cutStartMs": 174450,
+  "cutEndMs": 183110,
+  "durationMs": 8660,
+  "words": [
+    {
+      "text": "يمشون",
+      "startMs": 110,
+      "endMs": 430
+    },
+    {
+      "text": "الليل",
+      "startMs": 510,
+      "endMs": 910
+    },
+    {
+      "text": "ويرتاحون",
+      "startMs": 1030,
+      "endMs": 1550
+    },
+    {
+      "text": "وقت",
+      "startMs": 1630,
+      "endMs": 1790
+    },
+    {
+      "text": "الحر.",
+      "startMs": 1870,
+      "endMs": 2190
+    },
+    {
+      "text": "كل",
+      "startMs": 2550,
+      "endMs": 2670
+    },
+    {
+      "text": "يوم",
+      "startMs": 2830,
+      "endMs": 2990
+    },
+    {
+      "text": "ينحر",
+      "startMs": 3070,
+      "endMs": 3470
+    },
+    {
+      "text": "عدد",
+      "startMs": 3630,
+      "endMs": 3790
+    },
+    {
+      "text": "من",
+      "startMs": 3830,
+      "endMs": 3870
+    },
+    {
+      "text": "الإبل،",
+      "startMs": 3950,
+      "endMs": 4270
+    },
+    {
+      "text": "ويُسقى",
+      "startMs": 4590,
+      "endMs": 4910
+    },
+    {
+      "text": "الخيل",
+      "startMs": 4990,
+      "endMs": 5310
+    },
+    {
+      "text": "من",
+      "startMs": 5390,
+      "endMs": 5470
+    },
+    {
+      "text": "الماي",
+      "startMs": 5550,
+      "endMs": 5790
+    },
+    {
+      "text": "اللي",
+      "startMs": 5830,
+      "endMs": 6030
+    },
+    {
+      "text": "في",
+      "startMs": 6070,
+      "endMs": 6110
+    },
+    {
+      "text": "بطونها،",
+      "startMs": 6190,
+      "endMs": 6590
+    },
+    {
+      "text": "والرجال",
+      "startMs": 6910,
+      "endMs": 7470
+    },
+    {
+      "text": "يشربون",
+      "startMs": 7550,
+      "endMs": 8030
+    },
+    {
+      "text": "من",
+      "startMs": 8110,
+      "endMs": 8190
+    },
+    {
+      "text": "القرب.",
+      "startMs": 8270,
+      "endMs": 8590
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "ووقف خالد في الناس وقال: «إن هذا يوم من أيام الله، لا ينبغي فيه الفخر ولا البغي. أخلصوا جهادكم، وأريدوا الله بعملكم».",
+  "cutStartMs": 487000,
+  "cutEndMs": 497240,
+  "durationMs": 10240,
+  "words": [
+    {
+      "text": "ووقف",
+      "startMs": 240,
+      "endMs": 600
+    },
+    {
+      "text": "خالد",
+      "startMs": 680,
+      "endMs": 1000
+    },
+    {
+      "text": "في",
+      "startMs": 1040,
+      "endMs": 1080
+    },
+    {
+      "text": "الناس",
+      "startMs": 1160,
+      "endMs": 1480
+    },
+    {
+      "text": "وقال:",
+      "startMs": 1560,
+      "endMs": 1960
+    },
+    {
+      "text": "«إن",
+      "startMs": 2360,
+      "endMs": 2440
+    },
+    {
+      "text": "هذا",
+      "startMs": 2520,
+      "endMs": 2840
+    },
+    {
+      "text": "يوم",
+      "startMs": 2920,
+      "endMs": 3240
+    },
+    {
+      "text": "من",
+      "startMs": 3320,
+      "endMs": 3480
+    },
+    {
+      "text": "أيام",
+      "startMs": 3560,
+      "endMs": 3880
+    },
+    {
+      "text": "الله،",
+      "startMs": 3960,
+      "endMs": 4280
+    },
+    {
+      "text": "لا",
+      "startMs": 4600,
+      "endMs": 4680
+    },
+    {
+      "text": "ينبغي",
+      "startMs": 4760,
+      "endMs": 5160
+    },
+    {
+      "text": "فيه",
+      "startMs": 5240,
+      "endMs": 5480
+    },
+    {
+      "text": "الفخر",
+      "startMs": 5600,
+      "endMs": 6040
+    },
+    {
+      "text": "ولا",
+      "startMs": 6200,
+      "endMs": 6440
+    },
+    {
+      "text": "البغي.",
+      "startMs": 6480,
+      "endMs": 6840
+    },
+    {
+      "text": "أخلصوا",
+      "startMs": 7160,
+      "endMs": 7600
+    },
+    {
+      "text": "جهادكم،",
+      "startMs": 7640,
+      "endMs": 8280
+    },
+    {
+      "text": "وأريدوا",
+      "startMs": 8560,
+      "endMs": 9080
+    },
+    {
+      "text": "الله",
+      "startMs": 9160,
+      "endMs": 9560
+    },
+    {
+      "text": "بعملكم».",
+      "startMs": 9680,
+      "endMs": 10200
+    }
+  ]
+}

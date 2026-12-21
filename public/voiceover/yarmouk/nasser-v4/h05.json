@@ -1,0 +1,82 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "ورجع الرجال. وفي نفس اللحظة، ضرب خالد بفرسانه في جنب الروم المندفعين. وانقلب اليوم.",
+  "cutStartMs": 583480,
+  "cutEndMs": 590040,
+  "durationMs": 6560,
+  "words": [
+    {
+      "text": "ورجع",
+      "startMs": 280,
+      "endMs": 600
+    },
+    {
+      "text": "الرجال.",
+      "startMs": 640,
+      "endMs": 1080
+    },
+    {
+      "text": "وفي",
+      "startMs": 1400,
+      "endMs": 1480
+    },
+    {
+      "text": "نفس",
+      "startMs": 1560,
+      "endMs": 1720
+    },
+    {
+      "text": "اللحظة،",
+      "startMs": 1800,
+      "endMs": 2320
+    },
+    {
+      "text": "ضرب",
+      "startMs": 2600,
+      "endMs": 2760
+    },
+    {
+      "text": "خالد",
+      "startMs": 2840,
+      "endMs": 3160
+    },
+    {
+      "text": "بفرسانه",
+      "startMs": 3240,
+      "endMs": 3840
+    },
+    {
+      "text": "في",
+      "startMs": 3880,
+      "endMs": 4040
+    },
+    {
+      "text": "جنب",
+      "startMs": 4080,
+      "endMs": 4360
+    },
+    {
+      "text": "الروم",
+      "startMs": 4400,
+      "endMs": 4680
+    },
+    {
+      "text": "المندفعين.",
+      "startMs": 4720,
+      "endMs": 5400
+    },
+    {
+      "text": "وانقلب",
+      "startMs": 5760,
+      "endMs": 6120
+    },
+    {
+      "text": "اليوم.",
+      "startMs": 6200,
+      "endMs": 6520
+    }
+  ]
+}

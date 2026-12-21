@@ -1,0 +1,67 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "ومع الغروب، كان أكبر جيش جمعته الروم في الشام قد انتهى.",
+  "cutStartMs": 763200,
+  "cutEndMs": 767800,
+  "durationMs": 4600,
+  "words": [
+    {
+      "text": "ومع",
+      "startMs": 320,
+      "endMs": 480
+    },
+    {
+      "text": "الغروب،",
+      "startMs": 520,
+      "endMs": 1040
+    },
+    {
+      "text": "كان",
+      "startMs": 1320,
+      "endMs": 1440
+    },
+    {
+      "text": "أكبر",
+      "startMs": 1520,
+      "endMs": 1920
+    },
+    {
+      "text": "جيش",
+      "startMs": 2080,
+      "endMs": 2320
+    },
+    {
+      "text": "جمعته",
+      "startMs": 2400,
+      "endMs": 2880
+    },
+    {
+      "text": "الروم",
+      "startMs": 2920,
+      "endMs": 3120
+    },
+    {
+      "text": "في",
+      "startMs": 3200,
+      "endMs": 3280
+    },
+    {
+      "text": "الشام",
+      "startMs": 3360,
+      "endMs": 3760
+    },
+    {
+      "text": "قد",
+      "startMs": 4000,
+      "endMs": 4160
+    },
+    {
+      "text": "انتهى.",
+      "startMs": 4280,
+      "endMs": 4560
+    }
+  ]
+}

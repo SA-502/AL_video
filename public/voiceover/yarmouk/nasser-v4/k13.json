@@ -1,0 +1,82 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "ومع الفجر… كان الجسر بيد المسلمين. والروم ما يدرون إن الباب اللي وراهم انسكر.",
+  "cutStartMs": 717200,
+  "cutEndMs": 723800,
+  "durationMs": 6600,
+  "words": [
+    {
+      "text": "ومع",
+      "startMs": 320,
+      "endMs": 480
+    },
+    {
+      "text": "الفجر…",
+      "startMs": 600,
+      "endMs": 960
+    },
+    {
+      "text": "كان",
+      "startMs": 1320,
+      "endMs": 1440
+    },
+    {
+      "text": "الجسر",
+      "startMs": 1520,
+      "endMs": 1920
+    },
+    {
+      "text": "بيد",
+      "startMs": 2000,
+      "endMs": 2240
+    },
+    {
+      "text": "المسلمين.",
+      "startMs": 2360,
+      "endMs": 2880
+    },
+    {
+      "text": "والروم",
+      "startMs": 3240,
+      "endMs": 3680
+    },
+    {
+      "text": "ما",
+      "startMs": 3920,
+      "endMs": 4000
+    },
+    {
+      "text": "يدرون",
+      "startMs": 4080,
+      "endMs": 4480
+    },
+    {
+      "text": "إن",
+      "startMs": 4560,
+      "endMs": 4640
+    },
+    {
+      "text": "الباب",
+      "startMs": 4720,
+      "endMs": 5040
+    },
+    {
+      "text": "اللي",
+      "startMs": 5093,
+      "endMs": 5200
+    },
+    {
+      "text": "وراهم",
+      "startMs": 5280,
+      "endMs": 5760
+    },
+    {
+      "text": "انسكر.",
+      "startMs": 6000,
+      "endMs": 6560
+    }
+  ]
+}

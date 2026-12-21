@@ -1,0 +1,82 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "انسحاب؟ يمكن. لكن خالد كان يشوفه شي ثاني: نختار الأرض… ونخلّي الروم يجون لنا.",
+  "cutStartMs": 400860,
+  "cutEndMs": 407480,
+  "durationMs": 6620,
+  "words": [
+    {
+      "text": "انسحاب؟",
+      "startMs": 180,
+      "endMs": 820
+    },
+    {
+      "text": "يمكن.",
+      "startMs": 1180,
+      "endMs": 1540
+    },
+    {
+      "text": "لكن",
+      "startMs": 1820,
+      "endMs": 2020
+    },
+    {
+      "text": "خالد",
+      "startMs": 2100,
+      "endMs": 2500
+    },
+    {
+      "text": "كان",
+      "startMs": 2580,
+      "endMs": 2740
+    },
+    {
+      "text": "يشوفه",
+      "startMs": 2820,
+      "endMs": 3140
+    },
+    {
+      "text": "شي",
+      "startMs": 3260,
+      "endMs": 3380
+    },
+    {
+      "text": "ثاني:",
+      "startMs": 3420,
+      "endMs": 3700
+    },
+    {
+      "text": "نختار",
+      "startMs": 3980,
+      "endMs": 4340
+    },
+    {
+      "text": "الأرض…",
+      "startMs": 4420,
+      "endMs": 4900
+    },
+    {
+      "text": "ونخلّي",
+      "startMs": 5180,
+      "endMs": 5593
+    },
+    {
+      "text": "الروم",
+      "startMs": 5647,
+      "endMs": 5940
+    },
+    {
+      "text": "يجون",
+      "startMs": 6020,
+      "endMs": 6260
+    },
+    {
+      "text": "لنا.",
+      "startMs": 6340,
+      "endMs": 6580
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وفي نفس الوقت، كان أهل دمشق قد صالحوا أبا عُبَيدة من الجهة الثانية. فدخلت دمشق في الأمان كلها.",
+  "cutStartMs": 279480,
+  "cutEndMs": 286200,
+  "durationMs": 6720,
+  "words": [
+    {
+      "text": "وفي",
+      "startMs": 200,
+      "endMs": 280
+    },
+    {
+      "text": "نفس",
+      "startMs": 360,
+      "endMs": 600
+    },
+    {
+      "text": "الوقت،",
+      "startMs": 680,
+      "endMs": 1000
+    },
+    {
+      "text": "كان",
+      "startMs": 1280,
+      "endMs": 1400
+    },
+    {
+      "text": "أهل",
+      "startMs": 1520,
+      "endMs": 1640
+    },
+    {
+      "text": "دمشق",
+      "startMs": 1760,
+      "endMs": 2120
+    },
+    {
+      "text": "قد",
+      "startMs": 2200,
+      "endMs": 2280
+    },
+    {
+      "text": "صالحوا",
+      "startMs": 2440,
+      "endMs": 2760
+    },
+    {
+      "text": "أبا",
+      "startMs": 2800,
+      "endMs": 3000
+    },
+    {
+      "text": "عبيدة",
+      "startMs": 3040,
+      "endMs": 3480
+    },
+    {
+      "text": "من",
+      "startMs": 3520,
+      "endMs": 3560
+    },
+    {
+      "text": "الجهة",
+      "startMs": 3640,
+      "endMs": 3960
+    },
+    {
+      "text": "الثانية.",
+      "startMs": 4000,
+      "endMs": 4360
+    },
+    {
+      "text": "فدخلت",
+      "startMs": 4680,
+      "endMs": 5160
+    },
+    {
+      "text": "دمشق",
+      "startMs": 5280,
+      "endMs": 5640
+    },
+    {
+      "text": "في",
+      "startMs": 5680,
+      "endMs": 5720
+    },
+    {
+      "text": "الأمان",
+      "startMs": 5840,
+      "endMs": 6200
+    },
+    {
+      "text": "كلها.",
+      "startMs": 6360,
+      "endMs": 6680
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "اليوم الخامس. الصبح، وصل رسول من باهان يطلب هدنة أيام.",
+  "cutStartMs": 684470,
+  "cutEndMs": 689440,
+  "durationMs": 4970,
+  "words": [
+    {
+      "text": "اليوم",
+      "startMs": 370,
+      "endMs": 570
+    },
+    {
+      "text": "الخامس.",
+      "startMs": 650,
+      "endMs": 1210
+    },
+    {
+      "text": "الصبح،",
+      "startMs": 1530,
+      "endMs": 2090
+    },
+    {
+      "text": "وصل",
+      "startMs": 2410,
+      "endMs": 2570
+    },
+    {
+      "text": "رسول",
+      "startMs": 2690,
+      "endMs": 2970
+    },
+    {
+      "text": "من",
+      "startMs": 3050,
+      "endMs": 3130
+    },
+    {
+      "text": "باهان",
+      "startMs": 3170,
+      "endMs": 3690
+    },
+    {
+      "text": "يطلب",
+      "startMs": 3770,
+      "endMs": 4090
+    },
+    {
+      "text": "هدنة",
+      "startMs": 4170,
+      "endMs": 4490
+    },
+    {
+      "text": "أيام.",
+      "startMs": 4570,
+      "endMs": 4970
+    }
+  ]
+}

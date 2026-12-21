@@ -1,0 +1,102 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "ووصل كتاب عمر: القيادة العامة لأبي عُبَيدة بن الجرّاح. وبقي خالد قائد من قادته… ومستشاره الأول في الحرب.",
+  "cutStartMs": 286270,
+  "cutEndMs": 294760,
+  "durationMs": 8490,
+  "words": [
+    {
+      "text": "ووصل",
+      "startMs": 210,
+      "endMs": 530
+    },
+    {
+      "text": "كتاب",
+      "startMs": 610,
+      "endMs": 930
+    },
+    {
+      "text": "عمر:",
+      "startMs": 1010,
+      "endMs": 1330
+    },
+    {
+      "text": "القيادة",
+      "startMs": 1650,
+      "endMs": 2130
+    },
+    {
+      "text": "العامة",
+      "startMs": 2210,
+      "endMs": 2690
+    },
+    {
+      "text": "لأبي",
+      "startMs": 2770,
+      "endMs": 3090
+    },
+    {
+      "text": "عبيدة",
+      "startMs": 3130,
+      "endMs": 3490
+    },
+    {
+      "text": "بن",
+      "startMs": 3570,
+      "endMs": 3650
+    },
+    {
+      "text": "الجراح.",
+      "startMs": 3730,
+      "endMs": 4290
+    },
+    {
+      "text": "وبقي",
+      "startMs": 4650,
+      "endMs": 4930
+    },
+    {
+      "text": "خالد",
+      "startMs": 5010,
+      "endMs": 5410
+    },
+    {
+      "text": "قائد",
+      "startMs": 5490,
+      "endMs": 5810
+    },
+    {
+      "text": "من",
+      "startMs": 5890,
+      "endMs": 5970
+    },
+    {
+      "text": "قادته…",
+      "startMs": 6050,
+      "endMs": 6530
+    },
+    {
+      "text": "ومستشاره",
+      "startMs": 6850,
+      "endMs": 7490
+    },
+    {
+      "text": "الأول",
+      "startMs": 7610,
+      "endMs": 7890
+    },
+    {
+      "text": "في",
+      "startMs": 7970,
+      "endMs": 8010
+    },
+    {
+      "text": "الحرب.",
+      "startMs": 8050,
+      "endMs": 8450
+    }
+  ]
+}

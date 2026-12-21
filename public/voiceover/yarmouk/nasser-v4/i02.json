@@ -1,0 +1,62 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "ومرة ثانية، تتراجع الميمنة. ومرة ثانية، يوصل القتال لحد المعسكر.",
+  "cutStartMs": 609330,
+  "cutEndMs": 614650,
+  "durationMs": 5320,
+  "words": [
+    {
+      "text": "ومرة",
+      "startMs": 270,
+      "endMs": 510
+    },
+    {
+      "text": "ثانية،",
+      "startMs": 590,
+      "endMs": 990
+    },
+    {
+      "text": "تتراجع",
+      "startMs": 1230,
+      "endMs": 1710
+    },
+    {
+      "text": "الميمنة.",
+      "startMs": 1790,
+      "endMs": 2190
+    },
+    {
+      "text": "ومرة",
+      "startMs": 2510,
+      "endMs": 2830
+    },
+    {
+      "text": "ثانية،",
+      "startMs": 2870,
+      "endMs": 3230
+    },
+    {
+      "text": "يوصل",
+      "startMs": 3510,
+      "endMs": 3790
+    },
+    {
+      "text": "القتال",
+      "startMs": 3870,
+      "endMs": 4270
+    },
+    {
+      "text": "لحد",
+      "startMs": 4350,
+      "endMs": 4670
+    },
+    {
+      "text": "المعسكر.",
+      "startMs": 4750,
+      "endMs": 5310
+    }
+  ]
+}

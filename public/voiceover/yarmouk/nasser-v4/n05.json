@@ -1,0 +1,87 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "وصارت اليرموك من المعارك اللي غيرت خريطة العالم. ودخلت الشام في الإسلام قرون طويلة بعدها.",
+  "cutStartMs": 789120,
+  "cutEndMs": 796180,
+  "durationMs": 7060,
+  "words": [
+    {
+      "text": "وصارت",
+      "startMs": 360,
+      "endMs": 720
+    },
+    {
+      "text": "اليرموك",
+      "startMs": 800,
+      "endMs": 1360
+    },
+    {
+      "text": "من",
+      "startMs": 1400,
+      "endMs": 1440
+    },
+    {
+      "text": "المعارك",
+      "startMs": 1520,
+      "endMs": 2160
+    },
+    {
+      "text": "اللي",
+      "startMs": 2200,
+      "endMs": 2320
+    },
+    {
+      "text": "غيرت",
+      "startMs": 2400,
+      "endMs": 2880
+    },
+    {
+      "text": "خريطة",
+      "startMs": 2920,
+      "endMs": 3280
+    },
+    {
+      "text": "العالم.",
+      "startMs": 3360,
+      "endMs": 3760
+    },
+    {
+      "text": "ودخلت",
+      "startMs": 4080,
+      "endMs": 4480
+    },
+    {
+      "text": "الشام",
+      "startMs": 4560,
+      "endMs": 4800
+    },
+    {
+      "text": "في",
+      "startMs": 4880,
+      "endMs": 4960
+    },
+    {
+      "text": "الإسلام",
+      "startMs": 5000,
+      "endMs": 5520
+    },
+    {
+      "text": "قرون",
+      "startMs": 5600,
+      "endMs": 6000
+    },
+    {
+      "text": "طويلة",
+      "startMs": 6160,
+      "endMs": 6640
+    },
+    {
+      "text": "بعدها.",
+      "startMs": 6720,
+      "endMs": 7040
+    }
+  ]
+}

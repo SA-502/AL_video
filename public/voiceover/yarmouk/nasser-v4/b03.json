@@ -1,0 +1,152 @@
+{
+  "hash": "8d6e3f4c599805dca3001fabbdfd2be32fc95267",
+  "mode": "single",
+  "model": "eleven_v4",
+  "seed": 20261219,
+  "spoken": "قال له رافع: فيه طريق. من قُراقِر إلى سُوى. خمس ليالي في صحراء السماوة… ما فيها ماي. وقال: ما يقطعه الراكب الفرد إلا وهو مخاطر بنفسه، فكيف بجيش؟",
+  "cutStartMs": 141250,
+  "cutEndMs": 152950,
+  "durationMs": 11700,
+  "words": [
+    {
+      "text": "قال",
+      "startMs": 150,
+      "endMs": 270
+    },
+    {
+      "text": "له",
+      "startMs": 310,
+      "endMs": 350
+    },
+    {
+      "text": "رافع:",
+      "startMs": 430,
+      "endMs": 830
+    },
+    {
+      "text": "فيه",
+      "startMs": 1110,
+      "endMs": 1230
+    },
+    {
+      "text": "طريق.",
+      "startMs": 1310,
+      "endMs": 1710
+    },
+    {
+      "text": "من",
+      "startMs": 1950,
+      "endMs": 2030
+    },
+    {
+      "text": "قراقر",
+      "startMs": 2110,
+      "endMs": 2590
+    },
+    {
+      "text": "إلى",
+      "startMs": 2750,
+      "endMs": 2910
+    },
+    {
+      "text": "سوى.",
+      "startMs": 2990,
+      "endMs": 3230
+    },
+    {
+      "text": "خمس",
+      "startMs": 3710,
+      "endMs": 3870
+    },
+    {
+      "text": "ليالي",
+      "startMs": 3950,
+      "endMs": 4350
+    },
+    {
+      "text": "في",
+      "startMs": 4430,
+      "endMs": 4510
+    },
+    {
+      "text": "صحراء",
+      "startMs": 4590,
+      "endMs": 4910
+    },
+    {
+      "text": "السماوة…",
+      "startMs": 4990,
+      "endMs": 5470
+    },
+    {
+      "text": "ما",
+      "startMs": 5790,
+      "endMs": 5870
+    },
+    {
+      "text": "فيها",
+      "startMs": 5950,
+      "endMs": 6190
+    },
+    {
+      "text": "ماي.",
+      "startMs": 6270,
+      "endMs": 6430
+    },
+    {
+      "text": "وقال:",
+      "startMs": 6790,
+      "endMs": 7150
+    },
+    {
+      "text": "ما",
+      "startMs": 7470,
+      "endMs": 7550
+    },
+    {
+      "text": "يقطعه",
+      "startMs": 7590,
+      "endMs": 8030
+    },
+    {
+      "text": "الراكب",
+      "startMs": 8070,
+      "endMs": 8470
+    },
+    {
+      "text": "الفرد",
+      "startMs": 8510,
+      "endMs": 8990
+    },
+    {
+      "text": "إلا",
+      "startMs": 9030,
+      "endMs": 9310
+    },
+    {
+      "text": "وهو",
+      "startMs": 9350,
+      "endMs": 9550
+    },
+    {
+      "text": "مخاطر",
+      "startMs": 9790,
+      "endMs": 10030
+    },
+    {
+      "text": "بنفسه،",
+      "startMs": 10150,
+      "endMs": 10510
+    },
+    {
+      "text": "فكيف",
+      "startMs": 10830,
+      "endMs": 11150
+    },
+    {
+      "text": "بجيش؟",
+      "startMs": 11230,
+      "endMs": 11630
+    }
+  ]
+}
