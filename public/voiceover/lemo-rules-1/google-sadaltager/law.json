@@ -1,0 +1,61 @@
+{
+  "mode": "recording",
+  "durationMs": 5480,
+  "words": [
+    {
+      "text": "هيئة",
+      "startMs": 0,
+      "endMs": 800
+    },
+    {
+      "text": "تنظيم",
+      "startMs": 800,
+      "endMs": 1080
+    },
+    {
+      "text": "الكهرباء",
+      "startMs": 1080,
+      "endMs": 1560
+    },
+    {
+      "text": "حدثت",
+      "startMs": 1560,
+      "endMs": 2000
+    },
+    {
+      "text": "اللائحة،",
+      "startMs": 2000,
+      "endMs": 2460
+    },
+    {
+      "text": "وصار",
+      "startMs": 2460,
+      "endMs": 3140
+    },
+    {
+      "text": "أول",
+      "startMs": 3140,
+      "endMs": 3460
+    },
+    {
+      "text": "سؤال:",
+      "startMs": 3460,
+      "endMs": 3840
+    },
+    {
+      "text": "كم",
+      "startMs": 3840,
+      "endMs": 4480
+    },
+    {
+      "text": "كيلو",
+      "startMs": 4480,
+      "endMs": 4800
+    },
+    {
+      "text": "نظامك؟",
+      "startMs": 4800,
+      "endMs": 5420
+    }
+  ]
+}

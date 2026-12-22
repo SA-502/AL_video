@@ -1,9 +1,28 @@
 === google-charon (Charon, eleven_v3)
-GOOGLE_API_KEY is missing: add it in GitHub → Settings → Secrets and variables → Actions.
-FAILED: google-charon
+✓ google-charon: Charon, gemini-3.8-flash-tts, 525 chars
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+✓ hook: 4.2s, 12 words
+✓ law: 5.3s, 11 words
+✓ cat1: 8.8s, 18 words
+✓ cat2: 7.5s, 19 words
+✓ warn: 6.1s, 15 words
+✓ cta: 6.2s, 14 words
+Published: https://github.com/SA-502/AL_video/releases/download/videos/lemo-rules-1-google-charon.mp3
 === google-sadaltager (Sadaltager, eleven_v3)
-GOOGLE_API_KEY is missing: add it in GitHub → Settings → Secrets and variables → Actions.
-FAILED: google-sadaltager
+✓ google-sadaltager: Sadaltager, gemini-3.8-flash-tts, 525 chars
+✓ hook: 4.4s, 12 words
+✓ law: 5.4s, 11 words
+✓ cat1: 9.2s, 18 words
+✓ cat2: 8.3s, 19 words
+✓ warn: 5.9s, 15 words
+✓ cta: 5.9s, 14 words
+Published: https://github.com/SA-502/AL_video/releases/download/videos/lemo-rules-1-google-sadaltager.mp3
 === google-puck (Puck, eleven_v3)
-GOOGLE_API_KEY is missing: add it in GitHub → Settings → Secrets and variables → Actions.
-FAILED: google-puck
+✓ google-puck: Puck, gemini-3.8-flash-tts, 525 chars
+✓ hook: 4.1s, 12 words
+✓ law: 5.4s, 11 words
+✓ cat1: 8.5s, 18 words
+✓ cat2: 7.9s, 19 words
+✓ warn: 5.1s, 15 words
+✓ cta: 5.9s, 14 words
+Published: https://github.com/SA-502/AL_video/releases/download/videos/lemo-rules-1-google-puck.mp3
