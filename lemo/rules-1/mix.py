@@ -21,7 +21,7 @@ for k in range(int(DUR * .9)):   # sparrows, sparse and quiet
     for p in range(1 + int(rng.random() * 3)):
         d = .07; f = np.linspace(5200, 3600, int(d * SR)) + rng.random() * 600
         if t0 + p * .11 + d < DUR - 1: add(amb, np.sin(2 * np.pi * np.cumsum(f) / SR) * np.sin(np.pi * t_(d) / d) ** 2, t0 + p * .11, .009, (rng.random() - .5) * 1.2)
-for i, e in enumerate(e for e in EV if e['type'] == 'panel'): add(fx, clack(i), e['t'], .075, (i % 5 - 2) * .14)
+for i, e in enumerate(e for e in EV if e['type'] == 'panel'): add(fx, clack(1.3 + rng.random() * .3, .5), e['t'] - .02, .13, (i % 5 - 2) * .14)
 for e in EV:
     if e['type'] == 'stamp': add(fx, thump(2, 70), e['t'], .2, 0)
 add(fx, whoosh(.6, 1), END0 - .3, .05, 0); add(fx, thump(1, 60), END0, .1, 0)

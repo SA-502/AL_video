@@ -279,8 +279,9 @@ function endCard(t) {
   g.fillStyle = SIGN; rr(x, y, bw, bh, 30 * K); g.fill(); g.strokeStyle = '#fff'; g.lineWidth = 5 * K; rr(x + 16 * K, y + 16 * K, bw - 32 * K, bh - 32 * K, 20 * K); g.stroke();
   if (logo) { const lh = 300 * K, lw = lh * logo.width / logo.height; g.drawImage(logo, W / 2 - lw / 2, y + 50 * K, lw, lh); }
   g.fillStyle = '#fff'; g.font = `900 ${54 * K}px Cairo`; g.fillText('راسل مهندس طاقات بديلة', W / 2, y + 430 * K);
-  g.font = `700 ${40 * K}px Cairo`; g.fillStyle = 'rgba(255,255,255,.9)'; g.fillText('مقاول مؤهل · على الواتساب', W / 2, y + 500 * K);
+  g.font = `700 ${40 * K}px Cairo`; g.fillStyle = 'rgba(255,255,255,.9)'; g.fillText('على الواتساب', W / 2, y + 500 * K);
   g.direction = 'ltr'; g.font = `900 ${56 * K}px Cairo`; g.fillStyle = '#ffd34d'; g.fillText('+966 57 949 9886', W / 2, y + 600 * K);
+  g.direction = 'rtl'; g.font = `900 ${38 * K}px Cairo`; g.fillStyle = '#fff'; g.fillText('✓ مقاول مؤهل', W / 2, y + 686 * K);
   g.restore();
 }
 EV.push({ t: +word('warn', 'معتمد').toFixed(3), type: 'stamp' }, { t: +END0.toFixed(3), type: 'end' });
