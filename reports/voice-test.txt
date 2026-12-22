@@ -1,7 +1,9 @@
-=== nasser-v4 (cFUFIbKkO2iZFwS8cRnY, eleven_v4)
-⚠ Words with more than one reading. Listen to these in the result:
-  hook: «تركب» (تركّب = تثبّت ← ممكن «تركَب» = من الركوب)
-… one request: 510 chars, 6 scenes, model eleven_v4, seed 20261222
-
-ElevenLabs 401: {"detail":{"type":"invalid_request","code":"quota_exceeded","message":"This request exceeds your quota of 40000. You have 1 credits remaining, while 204 credits are required for this request.","status":"quota_exceeded","request_id":"94fb8e3294f7c421408d6b1394737250"}}
-FAILED: nasser-v4
+=== google-charon (Charon, eleven_v3)
+GOOGLE_API_KEY is missing: add it in GitHub → Settings → Secrets and variables → Actions.
+FAILED: google-charon
+=== google-sadaltager (Sadaltager, eleven_v3)
+GOOGLE_API_KEY is missing: add it in GitHub → Settings → Secrets and variables → Actions.
+FAILED: google-sadaltager
+=== google-puck (Puck, eleven_v3)
+GOOGLE_API_KEY is missing: add it in GitHub → Settings → Secrets and variables → Actions.
+FAILED: google-puck
