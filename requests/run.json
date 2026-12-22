@@ -1,13 +1,21 @@
 {
  "task": "voice-test",
  "video": "lemo-rules-1",
- "stability": 0.5,
  "voices": [
   {
-   "name": "nasser-v4",
-   "id": "cFUFIbKkO2iZFwS8cRnY",
-   "model": "eleven_v4",
-   "seed": 20261222
+   "name": "google-charon",
+   "engine": "gemini",
+   "id": "Charon"
+  },
+  {
+   "name": "google-sadaltager",
+   "engine": "gemini",
+   "id": "Sadaltager"
+  },
+  {
+   "name": "google-puck",
+   "engine": "gemini",
+   "id": "Puck"
   }
  ]
 }

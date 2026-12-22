@@ -14,7 +14,7 @@ import numpy as np, soundfile as sf
 SR = 48000
 GAP_MAX, GAP_KEEP = .32, .16
 # breath between scenes (seconds); a longer silence before the turn: the moment real time arrives
-BREATH = {'default': .28, 'turn': .75, 'panels': .35, 'cta': .45}
+BREATH = {'default': .28, 'cat1': .35, 'warn': .4, 'cta': .4}
 
 root, video, take = sys.argv[1], sys.argv[2], sys.argv[3]
 opt = lambda k, d: float(sys.argv[sys.argv.index(k) + 1]) if k in sys.argv else d
@@ -45,7 +45,7 @@ for i, sc in enumerate(script['scenes']):
             g0 = words[k - 1][2] + GAP_KEEP / 2; g1 = ws_ - GAP_KEEP / 2
             pieces.append(a[int(cur * SR):int(g0 * SR)]); pos += g0 - cur; cur = g1
         ws.append((w, t + pos + (ws_ - cur), t + pos + (we_ - cur)))
-    end = min(len(a) / SR, words[-1][2] + .12)
+    end = min(len(a) / SR, words[-1][2] + .3)   # the scene file already ends at real silence: keep the last word's tail
     pieces.append(a[int(cur * SR):int(end * SR)]); pos += end - cur
     seg = np.concatenate(pieces)
     # 4 ms fades at every splice are enough at word gaps (silence there)
