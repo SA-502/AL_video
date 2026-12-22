@@ -87,13 +87,14 @@ for n, (sc, (a, b)) in enumerate(zip(script["scenes"], starts)):
     cut0 = max(prev_end, first - 0.07, 0.0)
     cut1 = min(next_start, last + 0.16)
     if REFINE:
-        cut1 = min(silence_after(last, next_start if n + 1 < len(starts) else len(db) / 100), len(db) / 100)
+        # Whisper's next word can start early too (it covered the end of «ريال»): look up to 0.45 s past it for the real pause
+        cut1 = min(silence_after(last, min(next_start + 0.45, len(db) / 100) if n + 1 < len(starts) else len(db) / 100), len(db) / 100)
         last = max(last, cut1 - 0.1)
-        times[b - 1] = (times[b - 1][0], last)
+        times[b - 1] = (times[b - 1][0], cut1)   # the next scene starts after this cut
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(audio), "-ss", f"{cut0:.3f}", "-to", f"{cut1:.3f}",
                     "-af", "afade=t=in:d=0.02,areverse,afade=t=in:d=0.04,areverse", "-c:a", "libmp3lame", "-b:a", "192k",
                     str(folder / f"{sc['id']}.mp3")], check=True)
-    words = [{"text": w, "startMs": round((times[a + i][0] - cut0) * 1000), "endMs": round((times[a + i][1] - cut0) * 1000)}
+    words = [{"text": w, "startMs": max(0, round((times[a + i][0] - cut0) * 1000)), "endMs": max(60, round((min(times[a + i][1], last) - cut0) * 1000))}
              for i, w in enumerate(scenes[n])]
     (folder / f"{sc['id']}.json").write_text(json.dumps({"mode": "recording", "durationMs": round((last - cut0) * 1000 + 60), "words": words}, ensure_ascii=False, indent=2))
     print(f"✓ {sc['id']}: {(last - cut0):.1f}s, {len(words)} words")

@@ -1,6 +1,6 @@
 {
   "mode": "recording",
-  "durationMs": 4500,
+  "durationMs": 4520,
   "words": [
     {
       "text": "تبي",
@@ -60,7 +60,7 @@
     {
       "text": "أسهل.",
       "startMs": 4040,
-      "endMs": 4440
+      "endMs": 4460
     }
   ]
 }

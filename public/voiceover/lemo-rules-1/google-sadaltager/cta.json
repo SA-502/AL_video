@@ -1,76 +1,76 @@
 {
   "mode": "recording",
-  "durationMs": 5940,
+  "durationMs": 5840,
   "words": [
     {
       "text": "ما",
       "startMs": 0,
-      "endMs": 620
+      "endMs": 520
     },
     {
       "text": "تدري",
-      "startMs": 620,
-      "endMs": 940
+      "startMs": 520,
+      "endMs": 840
     },
     {
       "text": "كم",
-      "startMs": 940,
-      "endMs": 1100
+      "startMs": 840,
+      "endMs": 1000
     },
     {
       "text": "كيلو",
-      "startMs": 1100,
-      "endMs": 1340
+      "startMs": 1000,
+      "endMs": 1240
     },
     {
       "text": "يناسب",
-      "startMs": 1340,
-      "endMs": 1600
+      "startMs": 1240,
+      "endMs": 1500
     },
     {
       "text": "بيتك؟",
-      "startMs": 1600,
-      "endMs": 2060
+      "startMs": 1500,
+      "endMs": 1960
     },
     {
       "text": "طاقات",
-      "startMs": 2060,
-      "endMs": 2820
+      "startMs": 1960,
+      "endMs": 2720
     },
     {
       "text": "بديلة",
-      "startMs": 2820,
-      "endMs": 3280
+      "startMs": 2720,
+      "endMs": 3180
     },
     {
       "text": "مقاول",
-      "startMs": 3280,
-      "endMs": 3780
+      "startMs": 3180,
+      "endMs": 3680
     },
     {
       "text": "مؤهل.",
-      "startMs": 3780,
-      "endMs": 4300
+      "startMs": 3680,
+      "endMs": 4200
     },
     {
       "text": "راسل",
-      "startMs": 4300,
-      "endMs": 4860
+      "startMs": 4200,
+      "endMs": 4760
     },
     {
       "text": "مهندسنا",
-      "startMs": 4860,
-      "endMs": 5360
+      "startMs": 4760,
+      "endMs": 5260
     },
     {
       "text": "على",
-      "startMs": 5360,
-      "endMs": 5480
+      "startMs": 5260,
+      "endMs": 5380
     },
     {
       "text": "الواتساب.",
-      "startMs": 5480,
-      "endMs": 5880
+      "startMs": 5380,
+      "endMs": 5780
     }
   ]
 }

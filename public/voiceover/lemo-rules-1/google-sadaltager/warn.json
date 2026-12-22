@@ -1,81 +1,81 @@
 {
   "mode": "recording",
-  "durationMs": 6000,
+  "durationMs": 5870,
   "words": [
     {
       "text": "وانتبه!",
       "startMs": 0,
-      "endMs": 1100
+      "endMs": 970
     },
     {
       "text": "مؤهل",
-      "startMs": 1100,
-      "endMs": 2000
+      "startMs": 970,
+      "endMs": 1870
     },
     {
       "text": "يعني",
-      "startMs": 2000,
-      "endMs": 2280
+      "startMs": 1870,
+      "endMs": 2150
     },
     {
       "text": "معتمد",
-      "startMs": 2280,
-      "endMs": 2780
+      "startMs": 2150,
+      "endMs": 2650
     },
     {
       "text": "من",
-      "startMs": 2780,
-      "endMs": 2900
+      "startMs": 2650,
+      "endMs": 2770
     },
     {
       "text": "لجنة",
-      "startMs": 2900,
-      "endMs": 3200
+      "startMs": 2770,
+      "endMs": 3070
     },
     {
       "text": "التأهيل",
-      "startMs": 3200,
-      "endMs": 3720
+      "startMs": 3070,
+      "endMs": 3590
     },
     {
       "text": "في",
-      "startMs": 3720,
-      "endMs": 3800
+      "startMs": 3590,
+      "endMs": 3670
     },
     {
       "text": "وزارة",
-      "startMs": 3800,
-      "endMs": 4160
+      "startMs": 3670,
+      "endMs": 4030
     },
     {
       "text": "الطاقة،",
-      "startMs": 4160,
-      "endMs": 4580
+      "startMs": 4030,
+      "endMs": 4450
     },
     {
       "text": "مو",
-      "startMs": 4580,
-      "endMs": 5060
+      "startMs": 4450,
+      "endMs": 4930
     },
     {
       "text": "أي",
-      "startMs": 5060,
-      "endMs": 5160
+      "startMs": 4930,
+      "endMs": 5030
     },
     {
       "text": "أحد",
-      "startMs": 5160,
-      "endMs": 5420
+      "startMs": 5030,
+      "endMs": 5290
     },
     {
       "text": "يركب",
-      "startMs": 5420,
-      "endMs": 5700
+      "startMs": 5290,
+      "endMs": 5570
     },
     {
       "text": "لك.",
-      "startMs": 5700,
-      "endMs": 5940
+      "startMs": 5570,
+      "endMs": 5810
     }
   ]
 }

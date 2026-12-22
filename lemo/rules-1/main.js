@@ -215,6 +215,7 @@ const SUBS = (() => {
 window.SUBS = SUBS;
 function signPanel(cx, cy, text, size, a = 1) {
   g.save(); g.globalAlpha = a; g.direction = 'rtl'; g.font = `700 ${size}px Cairo`; g.textAlign = 'center'; g.textBaseline = 'middle';
+  const fit = Math.min(1, W * .9 / (g.measureText(text).width + size * 1.3)); if (fit < 1) { size *= fit; g.font = `700 ${size}px Cairo`; }   // a long line shrinks to stay inside the safe area
   const w = g.measureText(text).width + size * 1.3, h = size * 1.75;
   g.fillStyle = SIGN; rr(cx - w / 2, cy - h / 2, w, h, size * .28); g.fill();
   g.strokeStyle = '#fff'; g.lineWidth = Math.max(2, size * .07); rr(cx - w / 2 + size * .16, cy - h / 2 + size * .16, w - size * .32, h - size * .32, size * .18); g.stroke();

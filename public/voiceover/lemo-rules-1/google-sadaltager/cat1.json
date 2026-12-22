@@ -1,96 +1,96 @@
 {
   "mode": "recording",
-  "durationMs": 9240,
+  "durationMs": 9180,
   "words": [
     {
       "text": "إلى",
       "startMs": 0,
-      "endMs": 460
+      "endMs": 400
     },
     {
       "text": "إحدعش",
-      "startMs": 460,
-      "endMs": 720
+      "startMs": 400,
+      "endMs": 660
     },
     {
       "text": "كيلو،",
-      "startMs": 720,
-      "endMs": 1180
+      "startMs": 660,
+      "endMs": 1120
     },
     {
       "text": "يكفيك",
-      "startMs": 1180,
-      "endMs": 1900
+      "startMs": 1120,
+      "endMs": 1840
     },
     {
       "text": "مقاول",
-      "startMs": 1900,
-      "endMs": 2340
+      "startMs": 1840,
+      "endMs": 2280
     },
     {
       "text": "مؤهل.",
-      "startMs": 2340,
-      "endMs": 2820
+      "startMs": 2280,
+      "endMs": 2760
     },
     {
       "text": "بدون",
-      "startMs": 2820,
-      "endMs": 3380
+      "startMs": 2760,
+      "endMs": 3320
     },
     {
       "text": "استشاري،",
-      "startMs": 3380,
-      "endMs": 3920
+      "startMs": 3320,
+      "endMs": 3860
     },
     {
       "text": "وبدون",
-      "startMs": 3920,
-      "endMs": 4580
+      "startMs": 3860,
+      "endMs": 4520
     },
     {
       "text": "موافقة",
-      "startMs": 4580,
-      "endMs": 5100
+      "startMs": 4520,
+      "endMs": 5040
     },
     {
       "text": "مسبقة،",
-      "startMs": 5100,
-      "endMs": 5560
+      "startMs": 5040,
+      "endMs": 5500
     },
     {
       "text": "بس",
-      "startMs": 5560,
-      "endMs": 6120
+      "startMs": 5500,
+      "endMs": 6060
     },
     {
       "text": "تسجل",
-      "startMs": 6120,
-      "endMs": 6440
+      "startMs": 6060,
+      "endMs": 6380
     },
     {
       "text": "طلبك.",
-      "startMs": 6440,
-      "endMs": 6840
+      "startMs": 6380,
+      "endMs": 6780
     },
     {
       "text": "ورسوم",
-      "startMs": 6840,
-      "endMs": 7600
+      "startMs": 6780,
+      "endMs": 7540
     },
     {
       "text": "الطلب",
-      "startMs": 7600,
-      "endMs": 8020
+      "startMs": 7540,
+      "endMs": 7960
     },
     {
       "text": "والربط؟",
-      "startMs": 8020,
-      "endMs": 8440
+      "startMs": 7960,
+      "endMs": 8380
     },
     {
       "text": "صفر.",
-      "startMs": 8440,
-      "endMs": 9180
+      "startMs": 8380,
+      "endMs": 9120
     }
   ]
 }
