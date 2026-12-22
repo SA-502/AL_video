@@ -1,6 +1,7 @@
 // Render kit: draws a Lemo film's frames on THIS computer's graphics card. Same file for every computer; needs only Node 20+.
 //   node kit.mjs test            speed test: a few full-quality frames of every shot → result-<computer>.txt + sample pictures
 //   node kit.mjs render <role>   draws the frame ranges plan.json gives this role (laptop | office) → parts-<role>/part-XXXXXX.mp4
+//   node kit.mjs watch <role>    stays open: renders the current plan, then waits for the next film Claude puts in this folder (only draws films; close the window to stop)
 // First run downloads once into <home>/al-render: the pinned Lemo library, its npm packages, a headless browser, and ffmpeg.
 import fs from 'fs'; import os from 'os'; import path from 'path'; import { spawnSync, spawn } from 'child_process'; import { fileURLToPath, pathToFileURL } from 'url'; import { Readable } from 'stream'; import { pipeline } from 'stream/promises';
 const HERE = path.dirname(fileURLToPath(import.meta.url)), WIN = process.platform === 'win32';
@@ -23,7 +24,7 @@ async function setup() {
     run(process.execPath, ['node_modules/playwright-core/cli.js', 'install', 'chromium-headless-shell'], { cwd: LIB });
     fs.writeFileSync(path.join(LIB, '.ready'), SHA);
   }
-  if (mode === 'render' && spawnSync('ffmpeg', ['-version']).status !== 0) {
+  if (mode !== 'test' && spawnSync('ffmpeg', ['-version']).status !== 0) {
     const bin = path.join(HOME, 'ffmpeg', 'bin');
     if (!fs.existsSync(path.join(bin, WIN ? 'ffmpeg.exe' : 'ffmpeg'))) {
       if (!WIN) throw new Error('install ffmpeg first');
@@ -60,13 +61,13 @@ async function test() {
 }
 async function render() {
   const todo = PLAN.parts[role]; if (!todo) throw new Error(`plan.json has no frames for "${role}"`);
-  const out = path.join(HERE, `parts-${role}`), n = PLAN.workers?.[role] || 1; fs.mkdirSync(out, { recursive: true });
+  const out = path.join(HERE, 'out', PLAN.job || PLAN.film), n = PLAN.workers?.[role] || 1; fs.mkdirSync(out, { recursive: true });
   if (worker === undefined && n > 1) {   // several browsers side by side; each takes every n-th piece
     fs.rmSync(path.join(HOME, 'film-' + PLAN.film), { recursive: true, force: true }); fs.cpSync(path.join(HERE, 'film'), path.join(HOME, 'film-' + PLAN.film), { recursive: true });
     const codes = await Promise.all([...Array(n)].map((_, w) => new Promise(r => spawn(process.execPath, [fileURLToPath(import.meta.url), 'render', role, String(w)], { stdio: 'inherit' }).on('close', r))));
     if (codes.some(c => c)) throw new Error('a browser stopped. Run the same file again: finished pieces are kept.');
   } else {
-    const { page, card, glLost, close } = await open(); say(`graphics: ${card}`);
+    const { page, card, glLost, close } = await open(); say(`graphics: ${card}`); fs.writeFileSync(path.join(HERE, `graphics-${role}.txt`), card);
     for (const [a, b] of todo.filter((_, i) => i % n === +(worker ?? 0))) {
       const file = path.join(out, `part-${String(a).padStart(6, '0')}.mp4`), tmp = file.replace('.mp4', '.tmp.mp4'); if (fs.existsSync(file)) continue;
       const t0 = Date.now(), ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '15', '-pix_fmt', 'yuv420p', '-r', String(FPS), path.basename(tmp)], { cwd: out, stdio: ['pipe', 'inherit', 'inherit'] });
@@ -77,7 +78,21 @@ async function render() {
     }
     await close();
   }
-  if (worker === undefined) say(`\nDone: ${todo.length} pieces in the folder parts-${role}`);
+  if (worker === undefined) say(`\nDone: ${todo.length} pieces in the folder out`);
 }
-try { await setup(); await (mode === 'render' ? render() : test()); process.exit(0); }
+async function watch() {
+  const read = () => { try { return JSON.parse(fs.readFileSync(path.join(HERE, 'plan.json'), 'utf8')); } catch { return null; } };   // half-written file: try again next round
+  const status = o => fs.writeFileSync(path.join(HERE, `status-${role}.json`), JSON.stringify({ computer: os.hostname(), at: new Date().toISOString(), ...o }));
+  let done = null; say(`Ready. Keep this window open; close it to stop.`);
+  for (;;) {
+    const p = read();
+    if (p && p.job !== done && p.parts?.[role]) {
+      say(`\n== ${p.film} (${p.job}): ${p.parts[role].length} pieces`); status({ job: p.job, state: 'rendering' }); const t0 = Date.now();
+      const code = await new Promise(r => spawn(process.execPath, [fileURLToPath(import.meta.url), 'render', role], { stdio: 'inherit' }).on('close', r));
+      status({ job: p.job, state: code ? 'failed' : 'done', seconds: Math.round((Date.now() - t0) / 1000) }); done = p.job; say(code ? 'Failed. Waiting for the next job.' : 'Finished. Waiting for the next film.');
+    } else if (p && p.job === done || !p?.parts?.[role]) status({ job: done, state: 'waiting' });
+    await new Promise(r => setTimeout(r, 5000));
+  }
+}
+try { await setup(); await (mode === 'watch' ? watch() : mode === 'render' ? render() : test()); process.exit(0); }
 catch (e) { console.error('\nSTOPPED: ' + e.message); process.exit(1); }
