@@ -36,7 +36,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: render-lemo-${{ github.ref_name }}
+  group: render-lemo-${{ github.ref_name }}-${{ github.sha }}   # per commit: a new request does not wait behind a slow older run
   cancel-in-progress: false
 
 env:
