@@ -1,0 +1,96 @@
+{
+  "mode": "recording",
+  "durationMs": 8140,
+  "words": [
+    {
+      "text": "ثم",
+      "startMs": 0,
+      "endMs": 720
+    },
+    {
+      "text": "تدخل",
+      "startMs": 720,
+      "endMs": 1020
+    },
+    {
+      "text": "اللوحات",
+      "startMs": 1020,
+      "endMs": 1440
+    },
+    {
+      "text": "فرن",
+      "startMs": 1440,
+      "endMs": 1760
+    },
+    {
+      "text": "طويل،",
+      "startMs": 1760,
+      "endMs": 2200
+    },
+    {
+      "text": "يوصل",
+      "startMs": 2200,
+      "endMs": 2660
+    },
+    {
+      "text": "حوالي",
+      "startMs": 2660,
+      "endMs": 3080
+    },
+    {
+      "text": "مئتين",
+      "startMs": 3080,
+      "endMs": 3980
+    },
+    {
+      "text": "وخمسة",
+      "startMs": 3080,
+      "endMs": 3980
+    },
+    {
+      "text": "وأربعين",
+      "startMs": 3080,
+      "endMs": 3980
+    },
+    {
+      "text": "درجة.",
+      "startMs": 3980,
+      "endMs": 4760
+    },
+    {
+      "text": "المعجون",
+      "startMs": 4760,
+      "endMs": 5580
+    },
+    {
+      "text": "يذوب،",
+      "startMs": 5580,
+      "endMs": 5900
+    },
+    {
+      "text": "ومئات",
+      "startMs": 5900,
+      "endMs": 6800
+    },
+    {
+      "text": "الوصلات",
+      "startMs": 6800,
+      "endMs": 7260
+    },
+    {
+      "text": "تلتحم",
+      "startMs": 7260,
+      "endMs": 7640
+    },
+    {
+      "text": "مع",
+      "startMs": 7640,
+      "endMs": 7800
+    },
+    {
+      "text": "بعض.",
+      "startMs": 7800,
+      "endMs": 8080
+    }
+  ]
+}

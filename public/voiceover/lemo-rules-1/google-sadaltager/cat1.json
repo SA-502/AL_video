@@ -1,0 +1,96 @@
+{
+  "mode": "recording",
+  "durationMs": 9180,
+  "words": [
+    {
+      "text": "إلى",
+      "startMs": 0,
+      "endMs": 400
+    },
+    {
+      "text": "إحدعش",
+      "startMs": 400,
+      "endMs": 660
+    },
+    {
+      "text": "كيلو،",
+      "startMs": 660,
+      "endMs": 1120
+    },
+    {
+      "text": "يكفيك",
+      "startMs": 1120,
+      "endMs": 1840
+    },
+    {
+      "text": "مقاول",
+      "startMs": 1840,
+      "endMs": 2280
+    },
+    {
+      "text": "مؤهل.",
+      "startMs": 2280,
+      "endMs": 2760
+    },
+    {
+      "text": "بدون",
+      "startMs": 2760,
+      "endMs": 3320
+    },
+    {
+      "text": "استشاري،",
+      "startMs": 3320,
+      "endMs": 3860
+    },
+    {
+      "text": "وبدون",
+      "startMs": 3860,
+      "endMs": 4520
+    },
+    {
+      "text": "موافقة",
+      "startMs": 4520,
+      "endMs": 5040
+    },
+    {
+      "text": "مسبقة،",
+      "startMs": 5040,
+      "endMs": 5500
+    },
+    {
+      "text": "بس",
+      "startMs": 5500,
+      "endMs": 6060
+    },
+    {
+      "text": "تسجل",
+      "startMs": 6060,
+      "endMs": 6380
+    },
+    {
+      "text": "طلبك.",
+      "startMs": 6380,
+      "endMs": 6780
+    },
+    {
+      "text": "ورسوم",
+      "startMs": 6780,
+      "endMs": 7540
+    },
+    {
+      "text": "الطلب",
+      "startMs": 7540,
+      "endMs": 7960
+    },
+    {
+      "text": "والربط؟",
+      "startMs": 7960,
+      "endMs": 8380
+    },
+    {
+      "text": "صفر.",
+      "startMs": 8380,
+      "endMs": 9120
+    }
+  ]
+}

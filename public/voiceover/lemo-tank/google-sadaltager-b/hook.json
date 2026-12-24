@@ -1,0 +1,66 @@
+{
+  "mode": "recording",
+  "durationMs": 5500,
+  "words": [
+    {
+      "text": "هذا",
+      "startMs": 0,
+      "endMs": 80
+    },
+    {
+      "text": "الجهاز",
+      "startMs": 80,
+      "endMs": 580
+    },
+    {
+      "text": "الصغير",
+      "startMs": 580,
+      "endMs": 1100
+    },
+    {
+      "text": "يراقب",
+      "startMs": 1100,
+      "endMs": 1700
+    },
+    {
+      "text": "خزان",
+      "startMs": 1700,
+      "endMs": 2140
+    },
+    {
+      "text": "الموية",
+      "startMs": 2140,
+      "endMs": 2440
+    },
+    {
+      "text": "في",
+      "startMs": 2440,
+      "endMs": 2600
+    },
+    {
+      "text": "بيتك،",
+      "startMs": 2600,
+      "endMs": 2980
+    },
+    {
+      "text": "ويشغل",
+      "startMs": 2980,
+      "endMs": 4040
+    },
+    {
+      "text": "الدينمو",
+      "startMs": 4040,
+      "endMs": 4420
+    },
+    {
+      "text": "ويطفيه",
+      "startMs": 4420,
+      "endMs": 4880
+    },
+    {
+      "text": "لحاله.",
+      "startMs": 4880,
+      "endMs": 5440
+    }
+  ]
+}

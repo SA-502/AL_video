@@ -1,0 +1,86 @@
+{
+  "mode": "recording",
+  "durationMs": 9020,
+  "words": [
+    {
+      "text": "وكاميرا",
+      "startMs": 0,
+      "endMs": 860
+    },
+    {
+      "text": "تفحص",
+      "startMs": 860,
+      "endMs": 1480
+    },
+    {
+      "text": "كل",
+      "startMs": 1480,
+      "endMs": 1640
+    },
+    {
+      "text": "لوحة،",
+      "startMs": 1640,
+      "endMs": 2180
+    },
+    {
+      "text": "وبعدها",
+      "startMs": 2180,
+      "endMs": 3020
+    },
+    {
+      "text": "إبر",
+      "startMs": 3020,
+      "endMs": 3560
+    },
+    {
+      "text": "تلمسها،",
+      "startMs": 3560,
+      "endMs": 4080
+    },
+    {
+      "text": "وتنزل",
+      "startMs": 4080,
+      "endMs": 4900
+    },
+    {
+      "text": "البرنامج",
+      "startMs": 4900,
+      "endMs": 5520
+    },
+    {
+      "text": "وتجربه.",
+      "startMs": 5520,
+      "endMs": 6060
+    },
+    {
+      "text": "اللي",
+      "startMs": 6060,
+      "endMs": 6600
+    },
+    {
+      "text": "ينجح",
+      "startMs": 6600,
+      "endMs": 6940
+    },
+    {
+      "text": "يكمل،",
+      "startMs": 6940,
+      "endMs": 7400
+    },
+    {
+      "text": "واللي",
+      "startMs": 7400,
+      "endMs": 7840
+    },
+    {
+      "text": "يفشل",
+      "startMs": 7840,
+      "endMs": 8260
+    },
+    {
+      "text": "يرجع.",
+      "startMs": 8260,
+      "endMs": 8960
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "mode": "recording",
+  "durationMs": 7350,
+  "words": [
+    {
+      "text": "وإذا",
+      "startMs": 0,
+      "endMs": 830
+    },
+    {
+      "text": "طفى",
+      "startMs": 830,
+      "endMs": 1030
+    },
+    {
+      "text": "المغناطيس،",
+      "startMs": 1030,
+      "endMs": 1610
+    },
+    {
+      "text": "يرجع",
+      "startMs": 1610,
+      "endMs": 2390
+    },
+    {
+      "text": "ضربة",
+      "startMs": 2390,
+      "endMs": 2730
+    },
+    {
+      "text": "كهرب",
+      "startMs": 2730,
+      "endMs": 2970
+    },
+    {
+      "text": "قوية",
+      "startMs": 2970,
+      "endMs": 3350
+    },
+    {
+      "text": "تخرب",
+      "startMs": 3350,
+      "endMs": 3770
+    },
+    {
+      "text": "الترانزستور.",
+      "startMs": 3770,
+      "endMs": 4410
+    },
+    {
+      "text": "فنحط",
+      "startMs": 4410,
+      "endMs": 5030
+    },
+    {
+      "text": "دايود،",
+      "startMs": 5030,
+      "endMs": 5350
+    },
+    {
+      "text": "يلف",
+      "startMs": 5350,
+      "endMs": 5930
+    },
+    {
+      "text": "الضربة",
+      "startMs": 5930,
+      "endMs": 6290
+    },
+    {
+      "text": "على",
+      "startMs": 6290,
+      "endMs": 6350
+    },
+    {
+      "text": "نفسها",
+      "startMs": 6350,
+      "endMs": 6690
+    },
+    {
+      "text": "لين",
+      "startMs": 6690,
+      "endMs": 6970
+    },
+    {
+      "text": "تموت.",
+      "startMs": 6970,
+      "endMs": 7290
+    }
+  ]
+}

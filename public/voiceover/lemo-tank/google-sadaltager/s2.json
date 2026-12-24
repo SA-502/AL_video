@@ -1,0 +1,71 @@
+{
+  "mode": "recording",
+  "durationMs": 7510,
+  "words": [
+    {
+      "text": "الحل:",
+      "startMs": 0,
+      "endMs": 1170
+    },
+    {
+      "text": "المكثف.",
+      "startMs": 1170,
+      "endMs": 2170
+    },
+    {
+      "text": "خزان",
+      "startMs": 2170,
+      "endMs": 3050
+    },
+    {
+      "text": "كهرب",
+      "startMs": 3050,
+      "endMs": 3370
+    },
+    {
+      "text": "صغير",
+      "startMs": 3370,
+      "endMs": 3810
+    },
+    {
+      "text": "جنب",
+      "startMs": 3810,
+      "endMs": 4090
+    },
+    {
+      "text": "الشريحة.",
+      "startMs": 4090,
+      "endMs": 4590
+    },
+    {
+      "text": "يتعبى",
+      "startMs": 4590,
+      "endMs": 5390
+    },
+    {
+      "text": "وقت",
+      "startMs": 5390,
+      "endMs": 5570
+    },
+    {
+      "text": "الهدوء،",
+      "startMs": 5570,
+      "endMs": 5930
+    },
+    {
+      "text": "ويعطيها",
+      "startMs": 5930,
+      "endMs": 6810
+    },
+    {
+      "text": "وقت",
+      "startMs": 6810,
+      "endMs": 7030
+    },
+    {
+      "text": "الزحمة.",
+      "startMs": 7030,
+      "endMs": 7450
+    }
+  ]
+}

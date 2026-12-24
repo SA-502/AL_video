@@ -1,0 +1,91 @@
+{
+  "mode": "recording",
+  "durationMs": 8440,
+  "words": [
+    {
+      "text": "بس",
+      "startMs": 0,
+      "endMs": 1400
+    },
+    {
+      "text": "الخمسة",
+      "startMs": 1400,
+      "endMs": 1780
+    },
+    {
+      "text": "لسا",
+      "startMs": 1780,
+      "endMs": 2100
+    },
+    {
+      "text": "كثيرة",
+      "startMs": 2100,
+      "endMs": 2420
+    },
+    {
+      "text": "عليها.",
+      "startMs": 2420,
+      "endMs": 2760
+    },
+    {
+      "text": "فنحط",
+      "startMs": 2760,
+      "endMs": 3720
+    },
+    {
+      "text": "منظم",
+      "startMs": 3720,
+      "endMs": 4100
+    },
+    {
+      "text": "الجهد:",
+      "startMs": 4100,
+      "endMs": 4420
+    },
+    {
+      "text": "يدخل",
+      "startMs": 4420,
+      "endMs": 5200
+    },
+    {
+      "text": "له",
+      "startMs": 4420,
+      "endMs": 5200
+    },
+    {
+      "text": "خمسة،",
+      "startMs": 5200,
+      "endMs": 5580
+    },
+    {
+      "text": "ويطلع",
+      "startMs": 5580,
+      "endMs": 6380
+    },
+    {
+      "text": "منه",
+      "startMs": 6380,
+      "endMs": 6620
+    },
+    {
+      "text": "ثلاثة",
+      "startMs": 6620,
+      "endMs": 6780
+    },
+    {
+      "text": "فاصلة",
+      "startMs": 6620,
+      "endMs": 6780
+    },
+    {
+      "text": "ثلاثة،",
+      "startMs": 6780,
+      "endMs": 7400
+    },
+    {
+      "text": "ثابتة.",
+      "startMs": 7400,
+      "endMs": 8380
+    }
+  ]
+}

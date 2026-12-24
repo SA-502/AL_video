@@ -1,0 +1,46 @@
+{
+  "mode": "recording",
+  "durationMs": 4100,
+  "words": [
+    {
+      "text": "المشكلة",
+      "startMs": 0,
+      "endMs": 1140
+    },
+    {
+      "text": "الثامنة:",
+      "startMs": 1140,
+      "endMs": 1560
+    },
+    {
+      "text": "القطع",
+      "startMs": 1560,
+      "endMs": 2340
+    },
+    {
+      "text": "واقفة",
+      "startMs": 2340,
+      "endMs": 2800
+    },
+    {
+      "text": "على",
+      "startMs": 2800,
+      "endMs": 2920
+    },
+    {
+      "text": "اللوحة،",
+      "startMs": 2920,
+      "endMs": 3300
+    },
+    {
+      "text": "ومو",
+      "startMs": 3300,
+      "endMs": 3700
+    },
+    {
+      "text": "ماسكة.",
+      "startMs": 3700,
+      "endMs": 4040
+    }
+  ]
+}
