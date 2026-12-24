@@ -9,7 +9,7 @@
 #
 # Run: Actions → "Render Lemo (parallel)" → Run workflow, or push a change to lemo/render.json:
 #   {"film": "sun-roof", "video": "lemo-sun-roof", "take": "nasser-v4", "output": "lemo-sun-roof-v1", "machines": 19, "save": "yes"}
-#   optional: "piece_frames": 24, "workers": "4" (browsers per machine; "2,3,4" = machines take turns, to compare), "seconds": 20 (only the start: a preview), "drill": "3" (test: machine 3 freezes)
+#   optional: "piece_frames": 0 (by film length), "workers": "4" (browsers per machine; "2,3,4" = machines take turns, to compare), "seconds": 20 (only the start: a preview), "drill": "3" (test: machine 3 freezes)
 # Or: gh api -X POST repos/SA-502/AL_video/actions/workflows/render-lemo.yml/dispatches -f ref=<branch>
 # Result: renders/<output>.mp4 on the same branch + the Videos page (Releases → "videos") + the "video" artifact.
 name: Render Lemo (parallel)
@@ -22,7 +22,7 @@ on:
       take: { description: "Voice take (subfolder)", default: nasser-v4 }
       output: { description: "File name in renders/ (without .mp4)", default: lemo-sun-roof-v1 }
       machines: { description: "Machines (1-19 on Free; one more makes the sound)", default: "19" }
-      piece_frames: { description: "Frames per piece in the shared list", default: "24" }
+      piece_frames: { description: "Frames per big piece in the shared list (0 = by film length)", default: "0" }
       workers: { description: "Browsers per machine", default: "4" }
       seconds: { description: "Only the first N seconds (preview), 0 = whole film", default: "0" }
       save: { description: "Commit + publish (no = artifact only)", type: choice, default: "yes", options: ["yes", "no"] }
@@ -69,10 +69,10 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" = "push" ]; then f=lemo/render.json
             I_FILM=$(jq -r '.film // "sun-roof"' $f); I_VIDEO=$(jq -r '.video // "lemo-sun-roof"' $f); I_TAKE=$(jq -r '.take // "nasser-v4"' $f)
-            I_OUT=$(jq -r '.output // "lemo-render"' $f); I_M=$(jq -r '.machines // 19' $f); I_P=$(jq -r '.piece_frames // 24' $f); I_W=$(jq -r '.workers // 4' $f); I_SEC=$(jq -r '.seconds // 0' $f); I_DRILL=$(jq -r '.drill // ""' $f); I_SAVE=$(jq -r '.save // "yes"' $f); I_Q=$(jq -r '.quality // "full"' $f); I_SIZE=$(jq -r '.size // "1080x1920"' $f); I_RAWQ=$(jq -r '.q // ""' $f); fi
+            I_OUT=$(jq -r '.output // "lemo-render"' $f); I_M=$(jq -r '.machines // 19' $f); I_P=$(jq -r '.piece_frames // 0' $f); I_W=$(jq -r '.workers // 4' $f); I_SEC=$(jq -r '.seconds // 0' $f); I_DRILL=$(jq -r '.drill // ""' $f); I_SAVE=$(jq -r '.save // "yes"' $f); I_Q=$(jq -r '.quality // "full"' $f); I_SIZE=$(jq -r '.size // "1080x1920"' $f); I_RAWQ=$(jq -r '.q // ""' $f); fi
           case "${I_Q:-full}" in fast) Q="noao&ssaa=1.5";; *) Q="";; esac
           [ -n "$I_RAWQ" ] && Q="$I_RAWQ"   # a film can pass its own query (its own quality knobs)
-          { echo "film=$I_FILM"; echo "video=$I_VIDEO"; echo "take=$I_TAKE"; echo "output=$I_OUT"; echo "m=${I_M:-19}"; echo "p=${I_P:-24}"; echo "workers=${I_W:-4}"; echo "sec=${I_SEC:-0}"; echo "drill=$I_DRILL"; echo "save=${I_SAVE:-yes}"; echo "quality=$Q"; echo "size=${I_SIZE:-1080x1920}"; } | tee -a "$GITHUB_OUTPUT"
+          { echo "film=$I_FILM"; echo "video=$I_VIDEO"; echo "take=$I_TAKE"; echo "output=$I_OUT"; echo "m=${I_M:-19}"; echo "p=${I_P:-0}"; echo "workers=${I_W:-4}"; echo "sec=${I_SEC:-0}"; echo "drill=$I_DRILL"; echo "save=${I_SAVE:-yes}"; echo "quality=$Q"; echo "size=${I_SIZE:-1080x1920}"; } | tee -a "$GITHUB_OUTPUT"
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - name: Narration track and film timing (from the voice take)
@@ -86,7 +86,7 @@ jobs:
           dur=$(jq -r .dur lemo/${{ steps.req.outputs.film }}/timing.json)
           total=$(python -c "import math;print(math.ceil((min($dur,$SEC) if $SEC>0 else $dur)*$FPS))")
           n=$(( M < 1 ? 1 : (M > 39 ? 39 : M) ))
-          piece=$(python -c "import math;print(max(1,$P,math.ceil($total/420)))")   # at most 420 pieces: the run's artifact list has a limit
+          piece=$(python -c "import math;print(max(4,$P,math.ceil($total/210)))")   # big pieces; the last 30% of the film goes in quarters of this. About 400 in all: the run's artifact list has a limit
           machines=$(python -c "import json;print(json.dumps(list(range($n))))")
           echo "$total frames (film: $dur s) -> $n machines, pieces of $piece frames"
           { echo "total=$total"; echo "n=$n"; echo "piece=$piece"; echo "machines=$machines"; } >> "$GITHUB_OUTPUT"

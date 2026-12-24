@@ -27,8 +27,11 @@ const DRILL = opt('--drill', '');                        // test only: this mach
 const [cmd, a1, a2] = args;
 if (!['work', 'wait', 'join'].includes(cmd) || !(TOTAL > 0) || !(PIECE > 0)) { console.error('usage: see the top of render-queue.mjs'); process.exit(2); }
 
-const K = Math.ceil(TOTAL / PIECE), pad = j => String(j).padStart(4, '0');
-const from = j => j * PIECE, to = j => Math.min(TOTAL, (j + 1) * PIECE) - 1;
+// big pieces first (the first 70% of the film), then quarter-size ones: near the end there is always something small left to take,
+// so the machines finish together instead of waiting for the last big piece
+const SMALL = Math.max(2, Math.round(PIECE / 4)), BIGS = Math.floor(TOTAL * .7 / PIECE), CUT = BIGS * PIECE;
+const K = BIGS + Math.ceil((TOTAL - CUT) / SMALL), pad = j => String(j).padStart(4, '0');
+const from = j => j < BIGS ? j * PIECE : CUT + (j - BIGS) * SMALL, to = j => (j < BIGS ? from(j) + PIECE : Math.min(TOTAL, from(j) + SMALL)) - 1, len = j => to(j) - from(j) + 1;
 const ATTEMPT = process.env.GITHUB_RUN_ATTEMPT || '1';   // a re-run keeps the finished pieces but starts with fresh claims
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const T0 = Date.now(), log = s => console.log(`[${((Date.now() - T0) / 60000).toFixed(1)} min] ${s}`);
@@ -101,7 +104,7 @@ const [W, H] = SIZE.split('x').map(Number), film = path.resolve(a1);
 fs.mkdirSync(OUT, { recursive: true });
 const note = path.join(OUT, 'claim.txt'); fs.writeFileSync(note, `machine ${M}\n`);
 // own pieces are spread over the whole film (0, N, 2N… shifted), so heavy and light shots mix
-const own = [...Array(K).keys()].filter(j => j % N === M), busy = new Set();
+const own = [...Array(K).keys()].filter(j => j % N === M), isBig = j => j < BIGS, busy = new Set();
 
 async function claim(j, n) {
   const k = `${j}/${n}`; if (claims.has(k)) return false;
@@ -111,20 +114,25 @@ async function claim(j, n) {
 async function next() {   // → piece number, or null when the film is complete
   for (;;) {
     if (finished()) return null;
-    while (own.length) { const j = own.shift(); if (!done.has(j) && await claim(j, 0)) return j; }
-    await refresh(); if (finished()) return null;
-    const free = [...Array(K).keys()].filter(j => !done.has(j) && !claims.has(`${j}/0`));
-    if (free.length) { const j = free[Math.floor(Math.random() * free.length)]; if (await claim(j, 0)) return j; continue; }
+    for (const size of [isBig, j => !isBig(j)]) {   // own big ones, anybody's big ones, own small ones, anybody's small ones
+      for (let i; (i = own.findIndex(size)) >= 0;) { const [j] = own.splice(i, 1); if (!done.has(j) && await claim(j, 0)) return j; }
+      if (finished()) return null;
+      for (let first = true; ; first = false) {
+        if (first) await refresh();
+        const free = [...Array(K).keys()].filter(j => size(j) && !done.has(j) && !claims.has(`${j}/0`)); if (!free.length) break;
+        const j = free[Math.floor(Math.random() * free.length)]; if (await claim(j, 0)) return j;
+      }
+    }
+    if (finished()) return null;
     // everything is claimed: help the piece that has been waiting longest, once it is clearly slower than usual
-    const usual = median([...done].map(([j, t]) => t - Math.max(...[...claims].filter(([k]) => +k.split('/')[0] === j).map(([, c]) => c)))
-      .filter(x => x > 0)), slow = Math.max(20000, usual * 1.5);
+    const usual = median([...done].map(([j, t]) => (t - Math.max(...[...claims].filter(([k]) => +k.split('/')[0] === j).map(([, c]) => c))) / len(j)).filter(x => x > 0));   // per frame
     let best = null;
     for (let j = 0; j < K; j++) if (!done.has(j) && !busy.has(j)) {
       let n = 0; while (claims.has(`${j}/${n + 1}`)) n++;
       const age = Date.now() - claims.get(`${j}/${n}`);
-      if (age > slow && (!best || age > best.age)) best = { j, n: n + 1, age };
+      if (age > Math.max(15000, usual * len(j) * 1.1) && (!best || age > best.age)) best = { j, n: n + 1, age };
     }
-    if (best && usual) { if (await claim(best.j, best.n)) { log(`piece ${best.j} is late (${(best.age / 60000).toFixed(1)} min, usual ${(usual / 60000).toFixed(1)}): rendering it here too`); return best.j; } continue; }
+    if (best && usual) { if (await claim(best.j, best.n)) { log(`piece ${best.j} is late (${(best.age / 60000).toFixed(1)} min, usual ${(usual * len(best.j) / 60000).toFixed(1)}): rendering it here too`); return best.j; } continue; }
     await sleep(POLL);
   }
 }
@@ -132,7 +140,10 @@ async function next() {   // → piece number, or null when the film is complete
 const withLimit = (p, ms, what) => { let t; return Promise.race([p, new Promise((_, no) => { t = setTimeout(() => no(new Error(what)), ms); })]).finally(() => clearTimeout(t)); };
 async function drop(b) { if (b) await withLimit(b.browser.close(), 10000, 'close').catch(() => {}); }
 
-let frames = 0, delivered = 0, work = 0;
+// how busy the machine's cores really are, measured by the system itself
+const ticks = () => os.cpus().reduce((a, c) => { const t = c.times, all = t.user + t.nice + t.sys + t.idle + t.irq; return [a[0] + all - t.idle, a[1] + all]; }, [0, 0]);
+const C0 = ticks(), busyCores = () => { const c = ticks(); return Math.round((c[0] - C0[0]) / Math.max(1, c[1] - C0[1]) * 100); };
+let frames = 0, delivered = 0, working = 0;
 async function renderPiece(b, j, file) {
   const tmp = path.join(OUT, file);
   const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',
@@ -158,8 +169,8 @@ async function worker(w) {
     for (;;) try {
       if (!b) { b = await withLimit(openDemo(film, { w: W, h: H, q: Q }), FRAME_LIMIT, 'the page did not open'); b.page.setDefaultTimeout(0); }
       const t = Date.now(), file = await renderPiece(b, j, `part-${pad(j)}.m${M}.mp4`), s = (Date.now() - t) / 1000;
-      await store.add(`piece-${pad(j)}-m${M}`, file); done.set(j, Date.now()); delivered++; work += s; fs.rmSync(file);
-      log(`browser ${w}: piece ${j} (frames ${from(j)}-${to(j)}) ${(s / (to(j) - from(j) + 1)).toFixed(2)} s/frame`); break;
+      await store.add(`piece-${pad(j)}-m${M}`, file); done.set(j, Date.now()); delivered++; working += s; fs.rmSync(file);
+      log(`browser ${w}: piece ${j} (frames ${from(j)}-${to(j)}) ${(s / len(j)).toFixed(2)} s/frame`); break;
     } catch (e) {
       log(`browser ${w}: piece ${j} failed: ${String(e.message || e).slice(0, 300)}`); await drop(b); b = null;
       if (++bad >= 4) { log(`browser ${w} gives up`); return false; }
@@ -170,9 +181,9 @@ async function worker(w) {
   return true;
 }
 
-log(`machine ${M} of ${N}: ${os.cpus()[0].model} × ${os.cpus().length}, ${WORKERS} browsers, ${K} pieces of ${PIECE} frames`);
+log(`machine ${M} of ${N}: ${os.cpus()[0].model} × ${os.cpus().length}, ${WORKERS} browsers, ${BIGS} pieces of ${PIECE} frames + ${K - BIGS} of ${SMALL}`);
 await refresh();   // a re-run finds the pieces that are already there
-const end = code => { log(`${delivered} pieces, ${frames} frames, ${((Date.now() - T0) / 1000 / Math.max(1, frames)).toFixed(2)} s per frame for the whole machine`); closeServer(); process.exit(code); };
+const end = code => { log(`${delivered} pieces, ${frames} frames, ${((Date.now() - T0) / 1000 / Math.max(1, frames)).toFixed(2)} s per frame for the whole machine, cores ${busyCores()}% busy, browsers at work ${Math.round(working / WORKERS / ((Date.now() - T0) / 1000) * 100)}% of the time`); closeServer(); process.exit(code); };
 // the film can be complete while a browser here is still busy (a late piece finished elsewhere): stop at once
 let quiet = 0; setInterval(async () => { if (quiet++ % 4 && done.size < K * .8) return; try { await refresh(); if (finished()) end(0); } catch {} }, POLL);
 const ok = await Promise.all([...Array(WORKERS).keys()].map(async w => { await sleep(w * 400); return worker(w); }));
