@@ -83,6 +83,7 @@ amb += np.stack([wind * g, np.roll(wind, 15000) * g], 1); amb *= (np.clip(tt / .
 voice, vsr = sf.read(os.path.join(HERE, 'voice.wav'), dtype='float32'); assert vsr == SR
 vo = np.zeros(N); vo[:min(N, len(voice))] = voice[:N]; act = np.abs(vo) > .02; vr = np.sqrt(np.mean(vo[act] ** 2)); vo *= .135 / vr   # speech level of the series
 env = uniform_filter1d(np.abs(vo), int(.08 * SR)); duck = uniform_filter1d(1 - .45 * np.clip(env / .08, 0, 1), int(.15 * SR))
+fx *= 1.55   # against the real voice the effects were 27 dB down: a little too shy
 mix = (amb + fx) * duck[:, None] + np.stack([vo, vo], 1)
 for ch in range(2): mix[:, ch] = limit(mix[:, ch], .93)
 os.makedirs(os.path.join(HERE, 'out'), exist_ok=True); sf.write(os.path.join(HERE, 'out', 'mix.wav'), mix.astype(np.float32), SR, subtype='PCM_24')

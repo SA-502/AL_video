@@ -6,7 +6,10 @@ const RL = '\u200f';
 export function makeHud(cv, W, H, TM, chain) {
   cv.width = W; cv.height = H; const c = cv.getContext('2d'), k = W / 1080; const F = (w, s) => `${w} ${s}px Cairo, sans-serif`;
   // captions: short phrases, never across a pause
-  const subs = []; for (const s of TM.scenes) { let cur = []; const flush = () => { if (cur.length) subs.push({ w: cur, t0: cur[0].t0, t1: cur.at(-1).t1 }); cur = []; }; s.words.forEach((w, i) => { cur.push(w); const n = cur.map(x => x.w).join(' ').length, nx = s.words[i + 1]; if (/[.،؟:!…]$/.test(w.w) ? (n > 9 || !nx || /[.؟!]$/.test(w.w)) : (n >= 24 || (nx && n + nx.w.length > 30))) flush(); }); flush(); }
+  const subs = []; for (const s of TM.scenes) { let ph = []; const len = L => L.map(x => x.w).join(' ').length, push = L => subs.push({ w: L, t0: L[0].t0, t1: L.at(-1).t1 });
+    // a phrase longer than one line is divided into lines of similar length, so no word is left alone
+    const flush = () => { if (!ph.length) return; const n = Math.ceil(len(ph) / 29), goal = len(ph) / n; let cur = [], left = n; ph.forEach((w, i) => { cur.push(w); const rest = ph.slice(i + 1); if (left > 1 && rest.length && (len(cur) >= goal - 2 || len(cur) + rest[0].w.length > 30)) { push(cur); cur = []; left--; } }); if (cur.length) push(cur); ph = []; };
+    s.words.forEach((w, i) => { ph.push(w); const nx = s.words[i + 1]; if (/[.؟!]$/.test(w.w) || (/[،:…]$/.test(w.w) && len(ph) > 9 && nx && !(s.words.length - i - 1 === 1 && len(ph) < 20))) flush(); }); flush(); }
   for (let i = 0; i < subs.length; i++) subs[i].end = Math.min(subs[i].t1 + .5, i + 1 < subs.length ? subs[i + 1].t0 - .02 : 1e9);
   const rr = (x, y, w, h, r) => { c.beginPath(); c.roundRect(x, y, w, h, r); };
   const T = (s, x, y, size, col, w = 700, al = 'center') => { c.font = F(w, size); c.textAlign = al; c.textBaseline = 'middle'; c.fillStyle = col; c.fillText(s, x, y); };

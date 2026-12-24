@@ -1,1 +1,1 @@
-{ "film": "rules-1", "video": "lemo-rules-1", "take": "google-sadaltager", "output": "lemo-rules-1-v1", "machines": 19, "pieces": 6, "quality": "full", "size": "1080x1920", "save": "yes" }
+{ "film": "tank", "video": "lemo-tank", "take": "google-sadaltager", "output": "lemo-tank-v1", "machines": 19, "pieces": 6, "quality": "full", "q": "ssaa=1.5", "size": "1080x1920", "save": "yes" }
