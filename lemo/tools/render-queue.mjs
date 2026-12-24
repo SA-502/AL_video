@@ -1,7 +1,7 @@
 // Shared-queue renderer for "Render Lemo (parallel)": many machines, several browsers per machine, one list of small pieces.
 //
-// Why (measured 2026-12-24): software WebGL keeps only ONE of a machine's 4 cores busy, and a fixed share per machine means
-// the whole film waits for the slowest machine (35 to 74 min in the same run, and one sick machine never finished).
+// Why (measured 2026-12-24): GitHub's machines differ by a factor of two, so with a fixed share per machine the whole film waited
+// for the slowest one (35 to 80 min in the same run). Several browsers per machine add little there (0 to 12%), a lot on a real 4-core one.
 //   · every machine runs several browsers (--workers, default = cores)
 //   · nobody owns work: a browser that is free claims the next piece; first the machine's own pieces, then anybody's
 //   · a piece that takes much longer than usual is claimed a second time by a free browser; whoever finishes first wins

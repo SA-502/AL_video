@@ -1,1 +1,1 @@
-{ "film": "tank", "video": "lemo-tank", "take": "google-sadaltager", "output": "lemo-tank-1v4-test", "machines": 19, "workers": "1,4", "seconds": 30, "quality": "full", "q": "ssaa=1.5", "size": "1080x1920", "save": "no", "note": "1 browser against 4 per machine; setup without the slow Ubuntu server" }
+{ "film": "tank", "video": "lemo-tank", "take": "google-sadaltager", "output": "lemo-tank-v1", "machines": 19, "workers": "4", "quality": "full", "q": "ssaa=1.5", "size": "1080x1920", "save": "yes" }
