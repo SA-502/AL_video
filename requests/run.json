@@ -1,21 +1,17 @@
 {
  "task": "voice-test",
- "video": "lemo-rules-1",
+ "video": "lemo-tank",
  "voices": [
-  {
-   "name": "google-charon",
-   "engine": "gemini",
-   "id": "Charon"
-  },
   {
    "name": "google-sadaltager",
    "engine": "gemini",
-   "id": "Sadaltager"
+   "id": "Sadaltager",
+   "style": "A Saudi man from Riyadh, an engineer and a gifted storyteller, explaining to a curious friend how a gadget is built. White Saudi dialect. Warm, lively, confident; a little tension on each problem and a satisfied lift on each solution. Natural brisk pace, no long pauses, one steady voice from start to end. Pronounce the letter jeem as a soft j like Saudis do, never as an Egyptian hard g."
   },
   {
-   "name": "google-puck",
+   "name": "google-sadaltager-b",
    "engine": "gemini",
-   "id": "Puck"
+   "id": "Sadaltager"
   }
  ]
 }
