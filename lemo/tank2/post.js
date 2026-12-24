@@ -37,7 +37,8 @@ const cocShader = {
       float dy = y - bandY;
       float cb = sign(dy) * bandAmp * pow(max(0., abs(dy) - bandW) / .5, bandPow);
       float c = clamp(mix(cp, cb, bandMix), -maxCoc, maxCoc);
-      vec3 col = texture2D(tColor, vUv).rgb;   // linear filtering = 2×2 box downsample
+      vec3 col = texture2D(tColor, vUv).rgb; { float hi = max(col.r, max(col.g, col.b)); if (hi > 5.) col *= 5. / hi; }   // a mirror glint of the sun would bloom over a quarter of the frame
+        // linear filtering = 2×2 box downsample
       if (aoAmt > 0.) col *= mix(1., pow(texture2D(tAO, vUv).r, 1.5), aoAmt);
       gl_FragColor = vec4(col, c);
     }`
@@ -86,6 +87,8 @@ class TiltPass extends Pass {
     if (o.ao) {
       this.ao = new GTAOPass(scene, camera, w, h);
       this.ao.output = GTAOPass.OUTPUT.Off;
+      // one undefined pixel in the pass is smeared by its blur into a small black block: keep the horizons in range and drop what is still undefined
+      const gm = this.ao.gtaoMaterial; gm.fragmentShader = gm.fragmentShader.replace('vec2 sinHorizons', 'cosHorizons = clamp(cosHorizons, -1., 1.); vec2 sinHorizons').replace('ao = clamp(ao / float(DIRECTIONS), 0., 1.);', 'ao = ao >= 0. ? clamp(ao / float(DIRECTIONS), 0., 1.) : 1.;'); gm.needsUpdate = true;
       this.ao.updateGtaoMaterial({ radius: o.aoRadius ?? 2, distanceExponent: 1.2, thickness: o.aoThickness ?? 2, scale: o.aoScale ?? 1.6, distanceFallOff: .6, samples: 16 });
       this.ao.updatePdMaterial({ lumaPhi: 10, depthPhi: 2, normalPhi: 3, radius: 4, rings: 2, samples: 16 });
       this.aoAmt = o.aoAmt ?? .8;
