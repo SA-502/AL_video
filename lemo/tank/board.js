@@ -85,4 +85,4 @@ export function board(o = {}) {
 export function assembled(skip = []) { const g = board(), parts = {}; for (const id in POS) { if (skip.includes(id)) continue; const p = MAKE[id](); place(p, id); g.add(p); parts[id] = p; } g.userData.parts = parts; return g; }
 export function place(p, id) { const [x, z, r, y] = POS[id]; p.position.set(x, y, z); p.rotation.set(0, r * Math.PI / 180, 0); return p; }
 // solder fillets under the board for every through-hole pad
-export function fillets(k = 1) { const g = G(); g.userData.list = []; for (const [x, z, r] of PADS) { const f = lathe([[r * .98, 0], [r * .7, -.35], [r * .42, -.9], [r * .3, -1.5], [0, -1.7]].map(([a, b]) => [a, b]).reverse(), M.solder, x, -BT, z, 24); f.scale.y = k; g.add(f); g.userData.list.push(f); } return g; }
+export function fillets(k = 1) { const g = G(); g.userData.list = []; for (const [x, z, r] of PADS) { const f = lathe(Array.from({ length: 15 }, (_, i) => { const u = i / 14, q = r * .3 + .08; return [q + (r * .97 - q) * (1 - u) ** 2.3, -1.45 * (1 - (1 - u) ** 1.25)]; }).reverse(), M.solder, x, -BT, z, 40); f.scale.y = k; g.add(f); g.userData.list.push(f); } return g; }

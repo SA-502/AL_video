@@ -55,7 +55,7 @@ const gatherShader = {
       // Maximum blur around this pixel (the foreground must be able to blur over sharp objects)
       vec3 acc = c0.rgb / (a0*a0 + 1.); float wsum = 1. / (a0*a0 + 1.);
       float rot = h12(gl_FragCoord.xy) * 6.2832;
-      const int N = 128;
+      const int N = 76;
       for (int i = 0; i < N; i++) {
         float r = maxCoc * sqrt((float(i) + .5) / float(N));
         float th = float(i) * 2.39996 + rot;
@@ -84,10 +84,10 @@ class TiltPass extends Pass {
     this.focus = 100; this.aper = 4; this.maxCoc = 24; this.aoAmt = 0;
     this.band = { y: .5, w: .08, amp: 30, mix: .5, tilt: 0, pow: 1.3 };
     if (o.ao) {
-      this.ao = new GTAOPass(scene, camera, W, H);
+      this.ao = new GTAOPass(scene, camera, w, h);
       this.ao.output = GTAOPass.OUTPUT.Off;
       this.ao.updateGtaoMaterial({ radius: o.aoRadius ?? 2, distanceExponent: 1.2, thickness: o.aoThickness ?? 2, scale: o.aoScale ?? 1.6, distanceFallOff: .6, samples: 16 });
-      this.ao.updatePdMaterial({ lumaPhi: 10, depthPhi: 2, normalPhi: 3, radius: 4 * s, rings: 2, samples: 16 });
+      this.ao.updatePdMaterial({ lumaPhi: 10, depthPhi: 2, normalPhi: 3, radius: 4, rings: 2, samples: 16 });
       this.aoAmt = o.aoAmt ?? .8;
     }
   }

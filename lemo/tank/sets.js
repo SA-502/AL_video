@@ -9,7 +9,8 @@ import { clamp, lerp, hash, mulberry } from '/core/lib.js';
 const { S, P } = mat, PI = Math.PI;
 export const LIFT = { U1: 44, K1: 58, U3: 36, C1: 66, U2: 30, J1: 30, F1: 46, J2: 30, D2: 74, R1: 56, J3: 40, Q1: 50, D1: 38, USB: 24, SW1: 30, R2: 24, C2: 26, C3: 22, R3: 26, R4: 24, C4: 28 };
 export const flipped = () => { const b = B.assembled(); b.rotation.x = PI; return b; };   // back of the board on top: (x, z) → (x, −z), copper at y = BT
-const hotRing = r => { const m = new THREE.Mesh(new THREE.RingGeometry(r * .3, r, 32), new THREE.MeshBasicMaterial({ color: '#ff7a2a', transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending })); m.rotation.x = -PI / 2; return m; };
+const hotT = () => canvasTex(128, 128, g => { const r = g.createRadialGradient(64, 64, 8, 64, 64, 63); r.addColorStop(0, 'rgba(255,255,255,1)'); r.addColorStop(.45, 'rgba(255,255,255,.75)'); r.addColorStop(.7, 'rgba(255,255,255,.22)'); r.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = r; g.fillRect(0, 0, 128, 128); });
+const hotRing = r => { const m = new THREE.Mesh(new THREE.PlaneGeometry(r * 2, r * 2), new THREE.MeshBasicMaterial({ map: hotT(), color: '#ff6a1c', transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending })); m.rotation.x = -PI / 2; return m; };
 const braidTex = () => { const t = canvasTex(128, 1024, (c, W, H) => { c.fillStyle = '#8a4320'; c.fillRect(0, 0, W, H); for (let y = -W; y < H + W; y += 16) for (const s of [1, -1]) { c.strokeStyle = s > 0 ? '#e08a52' : '#c06a38'; c.lineWidth = 6; c.beginPath(); c.moveTo(0, y); c.lineTo(W, y + s * 90); c.stroke(); } }); return t; };
 export const SETS = {
   roof() { const r = L.roof(); return { g: r, r, look: 'day', set: r.set }; },
