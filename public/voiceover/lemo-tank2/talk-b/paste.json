@@ -1,0 +1,81 @@
+{
+  "mode": "recording",
+  "durationMs": 8360,
+  "words": [
+    {
+      "text": "المصنع",
+      "startMs": 0,
+      "endMs": 1380
+    },
+    {
+      "text": "ما",
+      "startMs": 1380,
+      "endMs": 1720
+    },
+    {
+      "text": "يلحم",
+      "startMs": 1720,
+      "endMs": 2140
+    },
+    {
+      "text": "نقطة",
+      "startMs": 2140,
+      "endMs": 2620
+    },
+    {
+      "text": "نقطة.",
+      "startMs": 2620,
+      "endMs": 2940
+    },
+    {
+      "text": "يحط",
+      "startMs": 3460,
+      "endMs": 3880
+    },
+    {
+      "text": "قالب،",
+      "startMs": 3880,
+      "endMs": 4380
+    },
+    {
+      "text": "ويمسح",
+      "startMs": 4380,
+      "endMs": 5160
+    },
+    {
+      "text": "معجون",
+      "startMs": 5160,
+      "endMs": 5480
+    },
+    {
+      "text": "القصدير",
+      "startMs": 5480,
+      "endMs": 5940
+    },
+    {
+      "text": "مسحة",
+      "startMs": 5940,
+      "endMs": 6500
+    },
+    {
+      "text": "وحدة،",
+      "startMs": 6500,
+      "endMs": 6800
+    },
+    {
+      "text": "على",
+      "startMs": 6800,
+      "endMs": 7360
+    },
+    {
+      "text": "كل",
+      "startMs": 7360,
+      "endMs": 7600
+    },
+    {
+      "text": "الأماكن.",
+      "startMs": 7600,
+      "endMs": 8300
+    }
+  ]
+}

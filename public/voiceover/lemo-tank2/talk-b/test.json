@@ -1,0 +1,56 @@
+{
+  "mode": "recording",
+  "durationMs": 6420,
+  "words": [
+    {
+      "text": "وقبل",
+      "startMs": 0,
+      "endMs": 1060
+    },
+    {
+      "text": "ما",
+      "startMs": 1060,
+      "endMs": 1160
+    },
+    {
+      "text": "يوصلك،",
+      "startMs": 1160,
+      "endMs": 1560
+    },
+    {
+      "text": "إبر",
+      "startMs": 1560,
+      "endMs": 2240
+    },
+    {
+      "text": "تجربه:",
+      "startMs": 2240,
+      "endMs": 2700
+    },
+    {
+      "text": "ينجح؟",
+      "startMs": 2700,
+      "endMs": 3760
+    },
+    {
+      "text": "يكمل.",
+      "startMs": 3760,
+      "endMs": 4420
+    },
+    {
+      "text": "يفشل؟",
+      "startMs": 4420,
+      "endMs": 5480
+    },
+    {
+      "text": "يطلع",
+      "startMs": 5480,
+      "endMs": 6040
+    },
+    {
+      "text": "برا.",
+      "startMs": 6040,
+      "endMs": 6360
+    }
+  ]
+}

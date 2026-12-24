@@ -1,0 +1,81 @@
+{
+  "mode": "recording",
+  "durationMs": 8630,
+  "words": [
+    {
+      "text": "نبدأ",
+      "startMs": 0,
+      "endMs": 990
+    },
+    {
+      "text": "بالمخ.",
+      "startMs": 990,
+      "endMs": 1390
+    },
+    {
+      "text": "هذي",
+      "startMs": 1390,
+      "endMs": 2190
+    },
+    {
+      "text": "شريحة",
+      "startMs": 2190,
+      "endMs": 2710
+    },
+    {
+      "text": "اسمها",
+      "startMs": 2710,
+      "endMs": 3190
+    },
+    {
+      "text": "ESP32.",
+      "startMs": 3190,
+      "endMs": 4230
+    },
+    {
+      "text": "كمبيوتر",
+      "startMs": 4230,
+      "endMs": 5590
+    },
+    {
+      "text": "كامل،",
+      "startMs": 5590,
+      "endMs": 6190
+    },
+    {
+      "text": "أصغر",
+      "startMs": 6190,
+      "endMs": 6710
+    },
+    {
+      "text": "من",
+      "startMs": 6710,
+      "endMs": 6830
+    },
+    {
+      "text": "ظفرك،",
+      "startMs": 6830,
+      "endMs": 7230
+    },
+    {
+      "text": "وأرخص",
+      "startMs": 7230,
+      "endMs": 8010
+    },
+    {
+      "text": "من",
+      "startMs": 8010,
+      "endMs": 8090
+    },
+    {
+      "text": "كوب",
+      "startMs": 8090,
+      "endMs": 8290
+    },
+    {
+      "text": "قهوة.",
+      "startMs": 8290,
+      "endMs": 8570
+    }
+  ]
+}

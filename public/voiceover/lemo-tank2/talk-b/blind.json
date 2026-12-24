@@ -1,0 +1,71 @@
+{
+  "mode": "recording",
+  "durationMs": 6090,
+  "words": [
+    {
+      "text": "المخ",
+      "startMs": 0,
+      "endMs": 1050
+    },
+    {
+      "text": "صاحي،",
+      "startMs": 1050,
+      "endMs": 1490
+    },
+    {
+      "text": "بس",
+      "startMs": 1490,
+      "endMs": 1950
+    },
+    {
+      "text": "أعمى.",
+      "startMs": 1950,
+      "endMs": 2450
+    },
+    {
+      "text": "ما",
+      "startMs": 2450,
+      "endMs": 3050
+    },
+    {
+      "text": "يدري",
+      "startMs": 3050,
+      "endMs": 3310
+    },
+    {
+      "text": "الخزان",
+      "startMs": 3310,
+      "endMs": 3790
+    },
+    {
+      "text": "مليان",
+      "startMs": 3790,
+      "endMs": 4150
+    },
+    {
+      "text": "ولا",
+      "startMs": 4150,
+      "endMs": 4270
+    },
+    {
+      "text": "فاضي.",
+      "startMs": 4270,
+      "endMs": 4650
+    },
+    {
+      "text": "كيف",
+      "startMs": 4650,
+      "endMs": 5350
+    },
+    {
+      "text": "نعطيه",
+      "startMs": 5350,
+      "endMs": 5650
+    },
+    {
+      "text": "عين؟",
+      "startMs": 5650,
+      "endMs": 6030
+    }
+  ]
+}

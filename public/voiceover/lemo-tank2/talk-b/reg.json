@@ -1,0 +1,56 @@
+{
+  "mode": "recording",
+  "durationMs": 5940,
+  "words": [
+    {
+      "text": "وهذي",
+      "startMs": 0,
+      "endMs": 1020
+    },
+    {
+      "text": "الصغيرة",
+      "startMs": 1020,
+      "endMs": 1420
+    },
+    {
+      "text": "تضبط",
+      "startMs": 1420,
+      "endMs": 2420
+    },
+    {
+      "text": "آخر",
+      "startMs": 2420,
+      "endMs": 2760
+    },
+    {
+      "text": "درجة،",
+      "startMs": 2760,
+      "endMs": 3180
+    },
+    {
+      "text": "ثلاثة",
+      "startMs": 3180,
+      "endMs": 4040
+    },
+    {
+      "text": "فولت",
+      "startMs": 4040,
+      "endMs": 4300
+    },
+    {
+      "text": "وشوي…",
+      "startMs": 4300,
+      "endMs": 4620
+    },
+    {
+      "text": "وصحى",
+      "startMs": 4620,
+      "endMs": 5520
+    },
+    {
+      "text": "المخ!",
+      "startMs": 5520,
+      "endMs": 5880
+    }
+  ]
+}

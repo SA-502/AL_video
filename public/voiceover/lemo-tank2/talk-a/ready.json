@@ -1,0 +1,81 @@
+{
+  "mode": "recording",
+  "durationMs": 12020,
+  "words": [
+    {
+      "text": "نوقف",
+      "startMs": 0,
+      "endMs": 1500
+    },
+    {
+      "text": "ثانية",
+      "startMs": 1500,
+      "endMs": 1840
+    },
+    {
+      "text": "ونعد.",
+      "startMs": 1840,
+      "endMs": 2160
+    },
+    {
+      "text": "عين؟",
+      "startMs": 2160,
+      "endMs": 3260
+    },
+    {
+      "text": "عندنا.",
+      "startMs": 3260,
+      "endMs": 4080
+    },
+    {
+      "text": "مخ؟",
+      "startMs": 4080,
+      "endMs": 4840
+    },
+    {
+      "text": "عندنا.",
+      "startMs": 4840,
+      "endMs": 5760
+    },
+    {
+      "text": "يد؟",
+      "startMs": 5760,
+      "endMs": 6600
+    },
+    {
+      "text": "عندنا.",
+      "startMs": 6600,
+      "endMs": 7620
+    },
+    {
+      "text": "نشغله…",
+      "startMs": 7620,
+      "endMs": 8780
+    },
+    {
+      "text": "ولا",
+      "startMs": 8780,
+      "endMs": 9980
+    },
+    {
+      "text": "شي!",
+      "startMs": 9980,
+      "endMs": 10160
+    },
+    {
+      "text": "تدري",
+      "startMs": 10160,
+      "endMs": 11480
+    },
+    {
+      "text": "وش",
+      "startMs": 11480,
+      "endMs": 11620
+    },
+    {
+      "text": "نسينا؟",
+      "startMs": 11620,
+      "endMs": 11960
+    }
+  ]
+}

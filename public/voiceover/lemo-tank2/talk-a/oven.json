@@ -1,0 +1,81 @@
+{
+  "mode": "recording",
+  "durationMs": 7340,
+  "words": [
+    {
+      "text": "وبعدها",
+      "startMs": 0,
+      "endMs": 1050
+    },
+    {
+      "text": "فرن:",
+      "startMs": 1050,
+      "endMs": 1330
+    },
+    {
+      "text": "يذوب",
+      "startMs": 1330,
+      "endMs": 2090
+    },
+    {
+      "text": "القصدير",
+      "startMs": 2090,
+      "endMs": 2570
+    },
+    {
+      "text": "كله",
+      "startMs": 2570,
+      "endMs": 2950
+    },
+    {
+      "text": "مع",
+      "startMs": 2950,
+      "endMs": 3070
+    },
+    {
+      "text": "بعض،",
+      "startMs": 3070,
+      "endMs": 3390
+    },
+    {
+      "text": "ويبرد",
+      "startMs": 3390,
+      "endMs": 4150
+    },
+    {
+      "text": "مع",
+      "startMs": 4150,
+      "endMs": 4250
+    },
+    {
+      "text": "بعض.",
+      "startMs": 4250,
+      "endMs": 4630
+    },
+    {
+      "text": "مئات",
+      "startMs": 4630,
+      "endMs": 5730
+    },
+    {
+      "text": "اللحامات،",
+      "startMs": 5730,
+      "endMs": 6270
+    },
+    {
+      "text": "بدون",
+      "startMs": 6270,
+      "endMs": 6730
+    },
+    {
+      "text": "ولا",
+      "startMs": 6730,
+      "endMs": 6850
+    },
+    {
+      "text": "كاوية.",
+      "startMs": 6850,
+      "endMs": 7280
+    }
+  ]
+}

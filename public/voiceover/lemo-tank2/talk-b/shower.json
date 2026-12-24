@@ -1,0 +1,61 @@
+{
+  "mode": "recording",
+  "durationMs": 6330,
+  "words": [
+    {
+      "text": "تخيل",
+      "startMs": 0,
+      "endMs": 200
+    },
+    {
+      "text": "معي:",
+      "startMs": 200,
+      "endMs": 480
+    },
+    {
+      "text": "أنت",
+      "startMs": 480,
+      "endMs": 1480
+    },
+    {
+      "text": "تحت",
+      "startMs": 1480,
+      "endMs": 1900
+    },
+    {
+      "text": "الدش،",
+      "startMs": 1900,
+      "endMs": 2140
+    },
+    {
+      "text": "والصابون",
+      "startMs": 2140,
+      "endMs": 3160
+    },
+    {
+      "text": "مغطي",
+      "startMs": 3160,
+      "endMs": 3600
+    },
+    {
+      "text": "وجهك…",
+      "startMs": 3600,
+      "endMs": 4080
+    },
+    {
+      "text": "وفجأة،",
+      "startMs": 4080,
+      "endMs": 5140
+    },
+    {
+      "text": "وقفت",
+      "startMs": 5140,
+      "endMs": 5940
+    },
+    {
+      "text": "الموية.",
+      "startMs": 5940,
+      "endMs": 6270
+    }
+  ]
+}

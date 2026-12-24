@@ -1,0 +1,71 @@
+{
+  "mode": "recording",
+  "durationMs": 6320,
+  "words": [
+    {
+      "text": "طيب،",
+      "startMs": 0,
+      "endMs": 1020
+    },
+    {
+      "text": "وش",
+      "startMs": 1020,
+      "endMs": 1480
+    },
+    {
+      "text": "رايك",
+      "startMs": 1480,
+      "endMs": 1720
+    },
+    {
+      "text": "في",
+      "startMs": 1720,
+      "endMs": 1840
+    },
+    {
+      "text": "جهاز",
+      "startMs": 1840,
+      "endMs": 2200
+    },
+    {
+      "text": "بحجم",
+      "startMs": 2200,
+      "endMs": 2660
+    },
+    {
+      "text": "كفك،",
+      "startMs": 2660,
+      "endMs": 3060
+    },
+    {
+      "text": "يشغلها",
+      "startMs": 3060,
+      "endMs": 3880
+    },
+    {
+      "text": "لحاله،",
+      "startMs": 3880,
+      "endMs": 4340
+    },
+    {
+      "text": "وما",
+      "startMs": 4340,
+      "endMs": 4980
+    },
+    {
+      "text": "تعيش",
+      "startMs": 4980,
+      "endMs": 5320
+    },
+    {
+      "text": "هاللحظة",
+      "startMs": 5320,
+      "endMs": 5820
+    },
+    {
+      "text": "أبد؟",
+      "startMs": 5820,
+      "endMs": 6260
+    }
+  ]
+}

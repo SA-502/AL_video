@@ -1,0 +1,66 @@
+{
+  "mode": "recording",
+  "durationMs": 4880,
+  "words": [
+    {
+      "text": "حلو،",
+      "startMs": 70,
+      "endMs": 590
+    },
+    {
+      "text": "سويت",
+      "startMs": 590,
+      "endMs": 1210
+    },
+    {
+      "text": "واحد،",
+      "startMs": 1210,
+      "endMs": 1590
+    },
+    {
+      "text": "وأخذ",
+      "startMs": 1590,
+      "endMs": 1930
+    },
+    {
+      "text": "منك",
+      "startMs": 1930,
+      "endMs": 2190
+    },
+    {
+      "text": "ساعة.",
+      "startMs": 2190,
+      "endMs": 2450
+    },
+    {
+      "text": "طيب",
+      "startMs": 2450,
+      "endMs": 3290
+    },
+    {
+      "text": "لو",
+      "startMs": 3290,
+      "endMs": 3390
+    },
+    {
+      "text": "طلبوا",
+      "startMs": 3390,
+      "endMs": 3690
+    },
+    {
+      "text": "منك",
+      "startMs": 3690,
+      "endMs": 4010
+    },
+    {
+      "text": "عشرة",
+      "startMs": 4010,
+      "endMs": 4250
+    },
+    {
+      "text": "آلاف؟",
+      "startMs": 4250,
+      "endMs": 4820
+    }
+  ]
+}
