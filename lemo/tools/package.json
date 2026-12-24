@@ -1,0 +1,6 @@
+{
+  "name": "lemo-render-queue",
+  "private": true,
+  "description": "Only for GitHub's machines: render-queue.mjs keeps the shared list of pieces in the run's artifacts",
+  "dependencies": { "@actions/artifact": "6.3.1" }
+}
