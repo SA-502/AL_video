@@ -1,0 +1,56 @@
+{
+  "mode": "recording",
+  "durationMs": 5500,
+  "words": [
+    {
+      "text": "خلنا",
+      "startMs": 0,
+      "endMs": 1160
+    },
+    {
+      "text": "نبنيه",
+      "startMs": 1160,
+      "endMs": 1420
+    },
+    {
+      "text": "من",
+      "startMs": 1420,
+      "endMs": 1500
+    },
+    {
+      "text": "الصفر.",
+      "startMs": 1500,
+      "endMs": 1840
+    },
+    {
+      "text": "مشكلة",
+      "startMs": 1840,
+      "endMs": 2860
+    },
+    {
+      "text": "وحل،",
+      "startMs": 2860,
+      "endMs": 3240
+    },
+    {
+      "text": "مشكلة",
+      "startMs": 3240,
+      "endMs": 4020
+    },
+    {
+      "text": "وحل،",
+      "startMs": 4020,
+      "endMs": 4440
+    },
+    {
+      "text": "لين",
+      "startMs": 4440,
+      "endMs": 4940
+    },
+    {
+      "text": "يشتغل.",
+      "startMs": 4940,
+      "endMs": 5440
+    }
+  ]
+}

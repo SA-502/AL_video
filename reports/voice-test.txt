@@ -1,28 +1,85 @@
-=== google-charon (Charon, eleven_v3)
-✓ google-charon: Charon, gemini-3.8-flash-tts, 525 chars
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-✓ hook: 4.2s, 12 words
-✓ law: 5.3s, 11 words
-✓ cat1: 8.8s, 18 words
-✓ cat2: 7.5s, 19 words
-✓ warn: 6.1s, 15 words
-✓ cta: 6.2s, 14 words
-Published: https://github.com/SA-502/AL_video/releases/download/videos/lemo-rules-1-google-charon.mp3
 === google-sadaltager (Sadaltager, eleven_v3)
-✓ google-sadaltager: Sadaltager, gemini-3.8-flash-tts, 525 chars
-✓ hook: 4.4s, 12 words
-✓ law: 5.4s, 11 words
-✓ cat1: 9.2s, 18 words
-✓ cat2: 8.3s, 19 words
-✓ warn: 5.9s, 15 words
-✓ cta: 5.9s, 14 words
-Published: https://github.com/SA-502/AL_video/releases/download/videos/lemo-rules-1-google-sadaltager.mp3
-=== google-puck (Puck, eleven_v3)
-✓ google-puck: Puck, gemini-3.8-flash-tts, 525 chars
-✓ hook: 4.1s, 12 words
-✓ law: 5.4s, 11 words
-✓ cat1: 8.5s, 18 words
-✓ cat2: 7.9s, 19 words
-✓ warn: 5.1s, 15 words
-✓ cta: 5.9s, 14 words
-Published: https://github.com/SA-502/AL_video/releases/download/videos/lemo-rules-1-google-puck.mp3
+✓ google-sadaltager: Sadaltager, gemini-3.8-flash-tts, 3722 chars
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+✓ hook: 4.7s, 12 words
+✓ open: 6.7s, 14 words
+✓ plan: 5.4s, 10 words
+✓ brain: 9.5s, 18 words
+✓ p1: 8.6s, 18 words
+✓ s1: 10.5s, 23 words
+✓ reg: 8.0s, 17 words
+✓ flow: 12.4s, 24 words
+✓ p2: 8.4s, 17 words
+✓ s2: 7.5s, 13 words
+✓ p3: 8.0s, 18 words
+✓ s3: 6.5s, 12 words
+✓ p4: 5.1s, 10 words
+✓ s4: 8.7s, 20 words
+✓ p5: 8.4s, 19 words
+✓ s5: 10.3s, 20 words
+✓ trans: 7.4s, 16 words
+✓ diode: 7.3s, 17 words
+✓ p6: 8.0s, 15 words
+✓ code: 8.8s, 20 words
+✓ flash: 7.5s, 17 words
+✓ link: 8.4s, 17 words
+✓ p7: 6.6s, 16 words
+✓ s7: 8.5s, 16 words
+✓ mask: 6.3s, 13 words
+✓ p8: 4.0s, 8 words
+✓ iron: 10.5s, 17 words
+✓ flux: 6.1s, 14 words
+✓ tools: 8.0s, 19 words
+✓ meter: 6.7s, 17 words
+✓ p9: 5.6s, 12 words
+✓ stencil: 9.3s, 20 words
+✓ pnp: 6.3s, 15 words
+✓ oven: 8.1s, 18 words
+✓ test: 9.0s, 16 words
+✓ p10: 4.3s, 8 words
+✓ s10: 7.4s, 18 words
+✓ run: 9.3s, 14 words
+✓ close: 8.5s, 16 words
+Published: https://github.com/SA-502/AL_video/releases/download/videos/lemo-tank-google-sadaltager.mp3
+=== google-sadaltager-b (Sadaltager, eleven_v3)
+✓ google-sadaltager-b: Sadaltager, gemini-3.8-flash-tts, 3722 chars
+✓ hook: 5.4s, 12 words
+✓ open: 7.3s, 14 words
+✓ plan: 5.5s, 10 words
+✓ brain: 9.4s, 18 words
+✓ p1: 8.8s, 18 words
+✓ s1: 11.0s, 23 words
+✓ reg: 8.4s, 17 words
+✓ flow: 12.9s, 24 words
+✓ p2: 7.5s, 17 words
+✓ s2: 7.8s, 13 words
+✓ p3: 7.0s, 18 words
+✓ s3: 6.2s, 12 words
+✓ p4: 4.6s, 10 words
+✓ s4: 8.2s, 20 words
+✓ p5: 8.6s, 19 words
+✓ s5: 10.7s, 20 words
+✓ trans: 7.2s, 16 words
+✓ diode: 8.0s, 17 words
+✓ p6: 7.1s, 15 words
+✓ code: 8.2s, 20 words
+✓ flash: 7.4s, 17 words
+✓ link: 7.8s, 17 words
+✓ p7: 7.4s, 16 words
+✓ s7: 8.4s, 16 words
+✓ mask: 6.1s, 13 words
+✓ p8: 3.8s, 8 words
+✓ iron: 9.9s, 17 words
+✓ flux: 6.3s, 14 words
+✓ tools: 9.0s, 19 words
+✓ meter: 6.5s, 17 words
+✓ p9: 5.5s, 12 words
+✓ stencil: 8.2s, 20 words
+✓ pnp: 6.5s, 15 words
+✓ oven: 8.6s, 18 words
+✓ test: 8.8s, 16 words
+✓ p10: 4.6s, 8 words
+✓ s10: 7.6s, 18 words
+✓ run: 10.6s, 14 words
+✓ close: 8.6s, 16 words
+Published: https://github.com/SA-502/AL_video/releases/download/videos/lemo-tank-google-sadaltager-b.mp3

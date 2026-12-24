@@ -1,0 +1,66 @@
+{
+  "mode": "recording",
+  "durationMs": 5610,
+  "words": [
+    {
+      "text": "المشكلة",
+      "startMs": 0,
+      "endMs": 1300
+    },
+    {
+      "text": "التاسعة:",
+      "startMs": 1300,
+      "endMs": 1640
+    },
+    {
+      "text": "لوحة",
+      "startMs": 1640,
+      "endMs": 2360
+    },
+    {
+      "text": "وحدة",
+      "startMs": 2360,
+      "endMs": 2700
+    },
+    {
+      "text": "أخذت",
+      "startMs": 2700,
+      "endMs": 3180
+    },
+    {
+      "text": "منك",
+      "startMs": 3180,
+      "endMs": 3440
+    },
+    {
+      "text": "ساعة.",
+      "startMs": 3440,
+      "endMs": 3760
+    },
+    {
+      "text": "طيب",
+      "startMs": 3760,
+      "endMs": 4480
+    },
+    {
+      "text": "لو",
+      "startMs": 4480,
+      "endMs": 4680
+    },
+    {
+      "text": "تبي",
+      "startMs": 4680,
+      "endMs": 4920
+    },
+    {
+      "text": "عشرة",
+      "startMs": 4920,
+      "endMs": 5220
+    },
+    {
+      "text": "آلاف؟",
+      "startMs": 5220,
+      "endMs": 5550
+    }
+  ]
+}

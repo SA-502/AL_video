@@ -1,0 +1,56 @@
+{
+  "mode": "recording",
+  "durationMs": 5180,
+  "words": [
+    {
+      "text": "المشكلة",
+      "startMs": 0,
+      "endMs": 840
+    },
+    {
+      "text": "الرابعة:",
+      "startMs": 840,
+      "endMs": 1280
+    },
+    {
+      "text": "الجهاز",
+      "startMs": 1280,
+      "endMs": 2340
+    },
+    {
+      "text": "أعمى.",
+      "startMs": 2340,
+      "endMs": 2780
+    },
+    {
+      "text": "ما",
+      "startMs": 2780,
+      "endMs": 3360
+    },
+    {
+      "text": "يدري",
+      "startMs": 3360,
+      "endMs": 3640
+    },
+    {
+      "text": "الخزان",
+      "startMs": 3640,
+      "endMs": 4040
+    },
+    {
+      "text": "مليان",
+      "startMs": 4040,
+      "endMs": 4500
+    },
+    {
+      "text": "ولا",
+      "startMs": 4500,
+      "endMs": 4720
+    },
+    {
+      "text": "فاضي.",
+      "startMs": 4720,
+      "endMs": 5120
+    }
+  ]
+}
