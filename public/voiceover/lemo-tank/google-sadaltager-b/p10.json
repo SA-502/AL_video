@@ -1,0 +1,46 @@
+{
+  "mode": "recording",
+  "durationMs": 4650,
+  "words": [
+    {
+      "text": "آخر",
+      "startMs": 0,
+      "endMs": 1210
+    },
+    {
+      "text": "مشكلة:",
+      "startMs": 1210,
+      "endMs": 1710
+    },
+    {
+      "text": "كهرب",
+      "startMs": 1710,
+      "endMs": 2450
+    },
+    {
+      "text": "الجدار",
+      "startMs": 2450,
+      "endMs": 2750
+    },
+    {
+      "text": "مكشوف،",
+      "startMs": 2750,
+      "endMs": 3090
+    },
+    {
+      "text": "وحولك",
+      "startMs": 3090,
+      "endMs": 3810
+    },
+    {
+      "text": "موية",
+      "startMs": 3810,
+      "endMs": 4170
+    },
+    {
+      "text": "وغبار.",
+      "startMs": 4170,
+      "endMs": 4590
+    }
+  ]
+}

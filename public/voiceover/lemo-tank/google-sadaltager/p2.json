@@ -1,0 +1,91 @@
+{
+  "mode": "recording",
+  "durationMs": 8460,
+  "words": [
+    {
+      "text": "المشكلة",
+      "startMs": 0,
+      "endMs": 1120
+    },
+    {
+      "text": "الثانية:",
+      "startMs": 1120,
+      "endMs": 1460
+    },
+    {
+      "text": "لما",
+      "startMs": 1460,
+      "endMs": 2100
+    },
+    {
+      "text": "يشتغل",
+      "startMs": 2100,
+      "endMs": 2440
+    },
+    {
+      "text": "الواي",
+      "startMs": 2440,
+      "endMs": 2720
+    },
+    {
+      "text": "فاي،",
+      "startMs": 2720,
+      "endMs": 2940
+    },
+    {
+      "text": "الشريحة",
+      "startMs": 2940,
+      "endMs": 3780
+    },
+    {
+      "text": "تسحب",
+      "startMs": 3780,
+      "endMs": 4140
+    },
+    {
+      "text": "تيار",
+      "startMs": 4140,
+      "endMs": 4480
+    },
+    {
+      "text": "كبير",
+      "startMs": 4480,
+      "endMs": 4860
+    },
+    {
+      "text": "فجأة،",
+      "startMs": 4860,
+      "endMs": 5340
+    },
+    {
+      "text": "فينزل",
+      "startMs": 5340,
+      "endMs": 6100
+    },
+    {
+      "text": "الجهد،",
+      "startMs": 6100,
+      "endMs": 6560
+    },
+    {
+      "text": "وتطفى",
+      "startMs": 6560,
+      "endMs": 7380
+    },
+    {
+      "text": "وتشتغل",
+      "startMs": 7380,
+      "endMs": 7920
+    },
+    {
+      "text": "من",
+      "startMs": 7920,
+      "endMs": 8020
+    },
+    {
+      "text": "جديد.",
+      "startMs": 8020,
+      "endMs": 8400
+    }
+  ]
+}

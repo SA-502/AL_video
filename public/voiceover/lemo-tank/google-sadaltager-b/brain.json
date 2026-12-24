@@ -1,0 +1,96 @@
+{
+  "mode": "recording",
+  "durationMs": 9500,
+  "words": [
+    {
+      "text": "أول",
+      "startMs": 70,
+      "endMs": 530
+    },
+    {
+      "text": "شي",
+      "startMs": 530,
+      "endMs": 630
+    },
+    {
+      "text": "نبي",
+      "startMs": 630,
+      "endMs": 870
+    },
+    {
+      "text": "عقل.",
+      "startMs": 870,
+      "endMs": 1150
+    },
+    {
+      "text": "وهذي",
+      "startMs": 870,
+      "endMs": 1150
+    },
+    {
+      "text": "هي:",
+      "startMs": 1150,
+      "endMs": 2090
+    },
+    {
+      "text": "شريحة",
+      "startMs": 2090,
+      "endMs": 3130
+    },
+    {
+      "text": "ESP32.",
+      "startMs": 3130,
+      "endMs": 4050
+    },
+    {
+      "text": "كمبيوتر",
+      "startMs": 4050,
+      "endMs": 5290
+    },
+    {
+      "text": "كامل",
+      "startMs": 5290,
+      "endMs": 5810
+    },
+    {
+      "text": "أصغر",
+      "startMs": 5810,
+      "endMs": 6370
+    },
+    {
+      "text": "من",
+      "startMs": 6370,
+      "endMs": 6510
+    },
+    {
+      "text": "ظفرك،",
+      "startMs": 6510,
+      "endMs": 6850
+    },
+    {
+      "text": "فيه",
+      "startMs": 6850,
+      "endMs": 7530
+    },
+    {
+      "text": "معالج",
+      "startMs": 7530,
+      "endMs": 8290
+    },
+    {
+      "text": "وذاكرة",
+      "startMs": 8290,
+      "endMs": 8890
+    },
+    {
+      "text": "وواي",
+      "startMs": 8890,
+      "endMs": 9150
+    },
+    {
+      "text": "فاي.",
+      "startMs": 9150,
+      "endMs": 9440
+    }
+  ]
+}

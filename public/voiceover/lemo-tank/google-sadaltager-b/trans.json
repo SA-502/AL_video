@@ -1,0 +1,86 @@
+{
+  "mode": "recording",
+  "durationMs": 7310,
+  "words": [
+    {
+      "text": "وحتى",
+      "startMs": 70,
+      "endMs": 470
+    },
+    {
+      "text": "المغناطيس",
+      "startMs": 470,
+      "endMs": 990
+    },
+    {
+      "text": "ثقيل",
+      "startMs": 990,
+      "endMs": 1350
+    },
+    {
+      "text": "على",
+      "startMs": 1350,
+      "endMs": 1450
+    },
+    {
+      "text": "الشريحة.",
+      "startMs": 1450,
+      "endMs": 1990
+    },
+    {
+      "text": "فنحط",
+      "startMs": 1990,
+      "endMs": 2750
+    },
+    {
+      "text": "قبله",
+      "startMs": 2750,
+      "endMs": 3030
+    },
+    {
+      "text": "ترانزستور:",
+      "startMs": 3030,
+      "endMs": 3590
+    },
+    {
+      "text": "إشارة",
+      "startMs": 3590,
+      "endMs": 4590
+    },
+    {
+      "text": "صغيرة",
+      "startMs": 4590,
+      "endMs": 4970
+    },
+    {
+      "text": "منها،",
+      "startMs": 4970,
+      "endMs": 5250
+    },
+    {
+      "text": "تفتح",
+      "startMs": 5250,
+      "endMs": 5930
+    },
+    {
+      "text": "الباب",
+      "startMs": 5930,
+      "endMs": 6250
+    },
+    {
+      "text": "لتيار",
+      "startMs": 6250,
+      "endMs": 6610
+    },
+    {
+      "text": "أكبر",
+      "startMs": 6610,
+      "endMs": 6930
+    },
+    {
+      "text": "منها.",
+      "startMs": 6930,
+      "endMs": 7250
+    }
+  ]
+}

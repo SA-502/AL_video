@@ -1,0 +1,91 @@
+{
+  "mode": "recording",
+  "durationMs": 6750,
+  "words": [
+    {
+      "text": "ومروحة",
+      "startMs": 0,
+      "endMs": 990
+    },
+    {
+      "text": "الشفط",
+      "startMs": 990,
+      "endMs": 1410
+    },
+    {
+      "text": "تبعد",
+      "startMs": 1410,
+      "endMs": 1850
+    },
+    {
+      "text": "الدخان",
+      "startMs": 1850,
+      "endMs": 2270
+    },
+    {
+      "text": "عن",
+      "startMs": 2270,
+      "endMs": 2410
+    },
+    {
+      "text": "صدرك.",
+      "startMs": 2410,
+      "endMs": 2750
+    },
+    {
+      "text": "وقبل",
+      "startMs": 2750,
+      "endMs": 3590
+    },
+    {
+      "text": "ما",
+      "startMs": 3590,
+      "endMs": 3710
+    },
+    {
+      "text": "تشبك",
+      "startMs": 3710,
+      "endMs": 3990
+    },
+    {
+      "text": "الكهرب،",
+      "startMs": 3990,
+      "endMs": 4350
+    },
+    {
+      "text": "الملتيميتر",
+      "startMs": 4350,
+      "endMs": 5350
+    },
+    {
+      "text": "يقول",
+      "startMs": 4350,
+      "endMs": 5350
+    },
+    {
+      "text": "لك:",
+      "startMs": 5350,
+      "endMs": 5610
+    },
+    {
+      "text": "فيه",
+      "startMs": 5610,
+      "endMs": 6010
+    },
+    {
+      "text": "تماس",
+      "startMs": 6010,
+      "endMs": 6310
+    },
+    {
+      "text": "ولا",
+      "startMs": 6310,
+      "endMs": 6470
+    },
+    {
+      "text": "لا.",
+      "startMs": 6470,
+      "endMs": 6690
+    }
+  ]
+}

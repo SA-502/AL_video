@@ -1,0 +1,71 @@
+{
+  "mode": "recording",
+  "durationMs": 6130,
+  "words": [
+    {
+      "text": "واللون",
+      "startMs": 0,
+      "endMs": 1280
+    },
+    {
+      "text": "الأخضر",
+      "startMs": 1280,
+      "endMs": 1560
+    },
+    {
+      "text": "مو",
+      "startMs": 1560,
+      "endMs": 1720
+    },
+    {
+      "text": "زينة.",
+      "startMs": 1720,
+      "endMs": 2040
+    },
+    {
+      "text": "طبقة",
+      "startMs": 2040,
+      "endMs": 2720
+    },
+    {
+      "text": "عازلة",
+      "startMs": 2720,
+      "endMs": 3180
+    },
+    {
+      "text": "تغطي",
+      "startMs": 3180,
+      "endMs": 3480
+    },
+    {
+      "text": "النحاس،",
+      "startMs": 3480,
+      "endMs": 3820
+    },
+    {
+      "text": "وتترك",
+      "startMs": 3820,
+      "endMs": 4600
+    },
+    {
+      "text": "مكان",
+      "startMs": 4600,
+      "endMs": 4920
+    },
+    {
+      "text": "اللحام",
+      "startMs": 4920,
+      "endMs": 5340
+    },
+    {
+      "text": "بس",
+      "startMs": 5340,
+      "endMs": 5600
+    },
+    {
+      "text": "مكشوف.",
+      "startMs": 5600,
+      "endMs": 6070
+    }
+  ]
+}

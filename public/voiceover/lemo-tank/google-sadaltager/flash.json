@@ -1,0 +1,91 @@
+{
+  "mode": "recording",
+  "durationMs": 7540,
+  "words": [
+    {
+      "text": "الكمبيوتر",
+      "startMs": 0,
+      "endMs": 1110
+    },
+    {
+      "text": "يترجم",
+      "startMs": 1110,
+      "endMs": 1530
+    },
+    {
+      "text": "كلامنا",
+      "startMs": 1530,
+      "endMs": 1950
+    },
+    {
+      "text": "إلى",
+      "startMs": 1950,
+      "endMs": 2090
+    },
+    {
+      "text": "أصفار",
+      "startMs": 2090,
+      "endMs": 2570
+    },
+    {
+      "text": "وآحاد،",
+      "startMs": 2570,
+      "endMs": 3010
+    },
+    {
+      "text": "وينزلها",
+      "startMs": 3010,
+      "endMs": 3850
+    },
+    {
+      "text": "بالكيبل",
+      "startMs": 3850,
+      "endMs": 4290
+    },
+    {
+      "text": "داخل",
+      "startMs": 4290,
+      "endMs": 4610
+    },
+    {
+      "text": "ذاكرة",
+      "startMs": 4610,
+      "endMs": 4870
+    },
+    {
+      "text": "الشريحة.",
+      "startMs": 4870,
+      "endMs": 5390
+    },
+    {
+      "text": "وتبقى",
+      "startMs": 5390,
+      "endMs": 6130
+    },
+    {
+      "text": "فيها",
+      "startMs": 6130,
+      "endMs": 6390
+    },
+    {
+      "text": "حتى",
+      "startMs": 6390,
+      "endMs": 6710
+    },
+    {
+      "text": "لو",
+      "startMs": 6710,
+      "endMs": 6870
+    },
+    {
+      "text": "انقطعت",
+      "startMs": 6870,
+      "endMs": 7130
+    },
+    {
+      "text": "الكهرب.",
+      "startMs": 7130,
+      "endMs": 7480
+    }
+  ]
+}
