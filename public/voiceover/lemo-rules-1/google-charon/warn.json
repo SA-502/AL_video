@@ -1,0 +1,81 @@
+{
+  "mode": "recording",
+  "durationMs": 6180,
+  "words": [
+    {
+      "text": "وانتبه!",
+      "startMs": 0,
+      "endMs": 1320
+    },
+    {
+      "text": "مؤهل",
+      "startMs": 1320,
+      "endMs": 2380
+    },
+    {
+      "text": "يعني",
+      "startMs": 2380,
+      "endMs": 2780
+    },
+    {
+      "text": "معتمد",
+      "startMs": 2780,
+      "endMs": 3180
+    },
+    {
+      "text": "من",
+      "startMs": 3180,
+      "endMs": 3260
+    },
+    {
+      "text": "لجنة",
+      "startMs": 3260,
+      "endMs": 3520
+    },
+    {
+      "text": "التأهيل",
+      "startMs": 3520,
+      "endMs": 4000
+    },
+    {
+      "text": "في",
+      "startMs": 4000,
+      "endMs": 4100
+    },
+    {
+      "text": "وزارة",
+      "startMs": 4100,
+      "endMs": 4360
+    },
+    {
+      "text": "الطاقة،",
+      "startMs": 4360,
+      "endMs": 4740
+    },
+    {
+      "text": "مو",
+      "startMs": 4740,
+      "endMs": 5240
+    },
+    {
+      "text": "أي",
+      "startMs": 5240,
+      "endMs": 5340
+    },
+    {
+      "text": "أحد",
+      "startMs": 5340,
+      "endMs": 5540
+    },
+    {
+      "text": "يركب",
+      "startMs": 5540,
+      "endMs": 5860
+    },
+    {
+      "text": "لك.",
+      "startMs": 5860,
+      "endMs": 6120
+    }
+  ]
+}

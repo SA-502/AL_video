@@ -58,6 +58,7 @@ jobs:
     env:
       ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
       # Optional, for the voice bench (experiment 8). Missing ones are skipped.
+      GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY || secrets.GEMINI_API_KEY }}   # Google AI Studio voices ("engine": "gemini" in voice-test)
       AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
       AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
@@ -132,7 +133,14 @@ jobs:
                 # Optional per voice: "video" (a film with several characters: one script per voice) and "stability".
                 vid=$(echo "$v" | jq -r ".video // \"$VIDEO\"")
                 stab=$(echo "$v" | jq -r ".stability // \"${ELEVENLABS_STABILITY:-0.5}\"")
+                if [ "$(echo "$v" | jq -r '.engine // ""')" = "gemini" ]; then
+                  # Google AI Studio voice: one request, then Whisper finds the words and cuts the scenes. No fallback to another voice.
+                  pip install --quiet faster-whisper
+                  { node scripts/gemini-tts.mjs "$vid" "$name" --voice "$id" --model "$(echo "$v" | jq -r '.model // "gemini-3.8-flash-tts"')" --style "$(echo "$v" | jq -r '.style // ""')" </dev/null \
+                    && python3 scripts/align-recording.py "$vid" "$name" --refine </dev/null; } || echo "FAILED: $name"
+                else
                 ELEVENLABS_STABILITY="$stab" ELEVENLABS_SEED="$seed" ELEVENLABS_MODEL_ID="$model" node scripts/voiceover.mjs "$vid" --voice "$id" --out "$name" --force $extra || echo "FAILED: $name"
+                fi
                 # Each take goes on the Videos page (Releases) so the owner can listen from the phone.
                 f="public/voiceover/$vid/$name/_full.mp3"
                 [ -f "$f" ] && cp "$f" "/tmp/$vid-$name.mp3" && GH_TOKEN="${{ github.token }}" bash scripts/publish-video.sh "/tmp/$vid-$name.mp3" || true

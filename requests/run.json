@@ -1,54 +1,21 @@
 {
  "task": "voice-test",
- "video": "yarmouk",
- "stability": 0.5,
+ "video": "lemo-rules-1",
  "voices": [
   {
-   "name": "nasser-v4",
-   "id": "cFUFIbKkO2iZFwS8cRnY",
-   "model": "eleven_v4",
-   "seed": 20261219,
-   "video": "yarmouk"
+   "name": "google-charon",
+   "engine": "gemini",
+   "id": "Charon"
   },
   {
-   "name": "heraclius-v4",
-   "id": "XdoLPWNt7ytn6BtU4FBf",
-   "model": "eleven_v4",
-   "seed": 20261219,
-   "video": "yarmouk-heraclius",
-   "stability": 0.35
+   "name": "google-sadaltager",
+   "engine": "gemini",
+   "id": "Sadaltager"
   },
   {
-   "name": "elder-v4",
-   "id": "fkqevZRU7Xj52dY1CTkq",
-   "model": "eleven_v4",
-   "seed": 20261219,
-   "video": "yarmouk-elder",
-   "stability": 0.35
-  },
-  {
-   "name": "vahan-v4",
-   "id": "rPNcQ53R703tTmtue1AT",
-   "model": "eleven_v4",
-   "seed": 20261219,
-   "video": "yarmouk-vahan",
-   "stability": 0.35
-  },
-  {
-   "name": "george-v4",
-   "id": "QRq5hPRAKf5ZhSlTBH6r",
-   "model": "eleven_v4",
-   "seed": 20261219,
-   "video": "yarmouk-george",
-   "stability": 0.35
-  },
-  {
-   "name": "envoy-v4",
-   "id": "G1HOkzin3NMwRHSq60UI",
-   "model": "eleven_v4",
-   "seed": 20261219,
-   "video": "yarmouk-envoy",
-   "stability": 0.35
+   "name": "google-puck",
+   "engine": "gemini",
+   "id": "Puck"
   }
  ]
 }

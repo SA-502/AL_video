@@ -1,0 +1,66 @@
+{
+  "mode": "recording",
+  "durationMs": 4280,
+  "words": [
+    {
+      "text": "تبي",
+      "startMs": 0,
+      "endMs": 20
+    },
+    {
+      "text": "تركب",
+      "startMs": 80,
+      "endMs": 400
+    },
+    {
+      "text": "ألواح",
+      "startMs": 400,
+      "endMs": 640
+    },
+    {
+      "text": "شمسية",
+      "startMs": 640,
+      "endMs": 880
+    },
+    {
+      "text": "على",
+      "startMs": 880,
+      "endMs": 1020
+    },
+    {
+      "text": "سطحك؟",
+      "startMs": 1020,
+      "endMs": 1560
+    },
+    {
+      "text": "النظام",
+      "startMs": 1560,
+      "endMs": 2260
+    },
+    {
+      "text": "في",
+      "startMs": 2260,
+      "endMs": 2340
+    },
+    {
+      "text": "السعودية",
+      "startMs": 2340,
+      "endMs": 2700
+    },
+    {
+      "text": "تغير…",
+      "startMs": 2700,
+      "endMs": 3140
+    },
+    {
+      "text": "وصار",
+      "startMs": 3140,
+      "endMs": 3800
+    },
+    {
+      "text": "أسهل.",
+      "startMs": 3800,
+      "endMs": 4220
+    }
+  ]
+}
