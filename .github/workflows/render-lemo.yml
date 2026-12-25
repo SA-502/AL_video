@@ -78,7 +78,7 @@ jobs:
       - name: Narration track and film timing (from the voice take)
         run: |
           bash lemo/tools/ci-setup.sh ffmpeg
-          pip install -q numpy soundfile
+          pip install -q numpy soundfile scipy
           python lemo/${{ steps.req.outputs.film }}/prep_voice.py . "${{ steps.req.outputs.video }}" "${{ steps.req.outputs.take }}"
       - id: split
         env: { M: "${{ steps.req.outputs.m }}", P: "${{ steps.req.outputs.p }}", SEC: "${{ steps.req.outputs.sec }}" }
