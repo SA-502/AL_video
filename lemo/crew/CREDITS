@@ -1,0 +1,5 @@
+القبطان وفريقه (lemo-crew) — third-party material
+Engine code: Lemo-Opuscar by Lemomo (LemoLab), https://github.com/lemomo-ai/lemo-opuscar — post.js adapted from styles/tilt-shift/demo (MIT); core/ tools (MIT), unmodified.
+Style idea: "Exploded Teardown" studio macro. All models and textures are procedural and made for this film.
+3D library: three.js (MIT). Fonts: Cairo and JetBrains Mono (SIL Open Font License 1.1), licences in fonts/.
+Music: none (the owner's rule: sound effects only; all effects are synthesised in mix.py). Voices: Google Gemini TTS under the owner's Google AI Studio key; one voice per character, listed in cast.json.
