@@ -1,73 +1,7 @@
 {
-  "task": "voice-test",
+  "task": "asr-check",
   "video": "lemo-crew",
   "voices": [
-    {
-      "name": "esp-a",
-      "engine": "gemini",
-      "id": "Sadaltager",
-      "speaker": "esp"
-    },
-    {
-      "name": "esp-b",
-      "engine": "gemini",
-      "id": "Orus",
-      "speaker": "esp"
-    },
-    {
-      "name": "eye-a",
-      "engine": "gemini",
-      "id": "Puck",
-      "speaker": "eye"
-    },
-    {
-      "name": "eye-b",
-      "engine": "gemini",
-      "id": "Sadachbia",
-      "speaker": "eye"
-    },
-    {
-      "name": "gate-a",
-      "engine": "gemini",
-      "id": "Charon",
-      "speaker": "gate"
-    },
-    {
-      "name": "gate-b",
-      "engine": "gemini",
-      "id": "Schedar",
-      "speaker": "gate"
-    },
-    {
-      "name": "rly-a",
-      "engine": "gemini",
-      "id": "Algenib",
-      "speaker": "rly"
-    },
-    {
-      "name": "rly-b",
-      "engine": "gemini",
-      "id": "voice_c9t9lx9xzusp",
-      "speaker": "rly"
-    },
-    {
-      "name": "rly-c",
-      "engine": "gemini",
-      "id": "Fenrir",
-      "speaker": "rly"
-    },
-    {
-      "name": "cap-a",
-      "engine": "gemini",
-      "id": "Zubenelgenubi",
-      "speaker": "cap"
-    },
-    {
-      "name": "cap-b",
-      "engine": "gemini",
-      "id": "Fenrir",
-      "speaker": "cap"
-    },
     {
       "name": "fuse-a",
       "engine": "gemini",
@@ -75,10 +9,13 @@
       "speaker": "fuse"
     },
     {
-      "name": "fuse-b",
+      "name": "fuse-c",
       "engine": "gemini",
-      "id": "Charon",
+      "id": "Alnilam",
       "speaker": "fuse"
     }
+  ],
+  "takes": [
+    "cast"
   ]
 }

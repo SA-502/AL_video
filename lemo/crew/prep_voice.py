@@ -29,8 +29,10 @@ GAP.update(CAST.get('gap', {}))
 rng = np.random.default_rng(7)
 
 
-def decode(path, tempo):
-    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', path, '-filter:a', f'atempo={tempo}', '-f', 'f32le', '-ac', '1', '-ar', str(SR), '-'], capture_output=True, check=True).stdout
+def decode(path, tempo, pitch=0):
+    """pitch in semitones moves the whole voice, body size included (a bigger or a smaller person); the speed stays."""
+    r = 2 ** (pitch / 12); shift = f'aresample={SR},asetrate={round(SR * r)},aresample={SR},' if pitch else ''; tempo /= r
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', path, '-filter:a', f'{shift}atempo={tempo:.5f}', '-f', 'f32le', '-ac', '1', '-ar', str(SR), '-'], capture_output=True, check=True).stdout
     return np.frombuffer(raw, dtype=np.float32).copy()
 
 
@@ -50,7 +52,7 @@ def level(x):
 clips = []
 for sc in script['scenes']:
     who = sc['speaker']; tk = PATCH.get(sc['id'], CAST['take'][who]); vdir = os.path.join(root, 'public/voiceover', video, tk); tempo = CAST.get('tempo_line', {}).get(sc['id'], TEMPO.get(who, 1.0))
-    a = decode(os.path.join(vdir, sc['id'] + '.mp3'), tempo); meta = json.load(open(os.path.join(vdir, sc['id'] + '.json'), encoding='utf-8'))
+    a = decode(os.path.join(vdir, sc['id'] + '.mp3'), tempo, CAST.get('pitch', {}).get(who, 0)); meta = json.load(open(os.path.join(vdir, sc['id'] + '.json'), encoding='utf-8'))
     words = [[w['text'], w['startMs'] / 1000 / tempo, w['endMs'] / 1000 / tempo] for w in meta['words']]
     # shorten the silences inside the line, found in the sound itself (the recogniser's edges are too loose for short shouts)
     q = int(.01 * SR); en = np.sqrt(np.mean(a[:len(a) // q * q].reshape(-1, q) ** 2, axis=1)); thr = max(.004, en.max() * .02); on = np.where(en > thr)[0]

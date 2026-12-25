@@ -1,0 +1,23 @@
+{
+ "take": {
+  "esp": "esp-b",
+  "eye": "eye-b",
+  "gate": "gate-a",
+  "rly": "rly-a",
+  "cap": "cap-b",
+  "fuse": "fuse-a"
+ },
+ "google_voice": {
+  "esp": "Orus",
+  "eye": "Sadachbia",
+  "gate": "Charon",
+  "rly": "Algenib",
+  "cap": "Fenrir",
+  "fuse": "voice_m2wtv4hbzpvt"
+ },
+ "pitch": {
+  "rly": -1,
+  "cap": 1.5
+ },
+ "tempo": {}
+}
