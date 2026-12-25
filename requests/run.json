@@ -1,5 +1,5 @@
 {
-  "task": "asr-check",
+  "task": "voice-test",
   "video": "lemo-crew",
   "voices": [
     {
@@ -13,9 +13,12 @@
       "engine": "gemini",
       "id": "Alnilam",
       "speaker": "fuse"
+    },
+    {
+      "name": "rly-d",
+      "engine": "gemini",
+      "id": "Algenib",
+      "speaker": "rly"
     }
-  ],
-  "takes": [
-    "cast"
   ]
 }
