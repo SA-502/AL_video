@@ -1,0 +1,31 @@
+{
+  "mode": "recording",
+  "durationMs": 2380,
+  "words": [
+    {
+      "text": "خذ",
+      "startMs": 0,
+      "endMs": 620
+    },
+    {
+      "text": "يا",
+      "startMs": 620,
+      "endMs": 760
+    },
+    {
+      "text": "كابتن!",
+      "startMs": 760,
+      "endMs": 1360
+    },
+    {
+      "text": "كله",
+      "startMs": 1360,
+      "endMs": 1940
+    },
+    {
+      "text": "لك!",
+      "startMs": 1940,
+      "endMs": 2320
+    }
+  ]
+}

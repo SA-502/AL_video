@@ -1,0 +1,16 @@
+{
+  "mode": "recording",
+  "durationMs": 1500,
+  "words": [
+    {
+      "text": "ومن",
+      "startMs": 0,
+      "endMs": 700
+    },
+    {
+      "text": "حضرتك؟",
+      "startMs": 700,
+      "endMs": 1440
+    }
+  ]
+}

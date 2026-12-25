@@ -1,0 +1,31 @@
+{
+  "mode": "recording",
+  "durationMs": 2350,
+  "words": [
+    {
+      "text": "مثل",
+      "startMs": 0,
+      "endMs": 820
+    },
+    {
+      "text": "اللي",
+      "startMs": 820,
+      "endMs": 960
+    },
+    {
+      "text": "قبله،",
+      "startMs": 960,
+      "endMs": 1340
+    },
+    {
+      "text": "ما",
+      "startMs": 1340,
+      "endMs": 1600
+    },
+    {
+      "text": "يتكلم.",
+      "startMs": 1600,
+      "endMs": 2290
+    }
+  ]
+}

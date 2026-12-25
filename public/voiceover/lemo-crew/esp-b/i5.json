@@ -1,0 +1,21 @@
+{
+  "mode": "recording",
+  "durationMs": 1590,
+  "words": [
+    {
+      "text": "إلا",
+      "startMs": 0,
+      "endMs": 910
+    },
+    {
+      "text": "وقت",
+      "startMs": 910,
+      "endMs": 1170
+    },
+    {
+      "text": "الشدة.",
+      "startMs": 1170,
+      "endMs": 1530
+    }
+  ]
+}

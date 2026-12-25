@@ -1,0 +1,31 @@
+{
+  "mode": "recording",
+  "durationMs": 2730,
+  "words": [
+    {
+      "text": "شفطت",
+      "startMs": 0,
+      "endMs": 1230
+    },
+    {
+      "text": "الكهرب",
+      "startMs": 1230,
+      "endMs": 1610
+    },
+    {
+      "text": "كلها",
+      "startMs": 1610,
+      "endMs": 1950
+    },
+    {
+      "text": "مرة",
+      "startMs": 1950,
+      "endMs": 2270
+    },
+    {
+      "text": "وحدة.",
+      "startMs": 2270,
+      "endMs": 2670
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "mode": "recording",
+  "durationMs": 3490,
+  "words": [
+    {
+      "text": "معي.",
+      "startMs": 0,
+      "endMs": 590
+    },
+    {
+      "text": "كل",
+      "startMs": 790,
+      "endMs": 1430
+    },
+    {
+      "text": "ما",
+      "startMs": 1430,
+      "endMs": 1630
+    },
+    {
+      "text": "هبطت",
+      "startMs": 1630,
+      "endMs": 1990
+    },
+    {
+      "text": "الكهرب،",
+      "startMs": 1990,
+      "endMs": 2490
+    },
+    {
+      "text": "أسندك",
+      "startMs": 2490,
+      "endMs": 3170
+    },
+    {
+      "text": "أنا.",
+      "startMs": 3170,
+      "endMs": 3430
+    }
+  ]
+}

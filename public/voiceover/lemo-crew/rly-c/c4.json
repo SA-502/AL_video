@@ -1,0 +1,31 @@
+{
+  "mode": "recording",
+  "durationMs": 2550,
+  "words": [
+    {
+      "text": "اللي",
+      "startMs": 70,
+      "endMs": 1270
+    },
+    {
+      "text": "عندك",
+      "startMs": 1270,
+      "endMs": 1610
+    },
+    {
+      "text": "ما",
+      "startMs": 1610,
+      "endMs": 1710
+    },
+    {
+      "text": "يحرك",
+      "startMs": 1710,
+      "endMs": 2050
+    },
+    {
+      "text": "نملة!",
+      "startMs": 2050,
+      "endMs": 2490
+    }
+  ]
+}

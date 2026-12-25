@@ -1,0 +1,26 @@
+{
+  "mode": "recording",
+  "durationMs": 2340,
+  "words": [
+    {
+      "text": "قلت",
+      "startMs": 0,
+      "endMs": 710
+    },
+    {
+      "text": "لكم!",
+      "startMs": 710,
+      "endMs": 1070
+    },
+    {
+      "text": "محد",
+      "startMs": 1070,
+      "endMs": 1510
+    },
+    {
+      "text": "يوقفني!",
+      "startMs": 1790,
+      "endMs": 2280
+    }
+  ]
+}

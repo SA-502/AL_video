@@ -1,0 +1,66 @@
+{
+  "mode": "recording",
+  "durationMs": 6340,
+  "words": [
+    {
+      "text": "المكثف!",
+      "startMs": 70,
+      "endMs": 710
+    },
+    {
+      "text": "أخبي",
+      "startMs": 1030,
+      "endMs": 1670
+    },
+    {
+      "text": "كهرب",
+      "startMs": 1670,
+      "endMs": 2030
+    },
+    {
+      "text": "للوقت",
+      "startMs": 2030,
+      "endMs": 2490
+    },
+    {
+      "text": "الصعب!",
+      "startMs": 2490,
+      "endMs": 2830
+    },
+    {
+      "text": "أنت،",
+      "startMs": 3010,
+      "endMs": 3650
+    },
+    {
+      "text": "إيه",
+      "startMs": 3750,
+      "endMs": 4250
+    },
+    {
+      "text": "أنت",
+      "startMs": 4250,
+      "endMs": 4430
+    },
+    {
+      "text": "اللي",
+      "startMs": 4430,
+      "endMs": 4570
+    },
+    {
+      "text": "تتفرج،",
+      "startMs": 4570,
+      "endMs": 4990
+    },
+    {
+      "text": "شبكني",
+      "startMs": 5350,
+      "endMs": 5990
+    },
+    {
+      "text": "بسرعة!",
+      "startMs": 5990,
+      "endMs": 6280
+    }
+  ]
+}

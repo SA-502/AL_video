@@ -1,0 +1,21 @@
+{
+  "mode": "recording",
+  "durationMs": 1960,
+  "words": [
+    {
+      "text": "ليش",
+      "startMs": 0,
+      "endMs": 920
+    },
+    {
+      "text": "ما",
+      "startMs": 920,
+      "endMs": 1100
+    },
+    {
+      "text": "يتكلم؟",
+      "startMs": 1100,
+      "endMs": 1900
+    }
+  ]
+}

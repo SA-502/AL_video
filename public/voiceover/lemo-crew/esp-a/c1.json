@@ -1,0 +1,21 @@
+{
+  "mode": "recording",
+  "durationMs": 1940,
+  "words": [
+    {
+      "text": "ريليه!",
+      "startMs": 0,
+      "endMs": 740
+    },
+    {
+      "text": "شغل",
+      "startMs": 740,
+      "endMs": 1440
+    },
+    {
+      "text": "الدينمو!",
+      "startMs": 1440,
+      "endMs": 1880
+    }
+  ]
+}

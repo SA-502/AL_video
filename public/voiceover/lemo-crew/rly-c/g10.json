@@ -1,0 +1,16 @@
+{
+  "mode": "recording",
+  "durationMs": 1360,
+  "words": [
+    {
+      "text": "شدوا",
+      "startMs": 0,
+      "endMs": 840
+    },
+    {
+      "text": "حيلكم!",
+      "startMs": 840,
+      "endMs": 1300
+    }
+  ]
+}

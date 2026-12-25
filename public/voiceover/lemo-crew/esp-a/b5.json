@@ -1,0 +1,16 @@
+{
+  "mode": "recording",
+  "durationMs": 1170,
+  "words": [
+    {
+      "text": "وهذاك",
+      "startMs": 0,
+      "endMs": 630
+    },
+    {
+      "text": "الفيوز.",
+      "startMs": 630,
+      "endMs": 1110
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "mode": "recording",
+  "durationMs": 3440,
+  "words": [
+    {
+      "text": "يدي",
+      "startMs": 0,
+      "endMs": 1250
+    },
+    {
+      "text": "فكت!",
+      "startMs": 1250,
+      "endMs": 1730
+    },
+    {
+      "text": "أنا",
+      "startMs": 1730,
+      "endMs": 2650
+    },
+    {
+      "text": "جاهز!",
+      "startMs": 2650,
+      "endMs": 3380
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "mode": "recording",
+  "durationMs": 1920,
+  "words": [
+    {
+      "text": "كلنا",
+      "startMs": 0,
+      "endMs": 650
+    },
+    {
+      "text": "سوا!",
+      "startMs": 650,
+      "endMs": 910
+    },
+    {
+      "text": "حساس؟",
+      "startMs": 910,
+      "endMs": 1860
+    }
+  ]
+}

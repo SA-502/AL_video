@@ -1,0 +1,36 @@
+{
+  "mode": "recording",
+  "durationMs": 3860,
+  "words": [
+    {
+      "text": "لصقت!",
+      "startMs": 0,
+      "endMs": 1140
+    },
+    {
+      "text": "يدي",
+      "startMs": 1140,
+      "endMs": 1960
+    },
+    {
+      "text": "لصقت!",
+      "startMs": 1960,
+      "endMs": 2400
+    },
+    {
+      "text": "ما",
+      "startMs": 2400,
+      "endMs": 3020
+    },
+    {
+      "text": "أقدر",
+      "startMs": 3020,
+      "endMs": 3240
+    },
+    {
+      "text": "أوقفه!",
+      "startMs": 3240,
+      "endMs": 3800
+    }
+  ]
+}

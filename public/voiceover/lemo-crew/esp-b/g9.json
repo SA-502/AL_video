@@ -1,0 +1,16 @@
+{
+  "mode": "recording",
+  "durationMs": 1880,
+  "words": [
+    {
+      "text": "ريليه!",
+      "startMs": 0,
+      "endMs": 1120
+    },
+    {
+      "text": "الحين!",
+      "startMs": 1120,
+      "endMs": 1820
+    }
+  ]
+}

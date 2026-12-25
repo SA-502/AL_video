@@ -1,0 +1,56 @@
+{
+  "mode": "recording",
+  "durationMs": 3990,
+  "words": [
+    {
+      "text": "لا",
+      "startMs": 0,
+      "endMs": 930
+    },
+    {
+      "text": "لا",
+      "startMs": 930,
+      "endMs": 1050
+    },
+    {
+      "text": "لا.",
+      "startMs": 1050,
+      "endMs": 1230
+    },
+    {
+      "text": "كابتن،",
+      "startMs": 1230,
+      "endMs": 2090
+    },
+    {
+      "text": "فيه",
+      "startMs": 2090,
+      "endMs": 2770
+    },
+    {
+      "text": "موية",
+      "startMs": 2770,
+      "endMs": 2950
+    },
+    {
+      "text": "تنقط",
+      "startMs": 2950,
+      "endMs": 3190
+    },
+    {
+      "text": "على",
+      "startMs": 3190,
+      "endMs": 3310
+    },
+    {
+      "text": "سلك",
+      "startMs": 3310,
+      "endMs": 3550
+    },
+    {
+      "text": "الدينمو!",
+      "startMs": 3550,
+      "endMs": 3930
+    }
+  ]
+}

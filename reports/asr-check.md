@@ -1,137 +1,175 @@
-# Pronunciation check (Whisper large-v3): lemo-tank2
+# Pronunciation check (Whisper large-v3): lemo-crew
 
 Each row is a place where the recogniser heard something different from the script.
 Diacritics and alef/ya/ta-marbuta spellings are ignored. **REAL** = a consonant changed (a word said wrong).
 cosmetic = same letters once spaces, alef, hamza and number spelling are ignored (not a pronunciation error).
 Whisper cannot hear a missing shadda: the owner's ear is the final check for shadda.
 
-## talk-a
+## esp-a
 
-**REAL errors: 54** (target 0) · all differences: 80 · word error rate: 11.1% · script words: 720
+**REAL errors: 11** (target 0) · all differences: 11 · word error rate: 11.8% · script words: 93
 
-Jeem (ج) words heard with ج: **38/38**
-
-| time | script | heard | kind |
-|---|---|---|---|
-| 0:45.0 | هذي | هذه | **REAL** |
-| 1:14.3 | كذا | كده | **REAL** |
-| 1:16.6 | ياخذ | ياخد | **REAL** |
-| 1:23.6 | وهذي الصغيره | وهذه صغيره | **REAL** |
-| 2:00.8 | رواق | رواك | **REAL** |
-| 2:15.9 | المويه | الموايا | **REAL** |
-| 2:45.5 | قوته | قوه | **REAL** |
-| 2:49.5 | لنمله دفي | للنمله دف في | **REAL** |
-| 2:54.6 | الزر | زر | **REAL** |
-| 2:56.5 | ريليه | ريلي | **REAL** |
-| 3:05.5 | تكه مكيفك | التكه تمكيفك | **REAL** |
-| 3:12.0 | الترانزستور | ترانزيستور | **REAL** |
-| 3:13.7 | يهمس | يحمس | **REAL** |
-| 3:16.8 | طفي | طف | **REAL** |
-| 3:19.7 | فالدايود | فالدايوت | **REAL** |
-| 3:34.5 | وش | وانت | **REAL** |
-| 3:45.1 | المويه | الموايا | **REAL** |
-| 3:46.5 | عشرين بالميه | 20 | **REAL** |
-| 4:29.0 | لوحه | لعحه | **REAL** |
-| 4:30.5 | غطا | غطي | **REAL** |
-| 4:38.9 | القطعه | القطع | **REAL** |
-| 4:41.2 | بينهم | بينه | **REAL** |
-| 4:43.5 | القطعه | القطع | **REAL** |
-| 4:51.1 | القصدير | القصطير | **REAL** |
-| 4:56.3 | ممحاه غلطت | ممحا غلط | **REAL** |
-| 4:58.9 | القصدير | القصطير | **REAL** |
-| 5:02.0 | عن | علي | **REAL** |
-| 5:05.2 | الملتيميتر فيه شي متلامس بالغلط | المالتيميتر في شيء متلاء مسمي الغلط | **REAL** |
-| 5:10.9 | — | والمرحله الاخيره كيف اطور هالاختراع | **REAL** |
-| 5:18.3 | طلبوا | طبوا | **REAL** |
-| 5:21.3 | نقطه نقطه | نكته نكته | **REAL** |
-| 5:36.8 | اللحامات | الحامات | **REAL** |
-| 5:39.8 | ابر | يبر | **REAL** |
-| 5:49.3 | فيه | في | **REAL** |
-| 6:13.6 | فتحناه شفه | فتحنا شوفها | **REAL** |
-| 6:16.4 | ياكل | يعكل | **REAL** |
-| 6:21.0 | عاد | عادي | **REAL** |
-| 0:10.3 | والدينمو | والدينامو | cosmetic |
-| 0:12.5 | له | لها | cosmetic |
-| 0:13.5 | محد | ما حد | cosmetic |
-| 0:19.0 | لحاله | الحاله | cosmetic |
-| 0:24.8 | تشيل هم | تشيلهم | cosmetic |
-| 1:21.6 | زيه | زيها | cosmetic |
-| 3:02.2 | الدينمو | الدينامو | cosmetic |
-| 3:08.1 | نفسه | نفسها | cosmetic |
-| 3:30.6 | نشغله | نشغلها | cosmetic |
-| 3:41.7 | اقراها | اقرها | cosmetic |
-| 3:47.8 | الدينمو | الدينامو | cosmetic |
-| 3:49.7 | طفه | طفها | cosmetic |
-| 3:54.6 | له | لها | cosmetic |
-| 3:56.1 | ذاكرته | ذاكرتها | cosmetic |
-| 4:19.3 | شكله | شكلها | cosmetic |
-| 4:23.4 | شي | شيء | cosmetic |
-| 4:25.2 | ما نمد | من مد | cosmetic |
-| 4:47.9 | الفلكس | الفلاكس | cosmetic |
-| 5:18.9 | عشره | 10 | cosmetic |
-| 5:25.5 | وحده | واحده | cosmetic |
-| 5:52.9 | وجواه | وجواها | cosmetic |
-| 6:22.8 | نفس هالثلاث | نفسها الثلاث | cosmetic |
-
-## talk-b
-
-**REAL errors: 59** (target 0) · all differences: 70 · word error rate: 9.7% · script words: 720
-
-Jeem (ج) words heard with ج: **38/38**
+Jeem (ج) words heard with ج: **3/3**
 
 | time | script | heard | kind |
 |---|---|---|---|
-| 0:00.0 | تخيل | تغيير | **REAL** |
-| 0:12.3 | محد شغلها | ما حتشغلها | **REAL** |
-| 0:21.1 | جوا شكله يخوف | جوه بشكله الخوف | **REAL** |
-| 0:23.2 | تشيل هم بنبنيه | تشيلهم من يمنيه | **REAL** |
-| 0:28.4 | خلنا | خلينا | **REAL** |
-| 0:42.0 | هذي شريحه | هذه الشريحه | **REAL** |
-| 0:55.2 | احترق | احترك | **REAL** |
-| 1:02.8 | بهدوء | هدوء | **REAL** |
-| 1:10.1 | عشان كذا | هشان كده | **REAL** |
-| 1:12.5 | قطعه | قطع | **REAL** |
-| 1:13.9 | ياخذ | ياخد | **REAL** |
-| 1:21.3 | وهذي | وهذه | **REAL** |
-| 1:26.0 | وصحي | وصح | **REAL** |
-| 1:56.4 | يتعبي | يتعب | **REAL** |
-| 2:12.1 | تضيق | ضيق | **REAL** |
-| 2:37.4 | قوته | قوه | **REAL** |
-| 2:41.5 | دفي | دف | **REAL** |
-| 2:46.1 | الزر | زر | **REAL** |
-| 2:47.2 | الزر | زر | **REAL** |
-| 2:47.8 | ريليه | ريلي | **REAL** |
-| 2:49.4 | يجيه | يجي | **REAL** |
-| 2:58.8 | علي المخ | للمخ | **REAL** |
-| 3:01.5 | الترانزستور | الترانزيستور | **REAL** |
-| 3:05.8 | طفي | طف | **REAL** |
-| 3:24.1 | نقول له | نقوله | **REAL** |
-| 3:27.9 | تري هي | تراهي | **REAL** |
-| 3:28.6 | تعليمات | التعليمات | **REAL** |
-| 3:33.8 | عشرين بالميه | 20 | **REAL** |
-| 3:36.6 | تسعين | 90 | **REAL** |
-| 3:41.1 | له | لو | **REAL** |
-| 3:57.0 | البواب | البواهب | **REAL** |
-| 4:14.7 | غطا | غطي | **REAL** |
-| 4:21.5 | تسخن | تسخر | **REAL** |
-| 4:35.2 | لان | لانه | **REAL** |
-| 4:38.6 | ممحاه غلطت | ممحي غلط | **REAL** |
-| 4:41.2 | والمروحه | والمروهه | **REAL** |
-| 4:46.4 | الملتيميتر فيه | المولتيميتر في | **REAL** |
-| 4:49.7 | توكل علي | توكر | **REAL** |
-| 4:55.7 | عشره | عشر | **REAL** |
-| 5:28.5 | فيه | في | **REAL** |
-| 5:33.3 | فيوز | فيوس | **REAL** |
-| 5:34.7 | بالعمد | بالعمت | **REAL** |
-| 5:54.8 | فتحناه شفه | افتحنا شوفوا | **REAL** |
-| 6:02.2 | عاد | عادي | **REAL** |
-| 0:09.1 | والدينمو المضخه | والدينامو المضاخه | cosmetic |
-| 2:38.9 | والدينمو | والدينامو | cosmetic |
-| 2:52.7 | الدينمو | الدينامو | cosmetic |
-| 3:08.7 | فالدايود | فالديود | cosmetic |
-| 3:35.3 | الدينمو | الدينامو | cosmetic |
-| 3:37.9 | خلاص | خلص | cosmetic |
-| 4:07.0 | وحده | واحده | cosmetic |
-| 4:31.2 | الفلكس ينظف | الفلاكسي نظف | cosmetic |
-| 5:15.5 | اللحامات | اللحمات | cosmetic |
+| 0:04.6 | خلك | خلي | **REAL** |
+| 0:05.6 | بنحتاج | نحتاج | **REAL** |
+| 0:13.6 | ريليه شغل الدينمو | ريلي شغلي الدينامو | **REAL** |
+| 0:31.4 | يضيع | يضي | **REAL** |
+| 0:40.5 | ريليه | ريلي | **REAL** |
+| 0:45.5 | ومحد دري | ومحدره | **REAL** |
+| 0:47.5 | شغلنا | الشغل انا | **REAL** |
+
+## esp-b
+
+**REAL errors: 2** (target 0) · all differences: 5 · word error rate: 5.4% · script words: 93
+
+Jeem (ج) words heard with ج: **3/3**
+
+| time | script | heard | kind |
+|---|---|---|---|
+| 0:54.2 | ومحد دري | وما حدر | **REAL** |
+| 0:16.9 | الدينمو | الدينامو | cosmetic |
+| 0:21.9 | الكهرب | الكهرباء | cosmetic |
+| 0:37.1 | راح | رح | cosmetic |
+
+## eye-a
+
+**REAL errors: 8** (target 0) · all differences: 10 · word error rate: 17.2% · script words: 58
+
+Jeem (ج) words heard with ج: **0/0**
+
+| time | script | heard | kind |
+|---|---|---|---|
+| 0:01.3 | المويه | الماء | **REAL** |
+| 0:07.7 | اراقب المويه | ارقب الماء | **REAL** |
+| 0:16.4 | سبعه | سبع | **REAL** |
+| 0:21.2 | فيه مويه | في ماء | **REAL** |
+| 0:31.4 | دقوا | تقو | **REAL** |
+| 0:35.4 | بثلاث | ثلاث | **REAL** |
+| 0:13.6 | احد | حد | cosmetic |
+| 0:22.7 | الدينمو | الدينامو | cosmetic |
+
+## eye-b
+
+**REAL errors: 5** (target 0) · all differences: 6 · word error rate: 10.3% · script words: 58
+
+Jeem (ج) words heard with ج: **0/0**
+
+| time | script | heard | kind |
+|---|---|---|---|
+| 0:01.2 | خمسه بالميه | 5 | **REAL** |
+| 0:16.1 | فيه | في | **REAL** |
+| 0:18.9 | نص | نصف | **REAL** |
+| 0:25.5 | الضيوف | ضيوفه | **REAL** |
+| 0:10.6 | احد | حد | cosmetic |
+
+## gate-a
+
+**REAL errors: 4** (target 0) · all differences: 5 · word error rate: 13.9% · script words: 36
+
+Jeem (ج) words heard with ج: **0/0**
+
+| time | script | heard | kind |
+|---|---|---|---|
+| 0:00.0 | الترانزستور | الترانزيستور | **REAL** |
+| 0:05.3 | احم نسيتوا | نسيت | **REAL** |
+| 0:23.9 | امرك | عمرك | **REAL** |
+| 0:15.2 | وحده | واحده | cosmetic |
+
+## gate-b
+
+**REAL errors: 4** (target 0) · all differences: 7 · word error rate: 19.4% · script words: 36
+
+Jeem (ج) words heard with ج: **0/0**
+
+| time | script | heard | kind |
+|---|---|---|---|
+| 0:00.0 | الترانزستور | اترانزيستر | **REAL** |
+| 0:07.0 | احم نسيتوا | نسيت | **REAL** |
+| 0:22.0 | فتحت | غتحت | **REAL** |
+| 0:11.2 | له | لها | cosmetic |
+| 0:15.8 | وحده | واحده | cosmetic |
+| 0:21.6 | يده | يدها | cosmetic |
+
+## rly-a
+
+**REAL errors: 4** (target 0) · all differences: 8 · word error rate: 11.6% · script words: 69
+
+Jeem (ج) words heard with ج: **2/2**
+
+| time | script | heard | kind |
+|---|---|---|---|
+| 0:00.3 | الريليه | الريلي | **REAL** |
+| 0:22.5 | وهذي | وهذه | **REAL** |
+| 0:27.8 | لصقت | لسقت | **REAL** |
+| 0:29.7 | لصقت | لسقت | **REAL** |
+| 0:03.8 | الدينمو | الدينامو | cosmetic |
+| 0:21.3 | الدينمو | الدينامو | cosmetic |
+| 0:26.6 | محد | ما حد | cosmetic |
+
+## rly-b
+
+**REAL errors: 7** (target 0) · all differences: 16 · word error rate: 23.2% · script words: 69
+
+Jeem (ج) words heard with ج: **2/2**
+
+| time | script | heard | kind |
+|---|---|---|---|
+| 0:00.4 | الريليه | ريليه | **REAL** |
+| 0:03.3 | يشغل الدينمو | شغل الدينامو | **REAL** |
+| 0:28.0 | شده | الشده | **REAL** |
+| 0:36.6 | حي احترق هو | اعي احترقه | **REAL** |
+| 0:06.0 | ما يتكلم | مايتكلم | cosmetic |
+| 0:09.7 | ما وصلني | ماوصلني | cosmetic |
+| 0:13.3 | ما يحرك | مايحرك | cosmetic |
+| 0:24.9 | الدينمو | الدينامو | cosmetic |
+| 0:30.5 | محد | ما حد | cosmetic |
+
+## rly-c
+
+**REAL errors: 12** (target 0) · all differences: 14 · word error rate: 20.3% · script words: 69
+
+Jeem (ج) words heard with ج: **2/2**
+
+| time | script | heard | kind |
+|---|---|---|---|
+| 0:03.3 | يشغل الدينمو | شغل الدينامو | **REAL** |
+| 0:20.8 | ويدي ارتخت الدينمو | ويد ترتخت الدينامو | **REAL** |
+| 0:23.5 | وهذي | وهذه | **REAL** |
+| 0:28.7 | لصقت | لسكت | **REAL** |
+| 0:30.6 | لصقت | لسكت | **REAL** |
+| 0:34.1 | احترق هو | اعترقه | **REAL** |
+| 0:36.2 | نحترق احنا | نعترق هنا | **REAL** |
+| 0:27.2 | محد | ما حد | cosmetic |
+
+## cap-a
+
+**REAL errors: 4** (target 0) · all differences: 4 · word error rate: 10.8% · script words: 37
+
+Jeem (ج) words heard with ج: **2/2**
+
+| time | script | heard | kind |
+|---|---|---|---|
+| 0:04.1 | كهرب | كارب | **REAL** |
+| 0:13.0 | هبطت الكهرب اسندك | هبضت الكارب اسنتك | **REAL** |
+
+## cap-b
+
+**REAL errors: 2** (target 0) · all differences: 2 · word error rate: 5.4% · script words: 37
+
+Jeem (ج) words heard with ج: **2/2**
+
+| time | script | heard | kind |
+|---|---|---|---|
+| 0:15.5 | مليان وجاهز | مليانه جاهز | **REAL** |
+
+## fuse-a
+
+(no _full.mp3)
+
+## fuse-b
+
+(no _full.mp3)
 

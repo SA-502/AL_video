@@ -1,0 +1,41 @@
+{
+  "mode": "recording",
+  "durationMs": 4720,
+  "words": [
+    {
+      "text": "فتحوا",
+      "startMs": 0,
+      "endMs": 900
+    },
+    {
+      "text": "الحنفية،",
+      "startMs": 900,
+      "endMs": 1480
+    },
+    {
+      "text": "ونزلت",
+      "startMs": 1480,
+      "endMs": 2440
+    },
+    {
+      "text": "الموية،",
+      "startMs": 2440,
+      "endMs": 2840
+    },
+    {
+      "text": "ومحد",
+      "startMs": 2840,
+      "endMs": 3880
+    },
+    {
+      "text": "درى",
+      "startMs": 3880,
+      "endMs": 4340
+    },
+    {
+      "text": "بشي.",
+      "startMs": 4340,
+      "endMs": 4660
+    }
+  ]
+}

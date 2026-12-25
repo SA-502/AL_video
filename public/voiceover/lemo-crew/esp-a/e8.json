@@ -1,0 +1,21 @@
+{
+  "mode": "recording",
+  "durationMs": 1530,
+  "words": [
+    {
+      "text": "كذا",
+      "startMs": 0,
+      "endMs": 650
+    },
+    {
+      "text": "بنحترق",
+      "startMs": 650,
+      "endMs": 1030
+    },
+    {
+      "text": "كلنا!",
+      "startMs": 1030,
+      "endMs": 1470
+    }
+  ]
+}

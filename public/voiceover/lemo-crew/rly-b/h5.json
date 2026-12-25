@@ -1,0 +1,26 @@
+{
+  "mode": "recording",
+  "durationMs": 3860,
+  "words": [
+    {
+      "text": "هذا",
+      "startMs": 0,
+      "endMs": 1040
+    },
+    {
+      "text": "طاقمي!",
+      "startMs": 1040,
+      "endMs": 1900
+    },
+    {
+      "text": "هذا",
+      "startMs": 1900,
+      "endMs": 2720
+    },
+    {
+      "text": "طاقمي!",
+      "startMs": 2720,
+      "endMs": 3800
+    }
+  ]
+}

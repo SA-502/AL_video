@@ -1,0 +1,46 @@
+{
+  "mode": "recording",
+  "durationMs": 4200,
+  "words": [
+    {
+      "text": "وأنا",
+      "startMs": 70,
+      "endMs": 750
+    },
+    {
+      "text": "الحساس!",
+      "startMs": 750,
+      "endMs": 1290
+    },
+    {
+      "text": "أراقب",
+      "startMs": 1290,
+      "endMs": 2130
+    },
+    {
+      "text": "الموية",
+      "startMs": 2130,
+      "endMs": 2370
+    },
+    {
+      "text": "من",
+      "startMs": 2370,
+      "endMs": 2490
+    },
+    {
+      "text": "فوق،",
+      "startMs": 2490,
+      "endMs": 2810
+    },
+    {
+      "text": "وما",
+      "startMs": 2810,
+      "endMs": 3610
+    },
+    {
+      "text": "أرمش!",
+      "startMs": 3610,
+      "endMs": 4140
+    }
+  ]
+}

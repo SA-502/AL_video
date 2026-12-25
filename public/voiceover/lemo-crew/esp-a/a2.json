@@ -1,0 +1,16 @@
+{
+  "mode": "recording",
+  "durationMs": 1660,
+  "words": [
+    {
+      "text": "خمسة؟!",
+      "startMs": 0,
+      "endMs": 500
+    },
+    {
+      "text": "والضيوف؟",
+      "startMs": 500,
+      "endMs": 1600
+    }
+  ]
+}

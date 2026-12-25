@@ -1,0 +1,26 @@
+{
+  "mode": "recording",
+  "durationMs": 2110,
+  "words": [
+    {
+      "text": "يا",
+      "startMs": 0,
+      "endMs": 550
+    },
+    {
+      "text": "جديد!",
+      "startMs": 550,
+      "endMs": 1070
+    },
+    {
+      "text": "وش",
+      "startMs": 1070,
+      "endMs": 1730
+    },
+    {
+      "text": "اسمك؟",
+      "startMs": 1730,
+      "endMs": 2050
+    }
+  ]
+}

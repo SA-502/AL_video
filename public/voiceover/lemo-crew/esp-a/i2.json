@@ -1,0 +1,46 @@
+{
+  "mode": "recording",
+  "durationMs": 3750,
+  "words": [
+    {
+      "text": "وهذا",
+      "startMs": 0,
+      "endMs": 820
+    },
+    {
+      "text": "شغلنا.",
+      "startMs": 820,
+      "endMs": 1060
+    },
+    {
+      "text": "إذا",
+      "startMs": 1180,
+      "endMs": 1860
+    },
+    {
+      "text": "ضبط،",
+      "startMs": 1860,
+      "endMs": 2180
+    },
+    {
+      "text": "ما",
+      "startMs": 2180,
+      "endMs": 2760
+    },
+    {
+      "text": "ينتبه",
+      "startMs": 2760,
+      "endMs": 3140
+    },
+    {
+      "text": "لنا",
+      "startMs": 3140,
+      "endMs": 3340
+    },
+    {
+      "text": "أحد.",
+      "startMs": 3340,
+      "endMs": 3690
+    }
+  ]
+}

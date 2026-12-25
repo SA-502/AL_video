@@ -1,0 +1,31 @@
+{
+  "mode": "recording",
+  "durationMs": 2770,
+  "words": [
+    {
+      "text": "كابتن؟",
+      "startMs": 70,
+      "endMs": 750
+    },
+    {
+      "text": "كابتن!",
+      "startMs": 1010,
+      "endMs": 1690
+    },
+    {
+      "text": "وش",
+      "startMs": 1690,
+      "endMs": 2090
+    },
+    {
+      "text": "سويت",
+      "startMs": 2090,
+      "endMs": 2390
+    },
+    {
+      "text": "أنا؟!",
+      "startMs": 2390,
+      "endMs": 2710
+    }
+  ]
+}

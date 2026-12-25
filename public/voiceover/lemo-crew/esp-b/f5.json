@@ -1,0 +1,76 @@
+{
+  "mode": "recording",
+  "durationMs": 7120,
+  "words": [
+    {
+      "text": "ما",
+      "startMs": 0,
+      "endMs": 740
+    },
+    {
+      "text": "راح",
+      "startMs": 740,
+      "endMs": 980
+    },
+    {
+      "text": "يضيع",
+      "startMs": 980,
+      "endMs": 1140
+    },
+    {
+      "text": "تعبه.",
+      "startMs": 1140,
+      "endMs": 1520
+    },
+    {
+      "text": "أنت،",
+      "startMs": 1520,
+      "endMs": 2320
+    },
+    {
+      "text": "هذا",
+      "startMs": 2320,
+      "endMs": 3000
+    },
+    {
+      "text": "دورك.",
+      "startMs": 3000,
+      "endMs": 3420
+    },
+    {
+      "text": "افصل",
+      "startMs": 3420,
+      "endMs": 4180
+    },
+    {
+      "text": "الكهرب،",
+      "startMs": 4180,
+      "endMs": 4580
+    },
+    {
+      "text": "نشف",
+      "startMs": 4580,
+      "endMs": 5320
+    },
+    {
+      "text": "السلك،",
+      "startMs": 5320,
+      "endMs": 5720
+    },
+    {
+      "text": "وحط",
+      "startMs": 5720,
+      "endMs": 6420
+    },
+    {
+      "text": "فيوز",
+      "startMs": 6420,
+      "endMs": 6640
+    },
+    {
+      "text": "جديد.",
+      "startMs": 6640,
+      "endMs": 7060
+    }
+  ]
+}

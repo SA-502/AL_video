@@ -1,0 +1,16 @@
+{
+  "mode": "recording",
+  "durationMs": 1180,
+  "words": [
+    {
+      "text": "تحت",
+      "startMs": 0,
+      "endMs": 720
+    },
+    {
+      "text": "أمرك.",
+      "startMs": 720,
+      "endMs": 1120
+    }
+  ]
+}

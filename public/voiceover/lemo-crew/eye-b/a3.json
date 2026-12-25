@@ -1,0 +1,31 @@
+{
+  "mode": "recording",
+  "durationMs": 1770,
+  "words": [
+    {
+      "text": "بعد",
+      "startMs": 0,
+      "endMs": 650
+    },
+    {
+      "text": "ثلاث",
+      "startMs": 650,
+      "endMs": 950
+    },
+    {
+      "text": "دقايق",
+      "startMs": 950,
+      "endMs": 1250
+    },
+    {
+      "text": "عند",
+      "startMs": 1250,
+      "endMs": 1370
+    },
+    {
+      "text": "الباب!",
+      "startMs": 1370,
+      "endMs": 1710
+    }
+  ]
+}

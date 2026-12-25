@@ -1,0 +1,26 @@
+{
+  "mode": "recording",
+  "durationMs": 2100,
+  "words": [
+    {
+      "text": "دقوا",
+      "startMs": 0,
+      "endMs": 900
+    },
+    {
+      "text": "الباب!",
+      "startMs": 900,
+      "endMs": 1180
+    },
+    {
+      "text": "الضيوف",
+      "startMs": 1180,
+      "endMs": 1720
+    },
+    {
+      "text": "وصلوا!",
+      "startMs": 1720,
+      "endMs": 2040
+    }
+  ]
+}

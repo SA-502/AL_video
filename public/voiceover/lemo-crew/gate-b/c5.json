@@ -1,0 +1,61 @@
+{
+  "mode": "recording",
+  "durationMs": 5120,
+  "words": [
+    {
+      "text": "أحم.",
+      "startMs": 70,
+      "endMs": 870
+    },
+    {
+      "text": "نسيتوا",
+      "startMs": 70,
+      "endMs": 870
+    },
+    {
+      "text": "البواب؟",
+      "startMs": 870,
+      "endMs": 1470
+    },
+    {
+      "text": "اهمس",
+      "startMs": 2210,
+      "endMs": 2610
+    },
+    {
+      "text": "لي",
+      "startMs": 2610,
+      "endMs": 2650
+    },
+    {
+      "text": "أنت،",
+      "startMs": 2650,
+      "endMs": 2970
+    },
+    {
+      "text": "وأنا",
+      "startMs": 2970,
+      "endMs": 3890
+    },
+    {
+      "text": "أفتح",
+      "startMs": 3890,
+      "endMs": 4190
+    },
+    {
+      "text": "له",
+      "startMs": 4190,
+      "endMs": 4350
+    },
+    {
+      "text": "الباب",
+      "startMs": 4350,
+      "endMs": 4610
+    },
+    {
+      "text": "الكبير.",
+      "startMs": 4610,
+      "endMs": 5060
+    }
+  ]
+}

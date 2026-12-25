@@ -1,0 +1,21 @@
+{
+  "mode": "recording",
+  "durationMs": 1420,
+  "words": [
+    {
+      "text": "عمره",
+      "startMs": 0,
+      "endMs": 760
+    },
+    {
+      "text": "ما",
+      "startMs": 760,
+      "endMs": 820
+    },
+    {
+      "text": "تكلم.",
+      "startMs": 820,
+      "endMs": 1360
+    }
+  ]
+}

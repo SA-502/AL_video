@@ -1,0 +1,31 @@
+{
+  "mode": "recording",
+  "durationMs": 3000,
+  "words": [
+    {
+      "text": "كابتن!",
+      "startMs": 0,
+      "endMs": 320
+    },
+    {
+      "text": "كابتن!",
+      "startMs": 320,
+      "endMs": 1280
+    },
+    {
+      "text": "الموية",
+      "startMs": 1280,
+      "endMs": 2200
+    },
+    {
+      "text": "خمسة",
+      "startMs": 2200,
+      "endMs": 2460
+    },
+    {
+      "text": "بالمية!",
+      "startMs": 2460,
+      "endMs": 2940
+    }
+  ]
+}

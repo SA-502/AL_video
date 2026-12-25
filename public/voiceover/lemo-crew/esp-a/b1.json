@@ -1,0 +1,46 @@
+{
+  "mode": "recording",
+  "durationMs": 4280,
+  "words": [
+    {
+      "text": "أنا",
+      "startMs": 0,
+      "endMs": 580
+    },
+    {
+      "text": "المخ.",
+      "startMs": 580,
+      "endMs": 1040
+    },
+    {
+      "text": "أفكر",
+      "startMs": 1040,
+      "endMs": 2100
+    },
+    {
+      "text": "وأقرر،",
+      "startMs": 2100,
+      "endMs": 2820
+    },
+    {
+      "text": "بس",
+      "startMs": 2820,
+      "endMs": 3460
+    },
+    {
+      "text": "ما",
+      "startMs": 3460,
+      "endMs": 3540
+    },
+    {
+      "text": "عندي",
+      "startMs": 3540,
+      "endMs": 3760
+    },
+    {
+      "text": "عضلات.",
+      "startMs": 3760,
+      "endMs": 4220
+    }
+  ]
+}

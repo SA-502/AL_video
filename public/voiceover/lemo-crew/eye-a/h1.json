@@ -1,0 +1,31 @@
+{
+  "mode": "recording",
+  "durationMs": 4520,
+  "words": [
+    {
+      "text": "تطلع!",
+      "startMs": 0,
+      "endMs": 1030
+    },
+    {
+      "text": "تسعة!",
+      "startMs": 1030,
+      "endMs": 1910
+    },
+    {
+      "text": "عشرة!",
+      "startMs": 1910,
+      "endMs": 3070
+    },
+    {
+      "text": "وصلت",
+      "startMs": 3070,
+      "endMs": 4090
+    },
+    {
+      "text": "الموية!",
+      "startMs": 4090,
+      "endMs": 4460
+    }
+  ]
+}

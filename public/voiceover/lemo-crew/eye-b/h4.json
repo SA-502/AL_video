@@ -1,0 +1,21 @@
+{
+  "mode": "recording",
+  "durationMs": 2180,
+  "words": [
+    {
+      "text": "سبقتهم",
+      "startMs": 0,
+      "endMs": 1340
+    },
+    {
+      "text": "بثلاث",
+      "startMs": 1340,
+      "endMs": 1660
+    },
+    {
+      "text": "ثواني!",
+      "startMs": 1660,
+      "endMs": 2120
+    }
+  ]
+}

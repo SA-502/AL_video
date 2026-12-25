@@ -1,0 +1,36 @@
+{
+  "mode": "recording",
+  "durationMs": 3970,
+  "words": [
+    {
+      "text": "احترق",
+      "startMs": 0,
+      "endMs": 60
+    },
+    {
+      "text": "هو،",
+      "startMs": 0,
+      "endMs": 1620
+    },
+    {
+      "text": "عشان",
+      "startMs": 1620,
+      "endMs": 2700
+    },
+    {
+      "text": "ما",
+      "startMs": 2700,
+      "endMs": 2920
+    },
+    {
+      "text": "نحترق",
+      "startMs": 2920,
+      "endMs": 3520
+    },
+    {
+      "text": "إحنا.",
+      "startMs": 3520,
+      "endMs": 3910
+    }
+  ]
+}

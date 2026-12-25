@@ -1,0 +1,21 @@
+{
+  "mode": "recording",
+  "durationMs": 1390,
+  "words": [
+    {
+      "text": "باقي",
+      "startMs": 70,
+      "endMs": 750
+    },
+    {
+      "text": "نص",
+      "startMs": 750,
+      "endMs": 870
+    },
+    {
+      "text": "دقيقة!",
+      "startMs": 870,
+      "endMs": 1330
+    }
+  ]
+}

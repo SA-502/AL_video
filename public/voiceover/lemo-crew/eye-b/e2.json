@@ -1,0 +1,31 @@
+{
+  "mode": "recording",
+  "durationMs": 3080,
+  "words": [
+    {
+      "text": "تطلع!",
+      "startMs": 0,
+      "endMs": 1020
+    },
+    {
+      "text": "تطلع!",
+      "startMs": 1020,
+      "endMs": 1540
+    },
+    {
+      "text": "سبعة!",
+      "startMs": 1540,
+      "endMs": 1980
+    },
+    {
+      "text": "ثمانية",
+      "startMs": 1980,
+      "endMs": 2620
+    },
+    {
+      "text": "بالمية!",
+      "startMs": 2620,
+      "endMs": 3020
+    }
+  ]
+}

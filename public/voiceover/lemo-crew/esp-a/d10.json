@@ -1,0 +1,16 @@
+{
+  "mode": "recording",
+  "durationMs": 970,
+  "words": [
+    {
+      "text": "أنا",
+      "startMs": 0,
+      "endMs": 550
+    },
+    {
+      "text": "وين؟",
+      "startMs": 550,
+      "endMs": 910
+    }
+  ]
+}

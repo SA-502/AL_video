@@ -1,0 +1,31 @@
+{
+  "mode": "recording",
+  "durationMs": 4030,
+  "words": [
+    {
+      "text": "لحظة.",
+      "startMs": 0,
+      "endMs": 870
+    },
+    {
+      "text": "الكهرب",
+      "startMs": 870,
+      "endMs": 1930
+    },
+    {
+      "text": "تهبط.",
+      "startMs": 1930,
+      "endMs": 2430
+    },
+    {
+      "text": "أنا",
+      "startMs": 2430,
+      "endMs": 3070
+    },
+    {
+      "text": "بطفي.",
+      "startMs": 3070,
+      "endMs": 3970
+    }
+  ]
+}

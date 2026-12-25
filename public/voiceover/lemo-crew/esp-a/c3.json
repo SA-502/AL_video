@@ -1,0 +1,31 @@
+{
+  "mode": "recording",
+  "durationMs": 1660,
+  "words": [
+    {
+      "text": "أرسلت",
+      "startMs": 0,
+      "endMs": 700
+    },
+    {
+      "text": "لك",
+      "startMs": 700,
+      "endMs": 840
+    },
+    {
+      "text": "كل",
+      "startMs": 840,
+      "endMs": 940
+    },
+    {
+      "text": "اللي",
+      "startMs": 940,
+      "endMs": 1060
+    },
+    {
+      "text": "عندي!",
+      "startMs": 1060,
+      "endMs": 1600
+    }
+  ]
+}

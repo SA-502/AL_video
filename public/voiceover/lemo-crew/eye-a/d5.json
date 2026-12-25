@@ -1,0 +1,46 @@
+{
+  "mode": "recording",
+  "durationMs": 3140,
+  "words": [
+    {
+      "text": "باقي",
+      "startMs": 70,
+      "endMs": 750
+    },
+    {
+      "text": "أقل",
+      "startMs": 750,
+      "endMs": 990
+    },
+    {
+      "text": "من",
+      "startMs": 990,
+      "endMs": 1110
+    },
+    {
+      "text": "دقيقتين!",
+      "startMs": 1110,
+      "endMs": 1550
+    },
+    {
+      "text": "لا",
+      "startMs": 1550,
+      "endMs": 2310
+    },
+    {
+      "text": "أحد",
+      "startMs": 2310,
+      "endMs": 2550
+    },
+    {
+      "text": "يطيح",
+      "startMs": 2550,
+      "endMs": 2710
+    },
+    {
+      "text": "الحين!",
+      "startMs": 2710,
+      "endMs": 3080
+    }
+  ]
+}

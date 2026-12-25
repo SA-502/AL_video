@@ -1,0 +1,21 @@
+{
+  "mode": "recording",
+  "durationMs": 1620,
+  "words": [
+    {
+      "text": "من",
+      "startMs": 0,
+      "endMs": 490
+    },
+    {
+      "text": "جديد!",
+      "startMs": 490,
+      "endMs": 890
+    },
+    {
+      "text": "بواب!",
+      "startMs": 890,
+      "endMs": 1560
+    }
+  ]
+}

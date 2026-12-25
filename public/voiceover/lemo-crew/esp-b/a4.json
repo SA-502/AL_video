@@ -1,0 +1,56 @@
+{
+  "mode": "recording",
+  "durationMs": 4910,
+  "words": [
+    {
+      "text": "طاقم!",
+      "startMs": 70,
+      "endMs": 570
+    },
+    {
+      "text": "كل",
+      "startMs": 570,
+      "endMs": 1050
+    },
+    {
+      "text": "واحد",
+      "startMs": 1050,
+      "endMs": 1410
+    },
+    {
+      "text": "على",
+      "startMs": 1410,
+      "endMs": 1510
+    },
+    {
+      "text": "مكانه!",
+      "startMs": 1510,
+      "endMs": 1950
+    },
+    {
+      "text": "وأنت،",
+      "startMs": 1950,
+      "endMs": 2830
+    },
+    {
+      "text": "خلك",
+      "startMs": 2830,
+      "endMs": 3370
+    },
+    {
+      "text": "قريب.",
+      "startMs": 3370,
+      "endMs": 3810
+    },
+    {
+      "text": "بنحتاج",
+      "startMs": 3810,
+      "endMs": 4510
+    },
+    {
+      "text": "يدك.",
+      "startMs": 4510,
+      "endMs": 4850
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "mode": "recording",
+  "durationMs": 2140,
+  "words": [
+    {
+      "text": "تماس!",
+      "startMs": 0,
+      "endMs": 830
+    },
+    {
+      "text": "بواب،",
+      "startMs": 830,
+      "endMs": 1590
+    },
+    {
+      "text": "سكر!",
+      "startMs": 1590,
+      "endMs": 2080
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "mode": "recording",
+  "durationMs": 2730,
+  "words": [
+    {
+      "text": "ويدي",
+      "startMs": 0,
+      "endMs": 660
+    },
+    {
+      "text": "ارتخت!",
+      "startMs": 660,
+      "endMs": 1260
+    },
+    {
+      "text": "الدينمو",
+      "startMs": 1260,
+      "endMs": 2240
+    },
+    {
+      "text": "وقف!",
+      "startMs": 2240,
+      "endMs": 2670
+    }
+  ]
+}

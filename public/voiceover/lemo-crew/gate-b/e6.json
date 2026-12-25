@@ -1,0 +1,31 @@
+{
+  "mode": "recording",
+  "durationMs": 3030,
+  "words": [
+    {
+      "text": "سكرت!",
+      "startMs": 0,
+      "endMs": 1360
+    },
+    {
+      "text": "بس",
+      "startMs": 1360,
+      "endMs": 2100
+    },
+    {
+      "text": "يده",
+      "startMs": 2100,
+      "endMs": 2400
+    },
+    {
+      "text": "ما",
+      "startMs": 2400,
+      "endMs": 2540
+    },
+    {
+      "text": "فتحت!",
+      "startMs": 2540,
+      "endMs": 2970
+    }
+  ]
+}

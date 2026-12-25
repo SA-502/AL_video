@@ -1,0 +1,36 @@
+{
+  "mode": "recording",
+  "durationMs": 2780,
+  "words": [
+    {
+      "text": "هنا!",
+      "startMs": 0,
+      "endMs": 180
+    },
+    {
+      "text": "أنا",
+      "startMs": 340,
+      "endMs": 900
+    },
+    {
+      "text": "هنا!",
+      "startMs": 900,
+      "endMs": 1180
+    },
+    {
+      "text": "على",
+      "startMs": 1400,
+      "endMs": 1760
+    },
+    {
+      "text": "طرف",
+      "startMs": 1760,
+      "endMs": 2060
+    },
+    {
+      "text": "الطاولة!",
+      "startMs": 2060,
+      "endMs": 2720
+    }
+  ]
+}

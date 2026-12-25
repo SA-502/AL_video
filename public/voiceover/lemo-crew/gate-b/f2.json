@@ -1,0 +1,16 @@
+{
+  "mode": "recording",
+  "durationMs": 1390,
+  "words": [
+    {
+      "text": "كلنا",
+      "startMs": 0,
+      "endMs": 990
+    },
+    {
+      "text": "بخير.",
+      "startMs": 990,
+      "endMs": 1330
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "mode": "recording",
+  "durationMs": 5360,
+  "words": [
+    {
+      "text": "الترانزستور.",
+      "startMs": 0,
+      "endMs": 1020
+    },
+    {
+      "text": "بواب",
+      "startMs": 1020,
+      "endMs": 2080
+    },
+    {
+      "text": "الكهرب.",
+      "startMs": 2080,
+      "endMs": 2700
+    },
+    {
+      "text": "ما",
+      "startMs": 2700,
+      "endMs": 3640
+    },
+    {
+      "text": "تمر",
+      "startMs": 3640,
+      "endMs": 4040
+    },
+    {
+      "text": "إلا",
+      "startMs": 4040,
+      "endMs": 4620
+    },
+    {
+      "text": "بإذن.",
+      "startMs": 4620,
+      "endMs": 5300
+    }
+  ]
+}
