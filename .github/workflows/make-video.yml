@@ -136,8 +136,10 @@ jobs:
                 if [ "$(echo "$v" | jq -r '.engine // ""')" = "gemini" ]; then
                   # Google AI Studio voice: one request, then Whisper finds the words and cuts the scenes. No fallback to another voice.
                   pip install --quiet faster-whisper
-                  { node scripts/gemini-tts.mjs "$vid" "$name" --voice "$id" --model "$(echo "$v" | jq -r '.model // "gemini-3.8-flash-tts"')" --style "$(echo "$v" | jq -r '.style // ""')" </dev/null \
-                    && python3 scripts/align-recording.py "$vid" "$name" --refine </dev/null; } || echo "FAILED: $name"
+                  # Optional "speaker": only that character's lines, with the character's style from the script.
+                  who=$(echo "$v" | jq -r '.speaker // ""'); sp=(); [ -n "$who" ] && sp=(--speaker "$who")
+                  { node scripts/gemini-tts.mjs "$vid" "$name" "${sp[@]}" --voice "$id" --model "$(echo "$v" | jq -r '.model // "gemini-3.8-flash-tts"')" --style "$(echo "$v" | jq -r '.style // ""')" </dev/null \
+                    && python3 scripts/align-recording.py "$vid" "$name" --refine "${sp[@]}" </dev/null; } || echo "FAILED: $name"
                 else
                 ELEVENLABS_STABILITY="$stab" ELEVENLABS_SEED="$seed" ELEVENLABS_MODEL_ID="$model" node scripts/voiceover.mjs "$vid" --voice "$id" --out "$name" --force $extra || echo "FAILED: $name"
                 fi
@@ -183,7 +185,7 @@ jobs:
         continue-on-error: true
         run: |
           pip install --quiet faster-whisper
-          python3 scripts/asr-check.py "$VIDEO" $(jq -r --arg v "$VIDEO" '.voices[] | select((.video // $v) == $v) | .name' requests/run.json) | tee reports/asr-check.md
+          python3 scripts/asr-check.py "$VIDEO" $(jq -r --arg v "$VIDEO" '.voices[] | select((.video // $v) == $v) | .name + (if .speaker then ":" + .speaker else "" end)' requests/run.json) | tee reports/asr-check.md
 
       - name: Measure voice consistency (scene to scene)
         if: env.TASK == 'voice-test' || env.TASK == 'voice-only' || env.TASK == 'voice-and-render'

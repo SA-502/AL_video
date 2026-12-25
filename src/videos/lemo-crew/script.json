@@ -1,0 +1,453 @@
+{
+ "id": "lemo-crew",
+ "title": "القبطان وفريقه",
+ "speakers": {
+  "esp": {
+   "name": "المخ",
+   "role": "القبطان: يفكر ويقرر",
+   "style": "A Saudi man in his thirties, the captain of a small crew. Calm, warm, sharp and in command even in danger; short sentences, no shouting unless told. Speaks the white Saudi dialect of Riyadh, natural and never theatrical classical Arabic. Letter jeem is always a soft j, never an Egyptian hard g."
+  },
+  "eye": {
+   "name": "الحساس",
+   "role": "عين الطاقم: يراقب الموية",
+   "style": "A young, slim, high-voiced Saudi man, the lookout high up in the water tank. Nervous, breathless, always worried, speaks fast and calls down from above. Speaks the white Saudi dialect of Riyadh, natural and never theatrical classical Arabic. Letter jeem is always a soft j, never an Egyptian hard g."
+  },
+  "gate": {
+   "name": "الترانزستور",
+   "role": "بواب الكهرب",
+   "style": "A dry, formal, elegant Saudi doorman. Low energy, unhurried, precise, deadpan, slightly proud. Never shouts. Speaks the white Saudi dialect of Riyadh, natural and never theatrical classical Arabic. Letter jeem is always a soft j, never an Egyptian hard g."
+  },
+  "rly": {
+   "name": "الريليه",
+   "role": "العضلات: يشغل الدينمو",
+   "style": "A huge, big-chested, loud and good-hearted Saudi strongman. Deep booming voice, over-excited, loves showing his strength. Speaks the white Saudi dialect of Riyadh, natural and never theatrical classical Arabic. Letter jeem is always a soft j, never an Egyptian hard g."
+  },
+  "cap": {
+   "name": "المكثف",
+   "role": "يخبي كهرب للوقت الصعب",
+   "style": "A quick, street-smart, playful Saudi young man with a bright raspy voice, a rescuer who arrives in the last second. Very energetic and friendly. Speaks the white Saudi dialect of Riyadh, natural and never theatrical classical Arabic. Letter jeem is always a soft j, never an Egyptian hard g."
+  },
+  "fuse": {
+   "name": "الفيوز",
+   "role": "ما يتكلم",
+   "style": "An old, deep, quiet Saudi man of very few words. Heavy, slow, completely calm. Speaks the white Saudi dialect of Riyadh, natural and never theatrical classical Arabic. Letter jeem is always a soft j, never an Egyptian hard g."
+  }
+ },
+ "scenes": [
+  {
+   "id": "a1",
+   "speaker": "eye",
+   "text": "كابتن! كابتن! الموية خمسة بالمية!",
+   "style": "Alarmed shout from far above, panicking."
+  },
+  {
+   "id": "a2",
+   "speaker": "esp",
+   "text": "خمسة؟! والضيوف؟",
+   "style": "Snaps to attention, worried."
+  },
+  {
+   "id": "a3",
+   "speaker": "eye",
+   "text": "بعد ثلاث دقايق عند الباب!",
+   "style": "Panicked, very fast."
+  },
+  {
+   "id": "a4",
+   "speaker": "esp",
+   "text": "طاقم! كل واحد على مكانه! وأنت، خلك قريب. بنحتاج يدك.",
+   "style": "First sentence: a loud captain's call to the crew. Then turns to the viewer, lower and friendly."
+  },
+  {
+   "id": "b1",
+   "speaker": "esp",
+   "text": "أنا المخ. أفكر وأقرر، بس ما عندي عضلات.",
+   "style": "Introduces himself, relaxed, with a small smile."
+  },
+  {
+   "id": "b2",
+   "speaker": "eye",
+   "text": "وأنا الحساس! أراقب الموية من فوق، وما أرمش!",
+   "style": "Introduces himself, proud and jumpy."
+  },
+  {
+   "id": "b3",
+   "speaker": "gate",
+   "text": "الترانزستور. بواب الكهرب. ما تمر إلا بإذن.",
+   "speak": "الترانزستور. بوّاب الكهرب. ما تِمُرّ إلا بإذن.",
+   "style": "Introduces himself, cold and formal, a pause after each sentence."
+  },
+  {
+   "id": "b4",
+   "speaker": "rly",
+   "text": "وأنا الريليه! العضلات! أنا اللي يشغل الدينمو!",
+   "style": "Introduces himself with a proud roar."
+  },
+  {
+   "id": "b5",
+   "speaker": "esp",
+   "text": "وهذاك الفيوز.",
+   "style": "Quiet, respectful."
+  },
+  {
+   "id": "b6",
+   "speaker": "rly",
+   "text": "ليش ما يتكلم؟",
+   "style": "Curious, trying to whisper but still loud."
+  },
+  {
+   "id": "b7",
+   "speaker": "esp",
+   "text": "عمره ما تكلم.",
+   "style": "Low, a little mysterious."
+  },
+  {
+   "id": "c1",
+   "speaker": "esp",
+   "text": "ريليه! شغل الدينمو!",
+   "speak": "ريليه! شغّل الدينمو!",
+   "style": "A clear loud order."
+  },
+  {
+   "id": "c2",
+   "speaker": "rly",
+   "text": "حاضر يا كابتن! بس، ما وصلني شي!",
+   "style": "Eager roar, then confused."
+  },
+  {
+   "id": "c3",
+   "speaker": "esp",
+   "text": "أرسلت لك كل اللي عندي!",
+   "style": "Straining, frustrated."
+  },
+  {
+   "id": "c4",
+   "speaker": "rly",
+   "text": "اللي عندك ما يحرك نملة!",
+   "speak": "اللي عندك ما يحرّك نملة!",
+   "style": "Laughing loudly, teasing."
+  },
+  {
+   "id": "c5",
+   "speaker": "gate",
+   "text": "أحم. نسيتوا البواب؟ اهمس لي أنت، وأنا أفتح له الباب الكبير.",
+   "style": "Clears his throat, offended but polite, then explains calmly."
+  },
+  {
+   "id": "c6",
+   "speaker": "esp",
+   "text": "افتح.",
+   "style": "A soft whisper."
+  },
+  {
+   "id": "c7",
+   "speaker": "gate",
+   "text": "تفضل.",
+   "style": "Polite, with satisfaction."
+  },
+  {
+   "id": "c8",
+   "speaker": "rly",
+   "text": "وصلت! وصلت! خذوها مني!",
+   "style": "Explodes with joy and effort, pulling with all his strength."
+  },
+  {
+   "id": "d1",
+   "speaker": "esp",
+   "text": "لحظة. الكهرب تهبط. أنا بطفي.",
+   "style": "Suddenly weak, fading, each sentence quieter than the one before, fainting."
+  },
+  {
+   "id": "d2",
+   "speaker": "rly",
+   "text": "كابتن؟ كابتن! وش سويت أنا؟!",
+   "style": "Frightened, guilty."
+  },
+  {
+   "id": "d3",
+   "speaker": "gate",
+   "text": "شفطت الكهرب كلها مرة وحدة.",
+   "style": "Deadpan, dry blame."
+  },
+  {
+   "id": "d4",
+   "speaker": "rly",
+   "text": "ويدي ارتخت! الدينمو وقف!",
+   "style": "Desperate."
+  },
+  {
+   "id": "d5",
+   "speaker": "eye",
+   "text": "باقي أقل من دقيقتين! لا أحد يطيح الحين!",
+   "style": "Screaming from above in panic."
+  },
+  {
+   "id": "d6",
+   "speaker": "cap",
+   "text": "هنا! أنا هنا! على طرف الطاولة!",
+   "style": "Calling out from a distance, waving."
+  },
+  {
+   "id": "d7",
+   "speaker": "gate",
+   "text": "ومن حضرتك؟",
+   "style": "Suspicious, formal."
+  },
+  {
+   "id": "d8",
+   "speaker": "cap",
+   "text": "المكثف! أخبي كهرب للوقت الصعب! أنت، إيه أنت اللي تتفرج، شبكني بسرعة!",
+   "speak": "المكثّف! أخبّي كهرب للوقت الصعب! أنت، إيه أنت اللي تتفرّج، شبّكني بسرعة!",
+   "style": "Fast and excited; then speaks straight to the viewer, urgent and playful."
+  },
+  {
+   "id": "d9",
+   "speaker": "cap",
+   "text": "خذ يا كابتن! كله لك!",
+   "style": "Heroic shout while giving everything."
+  },
+  {
+   "id": "d10",
+   "speaker": "esp",
+   "text": "أنا وين؟",
+   "style": "Waking up, dazed, soft."
+  },
+  {
+   "id": "d11",
+   "speaker": "cap",
+   "text": "معي. كل ما هبطت الكهرب، أسندك أنا.",
+   "style": "Warm, reassuring, smiling."
+  },
+  {
+   "id": "d12",
+   "speaker": "esp",
+   "text": "من جديد! بواب!",
+   "style": "Back in full strength, a strong order."
+  },
+  {
+   "id": "d13",
+   "speaker": "gate",
+   "text": "مفتوح.",
+   "style": "Crisp, instant."
+  },
+  {
+   "id": "e1",
+   "speaker": "rly",
+   "text": "وهذي شدة!",
+   "speak": "وهذي شَدّة!",
+   "style": "One huge pull, straining, triumphant."
+  },
+  {
+   "id": "e2",
+   "speaker": "eye",
+   "text": "تطلع! تطلع! سبعة! ثمانية بالمية!",
+   "style": "Ecstatic counting, breathless."
+  },
+  {
+   "id": "e3",
+   "speaker": "rly",
+   "text": "قلت لكم! محد يوقفني!",
+   "speak": "قلت لكم! محّد يوقّفني!",
+   "style": "Boasting, laughing."
+  },
+  {
+   "id": "e4",
+   "speaker": "eye",
+   "text": "لا لا لا. كابتن، فيه موية تنقط على سلك الدينمو!",
+   "speak": "لا لا لا. كابتن، فيه موية تنقّط على سلك الدينمو!",
+   "style": "Joy turns to horror."
+  },
+  {
+   "id": "e5",
+   "speaker": "esp",
+   "text": "تماس! بواب، سكر!",
+   "speak": "تَماس! بوّاب، سَكِّر!",
+   "style": "Shouts, emergency."
+  },
+  {
+   "id": "e6",
+   "speaker": "gate",
+   "text": "سكرت! بس يده ما فتحت!",
+   "speak": "سَكَّرت! بس يده ما فتحت!",
+   "style": "For the first time loses his calm, alarmed."
+  },
+  {
+   "id": "e7",
+   "speaker": "rly",
+   "text": "لصقت! يدي لصقت! ما أقدر أوقفه!",
+   "speak": "لِصقَت! يدي لِصقَت! ما أقدر أوقّفه!",
+   "style": "Terrified, pulling, in pain."
+  },
+  {
+   "id": "e8",
+   "speaker": "esp",
+   "text": "كذا بنحترق كلنا!",
+   "style": "Shouting at the edge of disaster."
+  },
+  {
+   "id": "e9",
+   "speaker": "fuse",
+   "text": "أنا لها.",
+   "style": "Deep, slow, absolutely calm and certain, almost a whisper."
+  },
+  {
+   "id": "f1",
+   "speaker": "rly",
+   "text": "أنا حي؟",
+   "style": "Very quiet, whispering in the dark, shaken."
+  },
+  {
+   "id": "f2",
+   "speaker": "gate",
+   "text": "كلنا بخير.",
+   "style": "Quiet, in the dark."
+  },
+  {
+   "id": "f3",
+   "speaker": "esp",
+   "text": "كلنا. إلا واحد.",
+   "style": "Quiet, sad, a long pause between the two."
+  },
+  {
+   "id": "f4",
+   "speaker": "rly",
+   "text": "احترق هو، عشان ما نحترق إحنا.",
+   "style": "Moved, soft and slow, almost crying."
+  },
+  {
+   "id": "f5",
+   "speaker": "esp",
+   "text": "ما راح يضيع تعبه. أنت، هذا دورك. افصل الكهرب، نشف السلك، وحط فيوز جديد.",
+   "speak": "ما راح يضيع تعبه. أنت، هذا دورك. افصل الكهرب، نشّف السلك، وحُطّ فيوز جديد.",
+   "style": "Determined, low; then gives the viewer clear instructions one by one."
+  },
+  {
+   "id": "g1",
+   "speaker": "rly",
+   "text": "يدي فكت! أنا جاهز!",
+   "speak": "يدي فكّت! أنا جاهز!",
+   "style": "Relieved, energy coming back."
+  },
+  {
+   "id": "g2",
+   "speaker": "eye",
+   "text": "باقي نص دقيقة!",
+   "style": "Screaming, time is running out."
+  },
+  {
+   "id": "g3",
+   "speaker": "esp",
+   "text": "كلنا سوا! حساس؟",
+   "speak": "كلنا سوا! حسّاس؟",
+   "style": "Rallying the team, fast."
+  },
+  {
+   "id": "g4",
+   "speaker": "eye",
+   "text": "ثمانية بالمية!",
+   "style": "Instant answer, like a soldier."
+  },
+  {
+   "id": "g5",
+   "speaker": "esp",
+   "text": "مكثف؟",
+   "speak": "مكثّف؟",
+   "style": "Fast call."
+  },
+  {
+   "id": "g6",
+   "speaker": "cap",
+   "text": "مليان وجاهز!",
+   "style": "Instant, fired up."
+  },
+  {
+   "id": "g7",
+   "speaker": "esp",
+   "text": "بواب؟",
+   "speak": "بوّاب؟",
+   "style": "Fast call."
+  },
+  {
+   "id": "g8",
+   "speaker": "gate",
+   "text": "تحت أمرك.",
+   "style": "Instant, for once with warmth."
+  },
+  {
+   "id": "g9",
+   "speaker": "esp",
+   "text": "ريليه! الحين!",
+   "style": "The big order, full voice."
+  },
+  {
+   "id": "g10",
+   "speaker": "rly",
+   "text": "شدوا حيلكم!",
+   "speak": "شِدّوا حيلكم!",
+   "style": "The greatest roar of the film, pulling with everything."
+  },
+  {
+   "id": "h1",
+   "speaker": "eye",
+   "text": "تطلع! تسعة! عشرة! وصلت الموية!",
+   "style": "Shouting with joy, faster and faster."
+  },
+  {
+   "id": "h2",
+   "speaker": "eye",
+   "text": "دقوا الباب! الضيوف وصلوا!",
+   "speak": "دَقّوا الباب! الضيوف وصلوا!",
+   "style": "Startled, then thrilled."
+  },
+  {
+   "id": "h3",
+   "speaker": "esp",
+   "text": "والموية؟",
+   "style": "Holding his breath."
+  },
+  {
+   "id": "h4",
+   "speaker": "eye",
+   "text": "سبقتهم بثلاث ثواني!",
+   "style": "Laughing with relief."
+  },
+  {
+   "id": "h5",
+   "speaker": "rly",
+   "text": "هذا طاقمي! هذا طاقمي!",
+   "style": "Celebrating, roaring with laughter."
+  },
+  {
+   "id": "i1",
+   "speaker": "esp",
+   "text": "فتحوا الحنفية، ونزلت الموية، ومحد درى بشي.",
+   "speak": "فتحوا الحنفيّة، ونزلت الموية، ومحّد درى بشي.",
+   "style": "Calm, warm, telling the viewer the end of the story."
+  },
+  {
+   "id": "i2",
+   "speaker": "esp",
+   "text": "وهذا شغلنا. إذا ضبط، ما ينتبه لنا أحد.",
+   "style": "Proud and soft, smiling."
+  },
+  {
+   "id": "i3",
+   "speaker": "rly",
+   "text": "يا جديد! وش اسمك؟",
+   "style": "Friendly, calling to the newcomer."
+  },
+  {
+   "id": "i4",
+   "speaker": "cap",
+   "text": "مثل اللي قبله، ما يتكلم.",
+   "style": "Amused, low."
+  },
+  {
+   "id": "i5",
+   "speaker": "esp",
+   "text": "إلا وقت الشدة.",
+   "speak": "إلا وقت الشِّدّة.",
+   "style": "Slow, deep respect, the last line of the film."
+  }
+ ]
+}

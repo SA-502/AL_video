@@ -48,8 +48,7 @@ def skeleton(words: list[str]) -> str:
     return re.sub("[اءأإآ]", "", joined)
 
 
-raw_tokens = [w for s in script["scenes"] for w in s["text"].split() if norm(w)]
-ref_words = [norm(w) for w in raw_tokens]
+all_scenes = script["scenes"]
 
 model = WhisperModel("large-v3", device="cpu", compute_type="int8")
 print(f"# Pronunciation check (Whisper large-v3): {video}\n")
@@ -58,6 +57,10 @@ print("Diacritics and alef/ya/ta-marbuta spellings are ignored. **REAL** = a con
 print("cosmetic = same letters once spaces, alef, hamza and number spelling are ignored (not a pronunciation error).")
 print("Whisper cannot hear a missing shadda: the owner's ear is the final check for shadda.\n")
 for take in takes:
+    # "take:speaker" = this take holds one character's lines only (a film with several voices)
+    take, _, who = take.partition(":")
+    raw_tokens = [w for s in all_scenes if not who or s.get("speaker") == who for w in s["text"].split() if norm(w)]
+    ref_words = [norm(w) for w in raw_tokens]
     audio = pathlib.Path("public/voiceover", video, take, "_full.mp3")
     if not audio.exists():
         print(f"## {take}\n\n(no _full.mp3)\n")

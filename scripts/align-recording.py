@@ -26,6 +26,9 @@ REFINE = "--refine" in sys.argv  # end each scene at real silence, not at Whispe
 folder = pathlib.Path("public/voiceover", video, take)
 audio = folder / "_full.mp3"
 script = json.loads(pathlib.Path("src/videos", video, "script.json").read_text())
+if "--speaker" in sys.argv:  # a film with characters: this take holds one character's lines only
+    who = sys.argv[sys.argv.index("--speaker") + 1]
+    script["scenes"] = [s for s in script["scenes"] if s.get("speaker") == who]
 
 DIAC = re.compile(r"[ً-ْٰـ]")
 PUNCT = re.compile(r"[^\w\s]", re.UNICODE)

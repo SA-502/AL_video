@@ -1,18 +1,84 @@
 {
- "task": "voice-test",
- "video": "lemo-tank2",
- "voices": [
-  {
-   "name": "talk-a",
-   "engine": "gemini",
-   "id": "Sadaltager",
-   "style": "A charming Saudi man from Riyadh sitting across the table from ONE friend who knows nothing about electronics. He is talking WITH him, never reading: he smiles, leans in, asks real questions with a rising tone and leaves a tiny beat for the friend to think, laughs lightly when something burns, gets excited at each discovery, lowers his voice for a secret, and lifts on every payoff. White Saudi dialect, playful, curious, very expressive, but one steady voice and accent from start to end. Lively natural pace. Pronounce the letter jeem as a soft j like Saudis do, never as an Egyptian hard g."
-  },
-  {
-   "name": "talk-b",
-   "engine": "gemini",
-   "id": "Sadaltager",
-   "style": "The most loved storyteller-teacher on Saudi YouTube, speaking straight to the viewer as 'you'. White Saudi dialect. Conversational and full of life: genuine curiosity in every question, surprise and a small laugh at every failure, warmth and pride at every solution, suspense before the reveal. Clear for a complete beginner. Brisk, no long pauses, same voice and accent throughout. Pronounce the letter jeem as a soft j like Saudis do, never as an Egyptian hard g."
-  }
- ]
+  "task": "voice-test",
+  "video": "lemo-crew",
+  "voices": [
+    {
+      "name": "esp-a",
+      "engine": "gemini",
+      "id": "Sadaltager",
+      "speaker": "esp"
+    },
+    {
+      "name": "esp-b",
+      "engine": "gemini",
+      "id": "Orus",
+      "speaker": "esp"
+    },
+    {
+      "name": "eye-a",
+      "engine": "gemini",
+      "id": "Puck",
+      "speaker": "eye"
+    },
+    {
+      "name": "eye-b",
+      "engine": "gemini",
+      "id": "Sadachbia",
+      "speaker": "eye"
+    },
+    {
+      "name": "gate-a",
+      "engine": "gemini",
+      "id": "Charon",
+      "speaker": "gate"
+    },
+    {
+      "name": "gate-b",
+      "engine": "gemini",
+      "id": "Schedar",
+      "speaker": "gate"
+    },
+    {
+      "name": "rly-a",
+      "engine": "gemini",
+      "id": "Algenib",
+      "speaker": "rly"
+    },
+    {
+      "name": "rly-b",
+      "engine": "gemini",
+      "id": "voice_c9t9lx9xzusp",
+      "speaker": "rly"
+    },
+    {
+      "name": "rly-c",
+      "engine": "gemini",
+      "id": "Fenrir",
+      "speaker": "rly"
+    },
+    {
+      "name": "cap-a",
+      "engine": "gemini",
+      "id": "Zubenelgenubi",
+      "speaker": "cap"
+    },
+    {
+      "name": "cap-b",
+      "engine": "gemini",
+      "id": "Fenrir",
+      "speaker": "cap"
+    },
+    {
+      "name": "fuse-a",
+      "engine": "gemini",
+      "id": "voice_m2wtv4hbzpvt",
+      "speaker": "fuse"
+    },
+    {
+      "name": "fuse-b",
+      "engine": "gemini",
+      "id": "Charon",
+      "speaker": "fuse"
+    }
+  ]
 }
