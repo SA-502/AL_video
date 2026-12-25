@@ -1,193 +1,28 @@
-=== esp-a (Sadaltager, eleven_v3)
-✓ esp-a: Sadaltager, gemini-3.8-flash-tts, 551 chars
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-✓ a2: 1.6s, 2 words
-✓ a4: 4.9s, 10 words
-✓ b1: 4.2s, 8 words
-✓ b5: 1.1s, 2 words
-✓ b7: 1.4s, 3 words
-✓ c1: 1.9s, 3 words
-✓ c3: 1.6s, 5 words
-✓ c6: 0.9s, 1 words
-✓ d1: 4.0s, 5 words
-✓ d10: 0.9s, 2 words
-✓ d12: 1.6s, 3 words
-✓ e5: 2.0s, 3 words
-✓ e8: 1.5s, 3 words
-✓ f3: 1.9s, 3 words
-✓ f5: 6.4s, 14 words
-✓ g3: 1.9s, 3 words
-✓ g5: 0.8s, 1 words
-✓ g7: 0.6s, 1 words
-✓ g9: 1.3s, 2 words
-✓ h3: 0.9s, 1 words
-✓ i1: 3.7s, 7 words
-✓ i2: 3.7s, 8 words
-✓ i5: 1.9s, 3 words
-Published: https://github.com/SA-502/AL_video/releases/download/videos/lemo-crew-esp-a.mp3
-=== esp-b (Orus, eleven_v3)
-✓ esp-b: Orus, gemini-3.8-flash-tts, 551 chars
-✓ a2: 1.8s, 2 words
-✓ a4: 4.8s, 10 words
-✓ b1: 4.4s, 8 words
-✓ b5: 1.7s, 2 words
-✓ b7: 1.2s, 3 words
-✓ c1: 2.1s, 3 words
-✓ c3: 1.9s, 5 words
-✓ c6: 1.2s, 1 words
-✓ d1: 3.6s, 5 words
-✓ d10: 3.0s, 2 words
-✓ d12: 1.8s, 3 words
-✓ e5: 2.1s, 3 words
-✓ e8: 1.7s, 3 words
-✓ f3: 2.6s, 3 words
-✓ f5: 7.1s, 14 words
-✓ g3: 2.3s, 3 words
-✓ g5: 1.1s, 1 words
-✓ g7: 1.0s, 1 words
-✓ g9: 1.8s, 2 words
-✓ h3: 1.1s, 1 words
-✓ i1: 4.7s, 7 words
-✓ i2: 3.9s, 8 words
-✓ i5: 1.5s, 3 words
-Published: https://github.com/SA-502/AL_video/releases/download/videos/lemo-crew-esp-b.mp3
-=== eye-a (Puck, eleven_v3)
-✓ eye-a: Puck, gemini-3.8-flash-tts, 345 chars
-✓ a1: 2.9s, 5 words
-✓ a3: 1.8s, 5 words
-✓ b2: 4.1s, 8 words
-✓ d5: 3.1s, 8 words
-✓ e2: 3.7s, 5 words
-✓ e4: 3.9s, 10 words
-✓ g2: 1.3s, 3 words
-✓ g4: 1.6s, 2 words
-✓ h1: 4.5s, 5 words
-✓ h2: 2.5s, 4 words
-✓ h4: 1.8s, 3 words
-Published: https://github.com/SA-502/AL_video/releases/download/videos/lemo-crew-eye-a.mp3
-=== eye-b (Sadachbia, eleven_v3)
-✓ eye-b: Sadachbia, gemini-3.8-flash-tts, 345 chars
-✓ a1: 1.9s, 5 words
-✓ a3: 1.7s, 5 words
-✓ b2: 4.5s, 8 words
-✓ d5: 3.1s, 8 words
-✓ e2: 3.0s, 5 words
-✓ e4: 3.2s, 10 words
-✓ g2: 1.7s, 3 words
-✓ g4: 1.1s, 2 words
-✓ h1: 3.2s, 5 words
-✓ h2: 2.0s, 4 words
-✓ h4: 2.1s, 3 words
-Published: https://github.com/SA-502/AL_video/releases/download/videos/lemo-crew-eye-b.mp3
-=== gate-a (Charon, eleven_v3)
-✓ gate-a: Charon, gemini-3.8-flash-tts, 215 chars
-✓ b3: 5.3s, 7 words
-✓ c5: 6.3s, 11 words
-✓ c7: 1.0s, 1 words
-✓ d3: 2.9s, 5 words
-✓ d7: 1.4s, 2 words
-✓ d13: 1.1s, 1 words
-✓ e6: 3.3s, 5 words
-✓ f2: 1.2s, 2 words
-✓ g8: 1.1s, 2 words
-Published: https://github.com/SA-502/AL_video/releases/download/videos/lemo-crew-gate-a.mp3
-=== gate-b (Schedar, eleven_v3)
-✓ gate-b: Schedar, gemini-3.8-flash-tts, 215 chars
-✓ b3: 4.7s, 7 words
-✓ c5: 5.1s, 11 words
-✓ c7: 1.3s, 1 words
-✓ d3: 2.7s, 5 words
-✓ d7: 1.7s, 2 words
-✓ d13: 0.6s, 1 words
-✓ e6: 3.0s, 5 words
-✓ f2: 1.3s, 2 words
-✓ g8: 1.3s, 2 words
-Published: https://github.com/SA-502/AL_video/releases/download/videos/lemo-crew-gate-b.mp3
-=== rly-a (Algenib, eleven_v3)
-✓ rly-a: Algenib, gemini-3.8-flash-tts, 392 chars
-✓ b4: 4.3s, 7 words
-✓ b6: 1.4s, 3 words
-✓ c2: 3.8s, 7 words
-✓ c4: 2.9s, 5 words
-✓ c8: 2.8s, 4 words
-✓ d2: 3.6s, 5 words
-✓ d4: 2.4s, 4 words
-✓ e1: 2.7s, 2 words
-✓ e3: 2.3s, 4 words
-✓ e7: 3.7s, 6 words
-✓ f1: 0.9s, 2 words
-✓ f4: 2.9s, 6 words
-✓ g1: 2.3s, 4 words
-✓ g10: 1.9s, 2 words
-✓ h5: 3.1s, 4 words
-✓ i3: 2.0s, 4 words
-Published: https://github.com/SA-502/AL_video/releases/download/videos/lemo-crew-rly-a.mp3
-=== rly-b (voice_c9t9lx9xzusp, eleven_v3)
-✓ rly-b: voice_c9t9lx9xzusp, gemini-3.8-flash-tts, 392 chars
-✓ b4: 4.8s, 7 words
-✓ b6: 1.6s, 3 words
-✓ c2: 4.0s, 7 words
-✓ c4: 2.1s, 5 words
-✓ c8: 3.5s, 4 words
-✓ d2: 2.7s, 5 words
-✓ d4: 2.8s, 4 words
-✓ e1: 2.1s, 2 words
-✓ e3: 2.7s, 4 words
-✓ e7: 3.8s, 6 words
-✓ f1: 1.2s, 2 words
-✓ f4: 3.9s, 6 words
-✓ g1: 3.4s, 4 words
-✓ g10: 2.4s, 2 words
-✓ h5: 3.8s, 4 words
-✓ i3: 2.1s, 4 words
-Published: https://github.com/SA-502/AL_video/releases/download/videos/lemo-crew-rly-b.mp3
-=== rly-c (Fenrir, eleven_v3)
-✓ rly-c: Fenrir, gemini-3.8-flash-tts, 392 chars
-✓ b4: 4.1s, 7 words
-✓ b6: 1.9s, 3 words
-✓ c2: 3.5s, 7 words
-✓ c4: 2.5s, 5 words
-✓ c8: 3.7s, 4 words
-✓ d2: 3.4s, 5 words
-✓ d4: 2.7s, 4 words
-✓ e1: 2.1s, 2 words
-✓ e3: 3.0s, 4 words
-✓ e7: 4.0s, 6 words
-✓ f1: 1.1s, 2 words
-✓ f4: 2.6s, 6 words
-✓ g1: 2.5s, 4 words
-✓ g10: 1.3s, 2 words
-✓ h5: 3.4s, 4 words
-✓ i3: 1.9s, 4 words
-Published: https://github.com/SA-502/AL_video/releases/download/videos/lemo-crew-rly-c.mp3
-=== cap-a (Zubenelgenubi, eleven_v3)
-Google 503 (try 1): {"error":{"message":"gemini-3.8-flash-tts is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.","code":"service_unavailable"}}
-✓ cap-a: Zubenelgenubi, gemini-3.8-flash-tts, 204 chars
-✓ d6: 2.0s, 6 words
-✓ d8: 6.7s, 12 words
-✓ d9: 2.3s, 5 words
-✓ d11: 3.3s, 7 words
-✓ g6: 2.1s, 2 words
-✓ i4: 2.3s, 5 words
-Published: https://github.com/SA-502/AL_video/releases/download/videos/lemo-crew-cap-a.mp3
-=== cap-b (Fenrir, eleven_v3)
-Google 429 (try 1): {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 25m33s or upgrade your tier at https://aistudio.google.com/rate-limit.","code":"too_many_requests"}}
-Google 429 (try 2): {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 25m8s or upgrade your tier at https://aistudio.google.com/rate-limit.","code":"too_many_requests"}}
-✓ cap-b: Fenrir, gemini-3.8-flash-tts, 204 chars
-✓ d6: 2.7s, 6 words
-✓ d8: 6.3s, 12 words
-✓ d9: 2.2s, 5 words
-✓ d11: 3.4s, 7 words
-✓ g6: 1.4s, 2 words
-✓ i4: 2.3s, 5 words
-Published: https://github.com/SA-502/AL_video/releases/download/videos/lemo-crew-cap-b.mp3
 === fuse-a (voice_m2wtv4hbzpvt, eleven_v3)
-Google 429 (try 1): {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 23m47s or upgrade your tier at https://aistudio.google.com/rate-limit.","code":"too_many_requests"}}
-Google 429 (try 2): {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 23m22s or upgrade your tier at https://aistudio.google.com/rate-limit.","code":"too_many_requests"}}
-Google 429 (try 3): {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 22m32s or upgrade your tier at https://aistudio.google.com/rate-limit.","code":"too_many_requests"}}
-FAILED: fuse-a
-=== fuse-b (Charon, eleven_v3)
-Google 429 (try 1): {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 22m31s or upgrade your tier at https://aistudio.google.com/rate-limit.","code":"too_many_requests"}}
-Google 429 (try 2): {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 22m6s or upgrade your tier at https://aistudio.google.com/rate-limit.","code":"too_many_requests"}}
-Google 429 (try 3): {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 21m16s or upgrade your tier at https://aistudio.google.com/rate-limit.","code":"too_many_requests"}}
-FAILED: fuse-b
+✓ fuse-a: voice_m2wtv4hbzpvt, gemini-3.8-flash-tts, 8 chars
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+✓ e9: 0.9s, 2 words
+Published: https://github.com/SA-502/AL_video/releases/download/videos/lemo-crew-fuse-a.mp3
+=== fuse-c (Alnilam, eleven_v3)
+✓ fuse-c: Alnilam, gemini-3.8-flash-tts, 8 chars
+✓ e9: 1.0s, 2 words
+Published: https://github.com/SA-502/AL_video/releases/download/videos/lemo-crew-fuse-c.mp3
+=== rly-d (Algenib, eleven_v3)
+✓ rly-d: Algenib, gemini-3.8-flash-tts, 392 chars
+✓ b4: 4.8s, 7 words
+✓ b6: 1.5s, 3 words
+✓ c2: 3.4s, 7 words
+✓ c4: 2.9s, 5 words
+✓ c8: 3.5s, 4 words
+✓ d2: 2.9s, 5 words
+✓ d4: 2.6s, 4 words
+✓ e1: 1.4s, 2 words
+✓ e3: 3.0s, 4 words
+✓ e7: 3.2s, 6 words
+✓ f1: 1.0s, 2 words
+✓ f4: 2.3s, 6 words
+✓ g1: 2.8s, 4 words
+✓ g10: 1.6s, 2 words
+✓ h5: 2.8s, 4 words
+✓ i3: 2.0s, 4 words
+Published: https://github.com/SA-502/AL_video/releases/download/videos/lemo-crew-rly-d.mp3

@@ -1,0 +1,26 @@
+{
+  "mode": "recording",
+  "durationMs": 3570,
+  "words": [
+    {
+      "text": "وصلت!",
+      "startMs": 0,
+      "endMs": 1290
+    },
+    {
+      "text": "وصلت!",
+      "startMs": 1290,
+      "endMs": 2330
+    },
+    {
+      "text": "خذوها",
+      "startMs": 2330,
+      "endMs": 3090
+    },
+    {
+      "text": "مني!",
+      "startMs": 3090,
+      "endMs": 3510
+    }
+  ]
+}

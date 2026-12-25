@@ -4,31 +4,37 @@
 
 | take | mode | mean drift | worst scene |
 |---|---|---|---|
-| gate-b | recording | 2.83 | 3.46 |
-| gate-a | recording | 2.88 | 4.07 |
-| cap-b | recording | 3.03 | 4.21 |
-| eye-a | recording | 3.05 | 4.45 |
-| eye-b | recording | 3.12 | 3.90 |
-| esp-b | recording | 3.21 | 5.33 |
-| cap-a | recording | 3.23 | 4.67 |
-| esp-a | recording | 3.29 | 5.65 |
-| rly-b | recording | 3.30 | 5.84 |
-| rly-a | recording | 3.63 | 5.80 |
-| rly-c | recording | 3.74 | 5.35 |
+| fuse-a | recording | 0.00 | 0.00 |
+| fuse-c | recording | 0.00 | 0.00 |
+| gate-b | recording | 2.74 | 3.36 |
+| gate-a | recording | 2.81 | 3.90 |
+| eye-a | recording | 2.90 | 4.35 |
+| cap-b | recording | 2.91 | 4.09 |
+| eye-b | recording | 3.02 | 3.82 |
+| cap-a | recording | 3.06 | 4.41 |
+| esp-b | recording | 3.11 | 5.12 |
+| esp-a | recording | 3.17 | 5.46 |
+| rly-b | recording | 3.23 | 5.77 |
+| rly-a | recording | 3.49 | 5.37 |
+| rly-c | recording | 3.60 | 5.14 |
+| rly-d | recording | 3.81 | 5.64 |
 
 Spread between scenes (standard deviation). **Lower = steadier, sounds like one person in one mood.**
 
 | take | mode | pitch (st) | biggest pitch jump (st) | brightness (Hz) | loudness (dB) | rate (letters/s) |
 |---|---|---|---|---|---|---|
+| fuse-c | recording | 0.00 | 0.00 | 0 | 0.00 | 0.00 |
 | cap-a | recording | 4.02 | 5.80 | 207 | 3.12 | 2.11 |
 | cap-b | recording | 5.46 | 10.20 | 160 | 2.19 | 0.73 |
 | esp-a | recording | nan | nan | 285 | 3.70 | 1.41 |
 | eye-b | recording | 2.18 | 5.55 | 149 | 1.09 | 2.29 |
 | gate-a | recording | 3.79 | 8.30 | 239 | 1.90 | 1.03 |
-| rly-a | recording | 4.44 | 16.70 | 328 | 3.05 | 1.37 |
+| rly-d | recording | 6.91 | 20.10 | 255 | 5.16 | 1.29 |
 | esp-b | recording | 8.01 | 18.65 | 436 | 4.82 | 1.71 |
 | eye-a | recording | 9.25 | 24.25 | 309 | 1.77 | 1.39 |
+| fuse-a | recording | nan | 0.00 | 0 | 0.00 | 0.00 |
 | gate-b | recording | nan | nan | 470 | 2.41 | 1.81 |
+| rly-a | recording | 4.44 | 16.70 | 328 | 3.05 | 1.37 |
 | rly-b | recording | nan | nan | 610 | 4.73 | 1.48 |
 | rly-c | recording | nan | nan | 392 | 6.56 | 1.46 |
 
@@ -142,6 +148,18 @@ Spread between scenes (standard deviation). **Lower = steadier, sounds like one 
 | h2 | 14.9 | 9.6 | 1938 | -16.9 | 10.5 |
 | h4 | 11.9 | 9.4 | 2142 | -17.5 | 7.8 |
 
+## fuse-a (recording)
+
+| scene | pitch | range | brightness | loudness | rate |
+|---|---|---|---|---|---|
+| e9 | nan | nan | 2220 | -23.4 | 7.4 |
+
+## fuse-c (recording)
+
+| scene | pitch | range | brightness | loudness | rate |
+|---|---|---|---|---|---|
+| e9 | -1.5 | 10.2 | 2502 | -18.9 | 6.5 |
+
 ## gate-a (recording)
 
 | scene | pitch | range | brightness | loudness | rate |
@@ -232,3 +250,24 @@ Spread between scenes (standard deviation). **Lower = steadier, sounds like one 
 | g10 | 19.7 | 5.3 | 2796 | -16.1 | 7.4 |
 | h5 | 16.5 | 12.9 | 2277 | -16.5 | 5.3 |
 | i3 | 20.5 | 3.2 | 3450 | -20.6 | 7.0 |
+
+## rly-d (recording)
+
+| scene | pitch | range | brightness | loudness | rate |
+|---|---|---|---|---|---|
+| b4 | 11.3 | 10.8 | 2010 | -13.9 | 8.0 |
+| b6 | -8.8 | 0.0 | 2603 | -31.7 | 6.9 |
+| c2 | 9.9 | 12.3 | 2141 | -19.0 | 7.1 |
+| c4 | 12.7 | 8.1 | 1745 | -15.1 | 6.4 |
+| c8 | 13.0 | 15.3 | 2581 | -15.7 | 5.3 |
+| d2 | 15.3 | 2.2 | 2250 | -20.8 | 7.7 |
+| d4 | 14.5 | 7.1 | 2261 | -17.1 | 8.0 |
+| e1 | 17.9 | 8.9 | 2281 | -14.4 | 5.3 |
+| e3 | 8.8 | 16.9 | 1988 | -15.8 | 5.5 |
+| e7 | 18.5 | 5.8 | 2555 | -17.9 | 7.6 |
+| f1 | 3.8 | 16.0 | 2304 | -25.7 | 5.5 |
+| f4 | 1.1 | 13.7 | 2140 | -27.2 | 10.1 |
+| g1 | 8.0 | 22.0 | 2288 | -15.9 | 5.2 |
+| g10 | 14.6 | 11.0 | 2045 | -14.9 | 6.0 |
+| h5 | 16.2 | 18.5 | 1898 | -14.5 | 6.2 |
+| i3 | 16.2 | 6.8 | 2624 | -14.5 | 6.7 |

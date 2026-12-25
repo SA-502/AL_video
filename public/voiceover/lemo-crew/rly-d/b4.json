@@ -1,0 +1,41 @@
+{
+  "mode": "recording",
+  "durationMs": 4870,
+  "words": [
+    {
+      "text": "وأنا",
+      "startMs": 0,
+      "endMs": 460
+    },
+    {
+      "text": "الريليه!",
+      "startMs": 460,
+      "endMs": 1340
+    },
+    {
+      "text": "العضلات!",
+      "startMs": 1340,
+      "endMs": 2740
+    },
+    {
+      "text": "أنا",
+      "startMs": 2740,
+      "endMs": 3300
+    },
+    {
+      "text": "اللي",
+      "startMs": 3300,
+      "endMs": 3740
+    },
+    {
+      "text": "يشغل",
+      "startMs": 3740,
+      "endMs": 4200
+    },
+    {
+      "text": "الدينمو!",
+      "startMs": 4200,
+      "endMs": 4810
+    }
+  ]
+}

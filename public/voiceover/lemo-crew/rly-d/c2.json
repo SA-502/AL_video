@@ -1,0 +1,41 @@
+{
+  "mode": "recording",
+  "durationMs": 3500,
+  "words": [
+    {
+      "text": "حاضر",
+      "startMs": 0,
+      "endMs": 840
+    },
+    {
+      "text": "يا",
+      "startMs": 840,
+      "endMs": 940
+    },
+    {
+      "text": "كابتن!",
+      "startMs": 940,
+      "endMs": 1340
+    },
+    {
+      "text": "بس،",
+      "startMs": 1340,
+      "endMs": 2180
+    },
+    {
+      "text": "ما",
+      "startMs": 2180,
+      "endMs": 2820
+    },
+    {
+      "text": "وصلني",
+      "startMs": 2820,
+      "endMs": 3160
+    },
+    {
+      "text": "شي!",
+      "startMs": 3160,
+      "endMs": 3440
+    }
+  ]
+}
