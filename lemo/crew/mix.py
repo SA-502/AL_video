@@ -66,16 +66,17 @@ for i, e in enumerate(EV):
         f, g = LONG[ty]; d = e['t1'] - t
         if d > .08: add(fx, fade(f(d)), t, g * k, 0)
     elif ty == 'roof': pass
-    elif ty == 'drop': add(fx, clack(1.5 / max(.6, k), .6), t, .11 * min(1.3, k), pan(i))
+    elif ty == 'drop': add(fx, thump(1, 90), t, .13 * k, pan(i)); add(fx, clack(1.1, .6), t, .13 * k, pan(i))
     elif ty == 'lid': add(fx, thump(1, 120), t, .10 * k, 0); add(fx, clack(.9, .5), t + .01, .07 * k, 0)
     elif ty == 'parts': [add(fx, click(1.1 + rng.random() * .5, .5), t + j * .06 + rng.random() * .02, .035, (j % 5 - 2) * .2) for j in range(12)]
     elif ty == 'click': add(fx, click(1.2, .6), t, .07 * k, 0)
     elif ty == 'relay': add(fx, relay(), t, .17 * k, -.1)
-    elif ty == 'zap': add(fx, zap(1), t, .15, 0); add(fx, thump(1, 60), t, .13, 0)
+    elif ty == 'zap': add(fx, zap(1), t, .15 * k, 0); add(fx, thump(1, 60), t, .15 * k, 0)
     elif ty == 'zapS': add(fx, zap(.5), t, .08, -.1)
     elif ty == 'sizz': add(fx, zap(.4), t, .07, .1)
     elif ty == 'snap': add(fx, click(.8, 1), t, .12, .15)
-    elif ty == 'powerdown': add(fx, click(.7, .7), t, .09, 0)
+    elif ty == 'powerdown':   # the motor coasts down: the hum falls and fades
+        add(fx, clack(.7, .7), t, .12, 0); d = 1.1; q = t_(d); ph = 2 * np.pi * np.cumsum(118 * np.exp(-q / .45)) / SR; add(fx, fade((np.sin(ph) + .5 * np.sin(2 * ph + .4) + .25 * np.sin(4 * ph)) * np.exp(-q / .5), .01, .2), t, .045 * k, 0)
     elif ty == 'knock':   # a knuckle on a solid wooden door
         d = .3; q = t_(d); b = sum(np.sin(2 * np.pi * f * q) * np.exp(-q / z) * a for f, z, a in ((148, .05, 1), (262, .035, .6), (431, .02, .35))) + bp(nz(d), 500, 2400) * env_exp(d, .006) * .5; add(fx, norm(b), t, .17 * (.9 + .2 * rng.random()), .12)
     elif ty == 'blip': add(fx, click(1.4, .6), t, .06, 0)
@@ -89,7 +90,7 @@ for i, e in enumerate(EV):
     elif ty == 'beep': add(fx, beep(1480), t, .028, 0)
     elif ty == 'buzz': add(fx, fade(np.sign(np.sin(2 * np.pi * 196 * t_(.22))) * .5, .008, .03), t, .02, 0)
     elif ty == 'screw': add(fx, slide(.14), t, .02, pan(i)); add(fx, click(.9, .5), t + .5, .05, pan(i))
-    elif ty == 'pop': add(fx, zap(.35), t, .10, 0); add(fx, click(.7, 1), t, .12, 0)
+    elif ty == 'pop': add(fx, zap(.35), t, .10 * k, 0); add(fx, click(.7, 1), t, .14 * k, 0)
     elif ty == 'squeak': d = .22; f = np.linspace(620, 410, int(round(d * SR))); add(fx, fade(np.sin(2 * np.pi * np.cumsum(f) / SR) * (.6 + .4 * np.sin(2 * np.pi * 47 * t_(d))), .03, .08), t, .012, 0); add(fx, thump(1, 110), t + .14, .06, 0)
     elif ty == 'drip': d = .16; f = 700 + 900 * t_(d) / d; add(fx, fade(np.sin(2 * np.pi * np.cumsum(f) / SR) * env_exp(d, .035), .004, .05), t, .06, .05)
     elif ty == 'shout':   # a short open "ho" as the well would give it back: noise through a voice-like body, with the well's own tail
@@ -112,7 +113,7 @@ amb += np.stack([wind * g, np.roll(wind, 15000) * g], 1); amb *= (np.clip(tt / .
 voice, vsr = sf.read(os.path.join(HERE, 'voice.wav'), dtype='float32'); assert vsr == SR
 vo = np.zeros(N); vo[:min(N, len(voice))] = voice[:N]; act = np.abs(vo) > .02; vr = np.sqrt(np.mean(vo[act] ** 2)); vo *= .135 / vr   # speech level of the series
 env = uniform_filter1d(np.abs(vo), int(.08 * SR)); duck = uniform_filter1d(1 - .45 * np.clip(env / .08, 0, 1), int(.15 * SR))
-fx *= 1.55   # against the real voice the effects were 27 dB down: a little too shy
+fx *= 1.95   # against the real voice the effects were 27 dB down: a little too shy
 mix = (amb + fx) * duck[:, None] + np.stack([vo, vo], 1)
 for ch in range(2): mix[:, ch] = limit(mix[:, ch], .93)
 os.makedirs(os.path.join(HERE, 'out'), exist_ok=True); sf.write(os.path.join(HERE, 'out', 'mix.wav'), mix.astype(np.float32), SR, subtype='PCM_24')
