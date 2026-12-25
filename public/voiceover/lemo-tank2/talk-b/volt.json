@@ -1,0 +1,126 @@
+{
+  "mode": "recording",
+  "durationMs": 15000,
+  "words": [
+    {
+      "text": "احترق.",
+      "startMs": 0,
+      "endMs": 1180
+    },
+    {
+      "text": "ليش؟",
+      "startMs": 1180,
+      "endMs": 2300
+    },
+    {
+      "text": "تخيل",
+      "startMs": 2300,
+      "endMs": 3260
+    },
+    {
+      "text": "الكهرب",
+      "startMs": 3260,
+      "endMs": 3680
+    },
+    {
+      "text": "موية.",
+      "startMs": 3680,
+      "endMs": 4060
+    },
+    {
+      "text": "والفولت",
+      "startMs": 4060,
+      "endMs": 5160
+    },
+    {
+      "text": "هو",
+      "startMs": 5160,
+      "endMs": 5340
+    },
+    {
+      "text": "قوة",
+      "startMs": 5340,
+      "endMs": 5760
+    },
+    {
+      "text": "الدفع.",
+      "startMs": 5760,
+      "endMs": 6160
+    },
+    {
+      "text": "المخ",
+      "startMs": 6160,
+      "endMs": 7040
+    },
+    {
+      "text": "يشرب",
+      "startMs": 7040,
+      "endMs": 7560
+    },
+    {
+      "text": "بهدوء:",
+      "startMs": 7560,
+      "endMs": 7940
+    },
+    {
+      "text": "ثلاثة",
+      "startMs": 7940,
+      "endMs": 8780
+    },
+    {
+      "text": "فولت.",
+      "startMs": 8780,
+      "endMs": 9060
+    },
+    {
+      "text": "والجدار",
+      "startMs": 9060,
+      "endMs": 10220
+    },
+    {
+      "text": "يدفع",
+      "startMs": 10220,
+      "endMs": 10620
+    },
+    {
+      "text": "بمئتين",
+      "startMs": 10620,
+      "endMs": 11120
+    },
+    {
+      "text": "وثلاثين!",
+      "startMs": 11120,
+      "endMs": 11760
+    },
+    {
+      "text": "كأنك",
+      "startMs": 11760,
+      "endMs": 12860
+    },
+    {
+      "text": "تشرب",
+      "startMs": 12860,
+      "endMs": 13180
+    },
+    {
+      "text": "موية…",
+      "startMs": 13180,
+      "endMs": 13500
+    },
+    {
+      "text": "من",
+      "startMs": 13500,
+      "endMs": 14080
+    },
+    {
+      "text": "خرطوم",
+      "startMs": 14080,
+      "endMs": 14480
+    },
+    {
+      "text": "حريق.",
+      "startMs": 14480,
+      "endMs": 14940
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "mode": "recording",
+  "durationMs": 5530,
+  "words": [
+    {
+      "text": "باقي",
+      "startMs": 0,
+      "endMs": 960
+    },
+    {
+      "text": "شي",
+      "startMs": 960,
+      "endMs": 1100
+    },
+    {
+      "text": "واحد.",
+      "startMs": 1100,
+      "endMs": 1440
+    },
+    {
+      "text": "كهرب،",
+      "startMs": 1440,
+      "endMs": 2620
+    },
+    {
+      "text": "وجنبها",
+      "startMs": 2620,
+      "endMs": 3300
+    },
+    {
+      "text": "موية!",
+      "startMs": 3300,
+      "endMs": 3640
+    },
+    {
+      "text": "تحس",
+      "startMs": 3640,
+      "endMs": 4620
+    },
+    {
+      "text": "فيه",
+      "startMs": 4620,
+      "endMs": 4720
+    },
+    {
+      "text": "شي",
+      "startMs": 4720,
+      "endMs": 4820
+    },
+    {
+      "text": "غلط،",
+      "startMs": 4820,
+      "endMs": 5180
+    },
+    {
+      "text": "صح؟",
+      "startMs": 5180,
+      "endMs": 5470
+    }
+  ]
+}

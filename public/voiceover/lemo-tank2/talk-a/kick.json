@@ -1,0 +1,66 @@
+{
+  "mode": "recording",
+  "durationMs": 7000,
+  "words": [
+    {
+      "text": "وإذا",
+      "startMs": 0,
+      "endMs": 780
+    },
+    {
+      "text": "طفى",
+      "startMs": 780,
+      "endMs": 960
+    },
+    {
+      "text": "المغناطيس،",
+      "startMs": 960,
+      "endMs": 1480
+    },
+    {
+      "text": "يرفس!",
+      "startMs": 1480,
+      "endMs": 2340
+    },
+    {
+      "text": "يرجع",
+      "startMs": 2340,
+      "endMs": 3200
+    },
+    {
+      "text": "ضربة",
+      "startMs": 3200,
+      "endMs": 3480
+    },
+    {
+      "text": "كهرب.",
+      "startMs": 3480,
+      "endMs": 3680
+    },
+    {
+      "text": "فالدايود",
+      "startMs": 3680,
+      "endMs": 4880
+    },
+    {
+      "text": "يمسكها",
+      "startMs": 4880,
+      "endMs": 5800
+    },
+    {
+      "text": "عنه،",
+      "startMs": 5800,
+      "endMs": 6040
+    },
+    {
+      "text": "ويحمي",
+      "startMs": 6040,
+      "endMs": 6540
+    },
+    {
+      "text": "البواب.",
+      "startMs": 6540,
+      "endMs": 6940
+    }
+  ]
+}

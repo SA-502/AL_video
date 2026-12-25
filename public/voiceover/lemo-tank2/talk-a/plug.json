@@ -1,0 +1,71 @@
+{
+  "mode": "recording",
+  "durationMs": 6050,
+  "words": [
+    {
+      "text": "والمخ",
+      "startMs": 70,
+      "endMs": 770
+    },
+    {
+      "text": "يبي",
+      "startMs": 770,
+      "endMs": 990
+    },
+    {
+      "text": "أكل،",
+      "startMs": 990,
+      "endMs": 1290
+    },
+    {
+      "text": "وأكله",
+      "startMs": 1290,
+      "endMs": 2110
+    },
+    {
+      "text": "كهرب.",
+      "startMs": 2110,
+      "endMs": 2410
+    },
+    {
+      "text": "بسيطة،",
+      "startMs": 2410,
+      "endMs": 3530
+    },
+    {
+      "text": "نشبكه",
+      "startMs": 3530,
+      "endMs": 4310
+    },
+    {
+      "text": "في",
+      "startMs": 4310,
+      "endMs": 4410
+    },
+    {
+      "text": "الجدار؟",
+      "startMs": 4410,
+      "endMs": 4690
+    },
+    {
+      "text": "لا",
+      "startMs": 4690,
+      "endMs": 5170
+    },
+    {
+      "text": "لا",
+      "startMs": 5170,
+      "endMs": 5310
+    },
+    {
+      "text": "لا،",
+      "startMs": 5310,
+      "endMs": 5430
+    },
+    {
+      "text": "لحظة!",
+      "startMs": 5430,
+      "endMs": 5990
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "mode": "recording",
+  "durationMs": 9880,
+  "words": [
+    {
+      "text": "تذكر",
+      "startMs": 0,
+      "endMs": 1120
+    },
+    {
+      "text": "شكله",
+      "startMs": 1120,
+      "endMs": 1420
+    },
+    {
+      "text": "أول",
+      "startMs": 1420,
+      "endMs": 1540
+    },
+    {
+      "text": "ما",
+      "startMs": 1540,
+      "endMs": 1640
+    },
+    {
+      "text": "فتحناه؟",
+      "startMs": 1640,
+      "endMs": 2000
+    },
+    {
+      "text": "شفه",
+      "startMs": 2340,
+      "endMs": 2840
+    },
+    {
+      "text": "الحين.",
+      "startMs": 2840,
+      "endMs": 3140
+    },
+    {
+      "text": "هذا",
+      "startMs": 3140,
+      "endMs": 3880
+    },
+    {
+      "text": "ياكل،",
+      "startMs": 3880,
+      "endMs": 4420
+    },
+    {
+      "text": "وهذا",
+      "startMs": 4420,
+      "endMs": 5280
+    },
+    {
+      "text": "يشوف،",
+      "startMs": 5280,
+      "endMs": 5620
+    },
+    {
+      "text": "وهذا",
+      "startMs": 5620,
+      "endMs": 6560
+    },
+    {
+      "text": "يفكر،",
+      "startMs": 6560,
+      "endMs": 7020
+    },
+    {
+      "text": "وهذا",
+      "startMs": 7020,
+      "endMs": 7820
+    },
+    {
+      "text": "يضغط.",
+      "startMs": 7820,
+      "endMs": 8240
+    },
+    {
+      "text": "ما",
+      "startMs": 8240,
+      "endMs": 9020
+    },
+    {
+      "text": "عاد",
+      "startMs": 9020,
+      "endMs": 9160
+    },
+    {
+      "text": "يخوف،",
+      "startMs": 9160,
+      "endMs": 9460
+    },
+    {
+      "text": "صح؟",
+      "startMs": 9460,
+      "endMs": 9820
+    }
+  ]
+}

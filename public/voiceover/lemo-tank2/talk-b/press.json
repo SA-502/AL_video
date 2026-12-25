@@ -1,0 +1,51 @@
+{
+  "mode": "recording",
+  "durationMs": 3900,
+  "words": [
+    {
+      "text": "طيب،",
+      "startMs": 0,
+      "endMs": 940
+    },
+    {
+      "text": "لو",
+      "startMs": 940,
+      "endMs": 1320
+    },
+    {
+      "text": "قلنا",
+      "startMs": 1320,
+      "endMs": 1640
+    },
+    {
+      "text": "للنملة",
+      "startMs": 1640,
+      "endMs": 2080
+    },
+    {
+      "text": "لا",
+      "startMs": 2080,
+      "endMs": 2500
+    },
+    {
+      "text": "تدفين…",
+      "startMs": 2500,
+      "endMs": 2900
+    },
+    {
+      "text": "بس",
+      "startMs": 2900,
+      "endMs": 3300
+    },
+    {
+      "text": "اضغطي",
+      "startMs": 3300,
+      "endMs": 3600
+    },
+    {
+      "text": "الزر؟",
+      "startMs": 3600,
+      "endMs": 3840
+    }
+  ]
+}

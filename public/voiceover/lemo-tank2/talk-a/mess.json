@@ -1,0 +1,81 @@
+{
+  "mode": "recording",
+  "durationMs": 8390,
+  "words": [
+    {
+      "text": "مبروك،",
+      "startMs": 0,
+      "endMs": 1310
+    },
+    {
+      "text": "جهازك",
+      "startMs": 1310,
+      "endMs": 2270
+    },
+    {
+      "text": "يشتغل!",
+      "startMs": 2270,
+      "endMs": 2690
+    },
+    {
+      "text": "بس",
+      "startMs": 2950,
+      "endMs": 3810
+    },
+    {
+      "text": "شف",
+      "startMs": 3810,
+      "endMs": 3990
+    },
+    {
+      "text": "شكله.",
+      "startMs": 3990,
+      "endMs": 4370
+    },
+    {
+      "text": "أسلاك",
+      "startMs": 4370,
+      "endMs": 5230
+    },
+    {
+      "text": "في",
+      "startMs": 5230,
+      "endMs": 5330
+    },
+    {
+      "text": "كل",
+      "startMs": 5330,
+      "endMs": 5490
+    },
+    {
+      "text": "مكان،",
+      "startMs": 5490,
+      "endMs": 5870
+    },
+    {
+      "text": "وهزة",
+      "startMs": 5870,
+      "endMs": 6910
+    },
+    {
+      "text": "وحدة…",
+      "startMs": 6910,
+      "endMs": 7350
+    },
+    {
+      "text": "وراح",
+      "startMs": 7350,
+      "endMs": 7910
+    },
+    {
+      "text": "كل",
+      "startMs": 7910,
+      "endMs": 8070
+    },
+    {
+      "text": "شي.",
+      "startMs": 8070,
+      "endMs": 8330
+    }
+  ]
+}

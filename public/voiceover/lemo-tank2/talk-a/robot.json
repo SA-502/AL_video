@@ -1,0 +1,51 @@
+{
+  "mode": "recording",
+  "durationMs": 4030,
+  "words": [
+    {
+      "text": "بعدها",
+      "startMs": 0,
+      "endMs": 1020
+    },
+    {
+      "text": "روبوت",
+      "startMs": 1020,
+      "endMs": 1380
+    },
+    {
+      "text": "يركب",
+      "startMs": 1380,
+      "endMs": 1760
+    },
+    {
+      "text": "القطع،",
+      "startMs": 1760,
+      "endMs": 2140
+    },
+    {
+      "text": "أسرع",
+      "startMs": 2140,
+      "endMs": 3020
+    },
+    {
+      "text": "من",
+      "startMs": 3020,
+      "endMs": 3180
+    },
+    {
+      "text": "ما",
+      "startMs": 3180,
+      "endMs": 3300
+    },
+    {
+      "text": "تقدر",
+      "startMs": 3300,
+      "endMs": 3640
+    },
+    {
+      "text": "تعد.",
+      "startMs": 3640,
+      "endMs": 3970
+    }
+  ]
+}

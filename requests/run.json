@@ -1,17 +1,18 @@
 {
  "task": "voice-test",
- "video": "lemo-tank",
+ "video": "lemo-tank2",
  "voices": [
   {
-   "name": "google-sadaltager",
+   "name": "talk-a",
    "engine": "gemini",
    "id": "Sadaltager",
-   "style": "A Saudi man from Riyadh, an engineer and a gifted storyteller, explaining to a curious friend how a gadget is built. White Saudi dialect. Warm, lively, confident; a little tension on each problem and a satisfied lift on each solution. Natural brisk pace, no long pauses, one steady voice from start to end. Pronounce the letter jeem as a soft j like Saudis do, never as an Egyptian hard g."
+   "style": "A charming Saudi man from Riyadh sitting across the table from ONE friend who knows nothing about electronics. He is talking WITH him, never reading: he smiles, leans in, asks real questions with a rising tone and leaves a tiny beat for the friend to think, laughs lightly when something burns, gets excited at each discovery, lowers his voice for a secret, and lifts on every payoff. White Saudi dialect, playful, curious, very expressive, but one steady voice and accent from start to end. Lively natural pace. Pronounce the letter jeem as a soft j like Saudis do, never as an Egyptian hard g."
   },
   {
-   "name": "google-sadaltager-b",
+   "name": "talk-b",
    "engine": "gemini",
-   "id": "Sadaltager"
+   "id": "Sadaltager",
+   "style": "The most loved storyteller-teacher on Saudi YouTube, speaking straight to the viewer as 'you'. White Saudi dialect. Conversational and full of life: genuine curiosity in every question, surprise and a small laugh at every failure, warmth and pride at every solution, suspense before the reveal. Clear for a complete beginner. Brisk, no long pauses, same voice and accent throughout. Pronounce the letter jeem as a soft j like Saudis do, never as an Egyptian hard g."
   }
  ]
 }

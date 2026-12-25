@@ -1,0 +1,66 @@
+{
+  "mode": "recording",
+  "durationMs": 6050,
+  "words": [
+    {
+      "text": "نرسلها",
+      "startMs": 0,
+      "endMs": 1430
+    },
+    {
+      "text": "له",
+      "startMs": 1430,
+      "endMs": 1590
+    },
+    {
+      "text": "بالسلك،",
+      "startMs": 1590,
+      "endMs": 1970
+    },
+    {
+      "text": "فيحفظها",
+      "startMs": 1970,
+      "endMs": 2810
+    },
+    {
+      "text": "في",
+      "startMs": 2810,
+      "endMs": 2930
+    },
+    {
+      "text": "ذاكرته.",
+      "startMs": 2930,
+      "endMs": 3330
+    },
+    {
+      "text": "وحتى",
+      "startMs": 3330,
+      "endMs": 4310
+    },
+    {
+      "text": "لو",
+      "startMs": 4310,
+      "endMs": 4410
+    },
+    {
+      "text": "انقطعت",
+      "startMs": 4410,
+      "endMs": 4750
+    },
+    {
+      "text": "الكهرب،",
+      "startMs": 4750,
+      "endMs": 5150
+    },
+    {
+      "text": "ما",
+      "startMs": 5150,
+      "endMs": 5550
+    },
+    {
+      "text": "ينساها.",
+      "startMs": 5550,
+      "endMs": 5990
+    }
+  ]
+}
