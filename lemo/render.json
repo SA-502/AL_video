@@ -1,1 +1,12 @@
-{ "film": "tank2", "video": "lemo-tank2", "take": "talk-a", "output": "lemo-tank-v2", "machines": 19, "workers": "4", "quality": "full", "q": "ssaa=1.5", "size": "1080x1920", "save": "yes" }
+{
+  "film": "crew",
+  "video": "lemo-crew",
+  "take": "cast",
+  "output": "lemo-crew-v1",
+  "machines": 19,
+  "workers": "4",
+  "quality": "full",
+  "q": "ssaa=1.5",
+  "size": "1080x1920",
+  "save": "yes"
+}
